@@ -1,0 +1,42 @@
+{NewsEntry}{<div class="post">
+        <div class="post_h"> </div>
+        <div class="postcontent"> <span class="date">%POSTDATE%</span>
+          <h2>%POSTTITLE%</h2>
+         %POSTCONTENT%
+        </div>
+        <div class="post_b"></div>
+      </div>}
+
+
+{ProcessAdditionalPages}{true}
+{ProcessPage}{news.html}
+
+
+{DateFormat}{dd/mm/yyyy}
+
+{GetArtistsFromParentLabel}{false}
+
+{LatestReleasesList}{<a href="Release_%RELCODE%.html">%RELEASENAME%</a><br>}
+
+{ArtistList}{<a href="Artist_%ARTISTNAME%.html">%ARTISTNAME%</a> - %ARTISTCOUNTRY%}
+
+{ArtistIndex}{<a href="Artist_%ARTISTNAME%.html">%ARTISTNAME%</a><br>}
+
+{GroupReleasesByYear}{false}
+{BuildArtistsFromReleases}{true}
+
+{LabelsTitle}{<h2 class="title">Our sublabels:</h2><br>}
+
+{CopyrightString}{Copyright © Stoned Mursu Goa Division / N. Lilja & J. Parviainan. All Rights Reserved.}
+
+{NoBio}{No biography available for this artist.}
+
+{AliasesMarkup}{<h3><strong>Aliases:<br />
+</strong></h3>
+<p>%ALIASES%</p>}
+
+{NoReleases}{This artist has not released anything on our label yet.}
+
+{ReleaseListing}{<table class="art-article" style="width: 75%; "><tbody><tr><td style="width: 24%; " width="">&nbsp;%COVERIMAGE%<br></td><td style="width: 76%; " width=""><span style="font-weight: bold; ">%RELEASEARTIST% - %RELEASETITLE% (%RELCODE%)</span><br>Release date: %RELDATE% (<a href="Release_%RELCODE%.html">release info</a>)<br><br>%RELEASEHYPETEXT%</td></tr></tbody></table><br>}
+
+{UpcomingReleaseList}{<table class="art-article" style="width: 75%; "><tbody><tr><td style="width: 24%; " width="">&nbsp;%COVERIMAGE%<br></td><td style="width: 76%; " width=""><span style="font-weight: bold; ">%RELEASEARTIST% - %RELEASETITLE% (%RELCODE%)</span><br>Release date: %RELDATE%<br><br>%RELEASEHYPETEXT%</td></tr></tbody></table><br>}

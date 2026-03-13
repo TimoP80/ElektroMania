@@ -1,0 +1,71 @@
+<?xml version="1.0"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xdb="http://www.borland.com/schemas/delphi/6.0/XMLDataBinding">
+  <xs:element name="MusicStoresDB" type="MusicStoresDBType"/>
+  <xs:complexType name="MusicStoresDBType"><xs:annotation>
+      <xs:appinfo xdb:docElement="MusicStoresDB"/>
+    </xs:annotation>
+    
+    <xs:sequence>
+      <xs:element name="Store" type="StoreType" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="StoreType"><xs:annotation>
+      <xs:appinfo xdb:repeated="True"/>
+    </xs:annotation>
+    
+    <xs:sequence>
+      <xs:element name="Name" type="xs:string"/>
+      <xs:element name="MediaType" type="xs:string"/>
+      <xs:element name="AllowAllGenres" type="xs:string"><xs:annotation>
+          <xs:appinfo xdb:dataType="Boolean"/>
+        </xs:annotation>
+        
+      </xs:element>
+      <xs:element name="GenreFixed" type="xs:string"><xs:annotation>
+          <xs:appinfo xdb:dataType="Boolean"/>
+        </xs:annotation>
+        
+      </xs:element>
+      <xs:element name="Established" type="xs:decimal"/>
+      <xs:element name="DigitalFormats" type="DigitalFormatsType"/>
+      <xs:element name="Founders" type="FoundersType"/>
+      <xs:element name="AcceptGenres" type="AcceptGenresType"/>
+      <xs:element name="MSG_Established" type="xs:string"/>
+      <xs:element name="MSG_OrderReceipt" type="xs:string"/>
+      <xs:element name="MSG_NewsLetter" type="xs:string"/>
+      <xs:element name="AboutUs" type="xs:string"/>
+      <xs:element name="MusicStockList" type="MusicStockListType"/>
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="DigitalFormatsType">
+    <xs:sequence>
+      <xs:element name="Format" type="FormatType" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="FormatType">
+    <xs:simpleContent>
+      <xs:restriction base="xs:string">
+        <xs:attribute name="pricepertrack" type="xs:decimal"><xs:annotation>
+            <xs:appinfo xdb:dataType="Extended"/>
+          </xs:annotation>
+          
+        </xs:attribute>
+      </xs:restriction>
+    </xs:simpleContent>
+  </xs:complexType>
+  <xs:complexType name="FoundersType">
+    <xs:sequence>
+      <xs:element name="Person" type="xs:string" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="AcceptGenresType">
+    <xs:sequence>
+      <xs:element name="Accept" type="xs:string" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="MusicStockListType">
+    <xs:sequence>
+      <xs:element name="ReleaseID" type="xs:string" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+</xs:schema>

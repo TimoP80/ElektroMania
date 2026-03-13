@@ -1,0 +1,12 @@
+{
+  "LiveSetDB": {
+    "LiveSetTypes": {
+      "LSType": [
+        "radio_show",
+        "studio_mix",
+        "live_in_event",
+        "djset_in_event"
+      ]
+    }
+  }
+}

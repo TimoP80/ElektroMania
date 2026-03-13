@@ -1,0 +1,261 @@
+{
+  "TextDB": {
+    "@version": "1.0",
+    "@creator": "Dj Unique",
+    "StaticTextDB": {
+      "StaticText": [
+        {
+          "@id": "REMIXTITLES_Blondiorkesteri",
+          "#text": "%TITLES_Blondit%"
+        },
+        {
+          "@id": "REMIXTITLES_Eternia",
+          "#text": "%TITLES_Eternia%"
+        },
+        {
+          "@id": "REMIXTITLES_GenericSuomisaundi",
+          "#text": "%TITLES_Generic%"
+        }
+      ]
+    },
+    "RandomTextDB": {
+      "RandomText": [
+        {
+          "@id": "TITLES_Blondit",
+          "RandomString": "%BO_RANDOMNAME%"
+        },
+        {
+          "@id": "BO_RANDOMNAME",
+          "RandomString": [
+            "Blondiorkesteri Goes Crazy Mix",
+            "Blondiorkesteri's Rape Edit",
+            "Blondorkesteri Remix",
+            "Blondiorkesteri's Hei Mä Puhun Sulle Mix",
+            "Blondiorkesteri's Afternoon Rave Mix",
+            "Blondiorkesteri's Interpretation Mix",
+            "Blondiorkesteri's Vittu Mix",
+            "Blondiorkesteri's Total Lolleration Remix",
+            "Blondiorkesteri's Anal Penetration Mix",
+            "Blondiorkesteri's Kuse Tuubaas Mix",
+            "Blondiorkesteri's Mursun Paska Mix",
+            "Blondiorkesteri's Lettutaikina Remix",
+            "Armoton Paska Mix By Blondiorkesteri",
+            "Hurja Meno Mix",
+            "BO's Mixi Mixaat Mix",
+            "Blondit Miksaa Päin Vittua Mix",
+            "BO's Special Keikutus Edit",
+            "Blondit Raiskaa Tämän Biisin Mix",
+            "Nyt Vittu Selitykset Seis Mix",
+            "Hillitön Kurvi Mix",
+            "Pumpattavan Barbaran Kohtalo Mix",
+            "Neekeri-Mix",
+            "Blondiorkesterin Karjalan Olut Mix",
+            "Turvakossu Mix",
+            "BO's Mustunut Kana Mix",
+            "Blondiorkesteri's Hallun Pitko Mix",
+            "Pilviä Myllyn Päällä Mix",
+            "Blondiorkesteri Kupsauttaa Nallia Mix",
+            "Rallikuski Mix By %ALIAS%",
+            "%ALIAS% Beibe Tahdon Sexii Mix",
+            "%ALIAS% Kaivan Lapiolla Hautaa Mix",
+            "%ALIAS% Makes A Vitun Pitkä Jumitus Mix",
+            "%ALIAS% Pistää Napit Nippuun Mix",
+            "%ALIAS% Heittää Tähän Hujauxen Habaneeroa Mix",
+            "%ALIAS% Rikkoo Sivulayoutit Remixtitleillään Mix",
+            "%ALIAS% Vittuiletsämulle Mix",
+            "Blondiorkesteri's Incoming Noise Mix",
+            "Blondiorkesteri Sanoo Että Vittu Mikä Paska Biisi Tää Originaali Mix",
+            "Blondit Raiskaa Mix",
+            "Väkisinmaattu Mix",
+            "The %ALIAS% Mixes It Up Edit",
+            "Lättyynleivonta Mix",
+            "Fast Mix",
+            "Mixi Tämä Mix",
+            "Läpsyti Läpsyn Mix",
+            "Paskempi Mix",
+            "Paskin Mix",
+            "Parempi Mix",
+            "Aivan Paras Mix",
+            "Blondit Baittaa MIx",
+            "%ALIAS% Ultimate Känni Mix",
+            "Napit Piiloon Mix",
+            "Viinapullon Avaus Mix",
+            "Vessassa Ravaamis-Mix",
+            "This Kicks Mix",
+            "Riks Raks Poks Mix",
+            "Lepakonsyömä Ovi Mix",
+            "Batman & Robin Mix",
+            "Mannet Ostelee Mix",
+            "Erikoistilanne Mix",
+            "Karvakäsikebab Mix"
+          ]
+        },
+        {
+          "@id": "TITLES_Eternia",
+          "RandomString": "%ET_RANDOMNAME%"
+        },
+        {
+          "@id": "ET_RANDOMNAME",
+          "RandomString": [
+            "Eternia's Sexy Remix",
+            "Eternia Remix",
+            "Eternia's Hobittihyrrä Mix",
+            "The Alternate %ALIAS% Remix",
+            "%ALIAS% Gollum Janoaa Verta Mix",
+            "%ALIAS% presents Their Vitun Kova Haltia Mix",
+            "%ALIAS% Sumea Logiikka Mix",
+            "%ALIAS% Vitun Ryssät Mix",
+            "Eternia Wants Some Sex Mix",
+            "%ALIAS% With The Hurraa Huuto Mix",
+            "Eternia's Rynkytys Remix",
+            "Eterniaa Vituttaa Mix",
+            "Lauran ja Tiinan Aivoitukset Mix",
+            "Eternian Totaalisen Keskiaikainen Remix",
+            "Eternian Haltiat Mix",
+            "Eternia's Medieval Beer Mix",
+            "Eternia's Ooppera Mix",
+            "Eternia's Shadows Of Perkele Remix",
+            "Eternia's Larppaajat Hirteen Mix",
+            "Eternia's Villi Kuikko Mix",
+            "Eternia's Aivan Vitun Huono Remix",
+            "Eternia Is Tired Of Coming Up With A Remix",
+            "Eternia's No Hyi Saatana Mix",
+            "Eternia's Tykki Disco Club Mix",
+            "%ALIAS% Club Rework",
+            "%ALIAS% Jams it Up Mix",
+            "%ALIAS% Medieval Rendition Mix",
+            "%ALIAS% Goes Orchestral Mix",
+            "Eternia's Elefantinraiskaus Mashup Mix",
+            "Eternia's Funky Blooper Jam",
+            "This Is Eternia's Sossumassi Jam Mix",
+            "Eternia's Vaiko Eikö Täh Mix",
+            "%ALIAS% Eskon Kesko Mix",
+            "Sata Vuotta Hiljaisuutta Mix",
+            "Enpäs Kerro Kuka On Tämän Remixin Takana Mix",
+            "Eternia's Tiina ja Laura Tyydyttää Itseään Mix",
+            "Haltiat Hallissa Mix",
+            "Holy Perkele Mikä Paska Mix",
+            "Törppö Mix",
+            "Paskempi Club Mix",
+            "Eternia's Super Cyber Dubbi",
+            "Pillun Päreet Mix",
+            "Tissin Vilautus Mix",
+            "Hai Oot Sie Manne Mix",
+            "Lankeetko Loveen Mix",
+            "Lievon Sua Lättyyn Mix",
+            "Gaydisco Mix",
+            "Freestyle Sporaretki Edit",
+            "Konserninjohtaja Mix",
+            "Kännissä Tehty Mix",
+            "Tuplaviski Jäillä Mix",
+            "Eternia's Mitään En Oo Ottanu Mix",
+            "Miukumauku Mix",
+            "Eternia's Lypsetään Rahat Tyhmiltä Mix",
+            "%ALIAS% Leikkii Hobittia Mix",
+            "%ALIAS% Larppaus Harppaus Mix"
+          ]
+        },
+        {
+          "@id": "TITLES_Generic",
+          "RandomString": [
+            "%THEREMIX%",
+            "%THEREWORK%",
+            "%THESPECIALMIX%"
+          ]
+        },
+        {
+          "@id": "THEREMIX",
+          "RandomString": [
+            "%ALIAS% Remix",
+            "%ALIAS% Mixes This Mix",
+            "%ALIAS% Rework",
+            "%ALIAS% Remake",
+            "%ALIAS% Alternative Mix",
+            "%ALIAS% Special Mashup Mix",
+            "%ALIAS% Mixed Drinks Mix",
+            "%ALIAS% Yökerho Mix",
+            "%ALIAS% %SSPHRASE% Mix"
+          ]
+        },
+        {
+          "@id": "THEREWORK",
+          "RandomString": [
+            "%ALIAS% Complete Overhaul Mix",
+            "%ALIAS%'s %SSPHRASE% Rework",
+            "%ALIAS% %SSPHRASE% Remake",
+            "%ALIAS% Hippie Killer Remake",
+            "Alternative %SSPHRASE% Mix",
+            "%ALIAS%'s Final Countdown Mix",
+            "%ALIAS% Outdoor Metsäfestivaalimix",
+            "%ALIAS% Radio Rework",
+            "%ALIAS% Konemetsä %YEAR% Re-Edit",
+            "%ALIAS% Does The %YEAR% Remix",
+            "%ALIAS% Gangsta Edit",
+            "%ALIAS% Rapes %ORIGARTIST% To Death Mix",
+            "%ALIAS% Shoots %ORIGARTIST% In The Nuts Mix",
+            "%ALIAS% Makes %ORIGARTIST% Cry Mix",
+            "%ALIAS% vs %ORIGARTIST% Rework"
+          ]
+        },
+        {
+          "@id": "THESPECIALMIX",
+          "RandomString": [
+            "%ALIAS% Special Haulikko Mix",
+            "%ALIAS% Kicks The Groove Mix",
+            "%ALIAS% Spices It Up Mix",
+            "%ALIAS% Would Like To Jam Mix",
+            "%ALIAS% Ghetto-Zen Maskara Mix",
+            "%ALIAS% Viitossilli Mix",
+            "%ALIAS%'s Tehoava Turska Mix",
+            "%ALIAS% Kosmonaut Special Mix",
+            "%ALIAS% Ruskkaja Vodka Mix",
+            "%ALIAS% Tule Meille Meillä Leivotaan Mix",
+            "%ALIAS% Exclusive %SSPHRASE% Mix",
+            "%ALIAS% Nussitaan Pilkkua Mix",
+            "%ALIAS% Räkii Seinään Mix",
+            "%ALIAS% Is Mixing This Shit Mix",
+            "%ALIAS% Spugedelic Remix",
+            "%ALIAS% Pamputus Mix",
+            "%ALIAS% Makes An Ermiks Mix",
+            "%ALIAS% Hyppii Seinille Mix",
+            "%ALIAS% Lataa Seinään Mix",
+            "%ALIAS% Otta Sjuu Sjuu Sex Mix",
+            "%ALIAS% Fuck The Police Mix"
+          ]
+        },
+        {
+          "@id": "SSPHRASE",
+          "RandomString": [
+            "Superlatiivi",
+            "Lapin Kulta",
+            "Poronkusi",
+            "Mummon Myyjäiset",
+            "Vaimonhakkaus",
+            "Lars Eerikson",
+            "Myykää Mulle Viinaa",
+            "Spurgut Pois Kadulta",
+            "Non-Original Orgasmi",
+            "Electric Boogie",
+            "Finns Du Här",
+            "Hur Mår Du",
+            "Härreguud",
+            "Käännöskukkanen",
+            "Painovirhe",
+            "Rumppa Pumppa",
+            "Barbapapa",
+            "Mad Venture",
+            "Ernst Kranke",
+            "Gu Afton, Jeg Er Srääkke",
+            "Raivoisa Ripuli",
+            "Paskalaivan Pommitus",
+            "Roskatunkio",
+            "Jätemylly",
+            "Härväys",
+            "Armeijan Esikunta",
+            "Militaristik Melody"
+          ]
+        }
+      ]
+    }
+  }
+}

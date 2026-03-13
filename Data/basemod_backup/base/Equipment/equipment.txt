@@ -1,0 +1,5 @@
+EquipmentCategories.xml
+equipmentstructuretemplate.xml
+HardwareEquipment.xml
+SampleLibraries.xml
+SoftwareEquipment.xml

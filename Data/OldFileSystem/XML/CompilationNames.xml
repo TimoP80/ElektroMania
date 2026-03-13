@@ -1,0 +1,425 @@
+<CompilationNames>
+	<CompNameGroup genre="Trance / Progressive Trance">
+		<LabelNamePool reclabel="AVA Recordings">
+			<Compilation vol_format="%year% vol %number%" labelsamplerflag="False" oneshotcomp="False">Progressive Nation</Compilation>
+			<Compilation vol_format="%year% Chapter %wordnum%" labelsamplerflag="False" oneshotcomp="False">AVA Recordings Sampler</Compilation>
+		</LabelNamePool>
+	</CompNameGroup>
+	<CompNameGroup genre="Trance / Melodic Trance">
+		<LabelNamePool reclabel="Armada Music">
+			<Compilation vol_format="Vol %number%" cover_image="" labelsamplerflag="False" oneshotcomp="False">Armada Tunes</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="Anjunabeats">
+			<Compilation vol_format="Volume %numword%" cover_image="" labelsamplerflag="False" oneshotcomp="False">Anjunabeats Selections</Compilation>
+			<Compilation vol_format="Volume %numword%" cover_image="" labelsamplerflag="False" oneshotcomp="False">Trance Around The World</Compilation>
+			<Compilation vol_format="Part %numword%" cover_image="" labelsamplerflag="False" oneshotcomp="False">Global Trance Nation</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="euphonic">
+			<Compilation vol_format="%lzeronumber%" labelsamplerflag="False" oneshotcomp="False">euphonic traxx</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="High Contrast Recordings">
+			<Compilation vol_format="Chapter %number%" labelsamplerflag="False" oneshotcomp="False">High Contrast Trance</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="Euphoric Visions">
+			<Compilation vol_format="- The %numord% Chapter" cover_image="" labelsamplerflag="False" oneshotcomp="False">Vision Of Trance</Compilation>
+			<Compilation vol_format="%number%/%year%" labelsamplerflag="False" oneshotcomp="False">Trance Nation</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="Ligaya Recordings">
+			<Compilation vol_format="Part %numword%" cover_image="" labelsamplerflag="False" oneshotcomp="False">Trance From Ligaya</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="Nebula Records">
+			<Compilation vol_format="%number%" cover_image="" labelsamplerflag="False" oneshotcomp="False">Nebula Trance Selections</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="Daif Records">
+			<Compilation vol_format="%year% Volume %number%" cover_image="" labelsamplerflag="False" oneshotcomp="False">Daif Collective Series</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="Black Hole Recordings">
+			<Compilation vol_format="volume %number%" cover_image="" labelsamplerflag="False" oneshotcomp="False">Black Hole Trance</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="Trance Base Records">
+			<Compilation vol_format="Vol %number%" cover_image="" labelsamplerflag="False" oneshotcomp="False">Trance Bass Collection</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="Monster Tunes">
+			<Compilation vol_format="Volume %number%" labelsamplerflag="False" oneshotcomp="False">Monster Collection</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="Club Tools">
+			<Compilation vol_format="%number%" labelsamplerflag="False" oneshotcomp="False">Ultimate Club HIts</Compilation>
+			<Compilation vol_format="vol %number%" labelsamplerflag="False" oneshotcomp="False">Trance For The Masses</Compilation>
+			<Compilation vol_format="vol %number%" labelsamplerflag="False" oneshotcomp="False">Trance Hit Zone</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="Flux Delux">
+			<Compilation vol_format="vol %number%" cover_image="" labelsamplerflag="False" oneshotcomp="False">Tranceflux</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="Captured Music">
+			<Compilation vol_format="Vol %number%" cover_image="" labelsamplerflag="False" oneshotcomp="False">Captured Music Trance Collection</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="Blue Trance Records">
+			<Compilation vol_format="Volume %number%" cover_image="" labelsamplerflag="False" oneshotcomp="False">The Blue Trance Compilation</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="Emotive Sounds">
+			<Compilation vol_format="vol %number%" cover_filepattern="" cover_image="" labelsamplerflag="False" oneshotcomp="False">Emotive Sampler</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="Perceptive Recordings"/>
+	</CompNameGroup>
+	<CompNameGroup genre="Trance / Tech Trance">
+		<LabelNamePool reclabel="Metro Tech Records">
+			<Compilation vol_format="Volume %number%" cover_image="" labelsamplerflag="False" oneshotcomp="False">Tech Thumpers</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="Acid Science Records">
+			<Compilation vol_format="Vol %number%" cover_image="" labelsamplerflag="False" oneshotcomp="False">Technological Headbang</Compilation>
+			<Compilation vol_format="vol %number%" cover_image="" labelsamplerflag="False" oneshotcomp="False">Tech Traxx</Compilation>
+		</LabelNamePool>
+	</CompNameGroup>
+	<CompNameGroup genre="Trance / Uplifting Trance">
+		<LabelNamePool reclabel="Interactive Beat Records">
+			<Compilation vol_format="%number%" labelsamplerflag="False" oneshotcomp="False">Uplifters</Compilation>
+		</LabelNamePool>
+	</CompNameGroup>
+	<CompNameGroup genre="Hard Dance / Hard House">
+		<LabelNamePool reclabel="Dope On Plastic">
+			<Compilation vol_format="Chapter %numword%" labelsamplerflag="False" oneshotcomp="False">Dope Shit</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="Deep Bass 9">
+			<Compilation vol_format="Volume %numword%" labelsamplerflag="False" oneshotcomp="False">Deep Bass Traxx</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="Hellfury Records">
+			<Compilation vol_format="Vol %number%" labelsamplerflag="False" oneshotcomp="False">Hellfury Hardtranz</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="Tidy Trax">
+			<Compilation vol_format="Vol %number%" labelsamplerflag="False" oneshotcomp="False">Tidy Trashed Traxx</Compilation>
+			<Compilation vol_format="Vol %number%" cover_image="" labelsamplerflag="False" oneshotcomp="False">Bass Monsters</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="Banging Bass Traxx">
+			<Compilation vol_format="Vol %number%" labelsamplerflag="False" oneshotcomp="False">Hard House Euphoria</Compilation>
+			<Compilation vol_format="Volume %numword%" cover_image="" labelsamplerflag="False" oneshotcomp="False">This Is Hard House</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="Oldskool Gangsta Sound">
+			<Compilation vol_format="Vol %number%" labelsamplerflag="False" oneshotcomp="False">Kinky Oldskool Traxx</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="Nukleuz">
+			<Compilation vol_format="Part %number%" labelsamplerflag="False" oneshotcomp="False">Nukleuz Blue</Compilation>
+			<Compilation vol_format="Part %number%" labelsamplerflag="False" oneshotcomp="False">Nukleuz Black</Compilation>
+		</LabelNamePool>
+	</CompNameGroup>
+	<CompNameGroup genre="Hard Dance / Hard Trance">
+		<LabelNamePool reclabel="Hard Dance Hustlers"/>
+	</CompNameGroup>
+	<CompNameGroup genre="Hard Dance / Hardstyle">
+		<LabelNamePool reclabel="Bass Creators">
+			<Compilation vol_format="Volume %numword%" cover_image="" labelsamplerflag="False" oneshotcomp="False">Bass Creations</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="Scantraxx">
+			<Compilation vol_format="Volume %number%" cover_image="" labelsamplerflag="False" oneshotcomp="False">Scantraxx Selections</Compilation>
+			<Compilation vol_format="Chapter %number%" cover_image="" labelsamplerflag="False" oneshotcomp="False" cover_filepattern="">Hardbass System</Compilation>
+			<Compilation vol_format="%number%" labelsamplerflag="False" oneshotcomp="True" cover_filepattern="" cover_image="">Scantraxx Rootz</Compilation><Compilation vol_format="%number%" labelsamplerflag="False" oneshotcomp="True" cover_filepattern="" cover_image="">Hardbass Culture</Compilation><Compilation vol_format="%number%" labelsamplerflag="False" oneshotcomp="True" cover_filepattern="" cover_image="">Bass Dropperz</Compilation><Compilation vol_format="%number%" labelsamplerflag="False" oneshotcomp="True" cover_filepattern="" cover_image="">Scan The Traxx</Compilation><Compilation vol_format="%number%" labelsamplerflag="False" oneshotcomp="True" cover_filepattern="" cover_image="">Raving Bass Society</Compilation><Compilation vol_format="%number%" labelsamplerflag="False" oneshotcomp="True" cover_filepattern="" cover_image="">Hardest Stylez</Compilation></LabelNamePool>
+		<LabelNamePool reclabel="Blutonium Records"><Compilation vol_format="Volume %number%" labelsamplerflag="False" oneshotcomp="False" cover_filepattern="" cover_image="">Blutonium Bombz</Compilation></LabelNamePool>
+		<LabelNamePool reclabel="Global Hardstyle Records"><Compilation vol_format="vol %number%" labelsamplerflag="False" oneshotcomp="False" cover_filepattern="" cover_image="">Global Hardstyle</Compilation></LabelNamePool>
+		<LabelNamePool reclabel="Droppin' Beats"><Compilation vol_format="Chapter %number%" labelsamplerflag="False" oneshotcomp="False" cover_filepattern="" cover_image="">Hardstyle Collection</Compilation></LabelNamePool>
+		<LabelNamePool reclabel="Dutch Master Works"><Compilation vol_format="vol %number%" labelsamplerflag="False" oneshotcomp="False" cover_filepattern="" cover_image="">Dutch Master Works Compilation</Compilation></LabelNamePool>
+		<LabelNamePool reclabel="Green Force"><Compilation vol_format="vol %number%" labelsamplerflag="False" oneshotcomp="False" cover_filepattern="" cover_image="">Green Force Traxx</Compilation></LabelNamePool>
+		<LabelNamePool reclabel="Eardrumz"><Compilation vol_format="Vol %number%" labelsamplerflag="False" oneshotcomp="False" cover_filepattern="" cover_image="">Bust Da Eardrumz</Compilation></LabelNamePool>
+		<LabelNamePool reclabel="Q-Dance"><Compilation vol_format="volume %number%" labelsamplerflag="False" oneshotcomp="False" cover_filepattern="" cover_image="">The Best Of Q-Dance</Compilation></LabelNamePool>
+		<LabelNamePool reclabel="Seismic Records"><Compilation vol_format="vol %number%" labelsamplerflag="False" oneshotcomp="False" cover_filepattern="" cover_image="">Hardstyle Earthquake</Compilation><Compilation vol_format="vol %number%" labelsamplerflag="False" oneshotcomp="False" cover_filepattern="" cover_image="">Seismic Selections</Compilation></LabelNamePool>
+		<LabelNamePool reclabel="Sigma Traxx"><Compilation vol_format="vol %number%" labelsamplerflag="False" oneshotcomp="False" cover_filepattern="" cover_image="">Sigma Dropz</Compilation></LabelNamePool>
+		<LabelNamePool reclabel="Zoom Records"><Compilation vol_format="vol %number%" labelsamplerflag="False" oneshotcomp="False" cover_filepattern="" cover_image="">Zoom Da Bass</Compilation></LabelNamePool>
+	</CompNameGroup>
+	<CompNameGroup genre="Hard Dance / Nu-NRG"/>
+	<CompNameGroup genre="Hard Dance / Hard NRG"/>
+	<CompNameGroup genre="Hard Dance / Freeform"/>
+	<CompNameGroup genre="Hard Dance / UK Hardcore"/>
+	<CompNameGroup genre="Hard Dance / Jumpstyle"/>
+	<CompNameGroup genre="Hardcore / Gabber">
+		<LabelNamePool reclabel="Trashcan Records">
+			<Compilation vol_format="Vol %number%" labelsamplerflag="False" oneshotcomp="False" cover_image="">Take Out The Motherfucking Garbage</Compilation>
+			<Compilation vol_format="vol %number%" labelsamplerflag="True" oneshotcomp="False" cover_filepattern="" cover_image="">Trashcan Singles</Compilation></LabelNamePool>
+		<LabelNamePool reclabel="Mokum Records">
+			<Compilation vol_format="%number%" labelsamplerflag="False" oneshotcomp="False">Fucking Hardcore</Compilation>
+			<Compilation vol_format="- The %numord% Strike" labelsamplerflag="False" oneshotcomp="False">Mokum Hammer</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="Midtown Records">
+			<Compilation vol_format="%number%" labelsamplerflag="False" oneshotcomp="False">Midtown Gabber</Compilation>
+			<Compilation vol_format="Volume %number%" labelsamplerflag="False" oneshotcomp="False">Het Is Die Hakkuh</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="Brain Damage Recordings">
+			<Compilation vol_format="Volume %number%" labelsamplerflag="False" oneshotcomp="False">Total Brain Damage</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="Terror Traxx">
+			<Compilation vol_format="vol %number%" labelsamplerflag="False" oneshotcomp="False">The Best Of Terror Traxx</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="H2OH Recordings">
+			<Compilation vol_format="Vol %number%" labelsamplerflag="False" oneshotcomp="False">The Sound Of H2OH</Compilation>
+			<Compilation vol_format="vol %number%" labelsamplerflag="False" oneshotcomp="False">Gabba Power</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="Blue Murder Music">
+			<Compilation vol_format="Vol %number%" labelsamplerflag="False" oneshotcomp="False">Blue Murda</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="ID&amp;T">
+			<Compilation vol_format="%numroman%" labelsamplerflag="False" oneshotcomp="False" cover_filepattern="" cover_image="">Thunderdome</Compilation>
+			<Compilation vol_format="%number%" labelsamplerflag="False" oneshotcomp="False" cover_filepattern="" cover_image="">Hellsound</Compilation>
+			<Compilation vol_format="%number%" labelsamplerflag="False" oneshotcomp="True" cover_filepattern="" cover_image="">Hardcore For The Headstrong</Compilation><Compilation vol_format="%number%" labelsamplerflag="False" oneshotcomp="False" cover_filepattern="" cover_image="">Heroes Of Hardcore</Compilation><Compilation vol_format="%numroman%" labelsamplerflag="False" oneshotcomp="False" cover_filepattern="" cover_image="">Earthquake</Compilation></LabelNamePool>
+		<LabelNamePool reclabel="Industrial Strength Records"/></CompNameGroup>
+	<CompNameGroup genre="Hardcore / Nustyle Hardcore">
+		<LabelNamePool reclabel="Masters Of Hardcore">
+			<Compilation vol_format="Volume %number%" cover_image="" labelsamplerflag="False" oneshotcomp="False">Masters Of Hardcore</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="Third Movement">
+			<Compilation vol_format="Chapter %number%" labelsamplerflag="False" oneshotcomp="False">Newskool Terrorism</Compilation>
+			<Compilation vol_format="Vol %number%" labelsamplerflag="False" oneshotcomp="False">Beats By Gabber Demand</Compilation>
+			<Compilation vol_format="- Volume %numword%" labelsamplerflag="False" oneshotcomp="False">Deze Gabber Menschen</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="Traxtorm Records">
+			<Compilation vol_format="Vol %number%" labelsamplerflag="False" oneshotcomp="False">Fucking Nustyle Gabber</Compilation>
+		</LabelNamePool>
+	</CompNameGroup>
+	<CompNameGroup genre="Hardcore / Speedcore">
+		<LabelNamePool reclabel="Shockwave Recordings">
+			<Compilation vol_format="Volume %number%" cover_image="" labelsamplerflag="False" oneshotcomp="False">Shockwave Hardcore</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="United Hardcore Hippies">
+			<Compilation vol_format="Vol %number%" cover_image="" labelsamplerflag="False" oneshotcomp="False">Speedcore Attack</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="United Ravers Records">
+			<Compilation vol_format="Vol %number%" labelsamplerflag="False" oneshotcomp="False">United Ravers Collection</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="Canadian Speedcore Resistance">
+			<Compilation vol_format="Volume %number%" labelsamplerflag="False" oneshotcomp="False">CSR Collective Shit</Compilation>
+			<Compilation vol_format="Volume %number%" labelsamplerflag="False" oneshotcomp="False">Muthafucking Speedcorekillah</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="Distorted Noize Records">
+			<Compilation vol_format="Chapter %numword%" labelsamplerflag="False" oneshotcomp="False">Fucking Noize</Compilation>
+			<Compilation vol_format="vol %number%" labelsamplerflag="False" oneshotcomp="False">Gabber Pillz</Compilation>
+			<Compilation vol_format="Volume %numword%" labelsamplerflag="False" oneshotcomp="False">Best Of Distorted Noize</Compilation>
+			<Compilation vol_format="Volume %number%" labelsamplerflag="False" oneshotcomp="False">H Is For Hardcore</Compilation>
+		</LabelNamePool>
+	</CompNameGroup>
+	<CompNameGroup genre="Hardcore / Metalcore"/>
+	<CompNameGroup genre="Hardcore / Terrorcore">
+		<LabelNamePool reclabel="Hardcore Motherfucker Records">
+			<Compilation vol_format="Chapter %numword%" labelsamplerflag="False" oneshotcomp="False">HC Muthafuckas</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="Hardcore Overdose">
+			<Compilation vol_format="Volume %number%" labelsamplerflag="False" oneshotcomp="False">Hardcore Terrorism</Compilation>
+		</LabelNamePool>
+	</CompNameGroup>
+	<CompNameGroup genre="Hardcore / Noisecore">
+		<LabelNamePool reclabel="Maniac Psycho Records">
+			<Compilation vol_format="%number%" labelsamplerflag="False" oneshotcomp="False">Shit &amp; Noize</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="Noizecore Cunt Fuckers">
+			<Compilation vol_format="Volume %numword%" labelsamplerflag="False" oneshotcomp="False">Cunt Fucking Traxx</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="Eat My Shit Records">
+			<Compilation vol_format="vol %number%" cover_image="" labelsamplerflag="False" oneshotcomp="False">Eat This Shit</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="Original Crapcore Productions">
+			<Compilation vol_format="- The %numord% Attack" labelsamplerflag="False" oneshotcomp="False">Crapcore Massacre</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="Noisegabba Productions">
+			<Compilation vol_format="Volume %number%" labelsamplerflag="False" oneshotcomp="False">Noisy Gabber</Compilation>
+		</LabelNamePool>
+	</CompNameGroup>
+	<CompNameGroup genre="Hardcore / Rave"/>
+	<CompNameGroup genre="House / Disco House">
+		<LabelNamePool reclabel="Funky Ass House Records">
+			<Compilation vol_format="Volume %number%" labelsamplerflag="False" oneshotcomp="False">This Is Disco House</Compilation>
+			<Compilation vol_format="Chapter %numword%" labelsamplerflag="False" oneshotcomp="False">House Nation</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="Discodroid Records">
+			<Compilation vol_format="Volume %number%" labelsamplerflag="False" oneshotcomp="False">Discodroid's Finest</Compilation>
+		</LabelNamePool>
+	</CompNameGroup>
+	<CompNameGroup genre="House / Electro House"/>
+	<CompNameGroup genre="House / French House"/>
+	<CompNameGroup genre="House / Filter House"/>
+	<CompNameGroup genre="House / Tech House"/>
+	<CompNameGroup genre="House / Progressive House"/>
+	<CompNameGroup genre="Drum'n'Bass / Techstep">
+		<LabelNamePool reclabel="Bassrollers United">
+			<Compilation vol_format="Vol %number%" labelsamplerflag="False" oneshotcomp="False">Tech Steps</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="Audioflow Records">
+			<Compilation vol_format="%year% - Volume %number%" labelsamplerflag="False" oneshotcomp="False">Audio Flow Sampler</Compilation>
+		</LabelNamePool>
+	</CompNameGroup>
+	<CompNameGroup genre="Drum'n'Bass / Hardstep">
+		<LabelNamePool reclabel="Hardstepping Recordings">
+			<Compilation vol_format="Vol %number%" labelsamplerflag="False" oneshotcomp="False">Drum'n'Bass Smash Hits</Compilation>
+			<Compilation vol_format="Volume %numword%" labelsamplerflag="False" oneshotcomp="False">Speakerfood</Compilation>
+		</LabelNamePool>
+	</CompNameGroup>
+	<CompNameGroup genre="Dance / Eurodance"/>
+	<CompNameGroup genre="Dance / Eurotrance">
+		<LabelNamePool reclabel="Sheffield Tunes">
+			<Compilation vol_format="Vol %number%" cover_image="" labelsamplerflag="False" oneshotcomp="False">Sheffield Shit</Compilation>
+		</LabelNamePool>
+	</CompNameGroup>
+	<CompNameGroup genre="Dance / Hands Up"/>
+	<CompNameGroup genre="Dance / Club Trance"/>
+	<CompNameGroup genre="Psychedelic / Dark psy">
+		<LabelNamePool reclabel="Full Moon Records">
+			<Compilation vol_format="%year% - Volume %numword%" labelsamplerflag="False" oneshotcomp="False">Full Moon Psy</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="Darkness Records">
+			<Compilation vol_format="Vol %number%" labelsamplerflag="False" oneshotcomp="False">Dark Generator</Compilation>
+			<Compilation vol_format="%numword%" labelsamplerflag="False" oneshotcomp="False">Trippy Juice</Compilation>
+			<Compilation vol_format="Vol %number%" labelsamplerflag="False" oneshotcomp="False">The Gathering Of Psymaniacs</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="LSD Countdown">
+			<Compilation vol_format="Vol %number%" cover_image="" labelsamplerflag="False" oneshotcomp="False">LSD Countdown Sampler</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="Leaping Frog Productions">
+			<Compilation vol_format="Vol %number%" cover_image="" labelsamplerflag="False" oneshotcomp="False">Psychedelic Moonjuice</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="Dark Matter">
+			<Compilation vol_format="Vol %number%" cover_image="" labelsamplerflag="True" oneshotcomp="False" cover_filepattern="">Dark Matter Release Sampler</Compilation>
+			<Compilation vol_format="vol %number%" labelsamplerflag="False" oneshotcomp="False" cover_filepattern="" cover_image="">A Matter Of Darkness</Compilation><Compilation vol_format="Part %number%" labelsamplerflag="False" oneshotcomp="False" cover_filepattern="" cover_image="">Darkpsy Delights</Compilation></LabelNamePool>
+		<LabelNamePool reclabel="Flow Records">
+			<Compilation vol_format="%number%" cover_image="" labelsamplerflag="False" oneshotcomp="False">Feel The Flow</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="Psyplanet Technologies Records">
+			<Compilation vol_format="Chapter %numword%" labelsamplerflag="False" oneshotcomp="False" cover_image="">Psyplanet Technologies</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="Unknown Terror Records">
+			<Compilation vol_format="Vol %number%" cover_image="" labelsamplerflag="False" oneshotcomp="False">Psychedelic Terror</Compilation>
+			<Compilation vol_format="Vol %number%" cover_image="" labelsamplerflag="False" oneshotcomp="False">Unknown Planets</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="Looney Toons United">
+			<Compilation vol_format="Vol %number%" cover_image="" labelsamplerflag="False" oneshotcomp="False">LSD NIghtmare</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="Bouncing Frogs On Acid">
+			<Compilation vol_format="Vol %number%" cover_image="" labelsamplerflag="False" oneshotcomp="False">Bouncing Frog Psytronics</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="Encrypted Records">
+			<Compilation vol_format="Vol %number%" cover_image="" labelsamplerflag="False" oneshotcomp="False">Encrypted</Compilation>
+			<Compilation vol_format="Vol %number%" cover_image="" labelsamplerflag="False" oneshotcomp="False">Psychedelic Massive</Compilation>
+		</LabelNamePool>
+	</CompNameGroup>
+	<CompNameGroup genre="Psychedelic / Full On">
+		<LabelNamePool reclabel="Wavelength Records">
+			<Compilation vol_format="%number%" cover_image="" labelsamplerflag="False" oneshotcomp="False">Wavelength Collection</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="Yellow Sunshine Explosion">
+			<Compilation vol_format="%year% vol %number%" labelsamplerflag="False" oneshotcomp="False">Goa Trance</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="New Age Of Sound Records">
+			<Compilation vol_format="%number%" labelsamplerflag="False" oneshotcomp="False">New Age Of Psytrance</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="Full On Psychedelic Sounds">
+			<Compilation vol_format="Vol %number%" labelsamplerflag="False" oneshotcomp="False">Full On Psychedelics</Compilation>
+			<Compilation vol_format="%number%" labelsamplerflag="False" oneshotcomp="False">Morning Trance Twisters</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="Acid Skunk Records">
+			<Compilation vol_format="%number%" cover_image="" labelsamplerflag="False" oneshotcomp="False">Skunks On Acid</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="Hypnotraxx">
+			<Compilation vol_format="Vol %number%" labelsamplerflag="False" oneshotcomp="False">Hypnotic Traxx</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="Dubplate Gangsters Music">
+			<Compilation vol_format="Vol %number%" cover_image="" labelsamplerflag="False" oneshotcomp="False">Dubplate Style</Compilation>
+		</LabelNamePool>
+	</CompNameGroup>
+	<CompNameGroup genre="Psychedelic / Goa Trance">
+		<LabelNamePool reclabel="Goa Mantra Records">
+			<Compilation vol_format="Vol %number%" labelsamplerflag="False" oneshotcomp="False">Goapsychonauts</Compilation>
+			<Compilation vol_format="Vol %number%" cover_image="" labelsamplerflag="False" oneshotcomp="False">Trip To Goa</Compilation>
+		</LabelNamePool>
+	</CompNameGroup>
+	<CompNameGroup genre="Psychedelic / Progressive Psytrance">
+		<LabelNamePool reclabel="High Spirit Records">
+			<Compilation vol_format="Vol %number%" labelsamplerflag="False" oneshotcomp="False">Progressive Trance</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="Clouds In My Coffee">
+			<Compilation vol_format="Vol %number%" labelsamplerflag="False" oneshotcomp="False">Clouds In My Coffee</Compilation>
+		</LabelNamePool>
+	</CompNameGroup>
+	<CompNameGroup genre="Breakbeat / Big Beat">
+		<LabelNamePool reclabel="Breakbeat Troopers Incorporated">
+			<Compilation vol_format="%number%" labelsamplerflag="False" oneshotcomp="False">Breakbeat Busta</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="Skint Records">
+			<Compilation vol_format="Part %numword%" labelsamplerflag="False" oneshotcomp="False">Big Fat Funky Beats</Compilation>
+			<Compilation vol_format="Vol %number%" labelsamplerflag="False" oneshotcomp="False">Big Beat Boutique</Compilation>
+			<Compilation vol_format="Vol %number%" labelsamplerflag="False" oneshotcomp="False">Breaking New Grounds</Compilation>
+		</LabelNamePool>
+	</CompNameGroup>
+	<CompNameGroup genre="Breakbeat / Nu skool breaks">
+		<LabelNamePool reclabel="Jaegermeister Records">
+			<Compilation vol_format="%number%" labelsamplerflag="False" oneshotcomp="False">The Dopest Shit</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="Nu Skool Gangsters">
+			<Compilation vol_format="Volume %number%" labelsamplerflag="False" oneshotcomp="False">Nu Skool Collection</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="Funkatech">
+			<Compilation vol_format="vol %number%" labelsamplerflag="False" oneshotcomp="False">Fundamental Funksters</Compilation>
+			<Compilation vol_format="volume %number%" labelsamplerflag="False" oneshotcomp="False">Ghetto Funk Breaks</Compilation>
+		</LabelNamePool>
+	</CompNameGroup>
+	<CompNameGroup genre="Breakbeat / Raggacore"/>
+	<CompNameGroup genre="Breakbeat / Chemical breaks">
+		<LabelNamePool reclabel="Chemical Blackout">
+			<Compilation vol_format="vol %number%" labelsamplerflag="False" oneshotcomp="False">Chemical Blackout</Compilation>
+		</LabelNamePool>
+	</CompNameGroup>
+	<CompNameGroup genre="Breakbeat / Progressive breaks"/>
+	<CompNameGroup genre="Acid / Acid House">
+		<LabelNamePool reclabel="Acid Gangsters LTD">
+			<Compilation vol_format="Vol %number%" labelsamplerflag="False" oneshotcomp="False">Fucking Acid</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="Acid Maniacs Publishing">
+			<Compilation vol_format="Vol %number%" labelsamplerflag="False" oneshotcomp="False">Acid Flash</Compilation>
+			<Compilation vol_format="Vol %number%" labelsamplerflag="False" oneshotcomp="False">Muthafucking Acid Techno</Compilation>
+		</LabelNamePool>
+	</CompNameGroup>
+	<CompNameGroup genre="Acid / Acid Trance">
+		<LabelNamePool reclabel="Acid Genocide">
+			<Compilation vol_format="- Chapter %numword%" labelsamplerflag="False" oneshotcomp="False">The Genocide</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="Lithium Acid Foundation">
+			<Compilation vol_format="Vol %number%" labelsamplerflag="False" oneshotcomp="False">Bounzy Acid Tracks</Compilation>
+			<Compilation vol_format="Vol %number%" labelsamplerflag="False" oneshotcomp="False">Acid Terminators</Compilation>
+			<Compilation vol_format="Volume %numword%" labelsamplerflag="False" oneshotcomp="False">Bleepin Da Funk</Compilation>
+		</LabelNamePool>
+	</CompNameGroup>
+	<CompNameGroup genre="Finnish Psytrance / Suomisaundi">
+		<LabelNamePool reclabel="Freakdance Records">
+			<Compilation vol_format="vol %number%" labelsamplerflag="False" oneshotcomp="False" cover_filepattern="" cover_image="">Freakdance</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="Vinku Intia Productions">
+			<Compilation vol_format="%number%" labelsamplerflag="False" oneshotcomp="False">Spugedelic Grooves</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="Stoned Mursu Productions">
+			<Compilation vol_format="%number%" cover_filepattern="StonedMursuComp_%d.jpg" cover_image="StonedMursuComp_1.jpg" labelsamplerflag="True" oneshotcomp="False">Stoned Mursu Compilation</Compilation>
+			<Compilation vol_format="Osa %number%" cover_filepattern="Sienimetsa_%d.jpg" cover_image="Sienimetsa_1.jpg" labelsamplerflag="False" oneshotcomp="False">Sienimetsän Tuotokset</Compilation>
+			<Compilation vol_format="vol %number%" cover_filepattern="Spugedelia_%d.jpg" cover_image="Spugedelia_1.jpg" labelsamplerflag="False" oneshotcomp="False">Spugedelia Finlandica</Compilation>
+			<Compilation vol_format="%number%" labelsamplerflag="False" oneshotcomp="True" cover_filepattern="" cover_image="jannutsoittaa.jpg">Jannut Soittaa Psykee</Compilation><Compilation vol_format="%number%" labelsamplerflag="True" oneshotcomp="True" cover_filepattern="" cover_image="FukinSuomiTrance.jpg">Fukin Suomi Trance</Compilation><Compilation vol_format="%number%" labelsamplerflag="True" oneshotcomp="True" cover_filepattern="" cover_image="MursutPilvessa.jpg">Mursut Pilvessä</Compilation><Compilation vol_format="%number%" labelsamplerflag="False" oneshotcomp="True" cover_filepattern="" cover_image="AllTimeBest.jpg">Best Of Suomisaundi</Compilation></LabelNamePool>
+		<LabelNamePool reclabel="Sammakon Kurnutus Records">
+			<Compilation vol_format="Vol. %number%" cover_filepattern="" cover_image="" labelsamplerflag="False" oneshotcomp="False">Jätkät Soittaa Psygee</Compilation>
+			<Compilation vol_format="Chapter %number%" cover_filepattern="" cover_image="" labelsamplerflag="False" oneshotcomp="False">Sammakon Kurnutukset</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="Spugedelic Spankology">
+			<Compilation vol_format="vol %number%" labelsamplerflag="False" oneshotcomp="False">Spankologia</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="Liimatrance Sounds United">
+			<Compilation vol_format="%number%" labelsamplerflag="False" oneshotcomp="False">Liimatrance Volume</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="Spugedelic Trancekarva Records">
+			<Compilation vol_format="Vol %number%" labelsamplerflag="False" oneshotcomp="False">The Karva Of Spuges</Compilation>
+			<Compilation vol_format="Vol %number%" cover_image="" labelsamplerflag="False" oneshotcomp="False">Soppakulho</Compilation>
+			<Compilation vol_format="vol %number%" labelsamplerflag="False" oneshotcomp="False">Hairy Transe Dudes</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="Fear Foot Records">
+			<Compilation vol_format="Volume %number%" labelsamplerflag="False" oneshotcomp="False">Tepon Kootut Paskaveisut</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="OGEi Records">
+			<Compilation vol_format="Osa %number%" labelsamplerflag="False" oneshotcomp="False">Suomalainen Psykecocktail</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="NiiQ Niinii Recordings">
+			<Compilation vol_format="vol %number%" labelsamplerflag="False" oneshotcomp="False">Niiq Vittu Tiäksä</Compilation>
+		</LabelNamePool>
+		<LabelNamePool reclabel="Antiscarp Records"><Compilation vol_format="vol. %number%" labelsamplerflag="False" oneshotcomp="False" cover_filepattern="BroadbandPasuuna_%d.jpg" cover_image="BroadbandPasuuna_1.jpg">Broadband Pasuuna</Compilation><Compilation vol_format="%number%" labelsamplerflag="True" oneshotcomp="True" cover_filepattern="" cover_image="CocoElma.jpg">Coco Elma</Compilation><Compilation vol_format="%number%" labelsamplerflag="False" oneshotcomp="True" cover_filepattern="" cover_image="FreestylePartytrance.jpg">Freestyle Party Trance</Compilation></LabelNamePool></CompNameGroup>
+	<CompNameGroup genre="Finnish Psytrance / Jazz Tech Funk"/>
+	<CompNameGroup genre="Finnish Psytrance / Progestyge"/>
+	<CompNameGroup genre="Techno / Detroit Techno"/>
+	<CompNameGroup genre="Techno / Minimal Techno"/>
+	<CompNameGroup genre="Techno / Schranz"/>
+</CompilationNames>

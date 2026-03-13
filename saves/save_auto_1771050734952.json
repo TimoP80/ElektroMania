@@ -1,0 +1,559 @@
+{
+  "id": "save_auto_1771050734952",
+  "name": "Save auto - 14.2.2026 klo 8.32.14",
+  "date": "2026-02-14T06:32:14.970Z",
+  "gameData": {
+    "gameDate": "2024-03-15T22:00:00.000Z",
+    "releases": [
+      {
+        "id": "r2x6mf13e",
+        "title": "AI Release 624",
+        "artistId": "wg9m8vq54",
+        "labelId": "7tcuba2iq",
+        "releaseDate": "2024-01-18T22:00:00.000Z",
+        "genre": "Techno",
+        "rating": {
+          "rating_overall": 70,
+          "rating_melody": 77,
+          "rating_songquality": 75,
+          "rating_recordquality": 95,
+          "rating_variation": 74,
+          "rating_originality": 77
+        },
+        "sales": 0,
+        "price": 9.99,
+        "promotion_budget": 0,
+        "chart_positions": {}
+      },
+      {
+        "id": "yqd70tcep",
+        "title": "Hardcore Dreams",
+        "artistId": "wairlkz4m",
+        "labelId": "j2hcu0eto",
+        "releaseDate": "2024-01-26T22:00:00.000Z",
+        "genre": "Techno",
+        "rating": {
+          "rating_overall": 65,
+          "rating_melody": 73,
+          "rating_songquality": 98,
+          "rating_recordquality": 84,
+          "rating_variation": 82,
+          "rating_originality": 94
+        },
+        "sales": 0,
+        "price": 9.99,
+        "promotion_budget": 500,
+        "chart_positions": {}
+      },
+      {
+        "id": "uscyy1ls7",
+        "title": "AI Release 891",
+        "artistId": "wg9m8vq54",
+        "labelId": "7tcuba2iq",
+        "releaseDate": "2024-02-12T22:00:00.000Z",
+        "genre": "Techno",
+        "rating": {
+          "rating_overall": 79,
+          "rating_melody": 97,
+          "rating_songquality": 96,
+          "rating_recordquality": 91,
+          "rating_variation": 88,
+          "rating_originality": 94
+        },
+        "sales": 0,
+        "price": 9.99,
+        "promotion_budget": 0,
+        "chart_positions": {}
+      },
+      {
+        "id": "x5c3m445m",
+        "title": "AI Release 12",
+        "artistId": "d9gyw36xk",
+        "labelId": "7tcuba2iq",
+        "releaseDate": "2024-02-24T22:00:00.000Z",
+        "genre": "House",
+        "rating": {
+          "rating_overall": 92,
+          "rating_melody": 85,
+          "rating_songquality": 82,
+          "rating_recordquality": 66,
+          "rating_variation": 88,
+          "rating_originality": 64
+        },
+        "sales": 0,
+        "price": 9.99,
+        "promotion_budget": 0,
+        "chart_positions": {}
+      },
+      {
+        "id": "2wqfjv5wr",
+        "title": "AI Release 402",
+        "artistId": "wg9m8vq54",
+        "labelId": "7tcuba2iq",
+        "releaseDate": "2024-02-29T22:00:00.000Z",
+        "genre": "Techno",
+        "rating": {
+          "rating_overall": 88,
+          "rating_melody": 72,
+          "rating_songquality": 71,
+          "rating_recordquality": 88,
+          "rating_variation": 72,
+          "rating_originality": 80
+        },
+        "sales": 0,
+        "price": 9.99,
+        "promotion_budget": 0,
+        "chart_positions": {}
+      },
+      {
+        "id": "34xj0i7fe",
+        "title": "AI Release 90",
+        "artistId": "d9gyw36xk",
+        "labelId": "7tcuba2iq",
+        "releaseDate": "2024-03-04T22:00:00.000Z",
+        "genre": "House",
+        "rating": {
+          "rating_overall": 96,
+          "rating_melody": 93,
+          "rating_songquality": 98,
+          "rating_recordquality": 89,
+          "rating_variation": 83,
+          "rating_originality": 89
+        },
+        "sales": 0,
+        "price": 9.99,
+        "promotion_budget": 0,
+        "chart_positions": {}
+      }
+    ],
+    "recordLabels": [
+      {
+        "id": "j2hcu0eto",
+        "name": "Elektro Records",
+        "country": "Germany",
+        "reputation": 75,
+        "money": 499500,
+        "artists": [],
+        "equipment": [],
+        "expenses": [],
+        "is_ai": false
+      },
+      {
+        "id": "7tcuba2iq",
+        "name": "Digital Dreams",
+        "country": "Netherlands",
+        "reputation": 65,
+        "money": 300000,
+        "artists": [
+          "wg9m8vq54",
+          "d9gyw36xk"
+        ],
+        "equipment": [],
+        "expenses": [],
+        "is_ai": true
+      },
+      {
+        "id": "clotr4its",
+        "name": "Beat Factory",
+        "country": "USA",
+        "reputation": 70,
+        "money": 400000,
+        "artists": [],
+        "equipment": [],
+        "expenses": [],
+        "is_ai": true
+      }
+    ],
+    "artists": [
+      {
+        "id": "wairlkz4m",
+        "name": "DJ Electro",
+        "country": "Germany",
+        "genre": "Techno",
+        "popularity": 59,
+        "skill": 77,
+        "labelId": "j2hcu0eto",
+        "happiness": 75,
+        "energy": 80,
+        "training_progress": 0
+      },
+      {
+        "id": "g0od3swa7",
+        "name": "Synth Master",
+        "country": "Netherlands",
+        "genre": "Trance",
+        "popularity": 45,
+        "skill": 69,
+        "labelId": "7tcuba2iq",
+        "happiness": 70,
+        "energy": 75,
+        "training_progress": 0
+      },
+      {
+        "id": "d9gyw36xk",
+        "name": "Beat Maker",
+        "country": "USA",
+        "genre": "House",
+        "popularity": 35,
+        "skill": 50,
+        "labelId": "7tcuba2iq",
+        "happiness": 60,
+        "energy": 70,
+        "training_progress": 0
+      },
+      {
+        "id": "wg9m8vq54",
+        "name": "Bass Hunter",
+        "country": "UK",
+        "genre": "Techno",
+        "popularity": 40,
+        "skill": 50,
+        "labelId": "7tcuba2iq",
+        "happiness": 65,
+        "energy": 80,
+        "training_progress": 0
+      }
+    ],
+    "player": {
+      "id": "ynie7hryr",
+      "name": "Player",
+      "money": 10000,
+      "labelId": "j2hcu0eto",
+      "reputation": 50,
+      "date": "2024-03-15T22:00:00.000Z",
+      "experience": 0,
+      "level": 1
+    },
+    "events": [
+      {
+        "id": "9gx2dlgzu",
+        "date": "2024-01-11T22:00:00.000Z",
+        "title": "Release chart success",
+        "visible": true,
+        "eventType": 4,
+        "indexData": 56,
+        "text": "Something interesting happened in the music industry today."
+      },
+      {
+        "id": "yqu2lw1ev",
+        "date": "2024-01-12T22:00:00.000Z",
+        "title": "Market trend change",
+        "visible": true,
+        "eventType": 2,
+        "indexData": 80,
+        "text": "Something interesting happened in the music industry today."
+      },
+      {
+        "id": "jp417xcb2",
+        "date": "2024-01-20T22:00:00.000Z",
+        "title": "Label signing announcement",
+        "visible": true,
+        "eventType": 4,
+        "indexData": 92,
+        "text": "Something interesting happened in the music industry today."
+      },
+      {
+        "id": "ex6a7u4zy",
+        "date": "2024-01-24T22:00:00.000Z",
+        "title": "Industry news",
+        "visible": true,
+        "eventType": 1,
+        "indexData": 74,
+        "text": "Something interesting happened in the music industry today."
+      },
+      {
+        "id": "cjza1gh0f",
+        "date": "2024-02-07T22:00:00.000Z",
+        "title": "New artist discovered",
+        "visible": true,
+        "eventType": 2,
+        "indexData": 92,
+        "text": "Something interesting happened in the music industry today."
+      },
+      {
+        "id": "s8z4an7zx",
+        "date": "2024-02-18T22:00:00.000Z",
+        "title": "Industry news",
+        "visible": true,
+        "eventType": 2,
+        "indexData": 70,
+        "text": "Something interesting happened in the music industry today."
+      },
+      {
+        "id": "zqh2gn1eg",
+        "date": "2024-02-27T22:00:00.000Z",
+        "title": "Industry news",
+        "visible": true,
+        "eventType": 3,
+        "indexData": 78,
+        "text": "Something interesting happened in the music industry today."
+      },
+      {
+        "id": "7r2hg1ivh",
+        "date": "2024-03-04T22:00:00.000Z",
+        "title": "Release chart success",
+        "visible": true,
+        "eventType": 4,
+        "indexData": 76,
+        "text": "Something interesting happened in the music industry today."
+      },
+      {
+        "id": "jrfg9xxye",
+        "date": "2024-03-10T22:00:00.000Z",
+        "title": "Release chart success",
+        "visible": true,
+        "eventType": 0,
+        "indexData": 12,
+        "text": "Something interesting happened in the music industry today."
+      },
+      {
+        "id": "b0zhpm7ib",
+        "date": "2024-03-11T22:00:00.000Z",
+        "title": "Market trend change",
+        "visible": true,
+        "eventType": 3,
+        "indexData": 30,
+        "text": "Something interesting happened in the music industry today."
+      },
+      {
+        "id": "23lsmrdn5",
+        "date": "2024-03-12T22:00:00.000Z",
+        "title": "Industry news",
+        "visible": true,
+        "eventType": 3,
+        "indexData": 69,
+        "text": "Something interesting happened in the music industry today."
+      }
+    ],
+    "equipment": [
+      {
+        "id": "4ur8myigg",
+        "name": "Professional Synthesizer",
+        "type": "hardware",
+        "category": "synth",
+        "quality": 85,
+        "price": 2000,
+        "maintenance_cost": 50,
+        "owned": false
+      },
+      {
+        "id": "s6srkzign",
+        "name": "DAW Software Pro",
+        "type": "software",
+        "category": "daw",
+        "quality": 90,
+        "price": 500,
+        "maintenance_cost": 20,
+        "owned": false
+      },
+      {
+        "id": "n06nu7aqa",
+        "name": "Mixing Console",
+        "type": "hardware",
+        "category": "mixing",
+        "quality": 75,
+        "price": 1500,
+        "maintenance_cost": 40,
+        "owned": false
+      },
+      {
+        "id": "hffsra1p0",
+        "name": "Audio Interface",
+        "type": "hardware",
+        "category": "interface",
+        "quality": 70,
+        "price": 800,
+        "maintenance_cost": 15,
+        "owned": false
+      }
+    ],
+    "contracts": [],
+    "radio_stations": [
+      {
+        "id": "i6bgwm0mv",
+        "name": "Electro FM",
+        "genre": "Electronic",
+        "reach": 1000000,
+        "cost_per_play": 100,
+        "playlist_slots": 20
+      },
+      {
+        "id": "9mritol8f",
+        "name": "Techno Radio",
+        "genre": "Techno",
+        "reach": 750000,
+        "cost_per_play": 80,
+        "playlist_slots": 15
+      },
+      {
+        "id": "lqbe0bi4j",
+        "name": "House Beats",
+        "genre": "House",
+        "reach": 600000,
+        "cost_per_play": 60,
+        "playlist_slots": 12
+      },
+      {
+        "id": "be713u481",
+        "name": "Trance Nation",
+        "genre": "Trance",
+        "reach": 500000,
+        "cost_per_play": 50,
+        "playlist_slots": 10
+      }
+    ],
+    "charts": [
+      {
+        "id": "scj14y0mg",
+        "name": "Electronic Top 40",
+        "genre": "Electronic",
+        "entries": [
+          {
+            "release_id": "yqd70tcep",
+            "position": 1,
+            "previous_position": 1,
+            "weeks_on_chart": 49
+          },
+          {
+            "release_id": "r2x6mf13e",
+            "position": 2,
+            "previous_position": 2,
+            "weeks_on_chart": 57
+          },
+          {
+            "release_id": "uscyy1ls7",
+            "position": 3,
+            "previous_position": 3,
+            "weeks_on_chart": 32
+          },
+          {
+            "release_id": "2wqfjv5wr",
+            "position": 4,
+            "previous_position": 4,
+            "weeks_on_chart": 15
+          },
+          {
+            "release_id": "x5c3m445m",
+            "position": 5,
+            "previous_position": 5,
+            "weeks_on_chart": 20
+          },
+          {
+            "release_id": "34xj0i7fe",
+            "position": 6,
+            "previous_position": 6,
+            "weeks_on_chart": 11
+          }
+        ]
+      },
+      {
+        "id": "7hflz2w8q",
+        "name": "Techno Charts",
+        "genre": "Techno",
+        "entries": [
+          {
+            "release_id": "yqd70tcep",
+            "position": 1,
+            "previous_position": 1,
+            "weeks_on_chart": 49
+          },
+          {
+            "release_id": "r2x6mf13e",
+            "position": 2,
+            "previous_position": 2,
+            "weeks_on_chart": 57
+          },
+          {
+            "release_id": "uscyy1ls7",
+            "position": 3,
+            "previous_position": 3,
+            "weeks_on_chart": 32
+          },
+          {
+            "release_id": "2wqfjv5wr",
+            "position": 4,
+            "previous_position": 4,
+            "weeks_on_chart": 15
+          }
+        ]
+      },
+      {
+        "id": "uw9cuorx1",
+        "name": "House Hot 100",
+        "genre": "House",
+        "entries": [
+          {
+            "release_id": "x5c3m445m",
+            "position": 1,
+            "previous_position": 1,
+            "weeks_on_chart": 20
+          },
+          {
+            "release_id": "34xj0i7fe",
+            "position": 2,
+            "previous_position": 2,
+            "weeks_on_chart": 11
+          }
+        ]
+      },
+      {
+        "id": "psi6oxlmi",
+        "name": "Trance Top 20",
+        "genre": "Trance",
+        "entries": []
+      }
+    ],
+    "expenses": [
+      {
+        "id": "jqgxcsxky",
+        "type": "rent",
+        "amount": 2000,
+        "description": "Studio rent",
+        "date": "2026-02-14T06:30:49.762Z",
+        "recurring": true
+      },
+      {
+        "id": "fmuzn085v",
+        "type": "marketing",
+        "amount": 500,
+        "description": "Promoted Hardcore Dreams on Techno Radio",
+        "date": "2026-02-14T06:31:31.621Z",
+        "recurring": false
+      }
+    ],
+    "achievements": [
+      {
+        "id": "tqngcnfnk",
+        "name": "First Release",
+        "description": "Release your first track",
+        "requirement": "Create 1 release",
+        "progress": 0,
+        "completed": false
+      },
+      {
+        "id": "se8cymgub",
+        "name": "Label Owner",
+        "description": "Own a record label",
+        "requirement": "Have a label",
+        "progress": 0,
+        "completed": false
+      },
+      {
+        "id": "wdlqskver",
+        "name": "Hit Producer",
+        "description": "Have a release reach #1 on charts",
+        "requirement": "Chart position #1",
+        "progress": 0,
+        "completed": false
+      },
+      {
+        "id": "jkkv8dygp",
+        "name": "Artist Magnet",
+        "description": "Sign 5 artists",
+        "requirement": "Sign 5 artists",
+        "progress": 0,
+        "completed": false
+      }
+    ]
+  }
+}

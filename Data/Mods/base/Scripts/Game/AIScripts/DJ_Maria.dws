@@ -1,0 +1,114 @@
+// ElektroMania Band AI Script
+// 
+// Band name: DJ Maria
+// Genre:     Trance / Melodic Trance
+//
+var 
+AI_Self: TBandInfo;
+
+// This event occurs when the band gets signed to a record label
+procedure OnBandSigned;
+begin
+end;
+
+// This event occurs when the game world is being simulated
+procedure OnGameWorldSimulate;
+var choice: integer;
+numinqueue: integer;
+begin
+
+
+
+// - Get current band executing this script
+AI_Self := Band_CurrentScriptExecutor;
+
+numinqueue := CurrentAI_NumReleasesOnQueue;
+DebugMessage('Calling AI script on '+AI_Self.Name);
+if numinqueue = 0 then
+begin
+choice := RandomInt(3500);
+DebugMessage('Choice = '+inttostr(choice));
+if (choice < 25)  then
+begin
+DebugMessage('Generating New Single');
+CurrentAI_GenerateSingle(1+RandomInt(11));
+end else
+if (choice > 100) and (choice < 102) then
+begin
+DebugMessage('Generating New Album');
+CurrentAI_GenerateAlbum(1+RandomInt(7));
+end;
+end else
+begin
+DebugMessage('Won''t do new releases until the rest are done!');
+enD;
+
+
+end;
+
+
+function OnGenerateSongName (artistname: string): string;
+begin
+if artistname='DJ Maria' then
+begin
+  result:=Game_GenerateDefaultTrackname('Trance');
+  
+end else
+// Genre: Hard Dance / Hard House
+if artistname = 'Destination Bass' then
+     begin
+    result:=Game_GenerateDefaultTrackname('Hard Dance');
+     end else
+if artistname = 'The Melting Point' then
+     begin
+    result:=Game_GenerateDefaultTrackname('Trance');
+     end else
+// Genre: Hard Dance / Hardstyle
+if artistname = 'Boot Camp Bitches' then
+     begin
+     result:=Game_GenerateDefaultTrackname('Hard Dance');
+     end else
+// Genre: Hard Dance / Hardstyle
+if artistname = 'Bass Pitchers' then
+     begin
+     result:=Game_GenerateDefaultTrackname('Hard Dance');
+     end else
+// Genre: Hardcore / Nustyle Hardcore
+if artistname = 'The Porno Girls' then
+     begin
+     result:=Game_GenerateDefaultTrackname('Hardcore');
+     end else
+if artistname = 'Trancemartin' then
+     begin
+      result:=Game_GenerateDefaultTrackname('Trance');
+     end else
+if artistname = 'Liquid Dreamz' then
+     begin
+     result:=Game_GenerateDefaultTrackname('Trance');
+  
+     end
+
+end;
+
+// This event occurs when the player requests a remix from
+// this band
+//
+// If the band has no script assigned, a default action occurs
+procedure OnPlayerRemixRequest;
+begin
+end;
+
+// This event occurs when the band's contract expires
+//
+// Code can be written here to determine what to do next
+// => Get new contract
+// => Renew contract with existing label etc
+procedure OnBandContractExpire;
+begin
+end;
+
+// This event occurs when the band's latest single/album/etc has
+// been released
+procedure OnBandRelease;
+begin
+end;

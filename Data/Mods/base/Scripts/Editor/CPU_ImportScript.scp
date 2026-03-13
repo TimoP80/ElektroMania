@@ -1,0 +1,194 @@
+CPUDefinitions {
+	Entry (Manufacturer="AMD", CPUName="Ryzen 1700X") {
+	NumCores = 8;
+	NumThreads = 16;
+	Frequency = 3400;
+	TurboFrequency = 3800;
+	L1Cache = 64;
+	L2Cache = 512;
+	L3Cache = 16384;
+	Features = "MMX, SSE, SSE2, SSE3, SSSE3, SSE4A, SSE4.1, SSE4.2, AES, AVX, AVX2, BMI1, BMI2, SHA, F16C, FMA3, AMD64, EVP, AMD-V, SMAP, SMEP, SMT, Precision Boost, XFR";
+	Socket = "Socket AM4";
+	Overclockable = true;
+	},
+	Entry (Manufacturer="AMD", CPUName="Ryzen 1600X") {
+	NumCores = 6;
+	NumThreads = 12;
+	Frequency = 3600;
+	TurboFrequency = 4000;
+	L1Cache = 96;
+	L2Cache = 512;
+	L3Cache = 16384;
+	Features = "MMX, SSE, SSE2, SSE3, SSSE3, SSE4A, SSE4.1, SSE4.2, AES, AVX, AVX2, BMI1, BMI2, SHA, F16C, FMA3, AMD64, EVP, AMD-V, SMAP, SMEP, SMT, Precision Boost, XFR";
+	Socket = "Socket AM4";
+	Overclockable = true;
+	},
+	Entry (Manufacturer="AMD", CPUName="Ryzen 1800X") {
+	NumCores = 8;
+	NumThreads = 16;
+	Frequency = 3600;
+	TurboFrequency = 4000;
+	L1Cache = 96;
+	L2Cache = 512;
+	L3Cache = 16384;
+	Features = "MMX, SSE, SSE2, SSE3, SSSE3, SSE4A, SSE4.1, SSE4.2, AES, AVX, AVX2, BMI1, BMI2, SHA, F16C, FMA3, AMD64, EVP, AMD-V, SMAP, SMEP, SMT, Precision Boost, XFR";
+	Socket = "Socket AM4";
+	Overclockable = true;
+	},
+	Entry (Manufacturer="AMD", CPUName="Ryzen 2600X") {
+	NumCores = 6;
+	NumThreads = 12;
+	Frequency = 3600;
+	TurboFrequency = 4250;
+	L1Cache = 96;
+	L2Cache = 512;
+	L3Cache = 16384;
+	Features = "MMX, SSE, SSE2, SSE3, SSSE3, SSE4A, SSE4.1, SSE4.2, AES, AVX, AVX2, BMI1, BMI2, SHA, F16C, FMA3, AMD64, EVP, AMD-V, SMAP, SMEP, SMT, Precision Boost 2, XFR 2";
+	Socket = "Socket AM4";
+	Overclockable = true;
+	},
+	Entry (Manufacturer="AMD", CPUName="Ryzen 2700X") {
+	NumCores = 8;
+	NumThreads = 16;
+	Frequency = 3700;
+	TurboFrequency = 4350;
+	L1Cache = 96;
+	L2Cache = 512;
+	L3Cache = 16384;
+	Features = "MMX, SSE, SSE2, SSE3, SSSE3, SSE4A, SSE4.1, SSE4.2, AES, AVX, AVX2, BMI1, BMI2, SHA, F16C, FMA3, AMD64, EVP, AMD-V, SMAP, SMEP, SMT, Precision Boost 2, XFR 2";
+	Socket = "Socket AM4";
+	Overclockable = true;
+	},
+	Entry (Manufacturer="AMD", CPUName="Ryzen 2700X") {
+	NumCores = 8;
+	NumThreads = 16;
+	Frequency = 3700;
+	TurboFrequency = 4350;
+	L1Cache = 96;
+	L2Cache = 512;
+	L3Cache = 16384;
+	Features = "MMX, SSE, SSE2, SSE3, SSSE3, SSE4A, SSE4.1, SSE4.2, AES, AVX, AVX2, BMI1, BMI2, SHA, F16C, FMA3, AMD64, EVP, AMD-V, SMAP, SMEP, SMT, Precision Boost 2, XFR 2";
+	Socket = "Socket AM4";
+	Overclockable = true;
+	},
+	Entry (Manufacturer="AMD", CPUName="Ryzen 3600") {
+	NumCores = 6;
+	NumThreads = 12;
+	Frequency = 3600;
+	TurboFrequency = 4200;
+	L1Cache = 64;
+	L2Cache = 512;
+	L3Cache = 32768;
+	Features = "MMX, SSE, SSE2, SSE3, SSSE3, SSE4A, SSE4.1, SSE4.2, AES, AVX, AVX2, BMI1, BMI2, SHA, F16C, FMA3, AMD64, EVP, AMD-V, SMAP, SMEP, SMT, Precision Boost 2, XFR 2";
+	Socket = "Socket AM4";
+	Overclockable = false;
+	},
+	Entry (Manufacturer="AMD", CPUName="Ryzen 3600X") {
+	NumCores = 6;
+	NumThreads = 12;
+	Frequency = 3800;
+	TurboFrequency = 4400;
+	L1Cache = 64;
+	L2Cache = 512;
+	L3Cache = 32768;
+	Features = "MMX, SSE, SSE2, SSE3, SSSE3, SSE4A, SSE4.1, SSE4.2, AES, AVX, AVX2, BMI1, BMI2, SHA, F16C, FMA3, AMD64, EVP, AMD-V, SMAP, SMEP, SMT, Precision Boost 2, XFR 2";
+	Socket = "Socket AM4";
+	Overclockable = true;
+	},
+	Entry (Manufacturer="AMD", CPUName="Ryzen 3700X") {
+	NumCores = 8;
+	NumThreads = 16;
+	Frequency = 3600;
+	TurboFrequency = 4400;
+	L1Cache = 64;
+	L2Cache = 512;
+	L3Cache = 32768;
+	Features = "MMX, SSE, SSE2, SSE3, SSSE3, SSE4A, SSE4.1, SSE4.2, AES, AVX, AVX2, BMI1, BMI2, SHA, F16C, FMA3, AMD64, EVP, AMD-V, SMAP, SMEP, SMT, Precision Boost 2, XFR 2";
+	Socket = "Socket AM4";
+	Overclockable = true;
+	},
+	Entry (Manufacturer="AMD", CPUName="Ryzen 3800X") {
+	NumCores = 8;
+	NumThreads = 16;
+	Frequency = 3900;
+	TurboFrequency = 4500;
+	L1Cache = 64;
+	L2Cache = 512;
+	L3Cache = 32768;
+	Features = "MMX, SSE, SSE2, SSE3, SSSE3, SSE4A, SSE4.1, SSE4.2, AES, AVX, AVX2, BMI1, BMI2, SHA, F16C, FMA3, AMD64, EVP, AMD-V, SMAP, SMEP, SMT, Precision Boost 2, XFR 2";
+	Socket = "Socket AM4";
+	Overclockable = true;
+	},
+	Entry (Manufacturer="AMD", CPUName="Ryzen 3900X") {
+	NumCores = 12;
+	NumThreads = 24;
+	Frequency = 3800;
+	TurboFrequency = 4600;
+	L1Cache = 64;
+	L2Cache = 512;
+	L3Cache = 65536;
+	Features = "MMX, SSE, SSE2, SSE3, SSSE3, SSE4A, SSE4.1, SSE4.2, AES, AVX, AVX2, BMI1, BMI2, SHA, F16C, FMA3, AMD64, EVP, AMD-V, SMAP, SMEP, SMT, Precision Boost 2, XFR 2";
+	Socket = "Socket AM4";
+	Overclockable = true;
+	},
+	Entry (Manufacturer="AMD", CPUName="Ryzen 3950X") {
+	NumCores = 16;
+	NumThreads = 32;
+	Frequency = 3500;
+	TurboFrequency = 4700;
+	L1Cache = 64;
+	L2Cache = 512;
+	L3Cache = 65536;
+	Features = "MMX, SSE, SSE2, SSE3, SSSE3, SSE4A, SSE4.1, SSE4.2, AES, AVX, AVX2, BMI1, BMI2, SHA, F16C, FMA3, AMD64, EVP, AMD-V, SMAP, SMEP, SMT, Precision Boost 2, XFR 2";
+	Socket = "Socket AM4";
+	Overclockable = true;
+	},
+	Entry (Manufacturer="AMD", CPUName="Ryzen 5700X") {
+	NumCores = 8;
+	NumThreads = 16;
+	Frequency = 3400;
+	TurboFrequency = 4600;
+	L1Cache = 64;
+	L2Cache = 512;
+	L3Cache = 32768;
+	Features = "MMX, SSE, SSE2, SSE3, SSSE3, SSE4A, SSE4.1, SSE4.2, AES, AVX, AVX2, BMI1, BMI2, SHA, F16C, FMA3, AMD64, EVP, AMD-V, SMAP, SMEP, SMT, Precision Boost 2, XFR 2";
+	Socket = "Socket AM4";
+	Overclockable = true;
+	}
+	Entry (Manufacturer="AMD", CPUName="Ryzen 5800X") {
+	NumCores = 8;
+	NumThreads = 16;
+	Frequency = 3800;
+	TurboFrequency = 4700;                                                                                                                                                                                                                                                                                                                        
+	L1Cache = 64;
+	L2Cache = 512;
+	L3Cache = 32768;
+	Features = "MMX, SSE, SSE2, SSE3, SSSE3, SSE4A, SSE4.1, SSE4.2, AES, AVX, AVX2, BMI1, BMI2, SHA, F16C, FMA3, AMD64, EVP, AMD-V, SMAP, SMEP, SMT, Precision Boost 2, XFR 2";
+	Socket = "Socket AM4";
+	Overclockable = true;
+	}
+	Entry (Manufacturer="AMD", CPUName="Ryzen 5900X") {
+	NumCores = 12;
+	NumThreads = 24;
+	Frequency = 3700;
+	TurboFrequency = 4800;                                                                                                                                                                                                                                                                                                                        
+	L1Cache = 64;
+	L2Cache = 512;
+	L3Cache = 65536;
+	Features = "MMX, SSE, SSE2, SSE3, SSSE3, SSE4A, SSE4.1, SSE4.2, AES, AVX, AVX2, BMI1, BMI2, SHA, F16C, FMA3, AMD64, EVP, AMD-V, SMAP, SMEP, SMT, Precision Boost 2, XFR 2";
+	Socket = "Socket AM4";
+	Overclockable = true;
+	}
+	Entry (Manufacturer="AMD", CPUName="Ryzen 5950X") {
+	NumCores = 16;
+	NumThreads = 32;
+	Frequency = 3400;
+	TurboFrequency = 4900;                                                                                                                                                                                                                                                                                                                        
+	L1Cache = 64;
+	L2Cache = 512;
+	L3Cache = 65536;
+	Features = "MMX, SSE, SSE2, SSE3, SSSE3, SSE4A, SSE4.1, SSE4.2, AES, AVX, AVX2, BMI1, BMI2, SHA, F16C, FMA3, AMD64, EVP, AMD-V, SMAP, SMEP, SMT, Precision Boost 2, XFR 2";
+	Socket = "Socket AM4";
+	Overclockable = true;
+	}
+}

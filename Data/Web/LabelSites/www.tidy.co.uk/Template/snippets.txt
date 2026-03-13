@@ -1,0 +1,16 @@
+{NewsEntry}{<li>
+<h3>%DATE%</h3><p><a href="#">%NEWS%</a>
+</p>
+</li>}
+{LatestReleasesList}{<li><a href="#">%RELEASENAME%</a></li>}
+
+{ArtistList}{<a href="Artist_%ARTISTNAME%.html">%ARTISTNAME%</a> - %ARTISTCOUNTRY%}
+
+{ArtistIndex}{<a href="Artist_%ARTISTNAME%.html">%ARTISTNAME%</a>}
+
+
+{NoBio}{No biography available for this artist.}
+
+{AliasesMarkup}{<h3><strong>Aliases:<br />
+</strong></h3>
+<p>%ALIASES%</p>}

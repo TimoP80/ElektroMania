@@ -1,0 +1,56 @@
+// ElektroMania Band AI Script
+// 
+// Band name: Airbase
+// Genre:     Trance / Melodic Trance
+//
+var 
+AI_Self: TBandInfo;
+
+// This event occurs when the band gets signed to a record label
+procedure OnBandSigned;
+begin
+end;
+
+// This event occurs when the game world is being simulated
+procedure OnGameWorldSimulate;
+begin
+
+// - Get current band executing this script
+AI_Self := Band_CurrentScriptExecutor;
+DebugMessage('Calling AI script on '+AI_Self.Name);
+
+
+end;
+
+// This event occurs whenever a song name is generated
+// this is a workaround for having different songname pools for
+// artists's aliases
+// 
+// The parameter artistname is passed from the script engine
+// 
+function OnGenerateSongName (artistname: string): string;
+begin
+end;
+
+// This event occurs when the player requests a remix from
+// this band
+//
+// If the band has no script assigned, a default action occurs
+procedure OnPlayerRemixRequest;
+begin
+end;
+
+// This event occurs when the band's contract expires
+//
+// Code can be written here to determine what to do next
+// => Get new contract
+// => Renew contract with existing label etc
+procedure OnBandContractExpire;
+begin
+end;
+
+// This event occurs when the band's latest single/album/etc has
+// been released
+procedure OnBandRelease;
+begin
+end;

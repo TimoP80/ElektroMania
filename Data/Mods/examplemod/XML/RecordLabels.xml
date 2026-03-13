@@ -1,0 +1,1347 @@
+<PredefRecordLabels>
+	<RecordLabel>
+		<Name>Black Hole Recordings</Name>
+		<FoundedYear>1997</FoundedYear>
+		<LabelManagers>
+			<Person>Tijs Verwest</Person>
+			<Person>Arny Bink</Person>
+		</LabelManagers>
+		<Releasecodes>
+			<Vinyl>Black Hole %0.3d-5</Vinyl>
+			<CD>Black Hole CD %0.3d</CD>
+			<Digital>Black Hole MP3 %0.4d</Digital>
+		</Releasecodes>
+		<Contact>info@blackholerecordings.com</Contact>
+		<SubLabels>
+			<SubLabel releasecode_vinyl="FBILP%0.4d" releasecode_CD="FBICD%0.4d" releasecode_mp3="FBIMP3%0.4d" genre="Trance" subgenre="Tech Trance">Future Beat Instructions</SubLabel>
+			<SubLabel releasecode_vinyl="BTD-%0.4d" releasecode_CD="BTDCD%0.4d" releasecode_mp3="BTDDIG%0.4d" genre="Trance" subgenre="Melodic Trance">Bite The Dust</SubLabel>
+			<SubLabel releasecode_vinyl="FATAL-LP %0.3d" releasecode_CD="FATAL-CD %0.3d" releasecode_mp3="FATAL-DIGI %0.3d" genre="House" subgenre="Progressive House">Fatal Tracks</SubLabel>
+		</SubLabels>
+		<Staffsize>10</Staffsize>
+		<LogoImage>blackhole.gif</LogoImage>
+		<ReleasesMainGenre>Trance</ReleasesMainGenre>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesSubGenre>Melodic Trance</ReleasesSubGenre>
+		<SignedArtists>
+		</SignedArtists>
+		<Cash>557640</Cash><FoundedDate>27.1.1997</FoundedDate><ArtistAgeLimit>18</ArtistAgeLimit><DemoQualityMinimum>52</DemoQualityMinimum><LabelURL>www.blackholerecordings.net</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>Dope On Plastic</Name>
+		<FoundedYear>2000</FoundedYear>
+		<LabelManagers>
+			<Person>John Silver</Person>
+		</LabelManagers>
+		<Releasecodes>
+			<Vinyl>DOPELP-%0.3d</Vinyl>
+			<CD>DOPECD-%0.3d</CD>
+			<Digital>DOPEDIGITAL-%0.3d</Digital>
+		</Releasecodes>
+		<Contact>info@dopeonplastic.com</Contact>
+		<Staffsize>8</Staffsize>
+		<SignedArtists/>
+		<SubLabels>
+			<SubLabel genre="Hard Dance" releasecode_vinyl="BASS12INCH-%0.3d" releasecode_CD="BASSCD-%0.3d" releasecode_mp3="BASSMP3-%0.3d" subgenre="Hardstyle">Bass Traxx</SubLabel>
+		</SubLabels>
+		<ReleasesMainGenre>Hard Dance</ReleasesMainGenre>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesSubGenre>Hard House</ReleasesSubGenre>
+		<LogoImage>dopeonplastic.gif</LogoImage><Cash>312200</Cash><FoundedDate>30.5.2000</FoundedDate><ArtistAgeLimit>19</ArtistAgeLimit><DemoQualityMinimum>85</DemoQualityMinimum><LabelURL>www.dope-on-plastic.co.uk</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>Trance Base Records</Name>
+		<FoundedYear>2002</FoundedYear>
+		<LabelManagers>
+			<Person>Michael Woods</Person>
+			<Person>James Morrison</Person>
+		</LabelManagers>
+		<Releasecodes>
+			<Vinyl>TB-Vinyl-%0.3d</Vinyl>
+			<CD>TB-CD-%0.3d</CD>
+			<Digital>TB-Digital-%0.3d</Digital>
+		</Releasecodes>
+		<Contact>management@trancebaserecords.com</Contact>
+		<Staffsize>17</Staffsize>
+		<SignedArtists/>
+		<SubLabels></SubLabels>
+		<ReleasesMainGenre>Trance</ReleasesMainGenre>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<LogoImage>trancebase.gif</LogoImage><ReleasesSubGenre>Melodic Trance</ReleasesSubGenre><Cash>32533</Cash><FoundedDate>4.7.2002</FoundedDate><ArtistAgeLimit>19</ArtistAgeLimit><DemoQualityMinimum>68</DemoQualityMinimum><LabelURL>www.trance-base.nu</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>Shockwave Recordings</Name>
+		<FoundedYear>2001</FoundedYear>
+		<LabelManagers>
+			<Person>Martin Damm</Person>
+			<Person>Michael Zosel</Person>
+		</LabelManagers>
+		<Releasecodes>
+			<Vinyl>SHLP-%0.3d</Vinyl>
+			<CD>SH-%0.3d</CD>
+			<Digital>SHMP3%0.4d</Digital>
+		</Releasecodes>
+		<Contact>info@shockwave.net</Contact>
+		<Staffsize>14</Staffsize>
+		<SignedArtists/>
+		<SubLabels/>
+		<ReleasesMainGenre>Hardcore</ReleasesMainGenre>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<LogoImage>shockwave.gif</LogoImage><ReleasesSubGenre>Speedcore</ReleasesSubGenre><Cash>528360</Cash><FoundedDate>30.12.2001</FoundedDate><ArtistAgeLimit>18</ArtistAgeLimit><DemoQualityMinimum>55</DemoQualityMinimum><LabelURL>www.shockwave-recordings.de</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>Maniac Psycho Records</Name>
+		<FoundedYear>1999</FoundedYear>
+		<LabelManagers>
+			<Person>Jim Viennes</Person>
+		</LabelManagers>
+		<Releasecodes>
+			<Vinyl>MPR %0.3d-LP</Vinyl>
+			<CD>MPR %0.3d-CD</CD>
+			<Digital>MPR %0.3d-DIGI</Digital>
+		</Releasecodes>
+		<Contact>info@maniacpsycho.com</Contact>
+		<Staffsize>5</Staffsize>
+		<SignedArtists/>
+		<SubLabels>
+			<SubLabel genre="Hardcore" releasecode_vinyl="FFT %0.3d V" releasecode_CD="FFT %0.3d" subgenre="Terrorcore" releasecode_mp3="FFT %0.3d D">Fuckface Trax</SubLabel>
+			<SubLabel genre="Hardcore" releasecode_vinyl="XNOIZE%0.3dLP" releasecode_CD="XNOIZE%0.3dCD" subgenre="Speedcore" releasecode_mp3="XNOIZE%0.3dD">Xtreme Noizefunk</SubLabel>
+		</SubLabels>
+		<ReleasesMainGenre>Hardcore</ReleasesMainGenre>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesSubGenre>Terrorcore</ReleasesSubGenre>
+		<LogoImage>maniacpsycho.jpg</LogoImage><Cash>510755</Cash><FoundedDate>22.3.1999</FoundedDate><ArtistAgeLimit>20</ArtistAgeLimit><DemoQualityMinimum>79</DemoQualityMinimum><LabelURL>www.maniacpsycho.com</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>Acid Maniacs Publishing</Name>
+		<FoundedYear>2001</FoundedYear>
+		<LabelManagers>
+			<Person>John McGraw</Person>
+			<Person>Leslie Hansen</Person>
+		</LabelManagers>
+		<Releasecodes>
+			<Vinyl>ACID-LP-%0.4d</Vinyl>
+			<CD>ACID-CD-%0.4d</CD>
+			<Digital>ACID-MP3-%0.4d</Digital>
+		</Releasecodes>
+		<Contact>management@acidmaniacspublishing.net</Contact>
+		<Staffsize>8</Staffsize>
+		<SignedArtists/>
+		<SubLabels/>
+		<ReleasesMainGenre>Acid</ReleasesMainGenre>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<LogoImage>acidmaniacs.gif</LogoImage><ReleasesSubGenre>Acid House</ReleasesSubGenre><Cash>351402</Cash><FoundedDate>19.10.2001</FoundedDate><ArtistAgeLimit>18</ArtistAgeLimit><DemoQualityMinimum>36</DemoQualityMinimum><LabelURL>www.acidmaniacs.net</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>Skint Records</Name>
+		<FoundedYear>1997</FoundedYear>
+		<LabelManagers>
+			<Person>George Miles</Person>
+		</LabelManagers>
+		<Releasecodes>
+			<Vinyl>SKINT%0.3dLP</Vinyl>
+			<CD>SKINT%0.3dCD</CD>
+			<Digital>SKINT%0.3dMP3</Digital>
+		</Releasecodes>
+		<Contact>info@skint.net</Contact>
+		<Staffsize>6</Staffsize>
+		<SignedArtists/>
+		<SubLabels>
+			<SubLabel genre="Breakbeat" releasecode_vinyl="FDT%0.3dLP" releasecode_CD="FDT%0.3dCD" releasecode_mp3="FDT%0.3dDIGI" subgenre="Nu skool breaks">Fresh Dope Traxx</SubLabel>
+		</SubLabels>
+		<ReleasesMainGenre>Breakbeat</ReleasesMainGenre>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<LogoImage>skint.gif</LogoImage><ReleasesSubGenre>Big Beat</ReleasesSubGenre><Cash>509766</Cash><FoundedDate>27.12.1997</FoundedDate><ArtistAgeLimit>19</ArtistAgeLimit><DemoQualityMinimum>43</DemoQualityMinimum><LabelURL>www.skint.net</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>Armada Music</Name>
+		<FoundedYear>2002</FoundedYear>
+		<LabelManagers>
+			<Person>Armin van Buuren</Person>
+			<Person>Maykel Piron</Person>
+			<Person>David Lewis</Person>
+		</LabelManagers>
+		<Releasecodes>
+			<Vinyl>ARMA%0.3dLP</Vinyl>
+			<CD>ARMA%0.3dCD</CD>
+			<Digital>ARMA%0.3dMP3</Digital>
+		</Releasecodes>
+		<Contact>info@armada.com</Contact>
+		<Staffsize>14</Staffsize>
+		<SignedArtists/>
+		<SubLabels>
+			<SubLabel genre="Trance" releasecode_vinyl="ASOTLP%0.3d" releasecode_CD="ASOTCD%0.3d" releasecode_mp3="ASOTDIGI%0.3d" subgenre="Melodic Trance">A State Of Trance</SubLabel>
+			<SubLabel genre="Trance" releasecode_vinyl="CVS%0.3d" releasecode_CD="CVS%0.3d CD" releasecode_mp3="CVSDIGITAL%0.3d" subgenre="Progressive Trance">Captivating Sounds</SubLabel>
+			<SubLabel genre="House" releasecode_vinyl="ELEL%0.3d" releasecode_CD="ELEL%0.3dCD" releasecode_mp3="ELEL%0.3dMP3" subgenre="Progressive House">Electronic Elements</SubLabel>
+			<SubLabel genre="Trance" releasecode_vinyl="CLHR%0.3d" releasecode_CD="CLHR%0.3d-CD" releasecode_mp3="CLHR%0.3d-DIGI" subgenre="Progressive Trance">Coldharbour Recordings</SubLabel>
+		</SubLabels>
+		<ReleasesMainGenre>Trance</ReleasesMainGenre>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesSubGenre>Melodic Trance</ReleasesSubGenre>
+		<LogoImage>armadamusic2.gif</LogoImage><Cash>886065</Cash><FoundedDate>6.11.2002</FoundedDate><ArtistAgeLimit>20</ArtistAgeLimit><DemoQualityMinimum>56</DemoQualityMinimum><LabelURL>www.armada.nl</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>Anjunabeats</Name>
+		<FoundedYear>2000</FoundedYear>
+		<LabelManagers>
+			<Person>Jonathan Grant</Person>
+			<Person>Paavo Siljamäki</Person>
+			<Person>Tony McGuinness</Person>
+		</LabelManagers>
+		<Releasecodes>
+			<Vinyl>ANJ-%0.3dLP</Vinyl>
+			<CD>ANJ-%0.3dCD</CD>
+			<Digital>ANJ-%0.3dMP3</Digital>
+		</Releasecodes>
+		<Contact>jonogrant@anjunabeats.com</Contact>
+		<Staffsize>9</Staffsize>
+		<SignedArtists/>
+		<SubLabels>
+			<SubLabel genre="Trance" releasecode_vinyl="ANJDEE%0.3d" releasecode_CD="ANJDEE-CD%0.3d" releasecode_mp3="ANJDEEDIG%0.3d" subgenre="Progressive Trance">Anjunadeep</SubLabel>
+			<SubLabel genre="Trance" releasecode_vinyl="ANJDIGILP-%0.3d" releasecode_CD="ANJDIGICD-%0.3d" releasecode_mp3="ANJDIGI-%0.3d" subgenre="Melodic Trance">AnjunaDigital</SubLabel>
+			<SubLabel genre="Hard Dance" releasecode_vinyl="HDON %0.3d" releasecode_CD="HDON %0.3d CD" releasecode_mp3="HDON %0.3d DIGI" subgenre="Hard House">Hard On Recordings</SubLabel>
+		</SubLabels>
+		<ReleasesMainGenre>Trance</ReleasesMainGenre>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesSubGenre>Melodic Trance</ReleasesSubGenre>
+		<LogoImage>anjunabeats.gif</LogoImage><Cash>984138</Cash><FoundedDate>22.1.2000</FoundedDate><ArtistAgeLimit>20</ArtistAgeLimit><DemoQualityMinimum>66</DemoQualityMinimum><LabelURL>www.anjunabeats.com</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>Wavelength Records</Name>
+		<FoundedYear>1999</FoundedYear>
+		<LabelManagers>
+			<Person>Graham Jones</Person>
+		</LabelManagers>
+		<Releasecodes>
+			<Vinyl>WAVELP-%0.3d</Vinyl>
+			<CD>WAVECD-%0.3d</CD>
+			<Digital>WAVEDIGI-%0.3d</Digital>
+		</Releasecodes>
+		<Contact>graham@wavelengthrecords.com</Contact>
+		<Staffsize>6</Staffsize>
+		<SignedArtists/>
+		<SubLabels/>
+		<ReleasesMainGenre>Psychedelic</ReleasesMainGenre>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesSubGenre>Full On</ReleasesSubGenre>
+		<LogoImage>wavelength.gif</LogoImage><Cash>278337</Cash><FoundedDate>7.10.1999</FoundedDate><ArtistAgeLimit>18</ArtistAgeLimit><DemoQualityMinimum>36</DemoQualityMinimum><LabelURL>www.wavelength.net</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>euphonic</Name>
+		<FoundedYear>2000</FoundedYear>
+		<LabelManagers>
+			<Person>Ralph Kyau</Person>
+			<Person>Steven Moebius Albert</Person>
+		</LabelManagers>
+		<Releasecodes>
+			<Vinyl>euphonic%d lp</Vinyl>
+			<CD>euphonic%d cd</CD>
+			<Digital>euphonic%d mp3</Digital>
+		</Releasecodes>
+		<Contact>info@euphonic.de</Contact>
+		<Staffsize>9</Staffsize>
+		<SignedArtists/>
+		<SubLabels/>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesMainGenre>Trance</ReleasesMainGenre>
+		<ReleasesSubGenre>Melodic Trance</ReleasesSubGenre>
+		<LogoImage>euphonic2.gif</LogoImage><Cash>623252</Cash><FoundedDate>17.1.2000</FoundedDate><ArtistAgeLimit>19</ArtistAgeLimit><DemoQualityMinimum>38</DemoQualityMinimum><LabelURL>www.euphonic.de</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>High Contrast Recordings</Name>
+		<FoundedYear>2000</FoundedYear>
+		<LabelManagers>
+			<Person>Gabe Landis</Person>
+			<Person>Amber Jolee</Person>
+		</LabelManagers>
+		<Releasecodes>
+			<Vinyl>HCR-%0.3d-LP</Vinyl>
+			<CD>HCR-%0.3d-CD</CD>
+			<Digital>HCRDIGI%0.3d</Digital>
+		</Releasecodes>
+		<Contact>amber@hcr-recordings.com</Contact>
+		<Staffsize>9</Staffsize>
+		<SignedArtists/>
+		<SubLabels/>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesMainGenre>Trance</ReleasesMainGenre>
+		<ReleasesSubGenre>Melodic Trance</ReleasesSubGenre>
+		<LogoImage>highcontrast.gif</LogoImage><Cash>241089</Cash><FoundedDate>20.12.2000</FoundedDate><ArtistAgeLimit>19</ArtistAgeLimit><DemoQualityMinimum>82</DemoQualityMinimum><LabelURL>www.hcr-music.com</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>Trashcan Records</Name>
+		<FoundedYear>1996</FoundedYear>
+		<LabelManagers>
+			<Person>Jeroen Steen</Person>
+		</LabelManagers>
+		<Releasecodes>
+			<Vinyl>GARBAGE%0.3dLP</Vinyl>
+			<CD>GARBAGE%0.3dCD</CD>
+			<Digital>GARBAGE%0.3dMP3</Digital>
+		</Releasecodes>
+		<Contact>jeroensteen@gmail.com</Contact>
+		<Staffsize>3</Staffsize>
+		<SignedArtists/>
+		<SubLabels>
+			<SubLabel genre="Hardcore" releasecode_vinyl="FILTH%0.3dLP" releasecode_CD="FILTH%0.3d" subgenre="Nustyle Hardcore" releasecode_mp3="FILTH%0.3dMP3">Pure Filth</SubLabel>
+			<SubLabel genre="Hardcore" releasecode_vinyl="STA %0.3d LP" releasecode_CD="STA %0.3d CD" subgenre="Speedcore" releasecode_mp3="STA %0.3d MP3">Speedcore Transistor Alliance</SubLabel>
+		</SubLabels>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesMainGenre>Hardcore</ReleasesMainGenre>
+		<ReleasesSubGenre>Gabber</ReleasesSubGenre>
+		<LogoImage>trashcan.gif</LogoImage><Cash>665012</Cash><FoundedDate>12.8.1996</FoundedDate><ArtistAgeLimit>19</ArtistAgeLimit><DemoQualityMinimum>72</DemoQualityMinimum><LabelURL>www.trashcan.nl</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>Metro Tech Records</Name>
+		<FoundedYear>1999</FoundedYear>
+		<LabelManagers>
+			<Person>Tom Langley</Person>
+		</LabelManagers>
+		<Releasecodes>
+			<Vinyl>MTECH%0.3dLP</Vinyl>
+			<CD>MTECH%0.3dCD</CD>
+			<Digital>MTECH%0.3dDIGI</Digital>
+		</Releasecodes>
+		<Contact>tom@metrotech.net</Contact>
+		<Staffsize>15</Staffsize>
+		<SignedArtists/>
+		<SubLabels/>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesMainGenre>Trance</ReleasesMainGenre>
+		<ReleasesSubGenre>Tech Trance</ReleasesSubGenre>
+		<LogoImage>metrotech.gif</LogoImage><Cash>50362</Cash><FoundedDate>6.1.1999</FoundedDate><ArtistAgeLimit>18</ArtistAgeLimit><DemoQualityMinimum>79</DemoQualityMinimum><LabelURL>www.metro-tech.net</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>High Spirit Records</Name>
+		<FoundedYear>1999</FoundedYear>
+		<LabelManagers>
+			<Person>Jen Troems</Person>
+			<Person>Frank Lopez</Person>
+		</LabelManagers>
+		<Releasecodes>
+			<Vinyl>HSR %0.4d-LP</Vinyl>
+			<CD>HSR %0.4d-CD</CD>
+			<Digital>HSR %0.4d-DIGITAL</Digital>
+		</Releasecodes>
+		<Contact>info@highspirit.de</Contact>
+		<Staffsize>6</Staffsize>
+		<SignedArtists/>
+		<SubLabels/>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesMainGenre>Psychedelic</ReleasesMainGenre>
+		<ReleasesSubGenre>Progressive Psytrance</ReleasesSubGenre>
+		<LogoImage>highspirit.gif</LogoImage><Cash>515972</Cash><FoundedDate>28.9.1999</FoundedDate><ArtistAgeLimit>18</ArtistAgeLimit><DemoQualityMinimum>49</DemoQualityMinimum><LabelURL>www.highspiritrecordings.com</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>Deep Bass 9</Name>
+		<FoundedYear>2001</FoundedYear>
+		<LabelManagers>
+			<Person>Manfred Eichmann</Person>
+		</LabelManagers>
+		<Releasecodes>
+			<Vinyl>DEEPBASSLP-%0.3d</Vinyl>
+			<CD>DEEPBASSCD-%0.3d</CD>
+			<Digital>DB-DIGI-%0.3d</Digital>
+		</Releasecodes>
+		<Contact>manfred@deepbassnine.net</Contact>
+		<Staffsize>13</Staffsize>
+		<SignedArtists/>
+		<SubLabels>
+			<SubLabel genre="Hard Dance" releasecode_vinyl="BT %0.2d LP" releasecode_CD="BT %0.2d CD" subgenre="Hardstyle" releasecode_mp3="BT %0.2d DIGI">Bass Torture</SubLabel>
+		</SubLabels>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesMainGenre>Hard Dance</ReleasesMainGenre>
+		<ReleasesSubGenre>Hard House</ReleasesSubGenre>
+		<LogoImage>deepbass9.gif</LogoImage><Cash>839347</Cash><FoundedDate>13.4.2001</FoundedDate><ArtistAgeLimit>19</ArtistAgeLimit><DemoQualityMinimum>34</DemoQualityMinimum><LabelURL>www.deepbasenine.net</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>United Hardcore Hippies</Name>
+		<FoundedYear>1995</FoundedYear>
+		<LabelManagers>
+			<Person>Steven Krozel</Person>
+		</LabelManagers>
+		<Releasecodes>
+			<Vinyl>UHC %0.3d VINYL</Vinyl>
+			<CD>UHC %0.3d CD</CD>
+			<Digital>UHC %0.3d FILE</Digital>
+		</Releasecodes>
+		<Contact>info@uhc.net</Contact>
+		<Staffsize>11</Staffsize>
+		<SignedArtists/>
+		<SubLabels/>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesMainGenre>Hardcore</ReleasesMainGenre>
+		<ReleasesSubGenre>Speedcore</ReleasesSubGenre>
+		<LogoImage>unitedhardcore.gif</LogoImage><Cash>187993</Cash><FoundedDate>18.3.1995</FoundedDate><ArtistAgeLimit>18</ArtistAgeLimit><DemoQualityMinimum>68</DemoQualityMinimum><LabelURL>www.hchippies.com</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>Acid Gangsters LTD</Name>
+		<FoundedYear>1995</FoundedYear>
+		<LabelManagers>
+			<Person>Johnny Dope</Person>
+		</LabelManagers>
+		<Releasecodes>
+			<Vinyl>ACD %0.3d LP</Vinyl>
+			<CD>ACD %0.3d CD</CD>
+			<Digital>ACD %0.3d MP3</Digital>
+		</Releasecodes>
+		<Contact>johnnydope@acidgangsters.org</Contact>
+		<Staffsize>10</Staffsize>
+		<SignedArtists/>
+		<SubLabels/>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesMainGenre>Acid</ReleasesMainGenre>
+		<ReleasesSubGenre>Acid House</ReleasesSubGenre>
+		<LogoImage>acidgangsta.gif</LogoImage><Cash>615697</Cash><FoundedDate>9.10.1995</FoundedDate><ArtistAgeLimit>19</ArtistAgeLimit><DemoQualityMinimum>67</DemoQualityMinimum><LabelURL>www.ag-music.net</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>Euphoric Visions</Name>
+		<FoundedYear>2000</FoundedYear>
+		<LabelManagers>
+			<Person>Lenny Manson</Person>
+		</LabelManagers>
+		<Releasecodes>
+			<Vinyl>EUPH%0.3d-LP</Vinyl>
+			<CD>EUPH%0.3d</CD>
+			<Digital>EUPH%0.3d-MP3</Digital>
+		</Releasecodes>
+		<Contact>info@euphoricvisions.com</Contact>
+		<Staffsize>14</Staffsize>
+		<SignedArtists/>
+		<SubLabels/>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesMainGenre>Trance</ReleasesMainGenre>
+		<ReleasesSubGenre>Melodic Trance</ReleasesSubGenre>
+		<LogoImage>euphoric.gif</LogoImage><Cash>554759</Cash><FoundedDate>5.2.2000</FoundedDate><ArtistAgeLimit>20</ArtistAgeLimit><DemoQualityMinimum>76</DemoQualityMinimum><LabelURL>www.euphoric-visions.net</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>Hellfury Records</Name>
+		<FoundedYear>1998</FoundedYear>
+		<LabelManagers>
+			<Person>David Hues</Person>
+		</LabelManagers>
+		<Releasecodes>
+			<Vinyl>HELL-LP%0.3d</Vinyl>
+			<CD>HELL-CD%0.3d</CD>
+			<Digital>HELD%0.3d</Digital>
+		</Releasecodes>
+		<Contact>dave@hellfuryrecords.com</Contact>
+		<Staffsize>10</Staffsize>
+		<SignedArtists/>
+		<SubLabels/>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesMainGenre>Hard Dance</ReleasesMainGenre>
+		<ReleasesSubGenre>Hard House</ReleasesSubGenre>
+		<LogoImage>hellfury.gif</LogoImage><Cash>393666</Cash><FoundedDate>25.2.1998</FoundedDate><ArtistAgeLimit>20</ArtistAgeLimit><DemoQualityMinimum>51</DemoQualityMinimum><LabelURL>www.hellfury.co.uk</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>Acid Genocide</Name>
+		<FoundedYear>2003</FoundedYear>
+		<LabelManagers>
+			<Person>Håkan Lidbo</Person>
+		</LabelManagers>
+		<Releasecodes>
+			<Vinyl>ALP %0.3d-303</Vinyl>
+			<CD>ACD %0.3d-303</CD>
+			<Digital>ADG %0.3d-303</Digital>
+		</Releasecodes>
+		<Contact>info@acidgenocide.com</Contact>
+		<Staffsize>12</Staffsize>
+		<SignedArtists/>
+		<SubLabels/>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesMainGenre>Acid</ReleasesMainGenre>
+		<ReleasesSubGenre>Acid Trance</ReleasesSubGenre>
+		<LogoImage>acidgenocide.png</LogoImage><Cash>260513</Cash><FoundedDate>26.10.2003</FoundedDate><ArtistAgeLimit>20</ArtistAgeLimit><DemoQualityMinimum>83</DemoQualityMinimum><LabelURL>www.acidgenocide.com</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>Full Moon Records</Name>
+		<FoundedYear>1998</FoundedYear>
+		<LabelManagers>
+			<Person>Avi Hurad</Person>
+		</LabelManagers>
+		<Releasecodes>
+			<Vinyl>FULLMOON %0.3d LP</Vinyl>
+			<CD>FULLMOON %0.3d CD</CD>
+			<Digital>FULLMOON %0.3d DIGI</Digital>
+		</Releasecodes>
+		<Contact>info@fullmoonrecords.net</Contact>
+		<Staffsize>2</Staffsize>
+		<SignedArtists/>
+		<SubLabels/>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesMainGenre>Psychedelic</ReleasesMainGenre>
+		<ReleasesSubGenre>Goa Trance</ReleasesSubGenre>
+		<LogoImage>fullmoon.gif</LogoImage><Cash>978061</Cash><FoundedDate>26.1.1998</FoundedDate><ArtistAgeLimit>20</ArtistAgeLimit><DemoQualityMinimum>31</DemoQualityMinimum><LabelURL>www.fullmoonrecords.net</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>Darkness Records</Name>
+		<FoundedYear>2003</FoundedYear>
+		<LabelManagers>
+			<Person>Heidi Kaufmann</Person>
+		</LabelManagers>
+		<Releasecodes>
+			<Vinyl>DARK-%0.3dLP</Vinyl>
+			<CD>DARK-%0.3dCD</CD>
+			<Digital>DARK-%0.3dDIGI</Digital>
+		</Releasecodes>
+		<Contact>contact@darknessrecords.com</Contact>
+		<Staffsize>4</Staffsize>
+		<SignedArtists/>
+		<SubLabels/>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesMainGenre>Psychedelic</ReleasesMainGenre>
+		<ReleasesSubGenre>Dark psy</ReleasesSubGenre>
+		<LogoImage>darknessrecords.png</LogoImage><Cash>840978</Cash><FoundedDate>27.9.2003</FoundedDate><ArtistAgeLimit>18</ArtistAgeLimit><DemoQualityMinimum>57</DemoQualityMinimum><LabelURL>www.darknessrecords.com</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>LSD Countdown</Name>
+		<FoundedYear>2004</FoundedYear>
+		<LabelManagers>
+			<Person>Göran Petrell</Person>
+		</LabelManagers>
+		<Releasecodes>
+			<Vinyl>LSD %0.3d LP</Vinyl>
+			<CD>LSD %0.3d</CD>
+			<Digital>LSD %0.3d MP3</Digital>
+		</Releasecodes>
+		<Contact>info@lsdcountdown.net</Contact>
+		<Staffsize>2</Staffsize>
+		<SignedArtists/>
+		<SubLabels/>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesMainGenre>Psychedelic</ReleasesMainGenre>
+		<ReleasesSubGenre>Dark psy</ReleasesSubGenre>
+		<LogoImage>lsdcountdown.gif</LogoImage><Cash>574681</Cash><FoundedDate>26.7.2004</FoundedDate><ArtistAgeLimit>19</ArtistAgeLimit><DemoQualityMinimum>85</DemoQualityMinimum><LabelURL>www.lsdcountdown.net</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>Yellow Sunshine Explosion</Name>
+		<FoundedYear>2000</FoundedYear>
+		<LabelManagers>
+			<Person>Steen Griel</Person>
+		</LabelManagers>
+		<Releasecodes>
+			<Vinyl>YSE%0.3dLP</Vinyl>
+			<CD>YSE%0.3dCD</CD>
+			<Digital>YSE%0.3dMP3</Digital>
+		</Releasecodes>
+		<Contact>info@yse-recordings.net</Contact>
+		<Staffsize>2</Staffsize>
+		<SignedArtists/>
+		<SubLabels/>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesMainGenre>Psychedelic</ReleasesMainGenre>
+		<ReleasesSubGenre>Full On</ReleasesSubGenre>
+		<LogoImage>yserec.gif</LogoImage><Cash>804854</Cash><FoundedDate>5.6.2000</FoundedDate><ArtistAgeLimit>19</ArtistAgeLimit><DemoQualityMinimum>80</DemoQualityMinimum><LabelURL>www.yse.com</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>Goa Mantra Records</Name>
+		<FoundedYear>1997</FoundedYear>
+		<LabelManagers>
+			<Person>Ghai Ghouge</Person>
+		</LabelManagers>
+		<Releasecodes>
+			<Vinyl>GM %0.3d LP</Vinyl>
+			<CD>GM %0.3d CD</CD>
+			<Digital>GM %0.3d DIGI</Digital>
+		</Releasecodes>
+		<Contact>info@goamantra.net</Contact>
+		<Staffsize>15</Staffsize>
+		<SignedArtists/>
+		<SubLabels/>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesMainGenre>Psychedelic</ReleasesMainGenre>
+		<ReleasesSubGenre>Goa Trance</ReleasesSubGenre>
+		<LogoImage>goamantra.png</LogoImage><Cash>344318</Cash><FoundedDate>28.11.1997</FoundedDate><ArtistAgeLimit>18</ArtistAgeLimit><DemoQualityMinimum>59</DemoQualityMinimum><LabelURL>www.goamantra.net</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>Mokum Records</Name>
+		<FoundedYear>1993</FoundedYear>
+		<LabelManagers>
+			<Person>Francois Prijt</Person>
+		</LabelManagers>
+		<Releasecodes>
+			<Vinyl>MOKUM LP %0.3d</Vinyl>
+			<CD>MOKUM %0.3d</CD>
+			<Digital>MOKDIGI %0.3d</Digital>
+		</Releasecodes>
+		<Contact>info@mokum.nl</Contact>
+		<Staffsize>16</Staffsize>
+		<SignedArtists/>
+		<SubLabels/>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesMainGenre>Hardcore</ReleasesMainGenre>
+		<ReleasesSubGenre>Gabber</ReleasesSubGenre>
+		<LogoImage>mokum2.gif</LogoImage><Cash>136243</Cash><FoundedDate>9.10.1993</FoundedDate><ArtistAgeLimit>19</ArtistAgeLimit><DemoQualityMinimum>78</DemoQualityMinimum><LabelURL>www.mokum.nl</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>Midtown Records</Name>
+		<FoundedYear>1995</FoundedYear>
+		<LabelManagers><Person>Jens Hoffren</Person></LabelManagers>
+		<Releasecodes>
+			<Vinyl>MID %0.3d LP</Vinyl>
+			<CD>MID %0.3d</CD>
+			<Digital>MID %0.3d MP3</Digital>
+		</Releasecodes>
+		<Contact>info@midtownrecords.nl</Contact>
+		<Staffsize>45</Staffsize>
+		<SignedArtists/>
+		<SubLabels/>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesMainGenre>Hardcore</ReleasesMainGenre>
+		<ReleasesSubGenre>Gabber</ReleasesSubGenre>
+		<LogoImage>midtown.gif</LogoImage><Cash>576947</Cash><FoundedDate>20.6.1995</FoundedDate><ArtistAgeLimit>20</ArtistAgeLimit><DemoQualityMinimum>89</DemoQualityMinimum><LabelURL>www.midtown.nl</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>Masters Of Hardcore</Name>
+		<FoundedYear>1996</FoundedYear>
+		<LabelManagers>
+			<Person>Rob Gee</Person>
+			<Person>Jonathan Anderson</Person>
+		</LabelManagers>
+		<Releasecodes>
+			<Vinyl>MOH LP %0.3d</Vinyl>
+			<CD>MOH CD %0.3d</CD>
+			<Digital>MOH MP3 %0.3d</Digital>
+		</Releasecodes>
+		<Contact>info@moh.nl</Contact>
+		<Staffsize>35</Staffsize>
+		<SignedArtists/>
+		<SubLabels/>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesMainGenre>Hardcore</ReleasesMainGenre>
+		<ReleasesSubGenre>Nustyle Hardcore</ReleasesSubGenre>
+		<LogoImage>mastersofhardcore.gif</LogoImage><Cash>476150</Cash><FoundedDate>12.6.1996</FoundedDate><ArtistAgeLimit>20</ArtistAgeLimit><DemoQualityMinimum>44</DemoQualityMinimum><LabelURL>www.moh.nl</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>Third Movement</Name>
+		<FoundedYear>1998</FoundedYear>
+		<LabelManagers>
+			<Person>Sleibe Grous</Person>
+		</LabelManagers>
+		<Releasecodes>
+			<Vinyl>3MV%0.3dLP</Vinyl>
+			<CD>3MV%0.3dCD</CD>
+			<Digital>3MV%0.3dDIGI</Digital>
+		</Releasecodes>
+		<Contact>info@thirdmovement.nl</Contact>
+		<Staffsize>35</Staffsize>
+		<SignedArtists/>
+		<SubLabels/>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesMainGenre>Hardcore</ReleasesMainGenre>
+		<ReleasesSubGenre>Nustyle Hardcore</ReleasesSubGenre>
+		<LogoImage>thirdmovement.gif</LogoImage><Cash>152005</Cash><FoundedDate>10.10.1998</FoundedDate><ArtistAgeLimit>19</ArtistAgeLimit><DemoQualityMinimum>47</DemoQualityMinimum><LabelURL>www.thirdmovement.nl</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>United Ravers Records</Name>
+		<FoundedYear>2001</FoundedYear>
+		<LabelManagers>
+			<Person>Hans Groeneveld</Person>
+		</LabelManagers>
+		<Releasecodes>
+			<Vinyl>URLP%0.3d</Vinyl>
+			<CD>URCD%0.3d</CD>
+			<Digital>URDIGI%0.3d</Digital>
+		</Releasecodes>
+		<Contact>info@urr-records.net</Contact>
+		<Staffsize>14</Staffsize>
+		<SignedArtists/>
+		<SubLabels/>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesMainGenre>Hardcore</ReleasesMainGenre>
+		<ReleasesSubGenre>Speedcore</ReleasesSubGenre>
+		<LogoImage>unitedravers.gif</LogoImage><Cash>187556</Cash><FoundedDate>23.8.2001</FoundedDate><ArtistAgeLimit>19</ArtistAgeLimit><DemoQualityMinimum>75</DemoQualityMinimum><LabelURL>www.unitedravers.com</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>Hardcore Motherfucker Records</Name>
+		<FoundedYear>1999</FoundedYear>
+		<LabelManagers>
+			<Person>Lars Erik Gunstav</Person>
+		</LabelManagers>
+		<Releasecodes>
+			<Vinyl>HMR %0.3d-LP</Vinyl>
+			<CD>HMR %0.3d-CD</CD>
+			<Digital>HMR %0.3d-DIGI</Digital>
+		</Releasecodes>
+		<Contact>info@hcmfrecords.com</Contact>
+		<Staffsize>13</Staffsize>
+		<SignedArtists/>
+		<SubLabels/>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesMainGenre>Hardcore</ReleasesMainGenre>
+		<ReleasesSubGenre>Gabber</ReleasesSubGenre>
+		<LogoImage>hcmf.gif</LogoImage><Cash>682100</Cash><FoundedDate>18.12.1999</FoundedDate><ArtistAgeLimit>18</ArtistAgeLimit><DemoQualityMinimum>85</DemoQualityMinimum><LabelURL>www.hcmf.nl</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>Lithium Acid Foundation</Name>
+		<FoundedYear>2000</FoundedYear>
+		<LabelManagers><Person>Mark Allen</Person><Person>James Winter</Person></LabelManagers>
+		<Releasecodes>
+			<Vinyl>LAF %0.3d-LP</Vinyl>
+			<CD>LAF %0.3d-CD</CD>
+			<Digital>LAF %0.3d-DIGI</Digital>
+		</Releasecodes>
+		<Contact>contact@lithiumacidfoundation.net</Contact>
+		<Staffsize>8</Staffsize>
+		<SignedArtists/>
+		<SubLabels/>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesMainGenre>Acid</ReleasesMainGenre>
+		<ReleasesSubGenre>Acid Trance</ReleasesSubGenre>
+		<LogoImage>lithiumacid.gif</LogoImage><Cash>165744</Cash><FoundedDate>22.7.2000</FoundedDate><ArtistAgeLimit>19</ArtistAgeLimit><DemoQualityMinimum>51</DemoQualityMinimum><LabelURL>www.lithiumacidfoundation.net</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>Interactive Beat Records</Name>
+		<FoundedYear>2000</FoundedYear>
+		<LabelManagers><Person>Marcus Storhammar</Person></LabelManagers>
+		<Releasecodes>
+			<Vinyl>IBR %0.3d-LP</Vinyl>
+			<CD>IBR %0.3d-CD</CD>
+			<Digital>IBR %0.3d-DIGI</Digital>
+		</Releasecodes>
+		<Contact>contact@interactivebeat.com</Contact>
+		<Staffsize>9</Staffsize>
+		<SignedArtists/>
+		<SubLabels/>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesMainGenre>Trance</ReleasesMainGenre>
+		<ReleasesSubGenre>Melodic Trance</ReleasesSubGenre>
+		<LogoImage>interactivebeat.gif</LogoImage><Cash>23611</Cash><FoundedDate>13.5.2000</FoundedDate><ArtistAgeLimit>20</ArtistAgeLimit><DemoQualityMinimum>53</DemoQualityMinimum><LabelURL>www.interactivebeat.com</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>New Age Of Sound Records</Name>
+		<FoundedYear>2000</FoundedYear>
+		<LabelManagers><Person>Harlan Monet</Person></LabelManagers>
+		<Releasecodes>
+			<Vinyl>NAOSR %0.3d-LP</Vinyl>
+			<CD>NAOSR %0.3d-CD</CD>
+			<Digital>NAOSR %0.3d-DIGI</Digital>
+		</Releasecodes>
+		<Contact>info@newageofsound.org</Contact>
+		<Staffsize>9</Staffsize>
+		<SignedArtists/>
+		<SubLabels/>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesMainGenre>Psychedelic</ReleasesMainGenre>
+		<ReleasesSubGenre>Full On</ReleasesSubGenre>
+		<LogoImage>newageofsound.gif</LogoImage><Cash>686229</Cash><FoundedDate>18.12.2000</FoundedDate><ArtistAgeLimit>18</ArtistAgeLimit><DemoQualityMinimum>48</DemoQualityMinimum><LabelURL>www.naosr.net</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>Breakbeat Troopers Incorporated</Name>
+		<FoundedYear>2000</FoundedYear>
+		<LabelManagers>
+			<Person>James Hobson</Person>
+		</LabelManagers>
+		<Releasecodes>
+			<Vinyl>BTI %0.3d-LP</Vinyl>
+			<CD>BTI %0.3d-CD</CD>
+			<Digital>BTI %0.3d-DIGI</Digital>
+		</Releasecodes>
+		<Contact>info@bti.net</Contact>
+		<Staffsize>12</Staffsize>
+		<SignedArtists/>
+		<SubLabels/>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesMainGenre>Breakbeat</ReleasesMainGenre>
+		<ReleasesSubGenre>Big Beat</ReleasesSubGenre>
+		<LogoImage>bbtroopers.gif</LogoImage><Cash>990981</Cash><FoundedDate>24.5.2000</FoundedDate><ArtistAgeLimit>19</ArtistAgeLimit><DemoQualityMinimum>48</DemoQualityMinimum><LabelURL>www.bti.co.uk</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>Jaegermeister Records</Name>
+		<FoundedYear>2000</FoundedYear>
+		<LabelManagers><Person>Jim Stevens</Person></LabelManagers>
+		<Releasecodes>
+			<Vinyl>JR %0.3d-LP</Vinyl>
+			<CD>JR %0.3d-CD</CD>
+			<Digital>JR %0.3d-DIGI</Digital>
+		</Releasecodes>
+		<Contact>info@jaegermeister.de</Contact>
+		<Staffsize>3</Staffsize>
+		<SignedArtists/>
+		<SubLabels/>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesMainGenre>Breakbeat</ReleasesMainGenre>
+		<ReleasesSubGenre>Nu skool breaks</ReleasesSubGenre>
+		<LogoImage>jaegermeister.gif</LogoImage><Cash>349273</Cash><FoundedDate>19.8.2000</FoundedDate><ArtistAgeLimit>18</ArtistAgeLimit><DemoQualityMinimum>65</DemoQualityMinimum><LabelURL>www.jaegermeister-records.net</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>Nu Skool Gangsters</Name>
+		<FoundedYear>2000</FoundedYear>
+		<LabelManagers><Person>Larry Douglas</Person></LabelManagers>
+		<Releasecodes>
+			<Vinyl>NSG %0.3d-LP</Vinyl>
+			<CD>NSG %0.3d-CD</CD>
+			<Digital>NSG %0.3d-DIGI</Digital>
+		</Releasecodes>
+		<Contact>info@nsg-music.net</Contact>
+		<Staffsize>10</Staffsize>
+		<SignedArtists/>
+		<SubLabels/>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesMainGenre>Breakbeat</ReleasesMainGenre>
+		<ReleasesSubGenre>Nu skool breaks</ReleasesSubGenre>
+		<LogoImage>nuskoolgangsters.gif</LogoImage><Cash>944499</Cash><FoundedDate>25.7.2000</FoundedDate><ArtistAgeLimit>18</ArtistAgeLimit><DemoQualityMinimum>56</DemoQualityMinimum><LabelURL>www.nuskoolgangstas.com</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>Full On Psychedelic Sounds</Name>
+		<FoundedYear>2003</FoundedYear>
+		<LabelManagers><Person>Matt Keller</Person></LabelManagers>
+		<Releasecodes>
+			<Vinyl>FOPS %0.3d-LP</Vinyl>
+			<CD>FOPS %0.3d-CD</CD>
+			<Digital>FOPS %0.3d-DIGI</Digital>
+		</Releasecodes>
+		<Contact>mattkeller@fops.org</Contact>
+		<Staffsize>8</Staffsize>
+		<SignedArtists/>
+		<SubLabels/>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesMainGenre>Psychedelic</ReleasesMainGenre>
+		<ReleasesSubGenre>Full On</ReleasesSubGenre>
+		<LogoImage>fullonpsychedelic.gif</LogoImage><Cash>344967</Cash><FoundedDate>16.7.2003</FoundedDate><ArtistAgeLimit>18</ArtistAgeLimit><DemoQualityMinimum>78</DemoQualityMinimum><LabelURL>www.fops-music.net</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>Leaping Frog Productions</Name>
+		<FoundedYear>1998</FoundedYear>
+		<LabelManagers><Person>Larry Graves</Person></LabelManagers>
+		<Releasecodes>
+			<Vinyl>LFP %0.3d-LP</Vinyl>
+			<CD>LFP %0.3d-CD</CD>
+			<Digital>LFP %0.3d-DIGI</Digital>
+		</Releasecodes>
+		<Contact>info@lpf.net</Contact>
+		<Staffsize>12</Staffsize>
+		<SignedArtists/>
+		<SubLabels/>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesMainGenre>Psychedelic</ReleasesMainGenre>
+		<ReleasesSubGenre>Dark psy</ReleasesSubGenre>
+		<LogoImage>leapingfrog.gif</LogoImage><Cash>746569</Cash><FoundedDate>14.5.1998</FoundedDate><ArtistAgeLimit>18</ArtistAgeLimit><DemoQualityMinimum>51</DemoQualityMinimum><LabelURL>www.lfp.org</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>Acid Skunk Records</Name>
+		<FoundedYear>1998</FoundedYear>
+		<LabelManagers><Person>Jack Grisham</Person></LabelManagers>
+		<Releasecodes>
+			<Vinyl>ASR %0.3d-LP</Vinyl>
+			<CD>ASR %0.3d-CD</CD>
+			<Digital>ASR %0.3d-DIGI</Digital>
+		</Releasecodes>
+		<Contact>info@acidskunk.com</Contact>
+		<Staffsize>3</Staffsize>
+		<SignedArtists/>
+		<SubLabels/>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesMainGenre>Psychedelic</ReleasesMainGenre>
+		<ReleasesSubGenre>Full On</ReleasesSubGenre>
+		<LogoImage>acidskunk.gif</LogoImage><Cash>388854</Cash><FoundedDate>19.7.1998</FoundedDate><ArtistAgeLimit>19</ArtistAgeLimit><DemoQualityMinimum>66</DemoQualityMinimum><LabelURL>www.asr-music.com</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>Hard Dance Hustlers</Name>
+		<FoundedYear>1998</FoundedYear>
+		<LabelManagers>
+			<Person>Lenny Hetwig</Person>
+		</LabelManagers>
+		<Releasecodes>
+			<Vinyl>HDH %0.3d-LP</Vinyl>
+			<CD>HDH %0.3d-CD</CD>
+			<Digital>HDH %0.3d-DIGI</Digital>
+		</Releasecodes>
+		<Contact>info@harddancehustlers.co.uk</Contact>
+		<Staffsize>12</Staffsize>
+		<SignedArtists/>
+		<SubLabels/>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesMainGenre>Hard Dance</ReleasesMainGenre>
+		<LogoImage>harddancehustlers.png</LogoImage><ReleasesSubGenre>Hard Trance</ReleasesSubGenre><Cash>211334</Cash><FoundedDate>12.12.1998</FoundedDate><ArtistAgeLimit>19</ArtistAgeLimit><DemoQualityMinimum>76</DemoQualityMinimum><LabelURL>www.harddancehustlers.com</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>Tidy Trax</Name>
+		<FoundedYear>2000</FoundedYear>
+		<LabelManagers>
+			<Person>Lisa Lashes</Person>
+			<Person>Andy Whitby</Person>
+		</LabelManagers>
+		<Releasecodes>
+			<Vinyl>TIDY %0.3d-LP</Vinyl>
+			<CD>TIDY %0.3d-CD</CD>
+			<Digital>TIDY %0.3d-DIGI</Digital>
+		</Releasecodes>
+		<Contact>info@tidy.co.uk</Contact>
+		<Staffsize>15</Staffsize>
+		<SignedArtists/>
+		<SubLabels>
+			<SubLabel genre="Hard Dance" releasecode_vinyl="" releasecode_CD="" subgenre="Hard House" releasecode_mp3="">Tidy Digital</SubLabel>
+		</SubLabels>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesMainGenre>Hard Dance</ReleasesMainGenre>
+		<ReleasesSubGenre>Hard House</ReleasesSubGenre>
+		<LogoImage>tidytrax.gif</LogoImage><Cash>827501</Cash><FoundedDate>11.1.2000</FoundedDate><ArtistAgeLimit>19</ArtistAgeLimit><DemoQualityMinimum>63</DemoQualityMinimum><LabelURL>www.tidy.co.uk</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>Banging Bass Traxx</Name>
+		<FoundedYear>2003</FoundedYear>
+		<LabelManagers/>
+		<Releasecodes>
+			<Vinyl>BBT %0.3d-LP</Vinyl>
+			<CD>BBT %0.3d-CD</CD>
+			<Digital>BBT %0.3d-DIGI</Digital>
+		</Releasecodes>
+		<Contact>info@bbt.net</Contact>
+		<Staffsize>12</Staffsize>
+		<SignedArtists/>
+		<SubLabels/>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesMainGenre>Hard Dance</ReleasesMainGenre>
+		<LogoImage>banginbass.gif</LogoImage><ReleasesSubGenre>Hard House</ReleasesSubGenre><Cash>919617</Cash><FoundedDate>23.2.2003</FoundedDate><ArtistAgeLimit>19</ArtistAgeLimit><DemoQualityMinimum>34</DemoQualityMinimum><LabelURL>www.bangingbasstraxx.com</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>AVA Recordings</Name>
+		<FoundedYear>2006</FoundedYear>
+		<LabelManagers>
+			<Person>Andy Moor</Person>
+		</LabelManagers>
+		<Releasecodes>
+			<Vinyl>AVA %0.3d-LP</Vinyl>
+			<CD>AVA %0.3d-CD</CD>
+			<Digital>AVA %0.3d-DIGI</Digital>
+		</Releasecodes>
+		<Contact>info@ava-recordings.com</Contact>
+		<Staffsize>16</Staffsize>
+		<SignedArtists/>
+		<SubLabels/>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesMainGenre>Trance</ReleasesMainGenre>
+		<ReleasesSubGenre>Progressive Trance</ReleasesSubGenre>
+		<LogoImage>ava_recordings.gif</LogoImage><Cash>148741</Cash><FoundedDate>28.12.2006</FoundedDate><ArtistAgeLimit>20</ArtistAgeLimit><DemoQualityMinimum>43</DemoQualityMinimum><LabelURL>www.ava-recordings.com</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>Ligaya Recordings</Name>
+		<FoundedYear>2002</FoundedYear>
+		<LabelManagers>
+			<Person>Lance Groving</Person>
+			<Person>Heidi Forsch</Person>
+		</LabelManagers>
+		<Releasecodes>
+			<Vinyl>LIGAYA %0.3d LP</Vinyl>
+			<CD>LIGAYA %0.3d</CD>
+			<Digital>LIGAYADIGITAL%0.3d</Digital>
+		</Releasecodes>
+		<Contact>info@ligaya.com</Contact>
+		<Staffsize>7</Staffsize>
+		<SignedArtists/>
+		<SubLabels/>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesMainGenre>Trance</ReleasesMainGenre>
+		<ReleasesSubGenre>Melodic Trance</ReleasesSubGenre>
+		<LogoImage>ligaya.gif</LogoImage><Cash>947881</Cash><FoundedDate>5.5.2002</FoundedDate><ArtistAgeLimit>20</ArtistAgeLimit><DemoQualityMinimum>60</DemoQualityMinimum><LabelURL>www.ligaya-recordings.com</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>Nebula Records</Name>
+		<FoundedYear>2002</FoundedYear>
+		<LabelManagers><Person>Darren Stevens</Person></LabelManagers>
+		<Releasecodes>
+			<Vinyl>NEBDJ %0.3d-LP</Vinyl>
+			<CD>NEBDJ %0.3d-CD</CD>
+			<Digital>NEBDJR %0.3d-DIGI</Digital>
+		</Releasecodes>
+		<Contact>info@nebularecords.com</Contact>
+		<Staffsize>12</Staffsize>
+		<SignedArtists/>
+		<SubLabels/>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesMainGenre>Trance</ReleasesMainGenre>
+		<ReleasesSubGenre>Melodic Trance</ReleasesSubGenre>
+		<LogoImage>nebularecords.gif</LogoImage><Cash>515126</Cash><FoundedDate>6.2.2002</FoundedDate><ArtistAgeLimit>19</ArtistAgeLimit><DemoQualityMinimum>40</DemoQualityMinimum><LabelURL>www.nebula.com</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>Dark Matter</Name>
+		<FoundedYear>1998</FoundedYear>
+		<LabelManagers><Person>Doug Hazel</Person></LabelManagers>
+		<Releasecodes>
+			<Vinyl>DM %0.3d-LP</Vinyl>
+			<CD>DM %0.3d-CD</CD>
+			<Digital>DM %0.3d-DIGI</Digital>
+		</Releasecodes>
+		<Contact>info@darkmatter.net</Contact>
+		<Staffsize>8</Staffsize>
+		<SignedArtists/>
+		<SubLabels/>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesMainGenre>Psychedelic</ReleasesMainGenre>
+		<ReleasesSubGenre>Dark psy</ReleasesSubGenre>
+		<LogoImage>darkmatter.gif</LogoImage><Cash>978850</Cash><FoundedDate>13.3.1998</FoundedDate><ArtistAgeLimit>20</ArtistAgeLimit><DemoQualityMinimum>76</DemoQualityMinimum><LabelURL>www.darkmatter.net</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>Flow Records</Name>
+		<FoundedYear>2001</FoundedYear>
+		<LabelManagers><Person>Greg Lindberg</Person></LabelManagers>
+		<Releasecodes>
+			<Vinyl>NTU %0.3d-LP</Vinyl>
+			<CD>NTU %0.3d-CD</CD>
+			<Digital>NTU %0.3d-DIGI</Digital>
+		</Releasecodes>
+		<Contact>info@flowrecords.com</Contact>
+		<Staffsize>14</Staffsize>
+		<SignedArtists/>
+		<SubLabels/>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesMainGenre>Psychedelic</ReleasesMainGenre>
+		<ReleasesSubGenre>Dark psy</ReleasesSubGenre>
+		<LogoImage>flowrecords.gif</LogoImage><Cash>533845</Cash><FoundedDate>14.9.2001</FoundedDate><ArtistAgeLimit>18</ArtistAgeLimit><DemoQualityMinimum>68</DemoQualityMinimum><LabelURL>www.flowrecords.com</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>Psyplanet Technologies Records</Name>
+		<FoundedYear>2004</FoundedYear>
+		<LabelManagers><Person>Radhi Mosaba</Person></LabelManagers>
+		<Releasecodes>
+			<Vinyl>PTR %0.3d-LP</Vinyl>
+			<CD>PTR %0.3d-CD</CD>
+			<Digital>PTR %0.3d-DIGI</Digital>
+		</Releasecodes>
+		<Contact>info@ptr-recordings.net</Contact>
+		<Staffsize>15</Staffsize>
+		<SignedArtists/>
+		<SubLabels/>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesMainGenre>Psychedelic</ReleasesMainGenre>
+		<ReleasesSubGenre>Dark psy</ReleasesSubGenre>
+		<LogoImage>psyplanet.gif</LogoImage><Cash>235084</Cash><FoundedDate>28.4.2004</FoundedDate><ArtistAgeLimit>19</ArtistAgeLimit><DemoQualityMinimum>70</DemoQualityMinimum><LabelURL>www.psyplanet.com</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>Hypnotraxx</Name>
+		<FoundedYear>2006</FoundedYear>
+		<LabelManagers><Person>Hans Hellsten</Person></LabelManagers>
+		<Releasecodes>
+			<Vinyl>HYPNO%0.3dLP</Vinyl>
+			<CD>HYPNO%0.3dCD</CD>
+			<Digital>HYPNO%0.3dDIGITAL</Digital>
+		</Releasecodes>
+		<Contact>info@hypnotraxx.com</Contact>
+		<Staffsize>15</Staffsize>
+		<SignedArtists/>
+		<SubLabels/>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesMainGenre>Psychedelic</ReleasesMainGenre>
+		<ReleasesSubGenre>Full On</ReleasesSubGenre>
+		<LogoImage>hypnotraxx.gif</LogoImage><Cash>344529</Cash><FoundedDate>5.12.2006</FoundedDate><ArtistAgeLimit>19</ArtistAgeLimit><DemoQualityMinimum>56</DemoQualityMinimum><LabelURL>www.hypnotraxx.com</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>Unknown Terror Records</Name>
+		<FoundedYear>2005</FoundedYear>
+		<LabelManagers>
+			<Person>Heini Kaufmann</Person>
+			<Person>George Russell</Person>
+		</LabelManagers>
+		<Releasecodes>
+			<Vinyl>UTR %0.3d-LP</Vinyl>
+			<CD>UTR %0.3d-CD</CD>
+			<Digital>UTR %0.3d-DIGI</Digital>
+		</Releasecodes>
+		<Contact>info@utr.com</Contact>
+		<Staffsize>12</Staffsize>
+		<SignedArtists/>
+		<SubLabels/>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesMainGenre>Psychedelic</ReleasesMainGenre>
+		<ReleasesSubGenre>Dark psy</ReleasesSubGenre>
+		<LogoImage>unknownterror.gif</LogoImage><Cash>17616</Cash><FoundedDate>30.8.2005</FoundedDate><ArtistAgeLimit>20</ArtistAgeLimit><DemoQualityMinimum>51</DemoQualityMinimum><LabelURL>www.unknownterror.org</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>Looney Toons United</Name>
+		<FoundedYear>2002</FoundedYear>
+		<LabelManagers>
+			<Person>Lance Emmerich</Person>
+		</LabelManagers>
+		<Releasecodes>
+			<Vinyl>LTU %0.3d-LP</Vinyl>
+			<CD>LTU %0.3d-CD</CD>
+			<Digital>LTU %0.3d-DIGI</Digital>
+		</Releasecodes>
+		<Contact>info@looneytoonsunited.co.il</Contact>
+		<Staffsize>7</Staffsize>
+		<SignedArtists/>
+		<SubLabels/>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesMainGenre>Psychedelic</ReleasesMainGenre>
+		<ReleasesSubGenre>Dark psy</ReleasesSubGenre>
+		<LogoImage>looneytoons.gif</LogoImage><Cash>810466</Cash><FoundedDate>20.8.2002</FoundedDate><ArtistAgeLimit>20</ArtistAgeLimit><DemoQualityMinimum>50</DemoQualityMinimum><LabelURL>www.looneytoons.net</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>Bouncing Frogs On Acid</Name>
+		<FoundedYear>2003</FoundedYear>
+		<LabelManagers>
+			<Person>Henrik Kortezmann</Person>
+			<Person>Adele Sundin</Person>
+		</LabelManagers>
+		<Releasecodes>
+			<Vinyl>BFOA %0.3d-LP</Vinyl>
+			<CD>BFOA %0.3d-CD</CD>
+			<Digital>BFOA %0.3d-DIGI</Digital>
+		</Releasecodes>
+		<Contact>info@bfoa-music.net</Contact>
+		<Staffsize>11</Staffsize>
+		<SignedArtists/>
+		<SubLabels/>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesMainGenre>Psychedelic</ReleasesMainGenre>
+		<ReleasesSubGenre>Dark psy</ReleasesSubGenre>
+		<LogoImage></LogoImage><Cash>152253</Cash><FoundedDate>5.8.2003</FoundedDate><ArtistAgeLimit>18</ArtistAgeLimit><DemoQualityMinimum>61</DemoQualityMinimum><LabelURL>www.bfoa-music.com</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>Encrypted Records</Name>
+		<FoundedYear>2003</FoundedYear>
+		<LabelManagers>
+			<Person>Laura Block</Person>
+			<Person>Ahmed Gonzales</Person>
+		</LabelManagers>
+		<Releasecodes>
+			<Vinyl>ER %0.3d-LP</Vinyl>
+			<CD>ER %0.3d-CD</CD>
+			<Digital>ER %0.3d-DIGI</Digital>
+		</Releasecodes>
+		<Contact>info@encrypted.com</Contact>
+		<Staffsize>15</Staffsize>
+		<SignedArtists/>
+		<SubLabels/>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesMainGenre>Psychedelic</ReleasesMainGenre>
+		<ReleasesSubGenre>Dark psy</ReleasesSubGenre>
+		<LogoImage></LogoImage><Cash>201283</Cash><FoundedDate>30.4.2003</FoundedDate><ArtistAgeLimit>19</ArtistAgeLimit><DemoQualityMinimum>74</DemoQualityMinimum><LabelURL>www.encrypted-records.org</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>Clouds In My Coffee</Name>
+		<FoundedYear>2003</FoundedYear>
+		<LabelManagers>
+			<Person>Leroy Jackson</Person>
+		</LabelManagers>
+		<Releasecodes>
+			<Vinyl>CIMC %0.3d-LP</Vinyl>
+			<CD>CIMC %0.3d-CD</CD>
+			<Digital>CIMC %0.3d-DIGI</Digital>
+		</Releasecodes>
+		<Contact>info@cimc-music.com</Contact>
+		<Staffsize>11</Staffsize>
+		<SignedArtists/>
+		<SubLabels/>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesMainGenre>Psychedelic</ReleasesMainGenre>
+		<ReleasesSubGenre>Progressive Psytrance</ReleasesSubGenre>
+		<LogoImage></LogoImage><Cash>658855</Cash><FoundedDate>17.1.2003</FoundedDate><ArtistAgeLimit>19</ArtistAgeLimit><DemoQualityMinimum>85</DemoQualityMinimum><LabelURL>www.cloudsinmycoffee.com</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>Dubplate Gangsters Music</Name>
+		<FoundedYear>2000</FoundedYear>
+		<LabelManagers>
+			<Person>Jimmy Dope</Person>
+		</LabelManagers>
+		<Releasecodes>
+			<Vinyl>DGM %0.3d-LP</Vinyl>
+			<CD>DGM %0.3d-CD</CD>
+			<Digital>DGM %0.3d-DIGI</Digital>
+		</Releasecodes>
+		<Contact>info@dgm.net</Contact>
+		<Staffsize>6</Staffsize>
+		<SignedArtists/>
+		<SubLabels/>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesMainGenre>Psychedelic</ReleasesMainGenre>
+		<ReleasesSubGenre>Full On</ReleasesSubGenre>
+		<LogoImage></LogoImage><Cash>818641</Cash><FoundedDate>3.1.2000</FoundedDate><ArtistAgeLimit>20</ArtistAgeLimit><DemoQualityMinimum>66</DemoQualityMinimum><LabelURL>www.dubplategangsters.com</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>Acid Science Records</Name>
+		<FoundedYear>2000</FoundedYear>
+		<LabelManagers>
+			<Person>Peter Hammer</Person>
+		</LabelManagers>
+		<Releasecodes>
+			<Vinyl>ASR20-%0.4d</Vinyl>
+			<CD>ASR%0.4d</CD>
+			<Digital>ASR30-%0.4d</Digital>
+		</Releasecodes>
+		<Contact>info@acidscience.com</Contact>
+		<Staffsize>13</Staffsize>
+		<SignedArtists/>
+		<SubLabels/>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesMainGenre>Trance</ReleasesMainGenre>
+		<ReleasesSubGenre>Tech Trance</ReleasesSubGenre>
+		<LogoImage></LogoImage><Cash>276279</Cash><FoundedDate>3.8.2000</FoundedDate><ArtistAgeLimit>20</ArtistAgeLimit><DemoQualityMinimum>71</DemoQualityMinimum><LabelURL>www.acidscience.com</LabelURL><UseSingleReleaseCode>True</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>Oldskool Gangsta Sound</Name>
+		<FoundedYear>2000</FoundedYear>
+		<LabelManagers>
+			<Person>Jerome Heathfield</Person>
+		</LabelManagers>
+		<Releasecodes>
+			<Vinyl>OGS %0.3d-LP</Vinyl>
+			<CD>OGS %0.3d-CD</CD>
+			<Digital>OGS %0.3d-DIGI</Digital>
+		</Releasecodes>
+		<Contact>info@ogs.com</Contact>
+		<Staffsize>12</Staffsize>
+		<SignedArtists/>
+		<SubLabels/>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesMainGenre>Hard Dance</ReleasesMainGenre>
+		<ReleasesSubGenre>Hard House</ReleasesSubGenre>
+		<LogoImage></LogoImage><Cash>603383</Cash><FoundedDate>14.1.2000</FoundedDate><ArtistAgeLimit>18</ArtistAgeLimit><DemoQualityMinimum>89</DemoQualityMinimum><LabelURL>www.ogs.net</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>Funky Ass House Records</Name>
+		<FoundedYear>2003</FoundedYear>
+		<LabelManagers>
+			<Person>Gabriel Lopez</Person>
+		</LabelManagers>
+		<Releasecodes>
+			<Vinyl>FAHR %0.3d-LP</Vinyl>
+			<CD>FAHR %0.3d-CD</CD>
+			<Digital>FAHR %0.3d-DIGI</Digital>
+		</Releasecodes>
+		<Contact>info@fahr.net</Contact>
+		<Staffsize>8</Staffsize>
+		<SignedArtists/>
+		<SubLabels/>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesMainGenre>House</ReleasesMainGenre>
+		<LogoImage></LogoImage><ReleasesSubGenre>Disco House</ReleasesSubGenre><Cash>410259</Cash><FoundedDate>15.6.2003</FoundedDate><ArtistAgeLimit>18</ArtistAgeLimit><DemoQualityMinimum>49</DemoQualityMinimum><LabelURL>www.funkyasshouse.net</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>Daif Records</Name>
+		<FoundedYear>2006</FoundedYear>
+		<LabelManagers>
+			<Person>Joakim Daif</Person>
+			<Person>Aimee Bailey</Person>
+		</LabelManagers>
+		<Releasecodes>
+			<Vinyl>DAIFR%0.3dLP</Vinyl>
+			<CD>DAIFR%0.3dCD</CD>
+			<Digital>DAIFR%0.3d</Digital>
+		</Releasecodes>
+		<Contact>info@daif.com</Contact>
+		<Staffsize>3</Staffsize>
+		<SignedArtists>
+		</SignedArtists>
+		<SubLabels/>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesMainGenre>Trance</ReleasesMainGenre>
+		<ReleasesSubGenre>Melodic Trance</ReleasesSubGenre>
+		<LogoImage>daif.gif</LogoImage><Cash>435458</Cash><FoundedDate>13.4.2006</FoundedDate><ArtistAgeLimit>20</ArtistAgeLimit><DemoQualityMinimum>56</DemoQualityMinimum><LabelURL>www.daifrecords.com</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>Noizecore Cunt Fuckers</Name>
+		<FoundedYear>1997</FoundedYear>
+		<LabelManagers>
+			<Person>Erick Lybenez</Person>
+		</LabelManagers>
+		<Releasecodes>
+			<Vinyl>NCF %0.3d-LP</Vinyl>
+			<CD>NCF %0.3d-CD</CD>
+			<Digital>NCF %0.3d-DIGI</Digital>
+		</Releasecodes>
+		<Contact>info@ncf.net</Contact>
+		<Staffsize>3</Staffsize>
+		<SignedArtists/>
+		<SubLabels/>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesMainGenre>Hardcore</ReleasesMainGenre>
+		<ReleasesSubGenre>Noisecore</ReleasesSubGenre>
+		<LogoImage></LogoImage><Cash>435719</Cash><FoundedDate>17.11.1997</FoundedDate><ArtistAgeLimit>20</ArtistAgeLimit><DemoQualityMinimum>67</DemoQualityMinimum><LabelURL>www.noizecore.nl</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>Eat My Shit Records</Name>
+		<FoundedYear>1998</FoundedYear>
+		<LabelManagers>
+			<Person>Johnny Terror</Person>
+		</LabelManagers>
+		<Releasecodes>
+			<Vinyl>EMSR %0.3d-LP</Vinyl>
+			<CD>EMSR %0.3d-CD</CD>
+			<Digital>EMSR %0.3d-DIGI</Digital>
+		</Releasecodes>
+		<Contact>demos@eatmyshitrecords.com</Contact>
+		<Staffsize>11</Staffsize>
+		<SignedArtists/>
+		<SubLabels/>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesMainGenre>Hardcore</ReleasesMainGenre>
+		<ReleasesSubGenre>Noisecore</ReleasesSubGenre>
+		<LogoImage></LogoImage><Cash>659188</Cash><FoundedDate>30.10.1998</FoundedDate><ArtistAgeLimit>20</ArtistAgeLimit><DemoQualityMinimum>44</DemoQualityMinimum><LabelURL>www.emsr-records.nl</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>Original Crapcore Productions</Name>
+		<FoundedYear>1997</FoundedYear>
+		<LabelManagers>
+			<Person>James Noiseblasta</Person>
+		</LabelManagers>
+		<Releasecodes>
+			<Vinyl>OCP %0.3d-LP</Vinyl>
+			<CD>OCP %0.3d-CD</CD>
+			<Digital>OCP %0.3d-DIGI</Digital>
+		</Releasecodes>
+		<Contact>info@ocp.de</Contact>
+		<Staffsize>5</Staffsize>
+		<SignedArtists/>
+		<SubLabels>
+			<SubLabel genre="Hardcore" releasecode_vinyl="PTERROR%0.3dLP" releasecode_CD="PTERROR%0.3dCD" subgenre="Terrorcore" releasecode_mp3="PTERROR%0.3dMP3">Pussylicking Trax</SubLabel>
+		</SubLabels>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesMainGenre>Hardcore</ReleasesMainGenre>
+		<ReleasesSubGenre>Noisecore</ReleasesSubGenre>
+		<LogoImage></LogoImage><Cash>391509</Cash><FoundedDate>22.2.1997</FoundedDate><ArtistAgeLimit>20</ArtistAgeLimit><DemoQualityMinimum>73</DemoQualityMinimum><LabelURL>www.ocp.org</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>Freakdance Records</Name>
+		<FoundedYear>1998</FoundedYear>
+		<LabelManagers>
+			<Person>Sepi Kontula</Person>
+		</LabelManagers>
+		<Releasecodes>
+			<Vinyl>FREAK%0.3d-LP</Vinyl>
+			<CD>FREAK%0.3d-CD</CD>
+			<Digital>FREAK%0.3d-DIGI</Digital>
+		</Releasecodes>
+		<Contact>info@freakdance.fi</Contact>
+		<Staffsize>8</Staffsize>
+		<SignedArtists/>
+		<SubLabels/>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesMainGenre>Finnish Psytrance</ReleasesMainGenre>
+		<ReleasesSubGenre>Suomisaundi</ReleasesSubGenre>
+		<LogoImage>freakdance.gif</LogoImage><Cash>898727</Cash><FoundedDate>26.6.1998</FoundedDate><ArtistAgeLimit>20</ArtistAgeLimit><DemoQualityMinimum>43</DemoQualityMinimum><LabelURL>www.freakdance.fi</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>Vinku Intia Productions</Name>
+		<FoundedYear>1996</FoundedYear>
+		<LabelManagers>
+			<Person>Jankko Maigur</Person>
+		</LabelManagers>
+		<Releasecodes>
+			<Vinyl>VIP %0.3d-LP</Vinyl>
+			<CD>VIP %0.3d-CD</CD>
+			<Digital>VIP %0.3d-DIGI</Digital>
+		</Releasecodes>
+		<Contact>info@vinkuintia.com</Contact>
+		<Staffsize>15</Staffsize>
+		<SignedArtists/>
+		<SubLabels/>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesMainGenre>Finnish Psytrance</ReleasesMainGenre>
+		<ReleasesSubGenre>Suomisaundi</ReleasesSubGenre>
+		<LogoImage>vinkuintia.gif</LogoImage><Cash>766642</Cash><FoundedDate>10.2.1996</FoundedDate><ArtistAgeLimit>19</ArtistAgeLimit><DemoQualityMinimum>86</DemoQualityMinimum><LabelURL>www.vip-music.net</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>Stoned Mursu Productions</Name>
+		<FoundedYear>1999</FoundedYear>
+		<LabelManagers>
+			<Person>Leipuri Hiiva</Person>
+		</LabelManagers>
+		<Releasecodes>
+			<Vinyl>SMP %0.3d-LP</Vinyl>
+			<CD>SMP %0.3d-CD</CD>
+			<Digital>SMP %0.3d-DIGI</Digital>
+		</Releasecodes>
+		<Contact>info@stonedmursu.fi</Contact>
+		<Staffsize>5</Staffsize>
+		<SignedArtists>
+		</SignedArtists>
+		<SubLabels/>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesMainGenre>Finnish Psytrance</ReleasesMainGenre>
+		<ReleasesSubGenre>Suomisaundi</ReleasesSubGenre>
+		<LogoImage>stoned_mursu.gif</LogoImage><Cash>534161</Cash><FoundedDate>17.6.1999</FoundedDate><ArtistAgeLimit>18</ArtistAgeLimit><DemoQualityMinimum>73</DemoQualityMinimum><LabelURL>www.stonedmursu.fi</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>Sammakon Kurnutus Records</Name>
+		<FoundedYear>1996</FoundedYear>
+		<LabelManagers>
+			<Person>Jyrki Murder</Person>
+		</LabelManagers>
+		<Releasecodes>
+			<Vinyl>SKR %0.3d-LP</Vinyl>
+			<CD>SKR %0.3d-CD</CD>
+			<Digital>SKR %0.3d-DIGI</Digital>
+		</Releasecodes>
+		<Contact>info@sk-records.net</Contact>
+		<Staffsize>2</Staffsize>
+		<SignedArtists/>
+		<SubLabels/>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesMainGenre>Finnish Psytrance</ReleasesMainGenre>
+		<ReleasesSubGenre>Suomisaundi</ReleasesSubGenre>
+		<LogoImage>sammakonkurnutus.gif</LogoImage><Cash>605454</Cash><FoundedDate>17.3.1996</FoundedDate><ArtistAgeLimit>19</ArtistAgeLimit><DemoQualityMinimum>49</DemoQualityMinimum><LabelURL>www.skr-music.fi</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>Spugedelic Spankology</Name>
+		<FoundedYear>1994</FoundedYear>
+		<LabelManagers>
+			<Person>Erno Heikkilä</Person>
+		</LabelManagers>
+		<Releasecodes>
+			<Vinyl>SS %0.3d-LP</Vinyl>
+			<CD>SS %0.3d-CD</CD>
+			<Digital>SS %0.3d-DIGI</Digital>
+		</Releasecodes>
+		<Contact>info@ss-music.fi</Contact>
+		<Staffsize>10</Staffsize>
+		<SignedArtists/>
+		<SubLabels/>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesMainGenre>Finnish Psytrance</ReleasesMainGenre>
+		<ReleasesSubGenre>Suomisaundi</ReleasesSubGenre>
+		<LogoImage>spankology.gif</LogoImage><Cash>850375</Cash><FoundedDate>29.5.1994</FoundedDate><ArtistAgeLimit>20</ArtistAgeLimit><DemoQualityMinimum>76</DemoQualityMinimum><LabelURL>www.spugedelicspankology.fi</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel>
+		<Name>Liimatrance Sounds United</Name>
+		<FoundedYear>1998</FoundedYear>
+		<LabelManagers>
+			<Person>Pekko Soikko</Person>
+			<Person>Mari Silmukka</Person>
+		</LabelManagers>
+		<Releasecodes>
+			<Vinyl>LSU %0.3d-LP</Vinyl>
+			<CD>LSU %0.3d-CD</CD>
+			<Digital>LSU %0.3d-DIGI</Digital>
+		</Releasecodes>
+		<Contact>management@liimatrance.net</Contact>
+		<Staffsize>4</Staffsize>
+		<SignedArtists/>
+		<SubLabels/>
+		<ReleasesFixSubGenre>True</ReleasesFixSubGenre>
+		<ReleasesMainGenre>Finnish Psytrance</ReleasesMainGenre>
+		<ReleasesSubGenre>Suomisaundi</ReleasesSubGenre>
+		<LogoImage>liimatrance.gif</LogoImage><Cash>367115</Cash><FoundedDate>2.8.1998</FoundedDate><ArtistAgeLimit>18</ArtistAgeLimit><DemoQualityMinimum>84</DemoQualityMinimum><LabelURL>www.lsu-musik.fi</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel>
+	<RecordLabel><Name>Spugedelic Trancekarva Records</Name><FoundedYear>2003</FoundedYear><LabelManagers><Person>Timo Pitkänen</Person></LabelManagers><Releasecodes><Vinyl>STR%0.3d-LP</Vinyl><CD>STR%0.3d-CD</CD><Digital>STR%0.3d-DIGI</Digital></Releasecodes><Contact>info@str-music.net</Contact><Staffsize>14</Staffsize><SignedArtists/><SubLabels/><ReleasesFixSubGenre>True</ReleasesFixSubGenre><ReleasesMainGenre>Finnish Psytrance</ReleasesMainGenre><LogoImage>trancekarva.gif</LogoImage><ReleasesSubGenre>Suomisaundi</ReleasesSubGenre><Cash>910767</Cash><FoundedDate>11.9.2003</FoundedDate><ArtistAgeLimit>20</ArtistAgeLimit><DemoQualityMinimum>66</DemoQualityMinimum><LabelURL>www.spugedeliktrancekarva.fi</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel><RecordLabel><Name>Audioflow Records</Name><FoundedYear>2003</FoundedYear><LabelManagers><Person>Manfred Schumacher</Person></LabelManagers><Releasecodes><Vinyl>AR %0.3d-LP</Vinyl><CD>AR %0.3d-CD</CD><Digital>AR %0.3d-DIGI</Digital></Releasecodes><Contact>info@audioflow.net</Contact><Staffsize>5</Staffsize><SignedArtists/><SubLabels/><ReleasesFixSubGenre>True</ReleasesFixSubGenre><ReleasesMainGenre>Drum'n'Bass</ReleasesMainGenre><LogoImage></LogoImage><ReleasesSubGenre>Techstep</ReleasesSubGenre><Cash>97185</Cash><FoundedDate>22.9.2003</FoundedDate><ArtistAgeLimit>19</ArtistAgeLimit><DemoQualityMinimum>88</DemoQualityMinimum><LabelURL>www.audioflow.co.uk</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel><RecordLabel><Name>Bass Creators</Name><FoundedYear>2001</FoundedYear><LabelManagers><Person>Fredrich Aufschlagen</Person></LabelManagers><Releasecodes><Vinyl>BC %0.3d-LP</Vinyl><CD>BC %0.3d-CD</CD><Digital>BC %0.3d-DIGI</Digital></Releasecodes><Contact>info@basscreators.com</Contact><Staffsize>11</Staffsize><SignedArtists/><SubLabels><SubLabel genre="Hard Dance" releasecode_vinyl="HSLP%0.4d" releasecode_CD="HSCD%0.4d" subgenre="Hardstyle" releasecode_mp3="HSDIGI%0.4d">Hardstyle Stompers</SubLabel><SubLabel genre="Trance" releasecode_vinyl="MFR%0.3dLP" releasecode_CD="MFR%0.3d" subgenre="Tech Trance" releasecode_mp3="MFR%0.3dFILE">Muthafuck Records</SubLabel></SubLabels><ReleasesFixSubGenre>True</ReleasesFixSubGenre><ReleasesMainGenre>Hard Dance</ReleasesMainGenre><LogoImage>basscreators.gif</LogoImage><ReleasesSubGenre>Hardstyle</ReleasesSubGenre><Cash>175909</Cash><FoundedDate>26.11.2001</FoundedDate><ArtistAgeLimit>18</ArtistAgeLimit><DemoQualityMinimum>37</DemoQualityMinimum><LabelURL>www.basscreators.nl</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel><RecordLabel><Name>Monster Tunes</Name><FoundedYear>2002</FoundedYear><LabelManagers><Person>Simon Briggs</Person></LabelManagers><Releasecodes><Vinyl>MT %0.3d-LP</Vinyl><CD>MT %0.3d-CD</CD><Digital>MT %0.3d-DIGI</Digital></Releasecodes><Contact>info@monstertunes.com</Contact><Staffsize>24</Staffsize><SignedArtists/><SubLabels/><ReleasesFixSubGenre>True</ReleasesFixSubGenre><ReleasesMainGenre>Trance</ReleasesMainGenre><LogoImage></LogoImage><ReleasesSubGenre>Melodic Trance</ReleasesSubGenre><Cash>218351</Cash><FoundedDate>4.4.2002</FoundedDate><ArtistAgeLimit>19</ArtistAgeLimit><DemoQualityMinimum>72</DemoQualityMinimum><LabelURL>www.monstertunes.nl</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel><RecordLabel><Name>Nukleuz</Name><FoundedYear>2000</FoundedYear><LabelManagers><Person>Luke Foley</Person></LabelManagers><Releasecodes><Vinyl>0%0.3dWNUK-VINYL</Vinyl><CD>0%0.3dWNUK-CD</CD><Digital>0%0.3dWNUK-MP3</Digital></Releasecodes><Contact>info@nukleuz.co.uk</Contact><Staffsize>7</Staffsize><SignedArtists/><SubLabels/><ReleasesFixSubGenre>True</ReleasesFixSubGenre><ReleasesMainGenre>Hard Dance</ReleasesMainGenre><LogoImage>nukleuz.gif</LogoImage><ReleasesSubGenre>Hard House</ReleasesSubGenre><Cash>230570</Cash><FoundedDate>12.6.2000</FoundedDate><ArtistAgeLimit>18</ArtistAgeLimit><DemoQualityMinimum>78</DemoQualityMinimum><LabelURL>www.nukleuz.com</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel><RecordLabel><Name>Sheffield Tunes</Name><FoundedYear>1998</FoundedYear><LabelManagers><Person>H. P. Baxxter</Person></LabelManagers><Releasecodes><Vinyl>STU %0.3d-LP</Vinyl><CD>STU %0.3d-CD</CD><Digital>STU %0.3d-DIGI</Digital></Releasecodes><Contact>info@sheffieldtunes.com</Contact><Staffsize>9</Staffsize><SignedArtists/><SubLabels/><ReleasesFixSubGenre>True</ReleasesFixSubGenre><ReleasesMainGenre>Trance</ReleasesMainGenre><LogoImage></LogoImage><ReleasesSubGenre>Melodic Trance</ReleasesSubGenre><Cash>321251</Cash><FoundedDate>7.1.1998</FoundedDate><ArtistAgeLimit>20</ArtistAgeLimit><DemoQualityMinimum>50</DemoQualityMinimum><LabelURL>www.sheffieldtunes.com</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel><RecordLabel><Name>Club Tools</Name><FoundedYear>1994</FoundedYear><LabelManagers><Person>Clive Howell</Person></LabelManagers><Releasecodes><Vinyl>%0.4d CLULP</Vinyl><CD>%0.4d CLU</CD><Digital>%0.4d CLU-D</Digital></Releasecodes><Contact>info@club-tools.de</Contact><Staffsize>16</Staffsize><SignedArtists/><SubLabels/><ReleasesFixSubGenre>True</ReleasesFixSubGenre><ReleasesMainGenre>Trance</ReleasesMainGenre><LogoImage></LogoImage><ReleasesSubGenre>Melodic Trance</ReleasesSubGenre><Cash>320289</Cash><FoundedDate>27.11.1994</FoundedDate><ArtistAgeLimit>20</ArtistAgeLimit><DemoQualityMinimum>59</DemoQualityMinimum><LabelURL>www.club-tools.de</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel><RecordLabel><Name>Funkatech</Name><FoundedYear>1999</FoundedYear><LabelManagers><Person>DJ Cubit</Person><Person>MC Incyte</Person></LabelManagers><Releasecodes><Vinyl>FTECH%0.3d</Vinyl><CD>FTECHC%0.3d</CD><Digital>FTECHD%0.3d</Digital></Releasecodes><Contact>info@funkatech.com</Contact><Staffsize>2</Staffsize><SignedArtists/><SubLabels/><ReleasesFixSubGenre>True</ReleasesFixSubGenre><ReleasesMainGenre>Breakbeat</ReleasesMainGenre><LogoImage>funkatech.gif</LogoImage><ReleasesSubGenre>Nu skool breaks</ReleasesSubGenre><Cash>282183</Cash><FoundedDate>20.10.1999</FoundedDate><ArtistAgeLimit>19</ArtistAgeLimit><DemoQualityMinimum>37</DemoQualityMinimum><LabelURL>www.funkatech.com</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel><RecordLabel><Name>Discodroid Records</Name><FoundedYear>2000</FoundedYear><LabelManagers><Person>Danny Howells</Person></LabelManagers><Releasecodes><Vinyl>DRD %0.3d-LP</Vinyl><CD>DRD %0.3d-CD</CD><Digital>DRD %0.3d-DIGI</Digital></Releasecodes><Contact>info@discodroid.net</Contact><Staffsize>4</Staffsize><SignedArtists/><SubLabels/><ReleasesFixSubGenre>True</ReleasesFixSubGenre><ReleasesMainGenre>House</ReleasesMainGenre><LogoImage></LogoImage><ReleasesSubGenre>Disco House</ReleasesSubGenre><Cash>367796</Cash><FoundedDate>13.12.2000</FoundedDate><ArtistAgeLimit>18</ArtistAgeLimit><DemoQualityMinimum>59</DemoQualityMinimum><LabelURL>www.discodroid.com</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel><RecordLabel><Name>Chemical Blackout</Name><FoundedYear>2001</FoundedYear><LabelManagers><Person>John Stevens</Person></LabelManagers><Releasecodes><Vinyl>CBL %0.3d LP</Vinyl><CD>CBL %0.3d</CD><Digital>CBL %0.3d DIGI</Digital></Releasecodes><Contact>info@chemicalblackout.com</Contact><Staffsize>6</Staffsize><SignedArtists/><SubLabels/><ReleasesFixSubGenre>True</ReleasesFixSubGenre><ReleasesMainGenre>Breakbeat</ReleasesMainGenre><LogoImage></LogoImage><Cash>639693</Cash><ReleasesSubGenre>Nu skool breaks</ReleasesSubGenre><FoundedDate>18.3.2001</FoundedDate><ArtistAgeLimit>18</ArtistAgeLimit><DemoQualityMinimum>71</DemoQualityMinimum><LabelURL>www.chemicalblackout.com</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel><RecordLabel><Name>Canadian Speedcore Resistance</Name><FoundedYear>1995</FoundedYear><LabelManagers><Person>Pierre Girard</Person><Person>John Hopkins</Person></LabelManagers><Releasecodes><Vinyl>CSR %0.3d-LP</Vinyl><CD>CSR %0.3d-CD</CD><Digital>CSR %0.3d-DIGI</Digital></Releasecodes><Contact>info@csr-recordings.ca</Contact><Staffsize>9</Staffsize><SignedArtists/><SubLabels/><ReleasesFixSubGenre>True</ReleasesFixSubGenre><ReleasesMainGenre>Hardcore</ReleasesMainGenre><LogoImage></LogoImage><Cash>2639693</Cash><ReleasesSubGenre>Speedcore</ReleasesSubGenre><FoundedDate>22.2.1995</FoundedDate><ArtistAgeLimit>18</ArtistAgeLimit><DemoQualityMinimum>36</DemoQualityMinimum><LabelURL>www.csr-music.ca</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel><RecordLabel><Name>Hardcore Overdose</Name><FoundedYear>2002</FoundedYear><LabelManagers><Person>Jan Voerhous</Person></LabelManagers><Releasecodes><Vinyl>HCO %0.3d-LP</Vinyl><CD>HCO %0.3d-CD</CD><Digital>HCO %0.3d-DIGI</Digital></Releasecodes><Contact>info@hcoverdose.net</Contact><Cash>21519</Cash><Staffsize>6</Staffsize><SignedArtists/><SubLabels><SubLabel genre="Hardcore" releasecode_vinyl="" releasecode_CD="" subgenre="Terrorcore" releasecode_mp3="">Space Wax</SubLabel><SubLabel genre="Hardcore" releasecode_vinyl="" releasecode_CD="" subgenre="Speedcore" releasecode_mp3="">London Traxx</SubLabel></SubLabels><ReleasesFixSubGenre>True</ReleasesFixSubGenre><ReleasesMainGenre>Hardcore</ReleasesMainGenre><LogoImage>hcoverdose.png</LogoImage><ReleasesSubGenre>Terrorcore</ReleasesSubGenre><FoundedDate>23.10.2002</FoundedDate><ArtistAgeLimit>18</ArtistAgeLimit><DemoQualityMinimum>79</DemoQualityMinimum><LabelURL>www.hcoverdose.nl</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel><RecordLabel><Name>Brain Damage Recordings</Name><FoundedYear>1997</FoundedYear><LabelManagers><Person>Frederik Vogel</Person></LabelManagers><Releasecodes><Vinyl>BDR %0.3d-LP</Vinyl><CD>BDR %0.3d-CD</CD><Digital>BDR %0.3d-DIGI</Digital></Releasecodes><Contact>info@bdr.net</Contact><Cash>15212</Cash><Staffsize>16</Staffsize><SignedArtists/><SubLabels/><ReleasesFixSubGenre>True</ReleasesFixSubGenre><ReleasesMainGenre>Hardcore</ReleasesMainGenre><LogoImage></LogoImage><ReleasesSubGenre>Gabber</ReleasesSubGenre><FoundedDate>7.2.1997</FoundedDate><ArtistAgeLimit>19</ArtistAgeLimit><DemoQualityMinimum>67</DemoQualityMinimum><LabelURL>www.bdr-music.nl</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel><RecordLabel><Name>Traxtorm Records</Name><FoundedYear>1998</FoundedYear><LabelManagers><Person>Massimilliano Monopoli</Person><Person>Gianluca Rossi</Person></LabelManagers><Releasecodes><Vinyl>TRAX 15-%0.3d</Vinyl><CD>TRAX 10-%0.3d</CD><Digital>TRAX 20-%0.3d</Digital></Releasecodes><Contact>info@traxtorm.it</Contact><Cash>250000</Cash><Staffsize>13</Staffsize><SignedArtists/><SubLabels/><ReleasesFixSubGenre>True</ReleasesFixSubGenre><ReleasesMainGenre>Hardcore</ReleasesMainGenre><LogoImage></LogoImage><ReleasesSubGenre>Nustyle Hardcore</ReleasesSubGenre><FoundedDate>17.10.1998</FoundedDate><ArtistAgeLimit>18</ArtistAgeLimit><DemoQualityMinimum>76</DemoQualityMinimum><LabelURL>www.traxtorm.it</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel><RecordLabel><Name>Terror Traxx</Name><FoundedYear>1999</FoundedYear><LabelManagers><Person>Ed Bout</Person></LabelManagers><Releasecodes><Vinyl>TT %0.3d-LP</Vinyl><CD>TT %0.3d-CD</CD><Digital>TT %0.3d-DIGI</Digital></Releasecodes><Contact>info@terrortraxx.com</Contact><Cash>0</Cash><Staffsize>4</Staffsize><SignedArtists/><SubLabels/><ReleasesFixSubGenre>True</ReleasesFixSubGenre><ReleasesMainGenre>Hardcore</ReleasesMainGenre><LogoImage></LogoImage><ReleasesSubGenre>Gabber</ReleasesSubGenre><FoundedDate>27.4.1999</FoundedDate><ArtistAgeLimit>20</ArtistAgeLimit><DemoQualityMinimum>68</DemoQualityMinimum><LabelURL>www.terrortraxx.nl</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel><RecordLabel><Name>H2OH Recordings</Name><FoundedYear>1999</FoundedYear><LabelManagers><Person>Omar Santana</Person></LabelManagers><Releasecodes><Vinyl>H2O %d</Vinyl><CD>H2OHCD%0.3d</CD><Digital>H2O %0.3d-DIGI</Digital></Releasecodes><Contact>info@h2oh.nl</Contact><Cash>832112</Cash><Staffsize>6</Staffsize><SignedArtists/><SubLabels/><ReleasesFixSubGenre>True</ReleasesFixSubGenre><ReleasesMainGenre>Hardcore</ReleasesMainGenre><LogoImage></LogoImage><ReleasesSubGenre>Gabber</ReleasesSubGenre><FoundedDate>17.9.1999</FoundedDate><ArtistAgeLimit>20</ArtistAgeLimit><DemoQualityMinimum>69</DemoQualityMinimum><LabelURL>www.h2oh-music.nl</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel><RecordLabel><Name>Noisegabba Productions</Name><FoundedYear>1999</FoundedYear><LabelManagers><Person>Hector Schwartz</Person></LabelManagers><Releasecodes><Vinyl>NP %0.3d-LP</Vinyl><CD>NP %0.3d-CD</CD><Digital>NP %0.3d-DIGI</Digital></Releasecodes><Contact>staff@ngp.com</Contact><Cash>234161</Cash><Staffsize>7</Staffsize><SignedArtists/><SubLabels/><ReleasesFixSubGenre>True</ReleasesFixSubGenre><FoundedDate>12.6.1999</FoundedDate><ReleasesMainGenre>Hardcore</ReleasesMainGenre><LogoImage></LogoImage><ReleasesSubGenre>Noisecore</ReleasesSubGenre><ArtistAgeLimit>20</ArtistAgeLimit><DemoQualityMinimum>86</DemoQualityMinimum><LabelURL>www.noisegabba.com</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel><RecordLabel><Name>Blue Murder Music</Name><FoundedYear>1999</FoundedYear><LabelManagers><Person>Jack Kimmel</Person></LabelManagers><Releasecodes><Vinyl>BMM %0.3d-LP</Vinyl><CD>BMM %0.3d-CD</CD><Digital>BMM %0.3d-DIGI</Digital></Releasecodes><Contact>info@bluemurder.net</Contact><Cash>41412</Cash><Staffsize>16</Staffsize><SignedArtists/><SubLabels/><ReleasesFixSubGenre>True</ReleasesFixSubGenre><FoundedDate>6.2.1999</FoundedDate><ReleasesMainGenre>Hardcore</ReleasesMainGenre><LogoImage></LogoImage><ReleasesSubGenre>Gabber</ReleasesSubGenre><ArtistAgeLimit>20</ArtistAgeLimit><DemoQualityMinimum>52</DemoQualityMinimum><LabelURL>www.bluemurder.net</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel><RecordLabel><Name>Distorted Noize Records</Name><FoundedYear>2002</FoundedYear><LabelManagers><Person>Erwin van den Bosch</Person></LabelManagers><Releasecodes><Vinyl>DNR %0.3d-LP</Vinyl><CD>DNR %0.3d-CD</CD><Digital>DNR %0.3d-DIGI</Digital></Releasecodes><Contact>info@dnr-records.net</Contact><Cash>528598</Cash><Staffsize>11</Staffsize><SignedArtists/><SubLabels/><ReleasesFixSubGenre>True</ReleasesFixSubGenre><FoundedDate>16.1.2002</FoundedDate><ReleasesMainGenre>Hardcore</ReleasesMainGenre><LogoImage></LogoImage><ReleasesSubGenre>Speedcore</ReleasesSubGenre><ArtistAgeLimit>20</ArtistAgeLimit><DemoQualityMinimum>80</DemoQualityMinimum><LabelURL>www.distortednoize.net</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel><RecordLabel><Name>Scantraxx</Name><FoundedYear>2002</FoundedYear><LabelManagers><Person>Dov Elkabas</Person></LabelManagers><Releasecodes><Vinyl>SCANTRAXX  %0.3d</Vinyl><CD>STCD %0.3d</CD><Digital>ST %0.3d-DIGI</Digital></Releasecodes><Contact>demos@scantraxx.nl</Contact><Cash>6829362</Cash><Staffsize>2</Staffsize><SignedArtists/><SubLabels><SubLabel genre="Hard Dance" releasecode_vinyl="EVO %0.3d" releasecode_CD="EVO %0.3d CD" subgenre="Hardstyle" releasecode_mp3="EVO %0.3d MP3">Scantraxx Evolutionz</SubLabel><SubLabel genre="Hard Dance" releasecode_vinyl="ST RELOADED %0.3d LP" releasecode_CD="ST RELOADED %0.3d CD" subgenre="Hardstyle" releasecode_mp3="ST RELOADED %0.3d MP3">Scantraxx Reloaded</SubLabel><SubLabel genre="Hard Dance" releasecode_vinyl="SSL%0.3dLP" releasecode_CD="SSL%0.3d" subgenre="Hardstyle" releasecode_mp3="SSL%0.3dMP3">Scantraxx Silver</SubLabel></SubLabels><ReleasesFixSubGenre>True</ReleasesFixSubGenre><ArtistAgeLimit>19</ArtistAgeLimit><DemoQualityMinimum>51</DemoQualityMinimum><FoundedDate>12.1.2002</FoundedDate><ReleasesMainGenre>Hard Dance</ReleasesMainGenre><LogoImage>scantraxx.jpeg</LogoImage><ReleasesSubGenre>Hardstyle</ReleasesSubGenre><LabelURL>www.scantraxx.nl</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel><RecordLabel><Name>Flux Delux</Name><FoundedYear>2004</FoundedYear><LabelManagers><Person>Lars Force</Person><Person>Mark Matheson</Person></LabelManagers><Releasecodes><Vinyl>FDELUX%0.3d</Vinyl><CD>FDELUX%0.3dCD</CD><Digital>FDELUX%0.3dMP3</Digital></Releasecodes><Contact>contact@fluxdelux.net</Contact><Cash>71928529</Cash><Staffsize>8</Staffsize><SignedArtists/><SubLabels/><ReleasesFixSubGenre>True</ReleasesFixSubGenre><ArtistAgeLimit>20</ArtistAgeLimit><DemoQualityMinimum>64</DemoQualityMinimum><FoundedDate>26.8.2004</FoundedDate><ReleasesMainGenre>Trance</ReleasesMainGenre><LogoImage>fluxdelux.jpeg</LogoImage><ReleasesSubGenre>Melodic Trance</ReleasesSubGenre><LabelURL>www.fluxdelux.com</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel><RecordLabel><Name>Captured Music</Name><FoundedYear>2004</FoundedYear><LabelManagers><Person>Mike Shiver</Person><Person>Johan Bergström</Person></LabelManagers><Releasecodes><Vinyl>CM%0.3dLP</Vinyl><CD>CM%0.3dCD</CD><Digital>CM%0.3dDIGI</Digital></Releasecodes><Contact>demos@capturedmusic.com</Contact><Cash>0</Cash><Staffsize>12</Staffsize><SignedArtists/><SubLabels><SubLabel genre="Trance" releasecode_vinyl="CMDIGI%0.3dLP" releasecode_CD="CMDIGI%0.3dCD" subgenre="Melodic Trance" releasecode_mp3="CMDIGI%0.3dMP3">Captured Digital</SubLabel></SubLabels><ReleasesFixSubGenre>True</ReleasesFixSubGenre><ArtistAgeLimit>18</ArtistAgeLimit><DemoQualityMinimum>58</DemoQualityMinimum><FoundedDate>19.7.2004</FoundedDate><ReleasesMainGenre>Trance</ReleasesMainGenre><LogoImage>capturedmusic.gif</LogoImage><ReleasesSubGenre>Melodic Trance</ReleasesSubGenre><LabelURL>www.capturedmusic.com</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel><RecordLabel><Name>Blue Trance Records</Name><FoundedYear>2007</FoundedYear><LabelManagers><Person>Teppo Herttuainen</Person></LabelManagers><Releasecodes><Vinyl>BLUTR%0.3d</Vinyl><CD>BLUTR%0.3d</CD><Digital>BLUTR%0.3d</Digital></Releasecodes><Contact>demos@bluetrance.com</Contact><Cash>124141</Cash><Staffsize>3</Staffsize><SignedArtists/><SubLabels/><ReleasesFixSubGenre>True</ReleasesFixSubGenre><ArtistAgeLimit>18</ArtistAgeLimit><DemoQualityMinimum>38</DemoQualityMinimum><FoundedDate>19.3.2007</FoundedDate><ReleasesMainGenre>Trance</ReleasesMainGenre><LogoImage>bluetrance.png</LogoImage><ReleasesSubGenre>Melodic Trance</ReleasesSubGenre><LabelURL>www.bluetrance.com</LabelURL><UseSingleReleaseCode>True</UseSingleReleaseCode></RecordLabel><RecordLabel><Name>ID&amp;T</Name><FoundedYear>1998</FoundedYear><LabelManagers><Person>Irfan van Ewijk</Person><Person>Duncan Stutterheim</Person><Person>Theo Lelie</Person></LabelManagers><Releasecodes><Vinyl>IDT%0.3d-LP</Vinyl><CD>IDT%0.3d-CD</CD><Digital>IDT%0.3d-DIGI</Digital></Releasecodes><Contact>info@thunderdome.com</Contact><Cash>62367</Cash><Staffsize>4</Staffsize><SignedArtists/><SubLabels/><ReleasesFixSubGenre>True</ReleasesFixSubGenre><ArtistAgeLimit>20</ArtistAgeLimit><DemoQualityMinimum>77</DemoQualityMinimum><FoundedDate>15.3.1998</FoundedDate><ReleasesMainGenre>Hardcore</ReleasesMainGenre><LogoImage></LogoImage><ReleasesSubGenre>Gabber</ReleasesSubGenre><LabelURL>www.id-t.nl</LabelURL><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel><RecordLabel><Name>Emotive Sounds</Name><FoundedYear>2005</FoundedYear><LabelManagers><Person>Andrea Martini</Person></LabelManagers><Releasecodes><Vinyl>em%0.4dLP</Vinyl><CD>em%0.4dCD</CD><Digital>em%0.4d</Digital></Releasecodes><Contact>demos@emotivesounds.com</Contact><Cash>347372</Cash><Staffsize>6</Staffsize><SignedArtists/><SubLabels/><ReleasesFixSubGenre>True</ReleasesFixSubGenre><ArtistAgeLimit>20</ArtistAgeLimit><DemoQualityMinimum>86</DemoQualityMinimum><FoundedDate>20.4.2005</FoundedDate><ReleasesMainGenre>Trance</ReleasesMainGenre><LabelURL>www.emotivesounds.com</LabelURL><LogoImage></LogoImage><ReleasesSubGenre>Melodic Trance</ReleasesSubGenre><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel><RecordLabel><Name>Perceptive Recordings</Name><FoundedYear>2000</FoundedYear><LabelManagers><Person>Luke Jennings</Person><Person>Nick Miller</Person></LabelManagers><Releasecodes><Vinyl>PR%0.3dLP</Vinyl><CD>PR%0.3dCD</CD><Digital>PR%0.3d</Digital></Releasecodes><Contact>info@perceptiverecordings.com</Contact><Cash>86126</Cash><Staffsize>13</Staffsize><SignedArtists/><SubLabels/><ReleasesFixSubGenre>True</ReleasesFixSubGenre><ArtistAgeLimit>18</ArtistAgeLimit><DemoQualityMinimum>67</DemoQualityMinimum><FoundedDate>20.10.2000</FoundedDate><ReleasesMainGenre>Trance</ReleasesMainGenre><LabelURL>www.perceptiverecordings.com</LabelURL><LogoImage></LogoImage><ReleasesSubGenre>Melodic Trance</ReleasesSubGenre><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel><RecordLabel><Name>Blutonium Records</Name><FoundedYear>2001</FoundedYear><LabelManagers><Person>Lars Kors</Person></LabelManagers><Releasecodes><Vinyl>BLT%0.3dLP</Vinyl><CD>BLT%0.3dCD</CD><Digital>BLT%0.3d</Digital></Releasecodes><Contact>info@blutonium-music.nl</Contact><Cash>1829318</Cash><Staffsize>15</Staffsize><SignedArtists/><SubLabels/><ReleasesFixSubGenre>True</ReleasesFixSubGenre><ArtistAgeLimit>22</ArtistAgeLimit><DemoQualityMinimum>88</DemoQualityMinimum><FoundedDate>8.2.2001</FoundedDate><ReleasesMainGenre>Hard Dance</ReleasesMainGenre><LabelURL>www.blutonium-music.nl</LabelURL><LogoImage></LogoImage><ReleasesSubGenre>Hardstyle</ReleasesSubGenre><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel><RecordLabel><Name>Global Hardstyle Records</Name><FoundedYear>2002</FoundedYear><LabelManagers/><Releasecodes><Vinyl>GHR%0.3d-LP</Vinyl><CD>GHR%0.3d-CD</CD><Digital>GHR%0.3d-DIGI</Digital></Releasecodes><Contact>info@globalhardstyle.com</Contact><Cash>0</Cash><Staffsize>3</Staffsize><SignedArtists/><SubLabels/><ReleasesFixSubGenre>True</ReleasesFixSubGenre><ArtistAgeLimit>19</ArtistAgeLimit><DemoQualityMinimum>64</DemoQualityMinimum><FoundedDate>6.12.2002</FoundedDate><ReleasesMainGenre>Hard Dance</ReleasesMainGenre><LabelURL>www.globalhardstyle.com</LabelURL><LogoImage></LogoImage><ReleasesSubGenre>Hardstyle</ReleasesSubGenre><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel><RecordLabel><Name>Droppin' Beats</Name><FoundedYear>2002</FoundedYear><LabelManagers/><Releasecodes><Vinyl>DB%0.3d-LP</Vinyl><CD>DB%0.3d-CD</CD><Digital>DB%0.3d-DIGI</Digital></Releasecodes><Contact>contact@droppinbeats.net</Contact><Cash>0</Cash><Staffsize>12</Staffsize><SignedArtists/><SubLabels/><ReleasesFixSubGenre>True</ReleasesFixSubGenre><ArtistAgeLimit>19</ArtistAgeLimit><DemoQualityMinimum>49</DemoQualityMinimum><FoundedDate>20.5.2002</FoundedDate><ReleasesMainGenre>Hard Dance</ReleasesMainGenre><LabelURL>www.droppinbeats.net</LabelURL><LogoImage></LogoImage><ReleasesSubGenre>Hardstyle</ReleasesSubGenre><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel><RecordLabel><Name>Dutch Master Works</Name><FoundedYear>2005</FoundedYear><LabelManagers/><Releasecodes><Vinyl>DMW%0.3d</Vinyl><CD>DMW%0.3dCD</CD><Digital>DMW%0.3dDIGI</Digital></Releasecodes><Contact>info@dmw-music.nl</Contact><Cash>0</Cash><Staffsize>3</Staffsize><SignedArtists/><SubLabels/><ReleasesFixSubGenre>True</ReleasesFixSubGenre><ArtistAgeLimit>18</ArtistAgeLimit><DemoQualityMinimum>70</DemoQualityMinimum><FoundedDate>20.12.2005</FoundedDate><ReleasesMainGenre>Hard Dance</ReleasesMainGenre><LabelURL>www.dmw-music.nl</LabelURL><LogoImage></LogoImage><ReleasesSubGenre>Hardstyle</ReleasesSubGenre><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel><RecordLabel><Name>Green Force</Name><FoundedYear>2004</FoundedYear><LabelManagers/><Releasecodes><Vinyl>GF %0.3d-LP</Vinyl><CD>GF %0.3d-CD</CD><Digital>GF %0.3d-DIGI</Digital></Releasecodes><Contact>info@greenforce.com</Contact><Cash>0</Cash><Staffsize>6</Staffsize><SignedArtists/><SubLabels/><ReleasesFixSubGenre>True</ReleasesFixSubGenre><ArtistAgeLimit>18</ArtistAgeLimit><DemoQualityMinimum>52</DemoQualityMinimum><FoundedDate>25.5.2004</FoundedDate><ReleasesMainGenre>Hard Dance</ReleasesMainGenre><LabelURL>www.greenforce.com</LabelURL><LogoImage></LogoImage><ReleasesSubGenre>Hardstyle</ReleasesSubGenre><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel><RecordLabel><Name>Eardrumz</Name><FoundedYear>2001</FoundedYear><LabelManagers/><Releasecodes><Vinyl>EDRUMZ%0.3d-LP</Vinyl><CD>EDRUMZ%0.3d-CD</CD><Digital>EDRUMZ%0.3d-DIGI</Digital></Releasecodes><Contact>info@eardrumz.nl</Contact><Cash>0</Cash><Staffsize>8</Staffsize><SignedArtists/><SubLabels/><ReleasesFixSubGenre>True</ReleasesFixSubGenre><ArtistAgeLimit>18</ArtistAgeLimit><DemoQualityMinimum>82</DemoQualityMinimum><FoundedDate>21.4.2001</FoundedDate><ReleasesMainGenre>Hard Dance</ReleasesMainGenre><LabelURL>www.eardrumz.nl</LabelURL><LogoImage></LogoImage><ReleasesSubGenre>Hardstyle</ReleasesSubGenre><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel><RecordLabel><Name>Q-Dance</Name><FoundedYear>2001</FoundedYear><LabelManagers/><Releasecodes><Vinyl>QD%0.3dLP</Vinyl><CD>QD%0.3dCD</CD><Digital>QD%0.3dDIGI</Digital></Releasecodes><Contact>info@q-dance.net</Contact><Cash>0</Cash><Staffsize>6</Staffsize><SignedArtists/><SubLabels/><ReleasesFixSubGenre>True</ReleasesFixSubGenre><ArtistAgeLimit>20</ArtistAgeLimit><DemoQualityMinimum>31</DemoQualityMinimum><FoundedDate>17.7.2001</FoundedDate><ReleasesMainGenre>Hard Dance</ReleasesMainGenre><LabelURL>www.q-dance.net</LabelURL><LogoImage></LogoImage><ReleasesSubGenre>Hardstyle</ReleasesSubGenre><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel><RecordLabel><Name>Seismic Records</Name><FoundedYear>2002</FoundedYear><LabelManagers/><Releasecodes><Vinyl>SR%0.3d</Vinyl><CD>SR%0.3dCD</CD><Digital>SR%0.3dDIGI</Digital></Releasecodes><Contact>info@seismicrecords.com</Contact><Cash>0</Cash><Staffsize>13</Staffsize><SignedArtists/><SubLabels/><ReleasesFixSubGenre>True</ReleasesFixSubGenre><ArtistAgeLimit>20</ArtistAgeLimit><DemoQualityMinimum>41</DemoQualityMinimum><FoundedDate>8.1.2002</FoundedDate><ReleasesMainGenre>Hard Dance</ReleasesMainGenre><LabelURL>www.seismicrecords.com</LabelURL><LogoImage></LogoImage><ReleasesSubGenre>Hardstyle</ReleasesSubGenre><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel><RecordLabel><Name>Sigma Traxx</Name><FoundedYear>2002</FoundedYear><LabelManagers/><Releasecodes><Vinyl>ST %0.3d-LP</Vinyl><CD>ST %0.3d-CD</CD><Digital>ST %0.3d-DIGI</Digital></Releasecodes><Contact>info@sigmatraxx.com</Contact><Cash>0</Cash><Staffsize>4</Staffsize><SignedArtists/><SubLabels/><ReleasesFixSubGenre>True</ReleasesFixSubGenre><ArtistAgeLimit>20</ArtistAgeLimit><DemoQualityMinimum>61</DemoQualityMinimum><FoundedDate>22.8.2002</FoundedDate><ReleasesMainGenre>Hard Dance</ReleasesMainGenre><LabelURL>www.sigmatraxx.com</LabelURL><LogoImage></LogoImage><ReleasesSubGenre>Hardstyle</ReleasesSubGenre><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel><RecordLabel><Name>Zoom Records</Name><FoundedYear>2001</FoundedYear><LabelManagers/><Releasecodes><Vinyl>ZR %0.3d-LP</Vinyl><CD>ZR %0.3d-CD</CD><Digital>ZR %0.3d-DIGI</Digital></Releasecodes><Contact>info@zoomrecords.nl</Contact><Cash>0</Cash><Staffsize>3</Staffsize><SignedArtists/><SubLabels/><ReleasesFixSubGenre>True</ReleasesFixSubGenre><ArtistAgeLimit>18</ArtistAgeLimit><DemoQualityMinimum>84</DemoQualityMinimum><FoundedDate>16.1.2001</FoundedDate><ReleasesMainGenre>Hard Dance</ReleasesMainGenre><LabelURL>www.zoomrecords.nl</LabelURL><LogoImage></LogoImage><ReleasesSubGenre>Hardstyle</ReleasesSubGenre><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel><RecordLabel><Name>Industrial Strength Records</Name><FoundedYear>1995</FoundedYear><LabelManagers><Person>Lenny Dee</Person></LabelManagers><Releasecodes><Vinyl>IS%0.3d</Vinyl><CD>IS%0.3dCD</CD><Digital>IS%0.3dDIGI</Digital></Releasecodes><Contact>info@industrialstrengthrecords.com</Contact><Cash>36123616</Cash><Staffsize>14</Staffsize><SignedArtists/><SubLabels/><ReleasesFixSubGenre>True</ReleasesFixSubGenre><ArtistAgeLimit>20</ArtistAgeLimit><DemoQualityMinimum>81</DemoQualityMinimum><FoundedDate>11.1.1995</FoundedDate><ReleasesMainGenre>Hardcore</ReleasesMainGenre><LabelURL>www.industrialstrengthrecords.com</LabelURL><LogoImage></LogoImage><ReleasesSubGenre>Gabber</ReleasesSubGenre><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel><RecordLabel><Name>Antiscarp Records</Name><FoundedYear>2000</FoundedYear><LabelManagers><Person>Jyrki Jyrä</Person></LabelManagers><Releasecodes><Vinyl>ASR%0.3dLP</Vinyl><CD>ASR%0.3dCD</CD><Digital>ASR%0.3dDIGI</Digital></Releasecodes><Contact>info@antiscarp.com</Contact><Cash>0</Cash><Staffsize>9</Staffsize><SignedArtists/><SubLabels/><ReleasesFixSubGenre>True</ReleasesFixSubGenre><ArtistAgeLimit>19</ArtistAgeLimit><DemoQualityMinimum>67</DemoQualityMinimum><FoundedDate>11.2.2000</FoundedDate><ReleasesMainGenre>Finnish Psytrance</ReleasesMainGenre><LabelURL>www.antiscarp.com</LabelURL><LogoImage>antiscarp.png</LogoImage><ReleasesSubGenre>Suomisaundi</ReleasesSubGenre><UseSingleReleaseCode>False</UseSingleReleaseCode></RecordLabel></PredefRecordLabels>

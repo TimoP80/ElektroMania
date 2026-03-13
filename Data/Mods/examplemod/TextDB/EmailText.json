@@ -1,0 +1,85 @@
+{
+  "TextDB": {
+    "@version": "1.0",
+    "@creator": "Dj Unique",
+    "StaticTextDB": {
+      "StaticText": [
+        {
+          "@id": "AUDIOJELLY_RECEIPT",
+          "#text": "Thank you for shopping at Audiojelly.\n\nList of purchases:\n\n%PURCHASELIST%\n\nRegards,\nThe Audiojelly Team"
+        },
+        {
+          "@id": "AUDIOJELLY_RECEIPT_SUBJECT",
+          "#text": "Audiojelly Order Receipt #%ORDERNUM%"
+        },
+        {
+          "@id": "LABELMAIL_RESPONSE_SUBMITTED_REMIXES_REQUESTED",
+          "#text": "Hi %PLAYERNAME%,\n\n%THANKSFORRELEASE%. %RANDOMTEXTREMIXES%.\n\nBest regards,\n\n%LABELMANAGERS%"
+        },
+        {
+          "@id": "LABELMAIL_RESPONSE_SUBMITTED_NO_REMIXES",
+          "#text": "Hi %PLAYERNAME%,\n\n%THANKSFORRELEASE%. %RANDOMTEXTNOREMIXES%.\n\nBest regards,\n\n%LABELMANAGERS%"
+        },
+        {
+          "@id": "LABELMAIL_FINAL_RELEASE_DETAILS_REMIXES",
+          "#text": "Hi %PLAYERNAME%,\n\nWe have finalized the details on your release \"%RELEASENAME%\".\n\nWe have gotten you %REMIXES% from %REMIXERLIST%. If you wish to change these,\nplease let us know.\n\nHere are the details:\n\n%RELEASETITLEFULL%\nCat. No: %CATNO%\nGenre: %GENRE%\nNumber of tracks: %NUMTRACKS%\nFormat: %FORMAT%\n\nWe have set the release date to %RELEASEDATE%.\n\nThe release will be distributed to the following retailers:\n\n%STOCKSHOPS%\n\nTracklist:\n\n%TRACKLIST%\n\nBest regards,\n\n%LABELMANAGERS%"
+        },
+        {
+          "@id": "LABELMAIL_FINAL_RELEASE_DETAILS_NO_REMIXES",
+          "#text": "Hi %PLAYERNAME%,\n\nWe have finalized the details on your release \"%RELEASENAME%\".\n\nHere are the details:\n\n%RELEASETITLEFULL%\nCat. No: %CATNO%\nGenre: %GENRE%\nNumber of tracks: %NUMTRACKS%\nFormat: %FORMAT%\n\nWe have set the release date to %RELEASEDATE%.\n\nThe release will be distributed to the following retailers:\n\n%STOCKSHOPS%\n\nTracklist:\n\n%TRACKLIST%\n\nBest regards,\n\n%LABELMANAGERS%"
+        },
+        {
+          "@id": "LABELMAIL_COMPILATION_APPEARANCE_OWNLABEL",
+          "#text": "Hello %PLAYERNAME%,\n\nWe'd like to inform you that we are going to include the following tracks in a future compilation:\n\n%TRACKSLIST%\n\nThe compilation will be called %COMPILATIONNAME% and it's coming out on %RELEASEDATE%.\n\nBest regards,\n\nThe %RECORDLABEL% team"
+        },
+        {
+          "@id": "LABELMAIL_COMPILATION_APPEARANCE_FOREIGNLABEL",
+          "#text": "Greetings %PLAYERNAME%,\n\nThis is %ONEMANAGER% from %RECORDLABEL% approaching you on the following matter:\n\nWe are releasing a new compilation and we would like to include these tracks by you in this compilation:\n\n%TRACKSLIST%\n\nThe compilation will be called %COMPILATIONNAME% and it's coming out on %RELEASEDATE%.\n\nBest regards,\n%ONEMANAGER%, %RECORDLABEL%"
+        }
+      ]
+    },
+    "RandomTextDB": {
+      "RandomText": [
+        {
+          "@id": "THANKSFORRELEASE",
+          "RandomString": [
+            "Thank you for submitting your latest release for us. %HYPEITUP%",
+            "We received your release submission %RELEASENAME% yesterday. %HYPEITUP%."
+          ]
+        },
+        {
+          "@id": "HYPEITUP",
+          "RandomString": [
+            "Looks like this is going to be one hell of a release!",
+            "We really liked the tracks you've made here.",
+            "Kickass tracks you've done!",
+            "Great material!",
+            "Excellent stuff.",
+            "We had a listen to your tracks and they sounded great.",
+            "Top stuff you've done! At this rate you're going to be a superstar, no doubt about it.",
+            "Great stuff.",
+            "Fantastic material!",
+            "Great tracks, you're a very talented artist.",
+            "Top material. I bet these will get lots of support from top name DJ's."
+          ]
+        },
+        {
+          "@id": "RANDOMTEXTNOREMIXES",
+          "RandomString": [
+            "Since you have decided to make this an EP release, we'll get this release out very soon.",
+            "We'll do our best to get your release out as soon as possible.",
+            "Give us a few days to assign a catalog number and arrange some other things. We'll let you know about the final details on the release soon enough."
+          ]
+        },
+        {
+          "@id": "RANDOMTEXTREMIXES",
+          "RandomString": [
+            "We'll contact a few artists to see who'll be up for remixing your tracks. This will take some time so please be patient.",
+            "We'll start contacting remixers for this release so it'll take a few days so just sit back and relax. We'll let you know who we've gotten.",
+            "Now it's up to us to get you some remixes for this release. We'll let you know who we got soon enough."
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,40 @@
+# Large binary files - use LFS for these
+*.packfile
+*.psd
+*.rar
+*.zip
+*.7z
+
+# Build outputs
+*.dcu
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Delphi build files
+*.cfg
+*.dof
+*.dsk
+*.drc
+*.res
+*.ico
+
+# IDE files
+*.bk1
+*.bk2
+*.~*
+
+# Node modules
+node_modules/
+
+# Build/dist
+dist/
+build/
+
+# Log files
+*.log
+
+# OS files
+Thumbs.db
+.DS_Store

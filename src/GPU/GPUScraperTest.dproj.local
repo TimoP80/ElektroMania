@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>1899.12.30 00.00.00.000.797,C:\Users\tpitk\Documents\Embarcadero\Studio\Projects\Unit1.dfm=C:\CodeProjects\ElektroMania\src - Delphi 10.3\GPUScaperMain.dfm</Transaction>
+    <Transaction>1899.12.30 00.00.00.000.272,C:\Users\tpitk\Documents\Embarcadero\Studio\Projects\Project1.dproj=C:\CodeProjects\ElektroMania\src - Delphi 10.3\GPUScraperTest.dproj</Transaction>
+    <Transaction>1899.12.30 00.00.00.000.797,C:\Users\tpitk\Documents\Embarcadero\Studio\Projects\Unit1.pas=C:\CodeProjects\ElektroMania\src - Delphi 10.3\GPUScaperMain.pas</Transaction>
+    <Transaction>1899.12.30 00.00.00.000.768,=C:\Users\tpitk\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+  </Transactions>
+</BorlandProject>

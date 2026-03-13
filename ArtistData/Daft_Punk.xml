@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<artist>
+  <id>band_001</id>
+  <name>Daft Punk</name>
+  <real_name></real_name>
+  <is_band>true</is_band>
+  
+  <biography>Daft Punk were a French electronic music duo formed in 1993 in Paris by Guy-Manuel de Homem-Christo and Thomas Bangalter. They achieved popularity in the late 1990s as part of the French house movement, combining elements of house music with funk, techno, disco, indie rock and pop. The duo are considered one of the most influential acts in dance music history.</biography>
+  
+  <formed_year>1993</formed_year>
+  <disbanded_year>2021</disbanded_year>
+  <is_active>false</is_active>
+  
+  <country>France</country>
+  <city>Paris</city>
+  
+  <genres>
+    <genre>
+      <name>Electronic</name>
+      <subgenre>French House</subgenre>
+    </genre>
+    <genre>
+      <name>Electronic</name>
+      <subgenre>House</subgenre>
+    </genre>
+    <genre>
+      <name>Electronic</name>
+      <subgenre>Disco</subgenre>
+    </genre>
+    <genre>
+      <name>Electronic</name>
+      <subgenre>Synthpop</subgenre>
+    </genre>
+  </genres>
+  
+  <members>
+    <member>
+      <name>Thomas Bangalter</name>
+      <role>Producer, Keyboards, Synthesizers</role>
+      <joined_year>1993</joined_year>
+      <left_year>2021</left_year>
+      <is_active>false</is_active>
+    </member>
+    <member>
+      <name>Guy-Manuel de Homem-Christo</name>
+      <role>Producer, Keyboards, Synthesizers</role>
+      <joined_year>1993</joined_year>
+      <left_year>2021</left_year>
+      <is_active>false</is_active>
+    </member>
+  </members>
+  
+  <releases>
+    <release>
+      <id>rel_101</id>
+      <title>Homework</title>
+      <year>1997</year>
+      <type>Album</type>
+    </release>
+    <release>
+      <id>rel_102</id>
+      <title>Discovery</title>
+      <year>2001</year>
+      <type>Album</type>
+    </release>
+    <release>
+      <id>rel_103</id>
+      <title>Human After All</title>
+      <year>2005</year>
+      <type>Album</type>
+    </release>
+    <release>
+      <id>rel_104</id>
+      <title>Random Access Memories</title>
+      <year>2013</year>
+      <type>Album</type>
+    </release>
+    <release>
+      <id>rel_105</id>
+      <title>Alive 1997</title>
+      <year>2001</year>
+      <type>Album</type>
+    </release>
+    <release>
+      <id>rel_106</id>
+      <title>Alive 2007</title>
+      <year>2007</year>
+      <type>Album</type>
+    </release>
+    <release>
+      <id>rel_107</id>
+      <title>Da Funk</title>
+      <year>1995</year>
+      <type>Single</type>
+    </release>
+    <release>
+      <id>rel_108</id>
+      <title>Around the World</title>
+      <year>1997</year>
+      <type>Single</type>
+    </release>
+    <release>
+      <id>rel_109</id>
+      <title>One More Time</title>
+      <year>2000</year>
+      <type>Single</type>
+    </release>
+    <release>
+      <id>rel_110</id>
+      <title>Harder, Better, Faster, Stronger</title>
+      <year>2001</year>
+      <type>Single</type>
+    </release>
+    <release>
+      <id>rel_111</id>
+      <title>Get Lucky</title>
+      <year>2013</year>
+      <type>Single</type>
+    </release>
+  </releases>
+  
+  <awards>
+    <award>
+      <name>Grammy Awards</name>
+      <year>2009</year>
+      <category>Best Electronic/Dance Album</category>
+      <won>true</won>
+    </award>
+    <award>
+      <name>Grammy Awards</name>
+      <year>2014</year>
+      <category>Album of the Year</category>
+      <won>true</won>
+    </award>
+    <award>
+      <name>Grammy Awards</name>
+      <year>2014</year>
+      <category>Record of the Year</category>
+      <won>true</won>
+    </award>
+    <award>
+      <name>Grammy Awards</name>
+      <year>2014</year>
+      <category>Best Pop Duo/Group Performance</category>
+      <won>true</won>
+    </award>
+    <award>
+      <name>Grammy Awards</name>
+      <year>2014</year>
+      <category>Best Engineered Album, Non-Classical</category>
+      <won>true</won>
+    </award>
+    <award>
+      <name>MTV Video Music Awards</name>
+      <year>1997</year>
+      <category>Best Dance Video</category>
+      <won>true</won>
+    </award>
+    <award>
+      <name>Brit Awards</name>
+      <year>2014</year>
+      <category>Best International Group</category>
+      <won>true</won>
+    </award>
+  </awards>
+  
+  <social_media>
+    <website>https://www.daftpunk.com</website>
+    <facebook>https://www.facebook.com/daftpunk</facebook>
+    <twitter>https://twitter.com/daftpunk</twitter>
+    <instagram>https://www.instagram.com/daftpunk</instagram>
+    <youtube>https://www.youtube.com/user/daftpunk</youtube>
+    <soundcloud>https://soundcloud.com/daftpunk</soundcloud>
+    <spotify>https://open.spotify.com/artist/4tZwfgrHOc3mvqYlEYSvVi</spotify>
+  </social_media>
+  
+  <record_label>Columbia Records</record_label>
+  <manager>Paul Hahn</manager>
+  <booking_agent>WME</booking_agent>
+</artist>
+

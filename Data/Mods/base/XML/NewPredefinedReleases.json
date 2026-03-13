@@ -1,0 +1,307 @@
+{
+  "ReleaseDB": {
+    "Release": [
+      {
+        "VariousArtists": "False",
+        "Artist": "Melodic Trance Mafia",
+        "CompilationVolume": "0",
+        "ReleaseNumber": "1",
+        "RetailPrice": "9.95",
+        "UseSubLabel": "False",
+        "UseAlias": "False",
+        "ReleaseDate": "26.12.2001",
+        "Genre": "Trance / Melodic Trance",
+        "Title": "Sarka",
+        "CDrFlag": "False",
+        "RecordLabel": "Black Hole Recordings",
+        "Format": "Vinyl",
+        "FormatSubtype": "Single",
+        "Tracklist": {
+          "Disc": {
+            "Track": [
+              {
+                "@generate": "randomtrack",
+                "@versionparam": "Original Mix",
+                "@dynamictrack": "False",
+                "@sourcetrack": "1",
+                "@sourcedisc": "1",
+                "@featuring": "",
+                "@param": "",
+                "#text": "Sarka (Original Mix)"
+              },
+              {
+                "@generate": "randomtrack",
+                "@versionparam": "Original Mix",
+                "@dynamictrack": "False",
+                "@sourcetrack": "1",
+                "@sourcedisc": "1",
+                "@featuring": "",
+                "@param": "",
+                "#text": "Antarctic Rain (Original Mix)"
+              },
+              {
+                "@generate": "randomtrack",
+                "@versionparam": "Original Mix",
+                "@dynamictrack": "False",
+                "@sourcetrack": "1",
+                "@sourcedisc": "1",
+                "@featuring": "",
+                "@param": "",
+                "#text": "Headbanger (Original Mix)"
+              }
+            ]
+          }
+        },
+        "SongStartIndex": "0",
+        "SongEndIndex": "2",
+        "IsDemo": "False",
+        "ReleaseAlias": "",
+        "LabelHypeText": "Melodic Trance Mafia presents his first single called Sarka. 3 trance tunes that are really massive. Some top name DJs are already supporting this release in their sets. The tracks are: Sarka, Antarctic Rain and Headbanger..",
+        "SubLabelName": "",
+        "ReleaseCredits": {
+          "ReleaseCoProducer": {
+            "@concatenation": "vs",
+            "#text": "Mike Shiver"
+          }
+        },
+        "JointAlias": "True",
+        "JointAliasName": "Dawn Of The Dusk"
+      },
+      {
+        "VariousArtists": "False",
+        "Artist": "Strelok",
+        "CompilationVolume": "0",
+        "ReleaseNumber": "1",
+        "RetailPrice": "9.95",
+        "UseSubLabel": "False",
+        "UseAlias": "False",
+        "ReleaseDate": "4.7.2002",
+        "Genre": "Trance / Melodic Trance",
+        "Title": "Walhalla",
+        "CDrFlag": "False",
+        "RecordLabel": "Black Hole Recordings",
+        "Format": "Digital",
+        "FormatSubtype": "Single",
+        "Tracklist": {
+          "Disc": {
+            "Track": [
+              {
+                "@generate": "randomtrack",
+                "@versionparam": "Original Mix",
+                "@dynamictrack": "False",
+                "@sourcetrack": "1",
+                "@sourcedisc": "1",
+                "@featuring": "",
+                "@param": "",
+                "#text": "Walhalla (Original Mix)"
+              },
+              {
+                "@generate": "randomtrack",
+                "@versionparam": "Original Mix",
+                "@dynamictrack": "False",
+                "@sourcetrack": "1",
+                "@sourcedisc": "1",
+                "@featuring": "",
+                "@param": "",
+                "#text": "Smeya (Original Mix)"
+              },
+              {
+                "@generate": "randomtrack",
+                "@versionparam": "Original Mix",
+                "@dynamictrack": "False",
+                "@sourcetrack": "1",
+                "@sourcedisc": "1",
+                "@featuring": "",
+                "@param": "",
+                "#text": "Affection Over Reason (Original Mix)"
+              },
+              {
+                "@generate": "randomtrack",
+                "@versionparam": "Original Mix",
+                "@dynamictrack": "False",
+                "@sourcetrack": "1",
+                "@sourcedisc": "1",
+                "@featuring": "",
+                "@param": "",
+                "#text": "Afraid (Original Mix)"
+              },
+              {
+                "@generate": "randomtrack",
+                "@versionparam": "Original Mix",
+                "@dynamictrack": "False",
+                "@sourcetrack": "1",
+                "@sourcedisc": "1",
+                "@featuring": "",
+                "@param": "",
+                "#text": "Shortwave (Original Mix)"
+              },
+              {
+                "@generate": "randomtrack",
+                "@versionparam": "Original Mix",
+                "@dynamictrack": "False",
+                "@sourcetrack": "1",
+                "@sourcedisc": "1",
+                "@featuring": "",
+                "@param": "",
+                "#text": "Isolarium (Original Mix)"
+              }
+            ]
+          }
+        },
+        "SongStartIndex": "3",
+        "SongEndIndex": "8",
+        "IsDemo": "False",
+        "ReleaseAlias": "",
+        "LabelHypeText": "Strelok presents their first single called Walhalla. Here we have 6 wicked dancefloor filling monster trance tunes. The tracks are: Walhalla, Smeya, Affection Over Reason, Afraid, Shortwave and Isolarium. Of these particularly Afraid is a very massive tune that a lot of DJs are already supporting worldwide..",
+        "SubLabelName": ""
+      },
+      {
+        "VariousArtists": "False",
+        "Artist": "Life Support",
+        "CompilationVolume": "0",
+        "ReleaseNumber": "2",
+        "RetailPrice": "9.95",
+        "UseSubLabel": "False",
+        "UseAlias": "False",
+        "ReleaseDate": "17.4.2004",
+        "Genre": "Trance / Melodic Trance",
+        "Title": "Top Gear",
+        "CDrFlag": "False",
+        "RecordLabel": "Black Hole Recordings",
+        "Format": "Vinyl",
+        "FormatSubtype": "Single",
+        "Tracklist": {
+          "Disc": {
+            "Track": {
+              "@generate": "nothing",
+              "@sourcetrack": "1",
+              "@sourcedisc": "1",
+              "@dynamictrack": "False",
+              "@featuring": "",
+              "@param": "",
+              "#text": "Top Gear (Original Mix)"
+            }
+          }
+        },
+        "SongStartIndex": "9",
+        "SongEndIndex": "9",
+        "IsDemo": "False",
+        "ReleaseAlias": "",
+        "LabelHypeText": "Life Support presents their first single called Top Gear. This time around the release contains 1 original tracks: Top Gear. Top Gear has been played by Envio, Above & Beyond, Onova and DJ Tiesto, for example..",
+        "SubLabelName": ""
+      },
+      {
+        "VariousArtists": "False",
+        "Artist": "Melodic Trance Mafia",
+        "CompilationVolume": "0",
+        "ReleaseNumber": "2",
+        "RetailPrice": "9.95",
+        "UseSubLabel": "False",
+        "UseAlias": "False",
+        "ReleaseDate": "29.3.2005",
+        "Genre": "Trance / Melodic Trance",
+        "Title": "Robocop",
+        "CDrFlag": "False",
+        "RecordLabel": "Black Hole Recordings",
+        "Format": "Digital",
+        "FormatSubtype": "Single",
+        "Tracklist": {
+          "Disc": {
+            "Track": [
+              {
+                "@generate": "nothing",
+                "@sourcetrack": "1",
+                "@sourcedisc": "1",
+                "@dynamictrack": "False",
+                "@featuring": "",
+                "@param": "",
+                "#text": "Robocop (Original Mix)"
+              },
+              {
+                "@generate": "remix",
+                "@dynamictrack": "False",
+                "@sourcetrack": "1",
+                "@sourcedisc": "1",
+                "@featuring": "",
+                "@param": "Cosmicman",
+                "#text": "Robocop (Eye Wall Remix)"
+              },
+              {
+                "@generate": "remix",
+                "@dynamictrack": "False",
+                "@sourcetrack": "1",
+                "@sourcedisc": "1",
+                "@featuring": "",
+                "@param": "Sophie Sugar",
+                "#text": "Robocop (Sophie Sugar Remix)"
+              },
+              {
+                "@generate": "remix",
+                "@dynamictrack": "False",
+                "@sourcetrack": "1",
+                "@sourcedisc": "1",
+                "@featuring": "",
+                "@param": "Cordis",
+                "#text": "Robocop (Cordis Remix)"
+              }
+            ]
+          }
+        },
+        "SongStartIndex": "10",
+        "SongEndIndex": "13",
+        "IsDemo": "False",
+        "ReleaseAlias": "",
+        "LabelHypeText": "Melodic Trance Mafia presents his second single called Robocop. The release boasts 3 remixes from such artists as Cosmicman, Sophie Sugar and Cordis. Quite a massive lineup!.",
+        "SubLabelName": ""
+      },
+      {
+        "VariousArtists": "False",
+        "Artist": "Stone Age",
+        "CompilationVolume": "0",
+        "ReleaseNumber": "1",
+        "RetailPrice": "9.95",
+        "UseSubLabel": "False",
+        "UseAlias": "False",
+        "ReleaseDate": "16.5.2004",
+        "Genre": "Trance / Melodic Trance",
+        "Title": "Stars",
+        "CDrFlag": "False",
+        "RecordLabel": "Black Hole Recordings",
+        "Format": "CD",
+        "FormatSubtype": "Single",
+        "Tracklist": {
+          "Disc": {
+            "Track": [
+              {
+                "@generate": "nothing",
+                "@sourcetrack": "1",
+                "@sourcedisc": "1",
+                "@dynamictrack": "False",
+                "@featuring": "",
+                "@param": "",
+                "#text": "Stars (Original Mix)"
+              },
+              {
+                "@generate": "remix",
+                "@dynamictrack": "False",
+                "@sourcetrack": "1",
+                "@sourcedisc": "1",
+                "@featuring": "",
+                "@param": "David & Carr",
+                "#text": "Stars (David & Carr Remix)"
+              }
+            ]
+          }
+        },
+        "SongStartIndex": "14",
+        "SongEndIndex": "15",
+        "IsDemo": "False",
+        "ReleaseAlias": "",
+        "LabelHypeText": "Stone Age presents their first single called Stars. The release boasts 1 remixes from such artists as David & Carr. Quite a massive lineup!.",
+        "SubLabelName": "",
+        "CoverImageFront": "",
+        "CoverImageBack": ""
+      }
+    ]
+  }
+}

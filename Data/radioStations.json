@@ -1,0 +1,42 @@
+[
+  {
+    "id": "4afx85fhx",
+    "name": "Electro FM",
+    "genre": "Electronic",
+    "reach": 1000000,
+    "cost_per_play": 100,
+    "playlist_slots": 20
+  },
+  {
+    "id": "j9aa1xxgz",
+    "name": "Techno Radio",
+    "genre": "Techno",
+    "reach": 750000,
+    "cost_per_play": 80,
+    "playlist_slots": 15
+  },
+  {
+    "id": "vc1ykdhs5",
+    "name": "House Beats",
+    "genre": "House",
+    "reach": 600000,
+    "cost_per_play": 60,
+    "playlist_slots": 12
+  },
+  {
+    "id": "mhwhm58dr",
+    "name": "Trance Nation",
+    "genre": "Trance",
+    "reach": 500000,
+    "cost_per_play": 50,
+    "playlist_slots": 10
+  },
+  {
+    "id": "6jwm48j24",
+    "name": "Progressive FM",
+    "genre": "Progressive",
+    "reach": 400000,
+    "cost_per_play": 45,
+    "playlist_slots": 8
+  }
+]

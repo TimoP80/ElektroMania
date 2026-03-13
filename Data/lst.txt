@@ -1,0 +1,311 @@
+VFSMAKER - Virtual File System utility (c) 2007-2008 T. Pitkänen
+opened: GlobalGFX.packfile - created by: ElektroManiaEditor on 1.4.2010 15:56:05
+description: ElektroMania Global Graphics Database
+
+Filename                            Unpacked   Packed Offset
+
+GFX\ProductImages\01wfd.gif         49824      49824  25561
+GFX\ProductImages\1204FX_big.gif    70078      70078  75385
+GFX\ProductImages\808.gif           33965      33965  145463
+GFX\ProductImages\909.gif           43753      43753  179428
+GFX\ProductImages\accessindigo.gif  94641      94641  223181
+GFX\ProductImages\access_virusti.gif46379      46379  317822
+GFX\ProductImages\alpha1.gif        34823      34823  364201
+GFX\ProductImages\an1x.gif          42260      42260  399024
+GFX\ProductImages\arp2600blue.gif   76695      76695  441284
+GFX\ProductImages\B3030A_big.gif    76021      76021  517979
+GFX\ProductImages\BCD2000_big.gif   81483      81483  594000
+GFX\ProductImages\cs6x.gif          46780      46780  675483
+GFX\ProductImages\d50.gif           54515      54515  722263
+GFX\ProductImages\dx7.gif           49718      49718  776778
+GFX\ProductImages\dx7ii.gif         46241      46241  826496
+GFX\ProductImages\electribe_sx1.gif 105179     105179 872737
+GFX\ProductImages\EvoKey.gif        49333      49333  977916
+GFX\ProductImages\fantomg8.gif      39506      39506  1027249
+GFX\ProductImages\fantom_x8.gif     41338      41338  1066755
+GFX\ProductImages\fusion6hd.gif     69845      69845  1108093
+GFX\ProductImages\fusion8hd.gif     41685      41685  1177938
+GFX\ProductImages\hartmannneuron.gif84323      84323  1219623
+GFX\ProductImages\HPS5000_big.gif   35564      35564  1303946
+GFX\ProductImages\jd800.gif         74731      74731  1339510
+GFX\ProductImages\jp8000.gif        73741      73741  1414241
+GFX\ProductImages\juno106.gif       49402      49402  1487982
+GFX\ProductImages\juno2.gif         40547      40547  1537384
+GFX\ProductImages\jv80.gif          49273      49273  1577931
+GFX\ProductImages\jx3p.gif          44496      44496  1627204
+GFX\ProductImages\k5000s.gif        34845      34845  1671700
+GFX\ProductImages\karma.gif         44816      44816  1706545
+GFX\ProductImages\kawai_sx240.gif   48119      48119  1751361
+GFX\ProductImages\korg_dvp-1.gif    13254      13254  1799480
+GFX\ProductImages\korg_wavestation-ex.gif37524      37524  1812734
+GFX\ProductImages\m1.gif            35856      35856  1850258
+GFX\ProductImages\microKONTROL.gif  60479      60479  1886114
+GFX\ProductImages\microq.gif        40649      40649  1946593
+GFX\ProductImages\MX2004A_big.gif   59563      59563  1987242
+GFX\ProductImages\oasys76.gif       40470      40470  2046805
+GFX\ProductImages\p08.gif           45678      45678  2087275
+GFX\ProductImages\polymorph.gif     76427      76427  2132953
+GFX\ProductImages\prophecy.gif      57519      57519  2209380
+GFX\ProductImages\rave309.gif       86709      86709  2266899
+GFX\ProductImages\raven.gif         38060      38060  2353608
+GFX\ProductImages\roland_jx8p.gif   51340      51340  2391668
+GFX\ProductImages\RX1202FX_big.gif  51288      51288  2443008
+GFX\ProductImages\sh101.gif         58155      58155  2494296
+GFX\ProductImages\sirius.gif        46215      46215  2552451
+GFX\ProductImages\sx210.gif         58447      58447  2598666
+GFX\ProductImages\trinity.gif       22036      22036  2657113
+GFX\ProductImages\triton.gif        25508      25508  2679149
+GFX\ProductImages\tritonrack.gif    30516      30516  2704657
+GFX\ProductImages\virus.gif         51744      51744  2735173
+GFX\ProductImages\virusb.gif        64396      64396  2786917
+GFX\ProductImages\virusc.gif        79211      79211  2851313
+GFX\ProductImages\viruskeybd.gif    36646      36646  2930524
+GFX\ProductImages\virusti_desktop_f.gif54108      54108  2967170
+GFX\ProductImages\wald_wave.gif     59983      59983  3021278
+GFX\ProductImages\xp80.gif          44720      44720  3081261
+GFX\ProductImages\xt.gif            61396      61396  3125981
+GFX\ProductImages\z1.gif            35236      35236  3187377
+GFX\ProductImages\audiophile2496.png121654     121654 3222613
+GFX\ProductImages\computercase_1.png97874      97874  3344267
+GFX\ProductImages\computercase_2.png344219     344219 3442141
+GFX\ProductImages\core2duo.png      134943     134943 3786360
+GFX\ProductImages\electribe_ea1.png 204401     204401 3921303
+GFX\ProductImages\electribe_em1.png 139440     139440 4125704
+GFX\ProductImages\electribe_emx1.png415527     415527 4265144
+GFX\ProductImages\electribe_er1.png 216521     216521 4680671
+GFX\ProductImages\electribe_es1.png 171131     171131 4897192
+GFX\ProductImages\novation_k-station.png174834     174834 5068323
+GFX\ProductImages\no_image.png      16257      16257  5243157
+GFX\ProductImages\redsound_darkstar.png202265     202265 5259414
+GFX\ProductImages\redsound_elevata.png146545     146545 5461679
+GFX\ProductImages\yamaha_sy99.png   124832     124832 5608224
+GFX\ProductImages\yamaha_tx81z.png  36594      36594  5733056
+GFX\ProductImages\tb303.jpg         35671      26288  5769650
+GFX\CoverImages\assan_back.jpg      52533      37469  5795938
+GFX\CoverImages\assan_front.jpg     58483      42153  5833407
+GFX\CoverImages\bambilampi1.jpg     109840     92012  5875560
+GFX\CoverImages\bambilampi1_Large.jpg286716     267863 5967572
+GFX\CoverImages\bitchwarrior_front.jpg51020      36838  6235435
+GFX\CoverImages\colours_front.jpg   51390      38239  6272273
+GFX\CoverImages\DynamicCDCoverTest.jpg261863     250152 6310512
+GFX\CoverImages\greatest_back.jpg   479667     461013 6560664
+GFX\CoverImages\greatest_front.jpg  365439     344376 7021677
+GFX\CoverImages\heiluvat.jpg        76471      56975  7366053
+GFX\CoverImages\hirvmets_back.jpg   60127      44058  7423028
+GFX\CoverImages\hirvmets_front.jpg  68470      51059  7467086
+GFX\CoverImages\Kirkonpolttaja.jpg  121291     105872 7518145
+GFX\CoverImages\Kirkonpolttaja_Large.jpg364950     349293 7624017
+GFX\CoverImages\lutkap_front.jpg    68039      50847  7973310
+GFX\CoverImages\MixedMeat.jpg       53942      37289  8024157
+GFX\CoverImages\MixedMeat_Large.jpg 119124     101915 8061446
+GFX\CoverImages\morningafter.jpg    52776      38285  8163361
+GFX\CoverImages\piri_front.jpg      56792      40569  8201646
+GFX\CoverImages\rutkut.jpg          54479      39659  8242215
+GFX\CoverImages\ryss_front.jpg      49296      35487  8281874
+GFX\CoverImages\soundsof_front.jpg  47328      33374  8317361
+GFX\CoverImages\spuged_front.jpg    33564      22346  8350735
+GFX\CoverImages\Compilations\AllTimeBest.jpg96462      82458  8373081
+GFX\CoverImages\Compilations\AllTimeBest_Large.jpg260014     245762 8455539
+GFX\CoverImages\Compilations\BroadbandPasuuna_1.jpg109220     94807  8701301
+GFX\CoverImages\Compilations\BroadbandPasuuna_10.jpg85995      73633  8796108
+GFX\CoverImages\Compilations\BroadbandPasuuna_11.jpg53753      39778  8869741
+GFX\CoverImages\Compilations\BroadbandPasuuna_12.jpg51720      38485  8909519
+GFX\CoverImages\Compilations\BroadbandPasuuna_2.jpg108733     91779  8948004
+GFX\CoverImages\Compilations\BroadbandPasuuna_3.jpg113848     96643  9039783
+GFX\CoverImages\Compilations\BroadbandPasuuna_4.jpg91195      77771  9136426
+GFX\CoverImages\Compilations\BroadbandPasuuna_5.jpg115444     98798  9214197
+GFX\CoverImages\Compilations\BroadbandPasuuna_6.jpg122009     106450 9312995
+GFX\CoverImages\Compilations\BroadbandPasuuna_7.jpg149564     130790 9419445
+GFX\CoverImages\Compilations\BroadbandPasuuna_8.jpg155185     136076 9550235
+GFX\CoverImages\Compilations\BroadbandPasuuna_9.jpg119274     102920 9686311
+GFX\CoverImages\Compilations\CocoElma.jpg132478     117280 9789231
+GFX\CoverImages\Compilations\FreestylePartytrance.jpg154707     134676 9906511
+GFX\CoverImages\Compilations\FukinSuomiTrance.jpg118246     101632 10041187
+GFX\CoverImages\Compilations\FukinSuomiTrance_Large.jpg339069     322308 10142819
+GFX\CoverImages\Compilations\jannutsoittaa.jpg131957     114452 10465127
+GFX\CoverImages\Compilations\jannutsoittaa_Large.jpg351705     334099 10579579
+GFX\CoverImages\Compilations\MursutPilvessa.jpg116964     100769 10913678
+GFX\CoverImages\Compilations\MursutPilvessa_Large.jpg320825     304644 11014447
+GFX\CoverImages\Compilations\Sienimetsa_1.jpg77458      57936  11319091
+GFX\CoverImages\Compilations\Sienimetsa_10.jpg77624      58057  11377027
+GFX\CoverImages\Compilations\Sienimetsa_2.jpg77405      57888  11435084
+GFX\CoverImages\Compilations\Sienimetsa_3.jpg77431      57896  11492972
+GFX\CoverImages\Compilations\Sienimetsa_4.jpg77301      57805  11550868
+GFX\CoverImages\Compilations\Sienimetsa_5.jpg77426      57907  11608673
+GFX\CoverImages\Compilations\Sienimetsa_6.jpg77335      57817  11666580
+GFX\CoverImages\Compilations\Sienimetsa_7.jpg77432      57904  11724397
+GFX\CoverImages\Compilations\Sienimetsa_8.jpg77446      57910  11782301
+GFX\CoverImages\Compilations\Sienimetsa_9.jpg77475      57930  11840211
+GFX\CoverImages\Compilations\Spugedelia_1.jpg29967      19582  11898141
+GFX\CoverImages\Compilations\Spugedelia_10.jpg30521      20054  11917723
+GFX\CoverImages\Compilations\Spugedelia_2.jpg30930      20569  11937777
+GFX\CoverImages\Compilations\Spugedelia_3.jpg28650      18538  11958346
+GFX\CoverImages\Compilations\Spugedelia_4.jpg51142      37101  11976884
+GFX\CoverImages\Compilations\Spugedelia_5.jpg29812      19508  12013985
+GFX\CoverImages\Compilations\Spugedelia_6.jpg26487      16512  12033493
+GFX\CoverImages\Compilations\Spugedelia_7.jpg27970      17873  12050005
+GFX\CoverImages\Compilations\Spugedelia_8.jpg28658      18500  12067878
+GFX\CoverImages\Compilations\Spugedelia_9.jpg26689      16746  12086378
+GFX\CoverImages\Compilations\StonedMursuComp_1.jpg37813      25445  12103124
+GFX\CoverImages\Compilations\StonedMursuComp_10.jpg77566      58713  12128569
+GFX\CoverImages\Compilations\StonedMursuComp_2.jpg37796      25508  12187282
+GFX\CoverImages\Compilations\StonedMursuComp_3.jpg39311      26701  12212790
+GFX\CoverImages\Compilations\StonedMursuComp_4.jpg39631      26986  12239491
+GFX\CoverImages\Compilations\StonedMursuComp_5.jpg38938      26519  12266477
+GFX\CoverImages\Compilations\StonedMursuComp_6.jpg38461      25859  12292996
+GFX\CoverImages\Compilations\StonedMursuComp_7.jpg38702      26243  12318855
+GFX\CoverImages\Compilations\StonedMursuComp_8.jpg47791      34375  12345098
+GFX\CoverImages\Compilations\StonedMursuComp_9.jpg79232      59960  12379473
+GFX\RecordLabelLogos\acidgangsta.gif9063       9063   12439433
+GFX\RecordLabelLogos\acidmaniacs.gif2297       2297   12448496
+GFX\RecordLabelLogos\acidskunk.gif  13058      13058  12450793
+GFX\RecordLabelLogos\anjunabeats.gif6893       6893   12463851
+GFX\RecordLabelLogos\armadamusic2.gif8641       8641   12470744
+GFX\RecordLabelLogos\ava_recordings.gif7228       7228   12479385
+GFX\RecordLabelLogos\banginbass.gif 11232      11232  12486613
+GFX\RecordLabelLogos\basscreators.gif6891       6891   12497845
+GFX\RecordLabelLogos\bbtroopers.gif 5264       5264   12504736
+GFX\RecordLabelLogos\blackhole.gif  12662      12662  12510000
+GFX\RecordLabelLogos\capturedmusic.gif8200       8200   12522662
+GFX\RecordLabelLogos\daif.gif       5851       5851   12530862
+GFX\RecordLabelLogos\darkmatter.gif 10000      10000  12536713
+GFX\RecordLabelLogos\darknessrecords.gif1802       1802   12546713
+GFX\RecordLabelLogos\deepbass9.gif  1325       1325   12548515
+GFX\RecordLabelLogos\dopeonplastic.gif1276       1276   12549840
+GFX\RecordLabelLogos\euphonic.gif   637        637    12551116
+GFX\RecordLabelLogos\euphonic2.gif  1923       1923   12551753
+GFX\RecordLabelLogos\euphoric.gif   992        992    12553676
+GFX\RecordLabelLogos\fearfootrecords.gif1262       1262   12554668
+GFX\RecordLabelLogos\flowrecords.gif18761      18761  12555930
+GFX\RecordLabelLogos\freakdance.gif 14920      14920  12574691
+GFX\RecordLabelLogos\fullmoon.gif   4072       4072   12589611
+GFX\RecordLabelLogos\fullonpsychedelic.gif9216       9216   12593683
+GFX\RecordLabelLogos\funkatech.gif  26385      26385  12602899
+GFX\RecordLabelLogos\goamantra.gif  1097       1097   12629284
+GFX\RecordLabelLogos\harddancehustlers.gif2194       2194   12630381
+GFX\RecordLabelLogos\hcmf.gif       1294       1294   12632575
+GFX\RecordLabelLogos\hellfury.gif   688        688    12633869
+GFX\RecordLabelLogos\highcontrast.gif14137      14137  12634557
+GFX\RecordLabelLogos\highspirit.gif 818        818    12648694
+GFX\RecordLabelLogos\hypnotraxx.gif 7287       7287   12649512
+GFX\RecordLabelLogos\interactivebeat.gif11727      11727  12656799
+GFX\RecordLabelLogos\jaegermeister.gif7619       7619   12668526
+GFX\RecordLabelLogos\leapingfrog.gif22794      22794  12676145
+GFX\RecordLabelLogos\ligaya.gif     10898      10898  12698939
+GFX\RecordLabelLogos\liimatrance.gif20919      20919  12709837
+GFX\RecordLabelLogos\lithiumacid.gif2822       2822   12730756
+GFX\RecordLabelLogos\looneytoons.gif7687       7687   12733578
+GFX\RecordLabelLogos\lsdcountdown.gif5231       5231   12741265
+GFX\RecordLabelLogos\maniacpsycho.gif3054       3054   12746496
+GFX\RecordLabelLogos\mastersofhardcore.gif14007      14007  12749550
+GFX\RecordLabelLogos\metrotech.gif  2137       2137   12763557
+GFX\RecordLabelLogos\midtown.gif    2357       2357   12765694
+GFX\RecordLabelLogos\mokum.gif      20461      20461  12768051
+GFX\RecordLabelLogos\mokum2.gif     1531       1531   12788512
+GFX\RecordLabelLogos\nebularecords.gif5881       5881   12790043
+GFX\RecordLabelLogos\newageofsound.gif18200      18200  12795924
+GFX\RecordLabelLogos\nukleuz.gif    12405      12405  12814124
+GFX\RecordLabelLogos\nuskoolgangsters.gif7143       7143   12826529
+GFX\RecordLabelLogos\ogeirecords.gif3066       3066   12833672
+GFX\RecordLabelLogos\psyplanet.gif  5199       5199   12836738
+GFX\RecordLabelLogos\sammakonkurnutus.gif7578       7578   12841937
+GFX\RecordLabelLogos\shockwave.gif  2074       2074   12849515
+GFX\RecordLabelLogos\skint.gif      1633       1633   12851589
+GFX\RecordLabelLogos\spankology.gif 26735      26735  12853222
+GFX\RecordLabelLogos\stoned_mursu.gif19922      19922  12879957
+GFX\RecordLabelLogos\thirdmovement.gif7125       7125   12899879
+GFX\RecordLabelLogos\tidytrax.gif   7334       7334   12907004
+GFX\RecordLabelLogos\trancebase.gif 1564       1564   12914338
+GFX\RecordLabelLogos\trancekarva.gif1491       1491   12915902
+GFX\RecordLabelLogos\trashcan.gif   15494      15494  12917393
+GFX\RecordLabelLogos\unitedhardcore.gif1682       1682   12932887
+GFX\RecordLabelLogos\unitedravers.gif29625      29625  12934569
+GFX\RecordLabelLogos\unknownterror.gif9397       9397   12964194
+GFX\RecordLabelLogos\vinkuintia.gif 1805       1805   12973591
+GFX\RecordLabelLogos\wavelength.gif 9513       9513   12975396
+GFX\RecordLabelLogos\yserec.gif     1505       1505   12984909
+GFX\RecordLabelLogos\acidgenocide.png50728      50728  12986414
+GFX\RecordLabelLogos\antiscarp.png  86484      86484  13037142
+GFX\RecordLabelLogos\bluetrance.png 9187       9187   13123626
+GFX\RecordLabelLogos\darknessrecords.png88531      88531  13132813
+GFX\RecordLabelLogos\Exogenic.png   5885       5885   13221344
+GFX\RecordLabelLogos\exogenic2.png  82518      82518  13227229
+GFX\RecordLabelLogos\goamantra.png  18574      18574  13309747
+GFX\RecordLabelLogos\harddancehustlers.png64874      64874  13328321
+GFX\RecordLabelLogos\hcoverdose.png 121622     121622 13393195
+GFX\RecordLabelLogos\hippiekiller.png68894      68894  13514817
+GFX\RecordLabelLogos\ogei4.png      14126      14126  13583711
+GFX\RecordLabelLogos\spaceboogie.png4289       4289   13597837
+GFX\RecordLabelLogos\StonedMursuDigital.png20672      20672  13602126
+GFX\RecordLabelLogos\StonedMursuMain.png24433      24433  13622798
+GFX\RecordLabelLogos\StonedVortex.png34154      34154  13647231
+GFX\RecordLabelLogos\daifrecords_logo.jpg22818      14361  13681385
+GFX\RecordLabelLogos\fluxdelux.jpg  5080       5022   13695746
+GFX\RecordLabelLogos\L-3359-002.jpg 27706      26348  13700768
+GFX\RecordLabelLogos\maniacpsycho.jpg205383     195466 13727116
+GFX\BandLogos\Eternia.jpg           69910      62891  13922582
+GFX\Misc\6a00d83451c3ab69e200e54fec4a9a8833-640wi.gif183108     183108 13985473
+GFX\Misc\spugedelia.gif             39877      39877  14168581
+GFX\Misc\blankstar.png              583        583    14208458
+GFX\Misc\halfstar.png               650        650    14209041
+GFX\Misc\mainformback.png           533362     533362 14209691
+GFX\Misc\spugedelia.png             107601     107601 14743053
+GFX\Misc\star.png                   660        660    14850654
+GFX\Misc\version_number.png         7315       7315   14851314
+GFX\Misc\bio.jpg                    41778      41569  14858629
+GFX\Misc\ElektroManiaSplash01.jpg   177225     158302 14900198
+GFX\Misc\ElektroManiaSplash02.jpg   120753     104185 15058500
+GFX\Misc\ElektroManiaSplash03.jpg   290930     277109 15162685
+GFX\Misc\ElektroManiaSplash04.jpg   283376     268910 15439794
+GFX\Misc\ElektroManiaSplash05.jpg   235738     224990 15708704
+GFX\Misc\ElektroManiaSplash06.jpg   244939     229515 15933694
+GFX\Misc\ElektroManiaSplash07.jpg   220149     207761 16163209
+GFX\Misc\ElektroManiaSplash08.jpg   218371     202945 16370970
+GFX\Misc\ElektroManiaSplash09.jpg   203938     193386 16573915
+GFX\Misc\ElektroManiaSplash10.jpg   318291     306140 16767301
+GFX\Misc\ElektroManiaSplash11.jpg   388592     373479 17073441
+GFX\Misc\ElektroManiaSplash12.jpg   280394     267570 17446920
+GFX\Misc\ElektroManiaSplash13.jpg   610760     594784 17714490
+GFX\Misc\ElektroManiaSplash14.jpg   404251     391679 18309274
+GFX\Misc\ElektroManiaSplash15.jpg   414030     401029 18700953
+GFX\Misc\ElektroManiaSplash16.jpg   256392     244203 19101982
+GFX\Misc\ElektroManiaSplash16_color.jpg265032     252834 19346185
+GFX\Misc\ElektroManiaSplash17.jpg   426268     413085 19599019
+GFX\Misc\ElektroManiaSplash18.jpg   391593     378425 20012104
+GFX\Misc\ElektroManiaSplash19.jpg   525625     510340 20390529
+GFX\Misc\ElektroManiaSplash19_alt1.jpg578262     562613 20900869
+GFX\Misc\ElektroManiaSplash20.jpg   503297     488749 21463482
+GFX\Misc\ElektroManiaSplash20_color.jpg389235     375025 21952231
+GFX\Misc\ElektroManiaSplash21.jpg   316572     296845 22327256
+GFX\Misc\ElektroManiaSplash22.jpg   312909     300356 22624101
+GFX\Misc\ElektroManiaSplash23.jpg   363274     352039 22924457
+GFX\Misc\ElektroManiaSplash24.jpg   420424     402769 23276496
+GFX\Misc\ElektroManiaSplash25.jpg   381185     369431 23679265
+GFX\Misc\ElektroManiaSplash26.jpg   280891     268223 24048696
+GFX\Misc\ElektroManiaSplash27.jpg   427052     413016 24316919
+GFX\Misc\ElektroManiaSplash28.jpg   228427     214820 24729935
+GFX\Misc\ElektroManiaSplash29.jpg   292224     275948 24944755
+GFX\Misc\ElektroManiaSplash30.jpg   363893     350269 25220703
+GFX\Misc\ElektroManiaSplash31.jpg   281646     267604 25570972
+GFX\Misc\installpic.jpg             41161      30324  25838576
+GFX\Misc\logo2.jpg                  15353      9526   25868900
+GFX\Misc\mainformback.jpg           227168     200594 25878426
+GFX\Misc\WebIndexEditor_About.jpg   155792     142290 26079020
+GFX\Misc\WebSiteIndexEditorSplash.jpg66554      55220  26221310
+GFX\Misc\WorldInit1.jpg             263440     252035 26276530
+GFX\Misc\WorldInit10.jpg            254461     243536 26528565
+GFX\Misc\WorldInit11.jpg            414448     399455 26772101
+GFX\Misc\WorldInit12.jpg            429024     415228 27171556
+GFX\Misc\WorldInit13.jpg            298758     282588 27586784
+GFX\Misc\WorldInit14.jpg            358153     345065 27869372
+GFX\Misc\WorldInit15.jpg            275781     262547 28214437
+GFX\Misc\WorldInit2.jpg             255589     244612 28476984
+GFX\Misc\WorldInit3.jpg             299397     283474 28721596
+GFX\Misc\WorldInit4.jpg             234066     223795 29005070
+GFX\Misc\WorldInit5.jpg             298944     287716 29228865
+GFX\Misc\WorldInit6.jpg             201765     189260 29516581
+GFX\Misc\WorldInit7.jpg             276318     263567 29705841
+GFX\Misc\WorldInit8.jpg             410749     396006 29969408
+GFX\Misc\WorldInit9.jpg             147726     138607 30365414
+
+30478460 bytes compressed, 32410495 bytes uncompressed, comp. ratio 5,96%

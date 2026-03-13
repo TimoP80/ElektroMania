@@ -1,0 +1,1704 @@
+{
+  "MusicSceneDB": {
+    "SceneRelease": [
+      {
+        "Flags": {
+          "Promo": "False",
+          "Retail": "True",
+          "Bootleg": "False",
+          "Live": "False",
+          "Mixed": "False"
+        },
+        "ReleaseSrc": "SMP016-CD",
+        "StoreDate": "22.6.2009",
+        "RipDate": "9.6.2009",
+        "Source": "CDDA",
+        "Name": "VA-Best_Of_Suomisaundi-3CD-2009-UPE",
+        "ReleaseGroup": "Underground Psychedelic Energy",
+        "Bitrate": "192",
+        "Format": "VBRkbps 44.1khz 16-bit mp3",
+        "FileSystem": {
+          "FSFile": [
+            {
+              "@content-type": "binary",
+              "@size": "260014",
+              "Name": "000-va-best_of_suomisaundi-3cd-2009-upe-front.jpg",
+              "ImageSrc": "C:\\CodeProjects\\ElektroMania\\Data\\GFX\\CoverImages\\Compilations\\AllTimeBest_Large.jpg"
+            },
+            {
+              "@content-type": "ascii",
+              "@size": "1583",
+              "Name": "000-va-best_of_suomisaundi-3cd-2009-upe.m3u",
+              "Contents": "101-sombreros_habaneros-laukkaa_munahaukka__pavel_svimba_remix.mp3\n102-psyke_machine-toro_och_lerso.mp3\n103-marvel_comic_talent-anabol_stereoid__blondiorkesteri_remix.mp3\n104-dj_sanna_v-reiv_traks.mp3\n105-etukylan_nainen-lars_and_the_real_girl.mp3\n106-mageet_maahiset-kick_the_elf.mp3\n107-pollen_sukkahousu-peli_uhkaa_uhkapelia.mp3\n108-dj_sanna_v-the_broadband_pasuuna.mp3\n109-mirella-teletappimaan_norttikerho.mp3\n110-sombreros_habaneros-laukkaa_munahaukka__original_mix.mp3\n201-eternia-vainamoinen_vetaa_nappeja.mp3\n202-ernesti_erimieli-mallaa_mallit.mp3\n203-schmoozer-kielioppia_apinoille__aarniometsa_gangsta_edit.mp3\n204-mats-q-los_escudos_holas_bolas__original_mix.mp3\n205-crazy_hos_and_leipomon_posse-full_slicing.mp3\n206-psyke_machine-humppa_se_soi_ja_se_soi.mp3\n207-harsh_realm-era_matka.mp3\n208-mageet_maahiset-puolihaltia.mp3\n209-konitohtorisihteerit-saharan_sairas_sepi__pudasjarven_painajainen_remix.mp3\n210-psyke_machine-saatto_ollakin_hoito.mp3\n301-ernesti_erimieli-poikkeavuus.mp3\n302-fuks_sake-my_horst_is_korst__original_mix.mp3\n303-mageet_maahiset-karhun_epaillaan_paskantaneen_metsaan__original_mix.mp3\n304-kakkelin_pakkelit-paris_hiltons_breastmilk__vitun_deejiit_remix.mp3\n305-schmoozer-kielioppia_apinoille__antiscarp_warriors_special_mashup_mix.mp3\n306-funki_fisk_vs_psyorganic_oranki-saatana.mp3\n307-schmoozer-nummelin,_kapanen,_selanne__original_mix.mp3\n308-marvel_comic_talent-anabol_stereoid__kaivohuoneen_kiekuja_outdoor_metsafestivaalimix.mp3\n309-skandinavian_skoude-stikkaa_dortsi_poseen__dj_mortti_remix.mp3\n310-saikkone-turparallii__original_mix.mp3"
+            },
+            {
+              "@content-type": "ascii",
+              "@size": "2230",
+              "Name": "000-va-best_of_suomisaundi-3cd-2009-upe.sfv",
+              "Contents": "000-va-best_of_suomisaundi-3cd-2009-upe-front.jpg ececb1b1\n000-va-best_of_suomisaundi-3cd-2009-upe.m3u e2650865\n000-va-best_of_suomisaundi-3cd-2009-upe.sfv 14ca1e6f\n000-va-best_of_suomisaundi-3cd-2009-upe.nfo 9f16ab4b\n100-va-best_of_suomisaundi-cd1-2009-upe.m3u 68d8a02f\n101-sombreros_habaneros-laukkaa_munahaukka__pavel_svimba_remix.mp3 21e1ee5a\n102-psyke_machine-toro_och_lerso.mp3 d21ea61e\n103-marvel_comic_talent-anabol_stereoid__blondiorkesteri_remix.mp3 78b3babe\n104-dj_sanna_v-reiv_traks.mp3 c6adb4f4\n105-etukylan_nainen-lars_and_the_real_girl.mp3 4c038b2e\n106-mageet_maahiset-kick_the_elf.mp3 b1485d8d\n107-pollen_sukkahousu-peli_uhkaa_uhkapelia.mp3 06716495\n108-dj_sanna_v-the_broadband_pasuuna.mp3 c39cd9c8\n109-mirella-teletappimaan_norttikerho.mp3 81384a4b\n110-sombreros_habaneros-laukkaa_munahaukka__original_mix.mp3 b1142986\n200-va-best_of_suomisaundi-cd2-2009-upe.m3u 88d0ff07\n201-eternia-vainamoinen_vetaa_nappeja.mp3 ac6d6c8e\n202-ernesti_erimieli-mallaa_mallit.mp3 d1636824\n203-schmoozer-kielioppia_apinoille__aarniometsa_gangsta_edit.mp3 6ffaca0b\n204-mats-q-los_escudos_holas_bolas__original_mix.mp3 c00571e2\n205-crazy_hos_and_leipomon_posse-full_slicing.mp3 8e2fc413\n206-psyke_machine-humppa_se_soi_ja_se_soi.mp3 bd6357b3\n207-harsh_realm-era_matka.mp3 ed007bad\n208-mageet_maahiset-puolihaltia.mp3 f694a444\n209-konitohtorisihteerit-saharan_sairas_sepi__pudasjarven_painajainen_remix.mp3 255760da\n210-psyke_machine-saatto_ollakin_hoito.mp3 76ed9575\n300-va-best_of_suomisaundi-cd3-2009-upe.m3u afb09c78\n301-ernesti_erimieli-poikkeavuus.mp3 3fcaac7f\n302-fuks_sake-my_horst_is_korst__original_mix.mp3 a1bc27d4\n303-mageet_maahiset-karhun_epaillaan_paskantaneen_metsaan__original_mix.mp3 069f4078\n304-kakkelin_pakkelit-paris_hiltons_breastmilk__vitun_deejiit_remix.mp3 f9e96cfc\n305-schmoozer-kielioppia_apinoille__antiscarp_warriors_special_mashup_mix.mp3 2cac74a5\n306-funki_fisk_vs_psyorganic_oranki-saatana.mp3 b180ad80\n307-schmoozer-nummelin,_kapanen,_selanne__original_mix.mp3 34ee650c\n308-marvel_comic_talent-anabol_stereoid__kaivohuoneen_kiekuja_outdoor_metsafestivaalimix.mp3 ffd00800\n309-skandinavian_skoude-stikkaa_dortsi_poseen__dj_mortti_remix.mp3 07ad09ac\n310-saikkone-turparallii__original_mix.mp3 8a7dae2f"
+            },
+            {
+              "@content-type": "ascii",
+              "@size": "3823",
+              "Name": "000-va-best_of_suomisaundi-3cd-2009-upe.nfo",
+              "Contents": "Ripdate ...... : 9.6.2009\nArtist ....... : VA\nTitle ........ : Best Of Suomisaundi\nLabel ........ : Stoned Mursu Productions\nCatalog ...... : SMP 016-CD\nGenre ........ : Suomisaundi\nType ......... : Compilation\nSource ....... : CDDA\nEncoder ...... : LAME 3.97\nQuality ...... : VBRkbps 44.1khz 16-bit mp3\nTracks ....... : 30\nLength ....... : 208:08\nFilesize ..... : 333.60 Mb\n\nTracklist\n\nDisc 1:\n\n01. Sombreros Habaneros - Laukkaa Munahaukka (Pavel Svimba Remix)                                 06:31\n02. Psyke Machine - Törö och Lerso                                                                08:40\n03. Marvel Comic Talent - Anabol Stereoid (Blondiorkesteri Remix)                                 07:46\n04. DJ Sanna V - Reiv Träks                                                                       06:48\n05. Etukylän Nainen - Lars And The Real Girl                                                      06:33\n06. Mageet Maahiset - Kick The Elf                                                                06:16\n07. Pollen Sukkahousu - Peli Uhkaa Uhkapeliä                                                      05:22\n08. DJ Sanna V - The Broadband Pasuuna                                                            07:27\n09. Mirella - Teletappimaan Nörttikerho                                                           05:27\n10. Sombreros Habaneros - Laukkaa Munahaukka (Original Mix)                                       06:20\n\nTotal: 67:10\n\nDisc 2:\n\n01. Eternia - Väinämöinen Vetää Nappeja                                                           05:27\n02. Ernesti Erimieli - Mällää Mällit                                                              07:05\n03. Schmoozer - Kielioppia Apinoille (Aarniometsä Gangsta Edit)                                   05:26\n04. Mats-Q - Los Escudos Holas Bolas (Original Mix)                                               05:57\n05. Crazy Ho's & Leipomon Posse - Full Slicing                                                    07:48\n06. Psyke Machine - Humppa Se Soi Ja Se Soi                                                       08:29\n07. Harsh Realm - Erä Matka                                                                       08:33\n08. Mageet Maahiset - Puolihaltia                                                                 08:41\n09. Konitohtorisihteerit - Saharan Sairas Sepi (Pudasjärven Painajainen Remix)                    07:04\n10. Psyke Machine - Saatto Ollakin Hoito                                                          08:05\n\nTotal: 72:35\n\nDisc 3:\n\n01. Ernesti Erimieli - Poikkeavuus                                                                08:03\n02. Fuks Sake - My Horst Is Korst (Original Mix)                                                  06:42\n03. Mageet Maahiset - Karhun Epäillään Paskantaneen Metsään (Original Mix)                        07:45\n04. Kakkelin Pakkelit - Paris Hilton's Breastmilk (Vitun Deejiit Remix)                           07:02\n05. Schmoozer - Kielioppia Apinoille (Antiscarp Warriors Special Mashup Mix)                      05:33\n06. Funki Fisk vs Psyorganic Oranki - Saatana                                                     05:35\n07. Schmoozer - Nummelin, Kapanen, Selänne (Original Mix)                                         05:43\n08. Marvel Comic Talent - Anabol Stereoid (Kaivohuoneen Kiekuja Outdoor Metsäfestivaalimix)       07:18\n09. Skandinavian Skoude - Stikkaa Dörtsi Poseen (DJ Mortti Remix)                                 08:19\n10. Saikkone - Turparallii (Original Mix)                                                         06:23\n\nTotal: 68:23\n\n\n\nTotal Time: 208:08\n\nRelease Notes\n\nStoned Mursu Productions brings you this mega 3 \ndisc pack of the best tracks from our past \nreleases including various remixes and other gems.\n\n-- Underground Psychedelic Energy --\n\nGreetz to: UKHx, MiNiMAL"
+            },
+            {
+              "@content-type": "ascii",
+              "@size": "486",
+              "Name": "100-va-best_of_suomisaundi-cd1-2009-upe.m3u",
+              "Contents": "101-sombreros_habaneros-laukkaa_munahaukka__pavel_svimba_remix.mp3\n102-psyke_machine-toro_och_lerso.mp3\n103-marvel_comic_talent-anabol_stereoid__blondiorkesteri_remix.mp3\n104-dj_sanna_v-reiv_traks.mp3\n105-etukylan_nainen-lars_and_the_real_girl.mp3\n106-mageet_maahiset-kick_the_elf.mp3\n107-pollen_sukkahousu-peli_uhkaa_uhkapelia.mp3\n108-dj_sanna_v-the_broadband_pasuuna.mp3\n109-mirella-teletappimaan_norttikerho.mp3\n110-sombreros_habaneros-laukkaa_munahaukka__original_mix.mp3"
+            },
+            {
+              "@size": "10144980",
+              "@content-type": "binary",
+              "Name": "101-sombreros_habaneros-laukkaa_munahaukka__pavel_svimba_remix.mp3",
+              "ID3Tag": {
+                "Artist": "Sombreros Habaneros",
+                "Title": "Laukkaa Munahaukka (Pavel Svimba Remix)",
+                "Length": "391",
+                "Year": "2009",
+                "BPM": "146",
+                "Album": "Best Of Suomisaundi",
+                "Comment": "",
+                "Encoder": "Lame",
+                "Bitrate": "210",
+                "Tracknum": "0",
+                "Discnum": "0",
+                "Publisher": "Stoned Mursu Productions",
+                "Genre": "Suomisaundi"
+              }
+            },
+            {
+              "@size": "13915865",
+              "@content-type": "binary",
+              "Name": "102-psyke_machine-toro_och_lerso.mp3",
+              "ID3Tag": {
+                "Artist": "Psyke Machine",
+                "Title": "Törö och Lerso",
+                "Length": "520",
+                "Year": "2009",
+                "BPM": "148",
+                "Album": "Best Of Suomisaundi",
+                "Comment": "",
+                "Encoder": "Lame",
+                "Bitrate": "216",
+                "Tracknum": "1",
+                "Discnum": "0",
+                "Publisher": "Stoned Mursu Productions",
+                "Genre": "Suomisaundi"
+              }
+            },
+            {
+              "@size": "12365256",
+              "@content-type": "binary",
+              "Name": "103-marvel_comic_talent-anabol_stereoid__blondiorkesteri_remix.mp3",
+              "ID3Tag": {
+                "Artist": "Marvel Comic Talent",
+                "Title": "Anabol Stereoid (Blondiorkesteri Remix)",
+                "Length": "466",
+                "Year": "2009",
+                "BPM": "151",
+                "Album": "Best Of Suomisaundi",
+                "Comment": "",
+                "Encoder": "Lame",
+                "Bitrate": "214",
+                "Tracknum": "2",
+                "Discnum": "0",
+                "Publisher": "Stoned Mursu Productions",
+                "Genre": "Suomisaundi"
+              }
+            },
+            {
+              "@size": "11110786",
+              "@content-type": "binary",
+              "Name": "104-dj_sanna_v-reiv_traks.mp3",
+              "ID3Tag": {
+                "Artist": "DJ Sanna V",
+                "Title": "Reiv Träks",
+                "Length": "408",
+                "Year": "2009",
+                "BPM": "149",
+                "Album": "Best Of Suomisaundi",
+                "Comment": "",
+                "Encoder": "Lame",
+                "Bitrate": "220",
+                "Tracknum": "3",
+                "Discnum": "0",
+                "Publisher": "Stoned Mursu Productions",
+                "Genre": "Suomisaundi"
+              }
+            },
+            {
+              "@size": "11129440",
+              "@content-type": "binary",
+              "Name": "105-etukylan_nainen-lars_and_the_real_girl.mp3",
+              "ID3Tag": {
+                "Artist": "Etukylän Nainen",
+                "Title": "Lars And The Real Girl",
+                "Length": "393",
+                "Year": "2009",
+                "BPM": "141",
+                "Album": "Best Of Suomisaundi",
+                "Comment": "",
+                "Encoder": "Lame",
+                "Bitrate": "229",
+                "Tracknum": "4",
+                "Discnum": "0",
+                "Publisher": "Stoned Mursu Productions",
+                "Genre": "Suomisaundi"
+              }
+            },
+            {
+              "@size": "10274930",
+              "@content-type": "binary",
+              "Name": "106-mageet_maahiset-kick_the_elf.mp3",
+              "ID3Tag": {
+                "Artist": "Mageet Maahiset",
+                "Title": "Kick The Elf",
+                "Length": "376",
+                "Year": "2009",
+                "BPM": "140",
+                "Album": "Best Of Suomisaundi",
+                "Comment": "",
+                "Encoder": "Lame",
+                "Bitrate": "221",
+                "Tracknum": "5",
+                "Discnum": "0",
+                "Publisher": "Stoned Mursu Productions",
+                "Genre": "Suomisaundi"
+              }
+            },
+            {
+              "@size": "8533050",
+              "@content-type": "binary",
+              "Name": "107-pollen_sukkahousu-peli_uhkaa_uhkapelia.mp3",
+              "ID3Tag": {
+                "Artist": "Pollen Sukkahousu",
+                "Title": "Peli Uhkaa Uhkapeliä",
+                "Length": "322",
+                "Year": "2009",
+                "BPM": "141",
+                "Album": "Best Of Suomisaundi",
+                "Comment": "",
+                "Encoder": "Lame",
+                "Bitrate": "214",
+                "Tracknum": "6",
+                "Discnum": "0",
+                "Publisher": "Stoned Mursu Productions",
+                "Genre": "Suomisaundi"
+              }
+            },
+            {
+              "@size": "11384123",
+              "@content-type": "binary",
+              "Name": "108-dj_sanna_v-the_broadband_pasuuna.mp3",
+              "ID3Tag": {
+                "Artist": "DJ Sanna V",
+                "Title": "The Broadband Pasuuna",
+                "Length": "447",
+                "Year": "2009",
+                "BPM": "140",
+                "Album": "Best Of Suomisaundi",
+                "Comment": "",
+                "Encoder": "Lame",
+                "Bitrate": "206",
+                "Tracknum": "7",
+                "Discnum": "0",
+                "Publisher": "Stoned Mursu Productions",
+                "Genre": "Suomisaundi"
+              }
+            },
+            {
+              "@size": "8484112",
+              "@content-type": "binary",
+              "Name": "109-mirella-teletappimaan_norttikerho.mp3",
+              "ID3Tag": {
+                "Artist": "Mirella",
+                "Title": "Teletappimaan Nörttikerho",
+                "Length": "327",
+                "Year": "2009",
+                "BPM": "146",
+                "Album": "Best Of Suomisaundi",
+                "Comment": "",
+                "Encoder": "Lame",
+                "Bitrate": "210",
+                "Tracknum": "8",
+                "Discnum": "0",
+                "Publisher": "Stoned Mursu Productions",
+                "Genre": "Suomisaundi"
+              }
+            },
+            {
+              "@size": "10263278",
+              "@content-type": "binary",
+              "Name": "110-sombreros_habaneros-laukkaa_munahaukka__original_mix.mp3",
+              "ID3Tag": {
+                "Artist": "Sombreros Habaneros",
+                "Title": "Laukkaa Munahaukka (Original Mix)",
+                "Length": "380",
+                "Year": "2009",
+                "BPM": "149",
+                "Album": "Best Of Suomisaundi",
+                "Comment": "",
+                "Encoder": "Lame",
+                "Bitrate": "218",
+                "Tracknum": "9",
+                "Discnum": "0",
+                "Publisher": "Stoned Mursu Productions",
+                "Genre": "Suomisaundi"
+              }
+            },
+            {
+              "@content-type": "ascii",
+              "@size": "494",
+              "Name": "200-va-best_of_suomisaundi-cd2-2009-upe.m3u",
+              "Contents": "201-eternia-vainamoinen_vetaa_nappeja.mp3\n202-ernesti_erimieli-mallaa_mallit.mp3\n203-schmoozer-kielioppia_apinoille__aarniometsa_gangsta_edit.mp3\n204-mats-q-los_escudos_holas_bolas__original_mix.mp3\n205-crazy_hos_and_leipomon_posse-full_slicing.mp3\n206-psyke_machine-humppa_se_soi_ja_se_soi.mp3\n207-harsh_realm-era_matka.mp3\n208-mageet_maahiset-puolihaltia.mp3\n209-konitohtorisihteerit-saharan_sairas_sepi__pudasjarven_painajainen_remix.mp3\n210-psyke_machine-saatto_ollakin_hoito.mp3"
+            },
+            {
+              "@size": "8481378",
+              "@content-type": "binary",
+              "Name": "201-eternia-vainamoinen_vetaa_nappeja.mp3",
+              "ID3Tag": {
+                "Artist": "Eternia",
+                "Title": "Väinämöinen Vetää Nappeja",
+                "Length": "327",
+                "Year": "2009",
+                "BPM": "146",
+                "Album": "Best Of Suomisaundi",
+                "Comment": "",
+                "Encoder": "Lame",
+                "Bitrate": "210",
+                "Tracknum": "0",
+                "Discnum": "1",
+                "Publisher": "Stoned Mursu Productions",
+                "Genre": "Suomisaundi"
+              }
+            },
+            {
+              "@size": "11729387",
+              "@content-type": "binary",
+              "Name": "202-ernesti_erimieli-mallaa_mallit.mp3",
+              "ID3Tag": {
+                "Artist": "Ernesti Erimieli",
+                "Title": "Mällää Mällit",
+                "Length": "425",
+                "Year": "2009",
+                "BPM": "154",
+                "Album": "Best Of Suomisaundi",
+                "Comment": "",
+                "Encoder": "Lame",
+                "Bitrate": "223",
+                "Tracknum": "1",
+                "Discnum": "1",
+                "Publisher": "Stoned Mursu Productions",
+                "Genre": "Suomisaundi"
+              }
+            },
+            {
+              "@size": "8685671",
+              "@content-type": "binary",
+              "Name": "203-schmoozer-kielioppia_apinoille__aarniometsa_gangsta_edit.mp3",
+              "ID3Tag": {
+                "Artist": "Schmoozer",
+                "Title": "Kielioppia Apinoille (Aarniometsä Gangsta Edit)",
+                "Length": "326",
+                "Year": "2009",
+                "BPM": "154",
+                "Album": "Best Of Suomisaundi",
+                "Comment": "",
+                "Encoder": "Lame",
+                "Bitrate": "215",
+                "Tracknum": "2",
+                "Discnum": "1",
+                "Publisher": "Stoned Mursu Productions",
+                "Genre": "Suomisaundi"
+              }
+            },
+            {
+              "@size": "9481911",
+              "@content-type": "binary",
+              "Name": "204-mats-q-los_escudos_holas_bolas__original_mix.mp3",
+              "ID3Tag": {
+                "Artist": "Mats-Q",
+                "Title": "Los Escudos Holas Bolas (Original Mix)",
+                "Length": "357",
+                "Year": "2009",
+                "BPM": "147",
+                "Album": "Best Of Suomisaundi",
+                "Comment": "",
+                "Encoder": "Lame",
+                "Bitrate": "215",
+                "Tracknum": "3",
+                "Discnum": "1",
+                "Publisher": "Stoned Mursu Productions",
+                "Genre": "Suomisaundi"
+              }
+            },
+            {
+              "@size": "12360783",
+              "@content-type": "binary",
+              "Name": "205-crazy_hos_and_leipomon_posse-full_slicing.mp3",
+              "ID3Tag": {
+                "Artist": "Crazy Ho's & Leipomon Posse",
+                "Title": "Full Slicing",
+                "Length": "468",
+                "Year": "2009",
+                "BPM": "138",
+                "Album": "Best Of Suomisaundi",
+                "Comment": "",
+                "Encoder": "Lame",
+                "Bitrate": "213",
+                "Tracknum": "4",
+                "Discnum": "1",
+                "Publisher": "Stoned Mursu Productions",
+                "Genre": "Suomisaundi"
+              }
+            },
+            {
+              "@size": "13449785",
+              "@content-type": "binary",
+              "Name": "206-psyke_machine-humppa_se_soi_ja_se_soi.mp3",
+              "ID3Tag": {
+                "Artist": "Psyke Machine",
+                "Title": "Humppa Se Soi Ja Se Soi",
+                "Length": "509",
+                "Year": "2009",
+                "BPM": "138",
+                "Album": "Best Of Suomisaundi",
+                "Comment": "",
+                "Encoder": "Lame",
+                "Bitrate": "213",
+                "Tracknum": "5",
+                "Discnum": "1",
+                "Publisher": "Stoned Mursu Productions",
+                "Genre": "Suomisaundi"
+              }
+            },
+            {
+              "@size": "12830220",
+              "@content-type": "binary",
+              "Name": "207-harsh_realm-era_matka.mp3",
+              "ID3Tag": {
+                "Artist": "Harsh Realm",
+                "Title": "Erä Matka",
+                "Length": "513",
+                "Year": "2009",
+                "BPM": "150",
+                "Album": "Best Of Suomisaundi",
+                "Comment": "",
+                "Encoder": "Lame",
+                "Bitrate": "202",
+                "Tracknum": "6",
+                "Discnum": "1",
+                "Publisher": "Stoned Mursu Productions",
+                "Genre": "Suomisaundi"
+              }
+            },
+            {
+              "@size": "14437918",
+              "@content-type": "binary",
+              "Name": "208-mageet_maahiset-puolihaltia.mp3",
+              "ID3Tag": {
+                "Artist": "Mageet Maahiset",
+                "Title": "Puolihaltia",
+                "Length": "521",
+                "Year": "2009",
+                "BPM": "154",
+                "Album": "Best Of Suomisaundi",
+                "Comment": "",
+                "Encoder": "Lame",
+                "Bitrate": "224",
+                "Tracknum": "7",
+                "Discnum": "1",
+                "Publisher": "Stoned Mursu Productions",
+                "Genre": "Suomisaundi"
+              }
+            },
+            {
+              "@size": "10859656",
+              "@content-type": "binary",
+              "Name": "209-konitohtorisihteerit-saharan_sairas_sepi__pudasjarven_painajainen_remix.mp3",
+              "ID3Tag": {
+                "Artist": "Konitohtorisihteerit",
+                "Title": "Saharan Sairas Sepi (Pudasjärven Painajainen Remix)",
+                "Length": "424",
+                "Year": "2009",
+                "BPM": "144",
+                "Album": "Best Of Suomisaundi",
+                "Comment": "",
+                "Encoder": "Lame",
+                "Bitrate": "207",
+                "Tracknum": "8",
+                "Discnum": "1",
+                "Publisher": "Stoned Mursu Productions",
+                "Genre": "Suomisaundi"
+              }
+            },
+            {
+              "@size": "13084322",
+              "@content-type": "binary",
+              "Name": "210-psyke_machine-saatto_ollakin_hoito.mp3",
+              "ID3Tag": {
+                "Artist": "Psyke Machine",
+                "Title": "Saatto Ollakin Hoito",
+                "Length": "485",
+                "Year": "2009",
+                "BPM": "150",
+                "Album": "Best Of Suomisaundi",
+                "Comment": "",
+                "Encoder": "Lame",
+                "Bitrate": "218",
+                "Tracknum": "9",
+                "Discnum": "1",
+                "Publisher": "Stoned Mursu Productions",
+                "Genre": "Suomisaundi"
+              }
+            },
+            {
+              "@content-type": "ascii",
+              "@size": "633",
+              "Name": "300-va-best_of_suomisaundi-cd3-2009-upe.m3u",
+              "Contents": "301-ernesti_erimieli-poikkeavuus.mp3\n302-fuks_sake-my_horst_is_korst__original_mix.mp3\n303-mageet_maahiset-karhun_epaillaan_paskantaneen_metsaan__original_mix.mp3\n304-kakkelin_pakkelit-paris_hiltons_breastmilk__vitun_deejiit_remix.mp3\n305-schmoozer-kielioppia_apinoille__antiscarp_warriors_special_mashup_mix.mp3\n306-funki_fisk_vs_psyorganic_oranki-saatana.mp3\n307-schmoozer-nummelin,_kapanen,_selanne__original_mix.mp3\n308-marvel_comic_talent-anabol_stereoid__kaivohuoneen_kiekuja_outdoor_metsafestivaalimix.mp3\n309-skandinavian_skoude-stikkaa_dortsi_poseen__dj_mortti_remix.mp3\n310-saikkone-turparallii__original_mix.mp3"
+            },
+            {
+              "@size": "12743681",
+              "@content-type": "binary",
+              "Name": "301-ernesti_erimieli-poikkeavuus.mp3",
+              "ID3Tag": {
+                "Artist": "Ernesti Erimieli",
+                "Title": "Poikkeavuus",
+                "Length": "483",
+                "Year": "2009",
+                "BPM": "154",
+                "Album": "Best Of Suomisaundi",
+                "Comment": "",
+                "Encoder": "Lame",
+                "Bitrate": "213",
+                "Tracknum": "0",
+                "Discnum": "2",
+                "Publisher": "Stoned Mursu Productions",
+                "Genre": "Suomisaundi"
+              }
+            },
+            {
+              "@size": "10464125",
+              "@content-type": "binary",
+              "Name": "302-fuks_sake-my_horst_is_korst__original_mix.mp3",
+              "ID3Tag": {
+                "Artist": "Fuks Sake",
+                "Title": "My Horst Is Korst (Original Mix)",
+                "Length": "402",
+                "Year": "2009",
+                "BPM": "143",
+                "Album": "Best Of Suomisaundi",
+                "Comment": "",
+                "Encoder": "Lame",
+                "Bitrate": "210",
+                "Tracknum": "1",
+                "Discnum": "2",
+                "Publisher": "Stoned Mursu Productions",
+                "Genre": "Suomisaundi"
+              }
+            },
+            {
+              "@size": "12862543",
+              "@content-type": "binary",
+              "Name": "303-mageet_maahiset-karhun_epaillaan_paskantaneen_metsaan__original_mix.mp3",
+              "ID3Tag": {
+                "Artist": "Mageet Maahiset",
+                "Title": "Karhun Epäillään Paskantaneen Metsään (Original Mix)",
+                "Length": "465",
+                "Year": "2009",
+                "BPM": "148",
+                "Album": "Best Of Suomisaundi",
+                "Comment": "",
+                "Encoder": "Lame",
+                "Bitrate": "224",
+                "Tracknum": "2",
+                "Discnum": "2",
+                "Publisher": "Stoned Mursu Productions",
+                "Genre": "Suomisaundi"
+              }
+            },
+            {
+              "@size": "11546346",
+              "@content-type": "binary",
+              "Name": "304-kakkelin_pakkelit-paris_hiltons_breastmilk__vitun_deejiit_remix.mp3",
+              "ID3Tag": {
+                "Artist": "Kakkelin Pakkelit",
+                "Title": "Paris Hilton's Breastmilk (Vitun Deejiit Remix)",
+                "Length": "422",
+                "Year": "2009",
+                "BPM": "154",
+                "Album": "Best Of Suomisaundi",
+                "Comment": "",
+                "Encoder": "Lame",
+                "Bitrate": "221",
+                "Tracknum": "3",
+                "Discnum": "2",
+                "Publisher": "Stoned Mursu Productions",
+                "Genre": "Suomisaundi"
+              }
+            },
+            {
+              "@size": "8854895",
+              "@content-type": "binary",
+              "Name": "305-schmoozer-kielioppia_apinoille__antiscarp_warriors_special_mashup_mix.mp3",
+              "ID3Tag": {
+                "Artist": "Schmoozer",
+                "Title": "Kielioppia Apinoille (Antiscarp Warriors Special Mashup Mix)",
+                "Length": "333",
+                "Year": "2009",
+                "BPM": "144",
+                "Album": "Best Of Suomisaundi",
+                "Comment": "",
+                "Encoder": "Lame",
+                "Bitrate": "215",
+                "Tracknum": "4",
+                "Discnum": "2",
+                "Publisher": "Stoned Mursu Productions",
+                "Genre": "Suomisaundi"
+              }
+            },
+            {
+              "@size": "9147295",
+              "@content-type": "binary",
+              "Name": "306-funki_fisk_vs_psyorganic_oranki-saatana.mp3",
+              "ID3Tag": {
+                "Artist": "Funki Fisk vs Psyorganic Oranki",
+                "Title": "Saatana",
+                "Length": "335",
+                "Year": "2009",
+                "BPM": "149",
+                "Album": "Best Of Suomisaundi",
+                "Comment": "",
+                "Encoder": "Lame",
+                "Bitrate": "221",
+                "Tracknum": "5",
+                "Discnum": "2",
+                "Publisher": "Stoned Mursu Productions",
+                "Genre": "Suomisaundi"
+              }
+            },
+            {
+              "@size": "8920484",
+              "@content-type": "binary",
+              "Name": "307-schmoozer-nummelin,_kapanen,_selanne__original_mix.mp3",
+              "ID3Tag": {
+                "Artist": "Schmoozer",
+                "Title": "Nummelin, Kapanen, Selänne (Original Mix)",
+                "Length": "343",
+                "Year": "2009",
+                "BPM": "150",
+                "Album": "Best Of Suomisaundi",
+                "Comment": "",
+                "Encoder": "Lame",
+                "Bitrate": "210",
+                "Tracknum": "6",
+                "Discnum": "2",
+                "Publisher": "Stoned Mursu Productions",
+                "Genre": "Suomisaundi"
+              }
+            },
+            {
+              "@size": "11923140",
+              "@content-type": "binary",
+              "Name": "308-marvel_comic_talent-anabol_stereoid__kaivohuoneen_kiekuja_outdoor_metsafestivaalimix.mp3",
+              "ID3Tag": {
+                "Artist": "Marvel Comic Talent",
+                "Title": "Anabol Stereoid (Kaivohuoneen Kiekuja Outdoor Metsäfestivaalimix)",
+                "Length": "438",
+                "Year": "2009",
+                "BPM": "150",
+                "Album": "Best Of Suomisaundi",
+                "Comment": "",
+                "Encoder": "Lame",
+                "Bitrate": "220",
+                "Tracknum": "7",
+                "Discnum": "2",
+                "Publisher": "Stoned Mursu Productions",
+                "Genre": "Suomisaundi"
+              }
+            },
+            {
+              "@size": "13705399",
+              "@content-type": "binary",
+              "Name": "309-skandinavian_skoude-stikkaa_dortsi_poseen__dj_mortti_remix.mp3",
+              "ID3Tag": {
+                "Artist": "Skandinavian Skoude",
+                "Title": "Stikkaa Dörtsi Poseen (DJ Mortti Remix)",
+                "Length": "499",
+                "Year": "2009",
+                "BPM": "143",
+                "Album": "Best Of Suomisaundi",
+                "Comment": "",
+                "Encoder": "Lame",
+                "Bitrate": "222",
+                "Tracknum": "8",
+                "Discnum": "2",
+                "Publisher": "Stoned Mursu Productions",
+                "Genre": "Suomisaundi"
+              }
+            },
+            {
+              "@size": "10424738",
+              "@content-type": "binary",
+              "Name": "310-saikkone-turparallii__original_mix.mp3",
+              "ID3Tag": {
+                "Artist": "Saikkone",
+                "Title": "Turparallii (Original Mix)",
+                "Length": "383",
+                "Year": "2009",
+                "BPM": "154",
+                "Album": "Best Of Suomisaundi",
+                "Comment": "",
+                "Encoder": "Lame",
+                "Bitrate": "220",
+                "Tracknum": "9",
+                "Discnum": "2",
+                "Publisher": "Stoned Mursu Productions",
+                "Genre": "Suomisaundi"
+              }
+            }
+          ]
+        },
+        "Totalsize": "333599497"
+      },
+      {
+        "Flags": {
+          "Promo": "False",
+          "Retail": "True",
+          "Bootleg": "False",
+          "Live": "False",
+          "Mixed": "False"
+        },
+        "ReleaseSrc": "SMP004-DIGI",
+        "StoreDate": "19.6.2009",
+        "RipDate": "9.6.2009",
+        "Source": "Web",
+        "Name": "VA-Jannut_Soittaa_Psykee-WEB-2009-UPE",
+        "ReleaseGroup": "Underground Psychedelic Energy",
+        "Bitrate": "192",
+        "Format": "VBRkbps 44.1khz 16-bit mp3",
+        "FileSystem": {
+          "FSFile": [
+            {
+              "@content-type": "binary",
+              "@size": "351705",
+              "Name": "00-va-jannut_soittaa_psykee-web-2009-upe-front.jpg",
+              "ImageSrc": "C:\\CodeProjects\\ElektroMania\\Data\\GFX\\CoverImages\\Compilations\\jannutsoittaa_Large.jpg"
+            },
+            {
+              "@content-type": "ascii",
+              "@size": "1421",
+              "Name": "00-va-jannut_soittaa_psykee-web-2009-upe.m3u",
+              "Contents": "01-lentavat_luupaat-pastirol.mp3\n02-super_kopter-hampurin_kiima__erkko_porkkana_yokerho_mix.mp3\n03-lentavat_luupaat-hermosauhut.mp3\n04-skandinavian_skoude-stikkaa_dortsi_poseen__lyypekin_lumooja_special_haulikko_mix.mp3\n05-mats-q-los_escudos_holas_bolas__skandinavian_skoude_remix.mp3\n06-super_kopter-hampurin_kiima__original_mix.mp3\n07-vaara_niemi-osta_hevone.mp3\n08-luukuttaja-mimmit-nannin_nappylat.mp3\n09-mageet_maahiset-karhun_epaillaan_paskantaneen_metsaan__punainen_lanka_remake.mp3\n10-luukuttaja-mimmit-pump_the_perse.mp3\n11-luukuttaja-mimmit-lonnrot_sanoi.mp3\n12-velhon_nakki-rumpatikuppila__original_mix.mp3\n13-mutakarvakuono-korvakaytavavahti.mp3\n14-pollen_sukkahousu-muilutus.mp3\n15-pollen_sukkahousu-peli_uhkaa_uhkapelia.mp3\n16-konitohtorisihteerit-saharan_sairas_sepi__original_mix.mp3\n17-saikkone-turparallii__dj_sanna_v_vs_schmoozer_rework.mp3\n18-rekkalesbo_ja_kansikuvamies-noita_tuli_taloon.mp3\n19-crazy_hos_and_leipomon_posse-pannu_kakkua.mp3\n20-etukylan_nainen-firestorm_in_my_face.mp3\n21-mirella-ga_ga_gu_gu.mp3\n22-marvel_comic_talent-anabol_stereoid__original_mix.mp3\n23-psyke_machine-pelastaa_suomen_lahti,_sahti.mp3\n24-ernesti_erimieli-poikkeavuus.mp3\n25-velhon_nakki-rumpatikuppila__spugedelik_science_remix.mp3\n26-ernesti_erimieli-hullu_piisi__original_mix.mp3\n27-ernesti_erimieli-hullu_piisi__diskomies_remix.mp3\n28-ernesti_erimieli-jatka_loi.mp3\n29-rekkalesbo_ja_kansikuvamies-myrkkymetsa.mp3"
+            },
+            {
+              "@content-type": "ascii",
+              "@size": "1904",
+              "Name": "00-va-jannut_soittaa_psykee-web-2009-upe.sfv",
+              "Contents": "00-va-jannut_soittaa_psykee-web-2009-upe-front.jpg da42747a\n00-va-jannut_soittaa_psykee-web-2009-upe.m3u 93897817\n00-va-jannut_soittaa_psykee-web-2009-upe.sfv 3835d68e\n00-va-jannut_soittaa_psykee-web-2009-upe.nfo 02a567f9\n01-lentavat_luupaat-pastirol.mp3 641c77a8\n02-super_kopter-hampurin_kiima__erkko_porkkana_yokerho_mix.mp3 ce151929\n03-lentavat_luupaat-hermosauhut.mp3 8a774db3\n04-skandinavian_skoude-stikkaa_dortsi_poseen__lyypekin_lumooja_special_haulikko_mix.mp3 3265011e\n05-mats-q-los_escudos_holas_bolas__skandinavian_skoude_remix.mp3 fd6f1ca2\n06-super_kopter-hampurin_kiima__original_mix.mp3 4bf30eea\n07-vaara_niemi-osta_hevone.mp3 24051caa\n08-luukuttaja-mimmit-nannin_nappylat.mp3 9d1bea96\n09-mageet_maahiset-karhun_epaillaan_paskantaneen_metsaan__punainen_lanka_remake.mp3 2c31e4ff\n10-luukuttaja-mimmit-pump_the_perse.mp3 7fedc982\n11-luukuttaja-mimmit-lonnrot_sanoi.mp3 294c34d3\n12-velhon_nakki-rumpatikuppila__original_mix.mp3 3a39b6a5\n13-mutakarvakuono-korvakaytavavahti.mp3 500d9742\n14-pollen_sukkahousu-muilutus.mp3 cdc729ab\n15-pollen_sukkahousu-peli_uhkaa_uhkapelia.mp3 4ce56b03\n16-konitohtorisihteerit-saharan_sairas_sepi__original_mix.mp3 f6347105\n17-saikkone-turparallii__dj_sanna_v_vs_schmoozer_rework.mp3 d7976488\n18-rekkalesbo_ja_kansikuvamies-noita_tuli_taloon.mp3 e5ef3616\n19-crazy_hos_and_leipomon_posse-pannu_kakkua.mp3 c983f3d3\n20-etukylan_nainen-firestorm_in_my_face.mp3 02079fe4\n21-mirella-ga_ga_gu_gu.mp3 a9bcfd35\n22-marvel_comic_talent-anabol_stereoid__original_mix.mp3 fbbea114\n23-psyke_machine-pelastaa_suomen_lahti,_sahti.mp3 079cf145\n24-ernesti_erimieli-poikkeavuus.mp3 f44e5c98\n25-velhon_nakki-rumpatikuppila__spugedelik_science_remix.mp3 c1f63d94\n26-ernesti_erimieli-hullu_piisi__original_mix.mp3 1796a025\n27-ernesti_erimieli-hullu_piisi__diskomies_remix.mp3 95a7e1dd\n28-ernesti_erimieli-jatka_loi.mp3 f3db788d\n29-rekkalesbo_ja_kansikuvamies-myrkkymetsa.mp3 194a5763"
+            },
+            {
+              "@content-type": "ascii",
+              "@size": "3392",
+              "Name": "00-va-jannut_soittaa_psykee-web-2009-upe.nfo",
+              "Contents": "Ripdate ...... : 9.6.2009\nArtist ....... : VA\nTitle ........ : Jannut Soittaa Psykee\nLabel ........ : Stoned Mursu Productions\nCatalog ...... : SMP 004-DIGI\nGenre ........ : Suomisaundi\nType ......... : Compilation\nSource ....... : Web\nEncoder ...... : LAME 3.97\nQuality ...... : VBRkbps 44.1khz 16-bit mp3\nTracks ....... : 29\nLength ....... : 203:39\nFilesize ..... : 326.25 Mb\n\nTracklist\n\n01. Lentävät Luupäät - Pastirol                                                               07:13\n02. Super Kopter - Hampurin Kiima (Erkko Porkkana Yökerho Mix)                                08:34\n03. Lentävät Luupäät - Hermosauhut                                                            06:20\n04. Skandinavian Skoude - Stikkaa Dörtsi Poseen (Lyypekin Lumooja Special Haulikko Mix)       08:25\n05. Mats-Q - Los Escudos Holas Bolas (Skandinavian Skoude Remix)                              05:45\n06. Super Kopter - Hampurin Kiima (Original Mix)                                              08:43\n07. Väärä Niemi - Osta Hevone                                                                 07:04\n08. Luukuttaja-Mimmit - Nännin Näppylät                                                       06:28\n09. Mageet Maahiset - Karhun Epäillään Paskantaneen Metsään (Punainen Lanka Remake)           07:05\n10. Luukuttaja-Mimmit - Pump The Perse                                                        06:21\n11. Luukuttaja-Mimmit - Lönnrot Sanoi                                                         06:28\n12. Velhon Nakki - Rumpatikuppila (Original Mix)                                              06:26\n13. Mutakarvakuono - Korvakäytävävahti                                                        06:10\n14. Pollen Sukkahousu - Muilutus                                                              08:15\n15. Pollen Sukkahousu - Peli Uhkaa Uhkapeliä                                                  05:22\n16. Konitohtorisihteerit - Saharan Sairas Sepi (Original Mix)                                 07:58\n17. Saikkone - Turparallii (DJ Sanna V vs Schmoozer Rework)                                   05:53\n18. Rekkalesbo Ja Kansikuvamies - Noita tuli taloon                                           05:26\n19. Crazy Ho's & Leipomon Posse - Pannu Kakkua                                                08:37\n20. Etukylän Nainen - Firestorm In My Face                                                    08:20\n21. Mirella - Ga Ga Gu Gu                                                                     07:49\n22. Marvel Comic Talent - Anabol Stereoid (Original Mix)                                      06:09\n23. Psyke Machine - Pelastaa Suomen Lahti, Sahti                                              05:27\n24. Ernesti Erimieli - Poikkeavuus                                                            08:03\n25. Velhon Nakki - Rumpatikuppila (Spugedelik Science Remix)                                  08:39\n26. Ernesti Erimieli - Hullu Piisi (Original Mix)                                             05:14\n27. Ernesti Erimieli - Hullu Piisi (Diskomies Remix)                                          07:04\n28. Ernesti Erimieli - Jätkä Löi                                                              07:56\n29. Rekkalesbo Ja Kansikuvamies - Myrkkymetsä                                                 06:25\n\n\nTotal Time: 203:39\n\nRelease Notes\n\n\n\n-- Underground Psychedelic Energy --\n\nGreetz to: WTW, WAV, ASOT",
+              "ImageSrc": ""
+            },
+            {
+              "@size": "11930311",
+              "@content-type": "binary",
+              "Name": "01-lentavat_luupaat-pastirol.mp3",
+              "ID3Tag": {
+                "Artist": "Lentävät Luupäät",
+                "Title": "Pastirol",
+                "Length": "433",
+                "Year": "2009",
+                "BPM": "142",
+                "Album": "Jannut Soittaa Psykee",
+                "Comment": "",
+                "Encoder": "Lame",
+                "Bitrate": "223",
+                "Tracknum": "0",
+                "Discnum": "0",
+                "Publisher": "Stoned Mursu Productions",
+                "Genre": "Suomisaundi"
+              }
+            },
+            {
+              "@size": "13105225",
+              "@content-type": "binary",
+              "Name": "02-super_kopter-hampurin_kiima__erkko_porkkana_yokerho_mix.mp3",
+              "ID3Tag": {
+                "Artist": "Super Kopter",
+                "Title": "Hampurin Kiima (Erkko Porkkana Yökerho Mix)",
+                "Length": "514",
+                "Year": "2009",
+                "BPM": "151",
+                "Album": "Jannut Soittaa Psykee",
+                "Comment": "",
+                "Encoder": "Lame",
+                "Bitrate": "206",
+                "Tracknum": "1",
+                "Discnum": "0",
+                "Publisher": "Stoned Mursu Productions",
+                "Genre": "Suomisaundi"
+              }
+            },
+            {
+              "@size": "10021574",
+              "@content-type": "binary",
+              "Name": "03-lentavat_luupaat-hermosauhut.mp3",
+              "ID3Tag": {
+                "Artist": "Lentävät Luupäät",
+                "Title": "Hermosauhut",
+                "Length": "380",
+                "Year": "2009",
+                "BPM": "145",
+                "Album": "Jannut Soittaa Psykee",
+                "Comment": "",
+                "Encoder": "Lame",
+                "Bitrate": "213",
+                "Tracknum": "2",
+                "Discnum": "0",
+                "Publisher": "Stoned Mursu Productions",
+                "Genre": "Suomisaundi"
+              }
+            },
+            {
+              "@size": "13517406",
+              "@content-type": "binary",
+              "Name": "04-skandinavian_skoude-stikkaa_dortsi_poseen__lyypekin_lumooja_special_haulikko_mix.mp3",
+              "ID3Tag": {
+                "Artist": "Skandinavian Skoude",
+                "Title": "Stikkaa Dörtsi Poseen (Lyypekin Lumooja Special Haulikko Mix)",
+                "Length": "505",
+                "Year": "2009",
+                "BPM": "143",
+                "Album": "Jannut Soittaa Psykee",
+                "Comment": "",
+                "Encoder": "Lame",
+                "Bitrate": "216",
+                "Tracknum": "3",
+                "Discnum": "0",
+                "Publisher": "Stoned Mursu Productions",
+                "Genre": "Suomisaundi"
+              }
+            },
+            {
+              "@size": "9544805",
+              "@content-type": "binary",
+              "Name": "05-mats-q-los_escudos_holas_bolas__skandinavian_skoude_remix.mp3",
+              "ID3Tag": {
+                "Artist": "Mats-Q",
+                "Title": "Los Escudos Holas Bolas (Skandinavian Skoude Remix)",
+                "Length": "345",
+                "Year": "2009",
+                "BPM": "145",
+                "Album": "Jannut Soittaa Psykee",
+                "Comment": "",
+                "Encoder": "Lame",
+                "Bitrate": "224",
+                "Tracknum": "4",
+                "Discnum": "0",
+                "Publisher": "Stoned Mursu Productions",
+                "Genre": "Suomisaundi"
+              }
+            },
+            {
+              "@size": "13835846",
+              "@content-type": "binary",
+              "Name": "06-super_kopter-hampurin_kiima__original_mix.mp3",
+              "ID3Tag": {
+                "Artist": "Super Kopter",
+                "Title": "Hampurin Kiima (Original Mix)",
+                "Length": "523",
+                "Year": "2009",
+                "BPM": "140",
+                "Album": "Jannut Soittaa Psykee",
+                "Comment": "",
+                "Encoder": "Lame",
+                "Bitrate": "214",
+                "Tracknum": "5",
+                "Discnum": "0",
+                "Publisher": "Stoned Mursu Productions",
+                "Genre": "Suomisaundi"
+              }
+            },
+            {
+              "@size": "10897053",
+              "@content-type": "binary",
+              "Name": "07-vaara_niemi-osta_hevone.mp3",
+              "ID3Tag": {
+                "Artist": "Väärä Niemi",
+                "Title": "Osta Hevone",
+                "Length": "424",
+                "Year": "2009",
+                "BPM": "146",
+                "Album": "Jannut Soittaa Psykee",
+                "Comment": "",
+                "Encoder": "Lame",
+                "Bitrate": "208",
+                "Tracknum": "6",
+                "Discnum": "0",
+                "Publisher": "Stoned Mursu Productions",
+                "Genre": "Suomisaundi"
+              }
+            },
+            {
+              "@size": "9806407",
+              "@content-type": "binary",
+              "Name": "08-luukuttaja-mimmit-nannin_nappylat.mp3",
+              "ID3Tag": {
+                "Artist": "Luukuttaja-Mimmit",
+                "Title": "Nännin Näppylät",
+                "Length": "388",
+                "Year": "2009",
+                "BPM": "149",
+                "Album": "Jannut Soittaa Psykee",
+                "Comment": "",
+                "Encoder": "Lame",
+                "Bitrate": "204",
+                "Tracknum": "7",
+                "Discnum": "0",
+                "Publisher": "Stoned Mursu Productions",
+                "Genre": "Suomisaundi"
+              }
+            },
+            {
+              "@size": "11760909",
+              "@content-type": "binary",
+              "Name": "09-mageet_maahiset-karhun_epaillaan_paskantaneen_metsaan__punainen_lanka_remake.mp3",
+              "ID3Tag": {
+                "Artist": "Mageet Maahiset",
+                "Title": "Karhun Epäillään Paskantaneen Metsään (Punainen Lanka Remake)",
+                "Length": "425",
+                "Year": "2009",
+                "BPM": "150",
+                "Album": "Jannut Soittaa Psykee",
+                "Comment": "",
+                "Encoder": "Lame",
+                "Bitrate": "224",
+                "Tracknum": "8",
+                "Discnum": "0",
+                "Publisher": "Stoned Mursu Productions",
+                "Genre": "Suomisaundi"
+              }
+            },
+            {
+              "@size": "10060353",
+              "@content-type": "binary",
+              "Name": "10-luukuttaja-mimmit-pump_the_perse.mp3",
+              "ID3Tag": {
+                "Artist": "Luukuttaja-Mimmit",
+                "Title": "Pump The Perse",
+                "Length": "381",
+                "Year": "2009",
+                "BPM": "143",
+                "Album": "Jannut Soittaa Psykee",
+                "Comment": "",
+                "Encoder": "Lame",
+                "Bitrate": "213",
+                "Tracknum": "9",
+                "Discnum": "0",
+                "Publisher": "Stoned Mursu Productions",
+                "Genre": "Suomisaundi"
+              }
+            },
+            {
+              "@size": "10348346",
+              "@content-type": "binary",
+              "Name": "11-luukuttaja-mimmit-lonnrot_sanoi.mp3",
+              "ID3Tag": {
+                "Artist": "Luukuttaja-Mimmit",
+                "Title": "Lönnrot Sanoi",
+                "Length": "388",
+                "Year": "2009",
+                "BPM": "142",
+                "Album": "Jannut Soittaa Psykee",
+                "Comment": "",
+                "Encoder": "Lame",
+                "Bitrate": "216",
+                "Tracknum": "10",
+                "Discnum": "0",
+                "Publisher": "Stoned Mursu Productions",
+                "Genre": "Suomisaundi"
+              }
+            },
+            {
+              "@size": "10165777",
+              "@content-type": "binary",
+              "Name": "12-velhon_nakki-rumpatikuppila__original_mix.mp3",
+              "ID3Tag": {
+                "Artist": "Velhon Nakki",
+                "Title": "Rumpatikuppila (Original Mix)",
+                "Length": "386",
+                "Year": "2009",
+                "BPM": "144",
+                "Album": "Jannut Soittaa Psykee",
+                "Comment": "",
+                "Encoder": "Lame",
+                "Bitrate": "213",
+                "Tracknum": "11",
+                "Discnum": "0",
+                "Publisher": "Stoned Mursu Productions",
+                "Genre": "Suomisaundi"
+              }
+            },
+            {
+              "@size": "10649687",
+              "@content-type": "binary",
+              "Name": "13-mutakarvakuono-korvakaytavavahti.mp3",
+              "ID3Tag": {
+                "Artist": "Mutakarvakuono",
+                "Title": "Korvakäytävävahti",
+                "Length": "370",
+                "Year": "2009",
+                "BPM": "153",
+                "Album": "Jannut Soittaa Psykee",
+                "Comment": "",
+                "Encoder": "Lame",
+                "Bitrate": "233",
+                "Tracknum": "12",
+                "Discnum": "0",
+                "Publisher": "Stoned Mursu Productions",
+                "Genre": "Suomisaundi"
+              }
+            },
+            {
+              "@size": "13612164",
+              "@content-type": "binary",
+              "Name": "14-pollen_sukkahousu-muilutus.mp3",
+              "ID3Tag": {
+                "Artist": "Pollen Sukkahousu",
+                "Title": "Muilutus",
+                "Length": "495",
+                "Year": "2009",
+                "BPM": "144",
+                "Album": "Jannut Soittaa Psykee",
+                "Comment": "",
+                "Encoder": "Lame",
+                "Bitrate": "222",
+                "Tracknum": "13",
+                "Discnum": "0",
+                "Publisher": "Stoned Mursu Productions",
+                "Genre": "Suomisaundi"
+              }
+            },
+            {
+              "@size": "8133140",
+              "@content-type": "binary",
+              "Name": "15-pollen_sukkahousu-peli_uhkaa_uhkapelia.mp3",
+              "ID3Tag": {
+                "Artist": "Pollen Sukkahousu",
+                "Title": "Peli Uhkaa Uhkapeliä",
+                "Length": "322",
+                "Year": "2009",
+                "BPM": "141",
+                "Album": "Jannut Soittaa Psykee",
+                "Comment": "",
+                "Encoder": "Lame",
+                "Bitrate": "204",
+                "Tracknum": "14",
+                "Discnum": "0",
+                "Publisher": "Stoned Mursu Productions",
+                "Genre": "Suomisaundi"
+              }
+            },
+            {
+              "@size": "12776359",
+              "@content-type": "binary",
+              "Name": "16-konitohtorisihteerit-saharan_sairas_sepi__original_mix.mp3",
+              "ID3Tag": {
+                "Artist": "Konitohtorisihteerit",
+                "Title": "Saharan Sairas Sepi (Original Mix)",
+                "Length": "478",
+                "Year": "2009",
+                "BPM": "150",
+                "Album": "Jannut Soittaa Psykee",
+                "Comment": "",
+                "Encoder": "Lame",
+                "Bitrate": "216",
+                "Tracknum": "15",
+                "Discnum": "0",
+                "Publisher": "Stoned Mursu Productions",
+                "Genre": "Suomisaundi"
+              }
+            },
+            {
+              "@size": "9419124",
+              "@content-type": "binary",
+              "Name": "17-saikkone-turparallii__dj_sanna_v_vs_schmoozer_rework.mp3",
+              "ID3Tag": {
+                "Artist": "Saikkone",
+                "Title": "Turparallii (DJ Sanna V vs Schmoozer Rework)",
+                "Length": "353",
+                "Year": "2009",
+                "BPM": "139",
+                "Album": "Jannut Soittaa Psykee",
+                "Comment": "",
+                "Encoder": "Lame",
+                "Bitrate": "215",
+                "Tracknum": "16",
+                "Discnum": "0",
+                "Publisher": "Stoned Mursu Productions",
+                "Genre": "Suomisaundi"
+              }
+            },
+            {
+              "@size": "8785621",
+              "@content-type": "binary",
+              "Name": "18-rekkalesbo_ja_kansikuvamies-noita_tuli_taloon.mp3",
+              "ID3Tag": {
+                "Artist": "Rekkalesbo Ja Kansikuvamies",
+                "Title": "Noita tuli taloon",
+                "Length": "326",
+                "Year": "2009",
+                "BPM": "152",
+                "Album": "Jannut Soittaa Psykee",
+                "Comment": "",
+                "Encoder": "Lame",
+                "Bitrate": "218",
+                "Tracknum": "17",
+                "Discnum": "0",
+                "Publisher": "Stoned Mursu Productions",
+                "Genre": "Suomisaundi"
+              }
+            },
+            {
+              "@size": "14252644",
+              "@content-type": "binary",
+              "Name": "19-crazy_hos_and_leipomon_posse-pannu_kakkua.mp3",
+              "ID3Tag": {
+                "Artist": "Crazy Ho's & Leipomon Posse",
+                "Title": "Pannu Kakkua",
+                "Length": "517",
+                "Year": "2009",
+                "BPM": "151",
+                "Album": "Jannut Soittaa Psykee",
+                "Comment": "",
+                "Encoder": "Lame",
+                "Bitrate": "223",
+                "Tracknum": "18",
+                "Discnum": "0",
+                "Publisher": "Stoned Mursu Productions",
+                "Genre": "Suomisaundi"
+              }
+            },
+            {
+              "@size": "12921180",
+              "@content-type": "binary",
+              "Name": "20-etukylan_nainen-firestorm_in_my_face.mp3",
+              "ID3Tag": {
+                "Artist": "Etukylän Nainen",
+                "Title": "Firestorm In My Face",
+                "Length": "500",
+                "Year": "2009",
+                "BPM": "145",
+                "Album": "Jannut Soittaa Psykee",
+                "Comment": "",
+                "Encoder": "Lame",
+                "Bitrate": "209",
+                "Tracknum": "19",
+                "Discnum": "0",
+                "Publisher": "Stoned Mursu Productions",
+                "Genre": "Suomisaundi"
+              }
+            },
+            {
+              "@size": "12649063",
+              "@content-type": "binary",
+              "Name": "21-mirella-ga_ga_gu_gu.mp3",
+              "ID3Tag": {
+                "Artist": "Mirella",
+                "Title": "Ga Ga Gu Gu",
+                "Length": "469",
+                "Year": "2009",
+                "BPM": "153",
+                "Album": "Jannut Soittaa Psykee",
+                "Comment": "",
+                "Encoder": "Lame",
+                "Bitrate": "218",
+                "Tracknum": "20",
+                "Discnum": "0",
+                "Publisher": "Stoned Mursu Productions",
+                "Genre": "Suomisaundi"
+              }
+            },
+            {
+              "@size": "9669253",
+              "@content-type": "binary",
+              "Name": "22-marvel_comic_talent-anabol_stereoid__original_mix.mp3",
+              "ID3Tag": {
+                "Artist": "Marvel Comic Talent",
+                "Title": "Anabol Stereoid (Original Mix)",
+                "Length": "369",
+                "Year": "2009",
+                "BPM": "139",
+                "Album": "Jannut Soittaa Psykee",
+                "Comment": "",
+                "Encoder": "Lame",
+                "Bitrate": "212",
+                "Tracknum": "21",
+                "Discnum": "0",
+                "Publisher": "Stoned Mursu Productions",
+                "Genre": "Suomisaundi"
+              }
+            },
+            {
+              "@size": "9337606",
+              "@content-type": "binary",
+              "Name": "23-psyke_machine-pelastaa_suomen_lahti,_sahti.mp3",
+              "ID3Tag": {
+                "Artist": "Psyke Machine",
+                "Title": "Pelastaa Suomen Lahti, Sahti",
+                "Length": "327",
+                "Year": "2009",
+                "BPM": "142",
+                "Album": "Jannut Soittaa Psykee",
+                "Comment": "",
+                "Encoder": "Lame",
+                "Bitrate": "231",
+                "Tracknum": "22",
+                "Discnum": "0",
+                "Publisher": "Stoned Mursu Productions",
+                "Genre": "Suomisaundi"
+              }
+            },
+            {
+              "@size": "12655733",
+              "@content-type": "binary",
+              "Name": "24-ernesti_erimieli-poikkeavuus.mp3",
+              "ID3Tag": {
+                "Artist": "Ernesti Erimieli",
+                "Title": "Poikkeavuus",
+                "Length": "483",
+                "Year": "2009",
+                "BPM": "154",
+                "Album": "Jannut Soittaa Psykee",
+                "Comment": "",
+                "Encoder": "Lame",
+                "Bitrate": "212",
+                "Tracknum": "23",
+                "Discnum": "0",
+                "Publisher": "Stoned Mursu Productions",
+                "Genre": "Suomisaundi"
+              }
+            },
+            {
+              "@size": "13208167",
+              "@content-type": "binary",
+              "Name": "25-velhon_nakki-rumpatikuppila__spugedelik_science_remix.mp3",
+              "ID3Tag": {
+                "Artist": "Velhon Nakki",
+                "Title": "Rumpatikuppila (Spugedelik Science Remix)",
+                "Length": "519",
+                "Year": "2009",
+                "BPM": "143",
+                "Album": "Jannut Soittaa Psykee",
+                "Comment": "",
+                "Encoder": "Lame",
+                "Bitrate": "206",
+                "Tracknum": "24",
+                "Discnum": "0",
+                "Publisher": "Stoned Mursu Productions",
+                "Genre": "Suomisaundi"
+              }
+            },
+            {
+              "@size": "8449208",
+              "@content-type": "binary",
+              "Name": "26-ernesti_erimieli-hullu_piisi__original_mix.mp3",
+              "ID3Tag": {
+                "Artist": "Ernesti Erimieli",
+                "Title": "Hullu Piisi (Original Mix)",
+                "Length": "314",
+                "Year": "2009",
+                "BPM": "153",
+                "Album": "Jannut Soittaa Psykee",
+                "Comment": "",
+                "Encoder": "Lame",
+                "Bitrate": "217",
+                "Tracknum": "25",
+                "Discnum": "0",
+                "Publisher": "Stoned Mursu Productions",
+                "Genre": "Suomisaundi"
+              }
+            },
+            {
+              "@size": "11169275",
+              "@content-type": "binary",
+              "Name": "27-ernesti_erimieli-hullu_piisi__diskomies_remix.mp3",
+              "ID3Tag": {
+                "Artist": "Ernesti Erimieli",
+                "Title": "Hullu Piisi (Diskomies Remix)",
+                "Length": "424",
+                "Year": "2009",
+                "BPM": "145",
+                "Album": "Jannut Soittaa Psykee",
+                "Comment": "",
+                "Encoder": "Lame",
+                "Bitrate": "213",
+                "Tracknum": "26",
+                "Discnum": "0",
+                "Publisher": "Stoned Mursu Productions",
+                "Genre": "Suomisaundi"
+              }
+            },
+            {
+              "@size": "12779381",
+              "@content-type": "binary",
+              "Name": "28-ernesti_erimieli-jatka_loi.mp3",
+              "ID3Tag": {
+                "Artist": "Ernesti Erimieli",
+                "Title": "Jätkä Löi",
+                "Length": "476",
+                "Year": "2009",
+                "BPM": "149",
+                "Album": "Jannut Soittaa Psykee",
+                "Comment": "",
+                "Encoder": "Lame",
+                "Bitrate": "217",
+                "Tracknum": "27",
+                "Discnum": "0",
+                "Publisher": "Stoned Mursu Productions",
+                "Genre": "Suomisaundi"
+              }
+            },
+            {
+              "@size": "10784542",
+              "@content-type": "binary",
+              "Name": "29-rekkalesbo_ja_kansikuvamies-myrkkymetsa.mp3",
+              "ID3Tag": {
+                "Artist": "Rekkalesbo Ja Kansikuvamies",
+                "Title": "Myrkkymetsä",
+                "Length": "385",
+                "Year": "2009",
+                "BPM": "150",
+                "Album": "Jannut Soittaa Psykee",
+                "Comment": "",
+                "Encoder": "Lame",
+                "Bitrate": "226",
+                "Tracknum": "28",
+                "Discnum": "0",
+                "Publisher": "Stoned Mursu Productions",
+                "Genre": "Suomisaundi"
+              }
+            }
+          ]
+        },
+        "Totalsize": "326246159"
+      },
+      {
+        "Flags": {
+          "Promo": "False",
+          "Retail": "False",
+          "Bootleg": "False",
+          "Live": "False",
+          "Mixed": "False"
+        },
+        "ReleaseSrc": "UHC001CD",
+        "StoreDate": "22.5.2008",
+        "RipDate": "10.6.2009",
+        "Source": "CDDA",
+        "Name": "Hartkore_Viruz-Het_Liefdes_Gedicht-2CD-2008-(UHC001CD)-SQ",
+        "ReleaseGroup": "Swiss Quality",
+        "Bitrate": "192",
+        "Format": "VBRkbps 44.1khz 16-bit mp3",
+        "FileSystem": {
+          "FSFile": [
+            {
+              "@content-type": "ascii",
+              "@size": "826",
+              "Name": "000-hartkore_viruz-het_liefdes_gedicht-2cd-2008-(uhc001cd)-sq.m3u",
+              "Contents": "101-hartkore_viruz-die_nigga_die.mp3\n102-hartkore_viruz-serial_killers_on_the_loose.mp3\n103-hartkore_viruz-urban_skeleton.mp3\n104-hartkore_viruz-niggerism.mp3\n105-hartkore_viruz-bitches_yelling.mp3\n106-hartkore_viruz-harder_than_your_penis.mp3\n107-hartkore_viruz-delete_the_pain.mp3\n108-hartkore_viruz-do_or_die.mp3\n109-hartkore_viruz-rip_the_cut.mp3\n201-hartkore_viruz-do_or_die__hardcore_commando_remix.mp3\n202-hartkore_viruz-bitches_yelling__reliever_remix.mp3\n203-hartkore_viruz-bitches_yelling__boy_cot_remix.mp3\n204-hartkore_viruz-niggerism__babylon_whorez_remix.mp3\n205-hartkore_viruz-urban_skeleton__aggroman_remix.mp3\n206-hartkore_viruz-urban_skeleton__euromasters_remix.mp3\n207-hartkore_viruz-serial_killers_on_the_loose__too_many_niggers_dub_mix.mp3\n208-hartkore_viruz-urban_skeleton__de_euromasteers_vocal_mix.mp3",
+              "ImageSrc": ""
+            },
+            {
+              "@content-type": "ascii",
+              "@size": "1354",
+              "Name": "000-hartkore_viruz-het_liefdes_gedicht-2cd-2008-(uhc001cd)-sq.sfv",
+              "Contents": "000-hartkore_viruz-het_liefdes_gedicht-2cd-2008-(uhc001cd)-sq.m3u 26f462a4\n000-hartkore_viruz-het_liefdes_gedicht-2cd-2008-(uhc001cd)-sq.sfv 285e37fc\n000-hartkore_viruz-het_liefdes_gedicht-2cd-2008-(uhc001cd)-sq.nfo c48a6611\n100-hartkore_viruz-het_liefdes_gedicht-cd1-2008-(uhc001cd)-sq.m3u 92dccd8b\n101-hartkore_viruz-die_nigga_die.mp3 9a016a29\n102-hartkore_viruz-serial_killers_on_the_loose.mp3 58f93b54\n103-hartkore_viruz-urban_skeleton.mp3 5da91cb3\n104-hartkore_viruz-niggerism.mp3 43ed8dbd\n105-hartkore_viruz-bitches_yelling.mp3 b927b37d\n106-hartkore_viruz-harder_than_your_penis.mp3 258d17c2\n107-hartkore_viruz-delete_the_pain.mp3 5b3c2059\n108-hartkore_viruz-do_or_die.mp3 6efee6e2\n109-hartkore_viruz-rip_the_cut.mp3 623f99c9\n200-hartkore_viruz-het_liefdes_gedicht-cd2-2008-(uhc001cd)-sq.m3u 3d464892\n201-hartkore_viruz-do_or_die__hardcore_commando_remix.mp3 153be08a\n202-hartkore_viruz-bitches_yelling__reliever_remix.mp3 bc2f0eeb\n203-hartkore_viruz-bitches_yelling__boy_cot_remix.mp3 e295f42a\n204-hartkore_viruz-niggerism__babylon_whorez_remix.mp3 0ff3eab2\n205-hartkore_viruz-urban_skeleton__aggroman_remix.mp3 1bace121\n206-hartkore_viruz-urban_skeleton__euromasters_remix.mp3 e1caddbf\n207-hartkore_viruz-serial_killers_on_the_loose__too_many_niggers_dub_mix.mp3 57e83cec\n208-hartkore_viruz-urban_skeleton__de_euromasteers_vocal_mix.mp3 cfb50f55",
+              "ImageSrc": ""
+            },
+            {
+              "@content-type": "ascii",
+              "@size": "2014",
+              "Name": "000-hartkore_viruz-het_liefdes_gedicht-2cd-2008-(uhc001cd)-sq.nfo",
+              "Contents": "Ripdate ...... : 10.6.2009\nArtist ....... : Hartkore Viruz\nTitle ........ : Het Liefdes Gedicht\nLabel ........ : United Hardcore Hippies\nCatalog ...... : UHC 001 CD\nGenre ........ : Speedcore\nType ......... : Album\nSource ....... : CDDA\nEncoder ...... : LAME 3.97\nQuality ...... : VBRkbps 44.1khz 16-bit mp3\nTracks ....... : 17\nLength ....... : 102:23\nFilesize ..... : 164.26 Mb\n   \n     S w i s s                               S w i s s\nQUALiTY                                         QUALiTY\n\n              Only The Best in Gabba Noize\n\nR e l e a s e  n o t e s\n\n   Hartkore Viruz presents her latest speedcore \n   album, Het Liefdes Gedicht. This album is the \n   first one from the artist.\n\nT r a c k  l i s t\n\n   Disc 1:\n\n   01. Die Nigga Die                                             07:03\n   02. Serial Killers On The Loose                               05:01\n   03. Urban Skeleton                                            07:33\n   04. Niggerism                                                 04:26\n   05. Bitches Yelling                                           03:14\n   06. Harder Than Your Penis                                    06:02\n   07. Delete The Pain                                           04:58\n   08. Do Or Die                                                 06:09\n   09. Rip The Cut                                               06:21\n\n   Total: 50:47\n\n   Disc 2:\n\n   01. Do Or Die (Hardcore Commando Remix)                       07:24\n   02. Bitches Yelling (Reliever Remix)                          07:44\n   03. Bitches Yelling (Boy Cot Remix)                           05:57\n   04. Niggerism (Babylon Whorez Remix)                          06:11\n   05. Urban Skeleton (Aggroman Remix)                           07:12\n   06. Urban Skeleton (Euromasters Remix)                        04:59\n   07. Serial Killers On The Loose (Too Many Niggers Dub Mix)    06:16\n   08. Urban Skeleton (De Euromasteers Vocal Mix)                05:53\n\n   Total: 51:36\n\n\n\nG r e e t z \n\n   WTW, gEm, USF",
+              "ImageSrc": ""
+            },
+            {
+              "@content-type": "ascii",
+              "@size": "360",
+              "Name": "100-hartkore_viruz-het_liefdes_gedicht-cd1-2008-(uhc001cd)-sq.m3u",
+              "Contents": "101-hartkore_viruz-die_nigga_die.mp3\n102-hartkore_viruz-serial_killers_on_the_loose.mp3\n103-hartkore_viruz-urban_skeleton.mp3\n104-hartkore_viruz-niggerism.mp3\n105-hartkore_viruz-bitches_yelling.mp3\n106-hartkore_viruz-harder_than_your_penis.mp3\n107-hartkore_viruz-delete_the_pain.mp3\n108-hartkore_viruz-do_or_die.mp3\n109-hartkore_viruz-rip_the_cut.mp3"
+            },
+            {
+              "@size": "11803593",
+              "@content-type": "binary",
+              "Name": "101-hartkore_viruz-die_nigga_die.mp3",
+              "ID3Tag": {
+                "Artist": "Hartkore Viruz",
+                "Title": "Die Nigga Die",
+                "Length": "423",
+                "Year": "2004",
+                "BPM": "183",
+                "Album": "Het Liefdes Gedicht",
+                "Comment": "Swiss Quality Rules da Scene!",
+                "Encoder": "Lame",
+                "Bitrate": "226",
+                "Tracknum": "0",
+                "Discnum": "0",
+                "Publisher": "United Hardcore Hippies",
+                "Genre": "Speedcore"
+              },
+              "ImageSrc": ""
+            },
+            {
+              "@size": "8059499",
+              "@content-type": "binary",
+              "Name": "102-hartkore_viruz-serial_killers_on_the_loose.mp3",
+              "ID3Tag": {
+                "Artist": "Hartkore Viruz",
+                "Title": "Serial Killers On The Loose",
+                "Length": "301",
+                "Year": "2005",
+                "BPM": "281",
+                "Album": "Het Liefdes Gedicht",
+                "Comment": "Swiss Quality Rules da Scene!",
+                "Encoder": "Lame",
+                "Bitrate": "216",
+                "Tracknum": "1",
+                "Discnum": "0",
+                "Publisher": "United Hardcore Hippies",
+                "Genre": "Speedcore"
+              },
+              "ImageSrc": ""
+            },
+            {
+              "@size": "11779036",
+              "@content-type": "binary",
+              "Name": "103-hartkore_viruz-urban_skeleton.mp3",
+              "ID3Tag": {
+                "Artist": "Hartkore Viruz",
+                "Title": "Urban Skeleton",
+                "Length": "453",
+                "Year": "2006",
+                "BPM": "254",
+                "Album": "Het Liefdes Gedicht",
+                "Comment": "Swiss Quality Rules da Scene!",
+                "Encoder": "Lame",
+                "Bitrate": "210",
+                "Tracknum": "2",
+                "Discnum": "0",
+                "Publisher": "United Hardcore Hippies",
+                "Genre": "Speedcore"
+              },
+              "ImageSrc": ""
+            },
+            {
+              "@size": "6570294",
+              "@content-type": "binary",
+              "Name": "104-hartkore_viruz-niggerism.mp3",
+              "ID3Tag": {
+                "Artist": "Hartkore Viruz",
+                "Title": "Niggerism",
+                "Length": "266",
+                "Year": "2007",
+                "BPM": "306",
+                "Album": "Het Liefdes Gedicht",
+                "Comment": "Swiss Quality Rules da Scene!",
+                "Encoder": "Lame",
+                "Bitrate": "200",
+                "Tracknum": "3",
+                "Discnum": "0",
+                "Publisher": "United Hardcore Hippies",
+                "Genre": "Speedcore"
+              }
+            },
+            {
+              "@size": "4837678",
+              "@content-type": "binary",
+              "Name": "105-hartkore_viruz-bitches_yelling.mp3",
+              "ID3Tag": {
+                "Artist": "Hartkore Viruz",
+                "Title": "Bitches Yelling",
+                "Length": "194",
+                "Year": "2007",
+                "BPM": "232",
+                "Album": "Het Liefdes Gedicht",
+                "Comment": "Swiss Quality Rules da Scene!",
+                "Encoder": "Lame",
+                "Bitrate": "202",
+                "Tracknum": "4",
+                "Discnum": "0",
+                "Publisher": "United Hardcore Hippies",
+                "Genre": "Speedcore"
+              },
+              "ImageSrc": ""
+            },
+            {
+              "@size": "9829064",
+              "@content-type": "binary",
+              "Name": "106-hartkore_viruz-harder_than_your_penis.mp3",
+              "ID3Tag": {
+                "Artist": "Hartkore Viruz",
+                "Title": "Harder Than Your Penis",
+                "Length": "362",
+                "Year": "2005",
+                "BPM": "237",
+                "Album": "Het Liefdes Gedicht",
+                "Comment": "Swiss Quality Rules da Scene!",
+                "Encoder": "Lame",
+                "Bitrate": "219",
+                "Tracknum": "5",
+                "Discnum": "0",
+                "Publisher": "United Hardcore Hippies",
+                "Genre": "Speedcore"
+              }
+            },
+            {
+              "@size": "7886208",
+              "@content-type": "binary",
+              "Name": "107-hartkore_viruz-delete_the_pain.mp3",
+              "ID3Tag": {
+                "Artist": "Hartkore Viruz",
+                "Title": "Delete The Pain",
+                "Length": "298",
+                "Year": "2008",
+                "BPM": "202",
+                "Album": "Het Liefdes Gedicht",
+                "Comment": "Swiss Quality Rules da Scene!",
+                "Encoder": "Lame",
+                "Bitrate": "214",
+                "Tracknum": "6",
+                "Discnum": "0",
+                "Publisher": "United Hardcore Hippies",
+                "Genre": "Speedcore"
+              },
+              "ImageSrc": ""
+            },
+            {
+              "@size": "10170451",
+              "@content-type": "binary",
+              "Name": "108-hartkore_viruz-do_or_die.mp3",
+              "ID3Tag": {
+                "Artist": "Hartkore Viruz",
+                "Title": "Do Or Die",
+                "Length": "369",
+                "Year": "2005",
+                "BPM": "236",
+                "Album": "Het Liefdes Gedicht",
+                "Comment": "Swiss Quality Rules da Scene!",
+                "Encoder": "Lame",
+                "Bitrate": "223",
+                "Tracknum": "7",
+                "Discnum": "0",
+                "Publisher": "United Hardcore Hippies",
+                "Genre": "Speedcore"
+              }
+            },
+            {
+              "@size": "10531969",
+              "@content-type": "binary",
+              "Name": "109-hartkore_viruz-rip_the_cut.mp3",
+              "ID3Tag": {
+                "Artist": "Hartkore Viruz",
+                "Title": "Rip The Cut",
+                "Length": "381",
+                "Year": "2004",
+                "BPM": "204",
+                "Album": "Het Liefdes Gedicht",
+                "Comment": "Swiss Quality Rules da Scene!",
+                "Encoder": "Lame",
+                "Bitrate": "223",
+                "Tracknum": "8",
+                "Discnum": "0",
+                "Publisher": "United Hardcore Hippies",
+                "Genre": "Speedcore"
+              },
+              "ImageSrc": ""
+            },
+            {
+              "@content-type": "ascii",
+              "@size": "483",
+              "Name": "200-hartkore_viruz-het_liefdes_gedicht-cd2-2008-(uhc001cd)-sq.m3u",
+              "Contents": "201-hartkore_viruz-do_or_die__hardcore_commando_remix.mp3\n202-hartkore_viruz-bitches_yelling__reliever_remix.mp3\n203-hartkore_viruz-bitches_yelling__boy_cot_remix.mp3\n204-hartkore_viruz-niggerism__babylon_whorez_remix.mp3\n205-hartkore_viruz-urban_skeleton__aggroman_remix.mp3\n206-hartkore_viruz-urban_skeleton__euromasters_remix.mp3\n207-hartkore_viruz-serial_killers_on_the_loose__too_many_niggers_dub_mix.mp3\n208-hartkore_viruz-urban_skeleton__de_euromasteers_vocal_mix.mp3"
+            },
+            {
+              "@size": "11758135",
+              "@content-type": "binary",
+              "Name": "201-hartkore_viruz-do_or_die__hardcore_commando_remix.mp3",
+              "ID3Tag": {
+                "Artist": "Hartkore Viruz",
+                "Title": "Do Or Die (Hardcore Commando Remix)",
+                "Length": "444",
+                "Year": "2005",
+                "BPM": "284",
+                "Album": "Het Liefdes Gedicht",
+                "Comment": "Swiss Quality Rules da Scene!",
+                "Encoder": "Lame",
+                "Bitrate": "214",
+                "Tracknum": "0",
+                "Discnum": "1",
+                "Publisher": "United Hardcore Hippies",
+                "Genre": "Speedcore"
+              }
+            },
+            {
+              "@size": "12787812",
+              "@content-type": "binary",
+              "Name": "202-hartkore_viruz-bitches_yelling__reliever_remix.mp3",
+              "ID3Tag": {
+                "Artist": "Hartkore Viruz",
+                "Title": "Bitches Yelling (Reliever Remix)",
+                "Length": "464",
+                "Year": "2007",
+                "BPM": "189",
+                "Album": "Het Liefdes Gedicht",
+                "Comment": "Swiss Quality Rules da Scene!",
+                "Encoder": "Lame",
+                "Bitrate": "223",
+                "Tracknum": "1",
+                "Discnum": "1",
+                "Publisher": "United Hardcore Hippies",
+                "Genre": "Speedcore"
+              },
+              "ImageSrc": ""
+            },
+            {
+              "@size": "9405861",
+              "@content-type": "binary",
+              "Name": "203-hartkore_viruz-bitches_yelling__boy_cot_remix.mp3",
+              "ID3Tag": {
+                "Artist": "Hartkore Viruz",
+                "Title": "Bitches Yelling (Boy Cot Remix)",
+                "Length": "357",
+                "Year": "2007",
+                "BPM": "209",
+                "Album": "Het Liefdes Gedicht",
+                "Comment": "Swiss Quality Rules da Scene!",
+                "Encoder": "Lame",
+                "Bitrate": "213",
+                "Tracknum": "2",
+                "Discnum": "1",
+                "Publisher": "United Hardcore Hippies",
+                "Genre": "Speedcore"
+              },
+              "ImageSrc": ""
+            },
+            {
+              "@size": "9586104",
+              "@content-type": "binary",
+              "Name": "204-hartkore_viruz-niggerism__babylon_whorez_remix.mp3",
+              "ID3Tag": {
+                "Artist": "Hartkore Viruz",
+                "Title": "Niggerism (Babylon Whorez Remix)",
+                "Length": "371",
+                "Year": "2007",
+                "BPM": "307",
+                "Album": "Het Liefdes Gedicht",
+                "Comment": "Swiss Quality Rules da Scene!",
+                "Encoder": "Lame",
+                "Bitrate": "209",
+                "Tracknum": "3",
+                "Discnum": "1",
+                "Publisher": "United Hardcore Hippies",
+                "Genre": "Speedcore"
+              }
+            },
+            {
+              "@size": "11261734",
+              "@content-type": "binary",
+              "Name": "205-hartkore_viruz-urban_skeleton__aggroman_remix.mp3",
+              "ID3Tag": {
+                "Artist": "Hartkore Viruz",
+                "Title": "Urban Skeleton (Aggroman Remix)",
+                "Length": "432",
+                "Year": "2006",
+                "BPM": "291",
+                "Album": "Het Liefdes Gedicht",
+                "Comment": "Swiss Quality Rules da Scene!",
+                "Encoder": "Lame",
+                "Bitrate": "211",
+                "Tracknum": "4",
+                "Discnum": "1",
+                "Publisher": "United Hardcore Hippies",
+                "Genre": "Speedcore"
+              },
+              "ImageSrc": ""
+            },
+            {
+              "@size": "8051306",
+              "@content-type": "binary",
+              "Name": "206-hartkore_viruz-urban_skeleton__euromasters_remix.mp3",
+              "ID3Tag": {
+                "Artist": "Hartkore Viruz",
+                "Title": "Urban Skeleton (Euromasters Remix)",
+                "Length": "299",
+                "Year": "2006",
+                "BPM": "249",
+                "Album": "Het Liefdes Gedicht",
+                "Comment": "Swiss Quality Rules da Scene!",
+                "Encoder": "Lame",
+                "Bitrate": "218",
+                "Tracknum": "5",
+                "Discnum": "1",
+                "Publisher": "United Hardcore Hippies",
+                "Genre": "Speedcore"
+              },
+              "ImageSrc": ""
+            },
+            {
+              "@size": "10535304",
+              "@content-type": "binary",
+              "Name": "207-hartkore_viruz-serial_killers_on_the_loose__too_many_niggers_dub_mix.mp3",
+              "ID3Tag": {
+                "Artist": "Hartkore Viruz",
+                "Title": "Serial Killers On The Loose (Too Many Niggers Dub Mix)",
+                "Length": "376",
+                "Year": "2005",
+                "BPM": "273",
+                "Album": "Het Liefdes Gedicht",
+                "Comment": "Swiss Quality Rules da Scene!",
+                "Encoder": "Lame",
+                "Bitrate": "227",
+                "Tracknum": "6",
+                "Discnum": "1",
+                "Publisher": "United Hardcore Hippies",
+                "Genre": "Speedcore"
+              },
+              "ImageSrc": ""
+            },
+            {
+              "@size": "9408820",
+              "@content-type": "binary",
+              "Name": "208-hartkore_viruz-urban_skeleton__de_euromasteers_vocal_mix.mp3",
+              "ID3Tag": {
+                "Artist": "Hartkore Viruz",
+                "Title": "Urban Skeleton (De Euromasteers Vocal Mix)",
+                "Length": "353",
+                "Year": "2006",
+                "BPM": "254",
+                "Album": "Het Liefdes Gedicht",
+                "Comment": "Swiss Quality Rules da Scene!",
+                "Encoder": "Lame",
+                "Bitrate": "215",
+                "Tracknum": "7",
+                "Discnum": "1",
+                "Publisher": "United Hardcore Hippies",
+                "Genre": "Speedcore"
+              },
+              "ImageSrc": ""
+            }
+          ]
+        },
+        "Totalsize": "164262868"
+      }
+    ]
+  }
+}

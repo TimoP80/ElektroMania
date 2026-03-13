@@ -1,0 +1,37 @@
+<PreDefinedArtists>
+	<Band>
+		<IsPlayerBand>True</IsPlayerBand>
+		<Members>
+			<Artist>
+				<FirstName>Maria</FirstName>
+				<MemberWillLeaveBand>0</MemberWillLeaveBand>
+				<MemberJoinYear>1998</MemberJoinYear>
+				<MemberPhoto>FEMIMG329_256.jpg</MemberPhoto>
+				<LastName>Kokkonen</LastName>
+				<Handle>Maria</Handle>
+				<Gender>female</Gender>
+				<BirthYear>1979</BirthYear>
+				<Country>Finland</Country>
+				<City>Helsinki</City>
+				<PrimaryRole>Producer</PrimaryRole>
+				<SecondaryRole>DJ</SecondaryRole>
+				<Mixing>50</Mixing>
+				<Composing>34</Composing>
+				<StagePresence>5</StagePresence>
+				<Hardware>60</Hardware>
+				<Software>29</Software>
+				<Business>34</Business>
+				<Voice>86</Voice>
+				<Turntables>95</Turntables>
+				<Playing>80</Playing>
+			</Artist>
+		</Members>
+		<Alt_Aliases/>
+		<SoloProject>1</SoloProject>
+		<BandStartYear>1998</BandStartYear>
+		<Name>Sonic Visions</Name>
+		<BandMainGenre>Trance</BandMainGenre>
+		<BandFixedSubGenre>True</BandFixedSubGenre>
+		<BandSubGenre>Melodic Trance</BandSubGenre>
+	</Band>
+</PreDefinedArtists>

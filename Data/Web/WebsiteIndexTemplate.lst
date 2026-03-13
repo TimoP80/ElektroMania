@@ -1,0 +1,42 @@
+    1  /*
+    2  
+    3  This file uses a global ConfigScript format and is only
+    4  present in binary format for the final build
+    5  
+    6  This is to save some parsing time for the main application
+    7  
+    8  Website index that maps virtual URLs to web sites
+    9  
+   10  This file can be edited in the editor
+   11  
+   12  predefined parameters:
+   13  
+   14  RecordLabel		- Record Label defined in param2 is used
+   15  Artist			- Artist defined in param2 is used
+   16  GMDB			- All relevant data is used
+   17  
+   18  NOTE:
+   19  When specifying something in param1, the given data must exist
+   20  in the database it is retrieved from
+   21  
+   22  predefined generator types:
+   23  
+   24  record_label_site
+   25  artist_site
+   26  scenerelease_site
+   27  special_gmdb
+   28  special_start_page
+   29  
+   30  The original script file can be maintained using the WebIndexEditor
+   31  application developed specifically for this purpose
+   32  
+   33  Last updated: %GeneratedTime%
+   34  
+   35  */
+   36  
+   37  ConfigGroup:WebSites (
+   38  {ConfigGroups}
+*****  ^ "DATA" expected
+   39  )
+
+    1 error

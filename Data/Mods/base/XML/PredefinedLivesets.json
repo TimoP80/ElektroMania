@@ -1,0 +1,61 @@
+{
+  "LiveSetDB": {
+    "LiveSetTypes": {
+      "LSType": [
+        {
+          "@displayname": "Radio show",
+          "#text": "radio_show"
+        },
+        {
+          "@displayname": "Studio Mix",
+          "#text": "studio_mix"
+        },
+        {
+          "@displayname": "Live Performance",
+          "#text": "live_in_event"
+        },
+        {
+          "@displayname": "Live DJ Set",
+          "#text": "djset_in_event"
+        }
+      ]
+    },
+    "LiveSet": {
+      "@total_length": "0",
+      "@artist": "The Doomsday Project",
+      "@global_bpm": "200",
+      "@type": "radio_show",
+      "@name": "Hardcore For The Hustlers 001",
+      "@PerformDate": "14.04.2002",
+      "@VenueData": "GabberFM",
+      "TrackList": {
+        "Track": [
+          {
+            "@originalduration": "185",
+            "@playdurationpercentage": "80",
+            "@cdr": "False",
+            "@recordlabel": "Oldskool Hardcore Records",
+            "@originalbpm": "175",
+            "#text": "Gabberjack - Basslines Are For Pussies"
+          },
+          {
+            "@originalduration": "251",
+            "@playdurationpercentage": "65",
+            "@cdr": "True",
+            "@recordlabel": "none",
+            "@originalbpm": "195",
+            "#text": "Facepalm - Niggas From Underground (The Doomsday Project Remix)"
+          },
+          {
+            "@originalduration": "385",
+            "@playdurationpercentage": "78",
+            "@cdr": "True",
+            "@recordlabel": "none",
+            "@originalbpm": "200",
+            "#text": "The Doomsday Project - How About Some Hardcore"
+          }
+        ]
+      }
+    }
+  }
+}

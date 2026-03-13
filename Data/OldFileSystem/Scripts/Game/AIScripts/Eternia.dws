@@ -1,0 +1,110 @@
+// ElektroMania Band AI Script
+// 
+// Band name: Eternia
+// Genre:     Finnish Psytrance / Suomisaundi
+//
+var 
+AI_Self: TBandInfo;
+
+// This event occurs when the band gets signed to a record label
+procedure OnBandSigned;
+begin
+end;
+
+// This event occurs when the game world is being simulated
+procedure OnGameWorldSimulate;
+var choice, numinqueue: integer;
+begin
+
+// - Get current band executing this script
+AI_Self := Band_CurrentScriptExecutor;
+DebugMessage('Calling AI script on '+AI_Self.Name);
+
+numinqueue := CurrentAI_NumReleasesOnQueue;
+choice := RandomInt(800);
+DebugMessage('Choice = '+inttostr(choice));
+if numinqueue = 0 then
+begin
+
+if (choice < 30)  then
+begin
+DebugMessage('---------------------------------');
+DebugMessage('Eternia will release a new single');
+DebugMessage('---------------------------------');
+DebugMessage('Generating New Single');
+CurrentAI_GenerateSingle(1+RandomInt(15));
+end else
+if (choice > 100) and (choice < 110) then
+begin
+DebugMessage('---------------------------------');
+DebugMessage('Eternia will release a new album');
+DebugMessage('---------------------------------');
+DebugMessage('Generating New Album');
+CurrentAI_GenerateAlbum(1+RandomInt(15));
+end;
+end else
+begin
+debugmessage('stuff on queue, skip this');
+end;
+
+
+
+end;
+
+// This event occurs whenever a song name is generated
+// this is a workaround for having different songname pools for
+// artists's aliases
+// 
+// The parameter artistname is passed from the script engine
+// 
+function OnGenerateSongName (artistname: string): string;
+begin
+DebugMessage('-----------------------------');
+DebugMessage('Eternia''s song name generator');
+DebugMessage('-----------------------------');
+
+
+if artistname = 'Laitahyökkääjä ja Pakki' then 
+begin
+result := Game_UseSongGenerator('SONG_NAME_GEN_Eternia_Alias_LjP');
+DebugMessage('Used ice hockey theme names');
+end
+else
+if (artistname = 'Mageet Maahiset') or
+(artistname = 'Hobitti ja Koponen') 
+ then 
+begin
+debugMessage('Used default custom names');
+result := Game_UseSongGenerator('SONG_NAME_GEN_Eternia');
+end else
+if (artistname = 'Velhon Nakki')  then
+begin
+result:=Game_GenerateDefaultTrackname('Finnish Psytrance');
+end;
+
+
+DebugMessage('Script done, over n''out!');
+end;
+
+// This event occurs when the player requests a remix from
+// this band
+//
+// If the band has no script assigned, a default action occurs
+procedure OnPlayerRemixRequest;
+begin
+end;
+
+// This event occurs when the band's contract expires
+//
+// Code can be written here to determine what to do next
+// => Get new contract
+// => Renew contract with existing label etc
+procedure OnBandContractExpire;
+begin
+end;
+
+// This event occurs when the band's latest single/album/etc has
+// been released
+procedure OnBandRelease;
+begin
+end;

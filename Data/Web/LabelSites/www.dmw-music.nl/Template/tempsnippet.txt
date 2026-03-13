@@ -1,0 +1,1 @@
+{ArtistList}{<ol><li class="alt"><div class="archive_title">%ARTISTNAME%</div><div class="archive_postinfo"><div class="date">%ARTISTCOUNTRY%<a href="#"></a></div></div></li></ol>}

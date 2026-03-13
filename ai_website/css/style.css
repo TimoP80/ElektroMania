@@ -1,0 +1,116 @@
+body {
+    font-family: sans-serif;
+    background-color: #111;
+    color: #eee;
+    margin: 0;
+    padding: 0;
+    height: 100vh; /* Make sure the body takes up the full viewport height */
+    overflow: auto; /* Enable scrolling when content overflows */
+}
+
+.container {
+    width: 100%;
+    max-width: 1920px; /* Set a maximum width for the container */
+    margin: 0 auto; /* Center the container horizontally */
+    padding: 20px;
+    box-sizing: border-box; /* Include padding and border in the element's total width and height */
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid #333;
+    margin-bottom: 20px;
+}
+
+header .logo {
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+header nav a {
+    color: #eee;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+header nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    padding: 20px 0;
+}
+
+.news-feed {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.news-item {
+    background-color: #222;
+    border: 1px solid #444;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+.news-header {
+    margin-bottom: 10px;
+}
+
+.news-title {
+    font-size: 1.2em;
+    font-weight: bold;
+}
+
+.news-meta {
+    font-size: 0.8em;
+    color: #aaa;
+}
+
+.news-content {
+    display: flex;
+    flex-direction: column;
+}
+
+.news-content img {
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+
+.news-link a {
+    color: #5cb85c;
+    text-decoration: none;
+}
+
+.news-link a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    text-align: center;
+    padding: 20px 0;
+    border-top: 1px solid #333;
+    margin-top: 20px;
+}
+
+footer nav a {
+    color: #eee;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+footer nav a:hover {
+    text-decoration: underline;
+}
+
+.copyright {
+    font-size: 0.7em;
+    color: #aaa;
+    margin-top: 10px;
+}

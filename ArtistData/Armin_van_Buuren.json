@@ -1,0 +1,145 @@
+{
+  "id": "artist_001",
+  "name": "Armin van Buuren",
+  "real_name": "Armin Jozef Jacobus Daniël van Buuren",
+  "is_band": false,
+  "biography": "Armin van Buuren is a Dutch DJ and record producer. Since 2001, he has hosted A State of Trance (ASOT), a weekly radio show, which is broadcast to nearly 40 million listeners in 84 countries on over 100 FM radio stations. According to DJs and Festivals, \"the radio show propelled him to stardom and helped cultivate an interest in trance music around the world.\"",
+  "formed_year": 1995,
+  "disbanded_year": 0,
+  "is_active": true,
+  "country": "Netherlands",
+  "city": "Leiden",
+  "genres": [
+    {
+      "name": "Electronic",
+      "subgenre": "Trance"
+    },
+    {
+      "name": "Electronic",
+      "subgenre": "Progressive Trance"
+    },
+    {
+      "name": "Electronic",
+      "subgenre": "Uplifting Trance"
+    }
+  ],
+  "releases": [
+    {
+      "id": "rel_001",
+      "title": "76",
+      "year": 2003,
+      "type": "Album"
+    },
+    {
+      "id": "rel_002",
+      "title": "Shivers",
+      "year": 2005,
+      "type": "Album"
+    },
+    {
+      "id": "rel_003",
+      "title": "Imagine",
+      "year": 2008,
+      "type": "Album"
+    },
+    {
+      "id": "rel_004",
+      "title": "Mirage",
+      "year": 2010,
+      "type": "Album"
+    },
+    {
+      "id": "rel_005",
+      "title": "Intense",
+      "year": 2013,
+      "type": "Album"
+    },
+    {
+      "id": "rel_006",
+      "title": "Embrace",
+      "year": 2015,
+      "type": "Album"
+    },
+    {
+      "id": "rel_007",
+      "title": "Balance",
+      "year": 2019,
+      "type": "Album"
+    },
+    {
+      "id": "rel_008",
+      "title": "Communication",
+      "year": 1999,
+      "type": "Single"
+    },
+    {
+      "id": "rel_009",
+      "title": "Blue Fear",
+      "year": 1997,
+      "type": "Single"
+    },
+    {
+      "id": "rel_010",
+      "title": "This Is What It Feels Like",
+      "year": 2013,
+      "type": "Single"
+    }
+  ],
+  "awards": [
+    {
+      "name": "DJ Mag Top 100 DJs",
+      "year": 2007,
+      "category": "Number 1 DJ",
+      "won": true
+    },
+    {
+      "name": "DJ Mag Top 100 DJs",
+      "year": 2008,
+      "category": "Number 1 DJ",
+      "won": true
+    },
+    {
+      "name": "DJ Mag Top 100 DJs",
+      "year": 2009,
+      "category": "Number 1 DJ",
+      "won": true
+    },
+    {
+      "name": "DJ Mag Top 100 DJs",
+      "year": 2010,
+      "category": "Number 1 DJ",
+      "won": true
+    },
+    {
+      "name": "DJ Mag Top 100 DJs",
+      "year": 2012,
+      "category": "Number 1 DJ",
+      "won": true
+    },
+    {
+      "name": "Grammy Awards",
+      "year": 2014,
+      "category": "Best Dance Recording",
+      "won": false
+    },
+    {
+      "name": "International Dance Music Awards",
+      "year": 2010,
+      "category": "Best Trance DJ",
+      "won": true
+    }
+  ],
+  "social_media": {
+    "website": "https://www.arminvanbuuren.com",
+    "facebook": "https://www.facebook.com/arminvanbuuren",
+    "twitter": "https://twitter.com/arminvanbuuren",
+    "instagram": "https://www.instagram.com/arminvanbuuren",
+    "youtube": "https://www.youtube.com/user/arminvanbuuren",
+    "soundcloud": "https://soundcloud.com/arminvanbuuren",
+    "spotify": "https://open.spotify.com/artist/0SfsnGyD8FpIN4U4WCkBZ5"
+  },
+  "record_label": "Armada Music",
+  "manager": "Alda Events",
+  "booking_agent": "Alda Events"
+}
+

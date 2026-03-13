@@ -1,0 +1,67 @@
+<?xml version="1.0"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xdb="http://www.borland.com/schemas/delphi/6.0/XMLDataBinding">
+	<xs:element name="StructureDB" type="StructureDBType"/>
+	<xs:complexType name="StructureDBType"><xs:annotation>
+			<xs:appinfo xdb:docElement="StructureDB"/>
+		</xs:annotation>
+		<xs:sequence>
+			<xs:element name="MainGenreSection" type="MainGenreSectionType" maxOccurs="unbounded"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="MainGenreSectionType">
+		<xs:annotation>
+			<xs:appinfo xdb:repeated="True"/>
+		</xs:annotation>
+		<xs:sequence>
+			<xs:element name="SubGenreSection" type="SubGenreSectionType" maxOccurs="unbounded"/>
+		</xs:sequence>
+		<xs:attribute name="name" type="xs:string"/>
+	</xs:complexType>
+	<xs:complexType name="SubGenreSectionType">
+		<xs:sequence>
+			<xs:element name="ReleaseTemplate" type="ReleaseTemplateType" maxOccurs="unbounded"/>
+		</xs:sequence>
+		<xs:attribute name="name" type="xs:string"/>
+	</xs:complexType>
+	<xs:complexType name="ReleaseTemplateType">
+		<xs:sequence>
+			<xs:element name="NameString" type="xs:string"/>
+			<xs:element name="Tracks" type="TracksType"/>
+		</xs:sequence>
+		<xs:attribute name="description" type="xs:string"/>
+		<xs:attribute name="VersionParamAppend" type="xs:string"><xs:annotation>
+				<xs:appinfo xdb:dataType="Boolean"/>
+			</xs:annotation>
+		</xs:attribute>
+		<xs:attribute name="VocalsOnlyFlag" type="xs:string"><xs:annotation>
+				<xs:appinfo xdb:dataType="Boolean"/>
+			</xs:annotation>
+		</xs:attribute>
+		<xs:attribute name="main" type="xs:string"/>
+		<xs:attribute name="sub" type="xs:string"/>
+	</xs:complexType>
+	<xs:complexType name="TracksType">
+		<xs:sequence>
+			<xs:element name="RGDisc" type="RGDiscType" maxOccurs="unbounded"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="RGDiscType"><xs:annotation>
+			<xs:appinfo xdb:repeated="True"/>
+		</xs:annotation>
+		<xs:attribute name="DigitallyMixed" type="xs:string"><xs:annotation>
+        <xs:appinfo xdb:dataType="Boolean"/>
+      </xs:annotation>
+      
+    </xs:attribute>
+		<xs:sequence>
+			<xs:element name="AddTrack" type="AddTrackType" maxOccurs="unbounded"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="AddTrackType">
+		<xs:sequence/>
+		<xs:attribute name="versionname" type="xs:string"/>
+		<xs:attribute name="generate" type="xs:string"/>
+		<xs:attribute name="tracksrc" type="xs:integer"/>
+		<xs:attribute name="discsrc" type="xs:integer"/>
+	</xs:complexType>
+</xs:schema>

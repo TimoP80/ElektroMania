@@ -1,0 +1,29 @@
+{NewsEntry}{<div class="item">
+        <h2>%POSTTITLE%</h2>
+        <p class="ico ico-date">%POSTDATE% by %POSTER%</p>
+        %POSTCONTENT
+      </div>}
+
+
+{GetArtistsFromParentLabel}{true}
+
+{LatestReleasesList}{<li><a href="Release_%RELCODE%.html">%RELEASENAME%</a></li>}
+
+{ArtistList}{<a href="Artist_%ARTISTNAME%.html">%ARTISTNAME%</a> - %ARTISTCOUNTRY%}
+
+{ArtistIndex}{<li><a href="Artist_%ARTISTNAME%.html">%ARTISTNAME%</a></li>}
+
+{GroupReleasesByYear}{false}
+
+{NoBio}{No biography available for this artist.}
+
+{AliasesMarkup}{<h3><strong>Aliases:<br /></strong></h3>%ALIASES%}
+
+{ProcessAdditionalPages}{true}
+{ProcessPage}{links.html}
+
+{NoReleases}{This artist has not released anything on our label yet.}
+
+{ReleaseListing}{<a href="Release_%RELCODE%.html">%RELEASEARTIST% - %RELEASETITLE%</a>, %RELDATE%, %RECORDLABEL%<br>}
+
+{UpcomingReleaseList}{%RELEASEARTIST% - %RELEASETITLE% (%RELDATE%, %RECORDLABEL%)<br>}

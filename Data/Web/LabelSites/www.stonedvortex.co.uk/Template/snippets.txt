@@ -1,0 +1,56 @@
+{NewsEntry}{<div class="post">
+        <div class="post_h"> </div>
+        <div class="postcontent"> <span class="date">%POSTDATE%</span>
+          <h2>%POSTTITLE%</h2>
+         %POSTCONTENT%
+        </div>
+        <div class="post_b"></div>
+      </div>}
+
+
+{UseSubMenus}{true}
+
+{ProcessAdditionalPages}{true}
+{ProcessPage}{news.html}
+
+{GenerateSubMenus}{index.html}
+{GenerateSubMenus}{releases.html}
+{GenerateSubMenus}{about.html}
+{GenerateSubMenus}{artists.html}
+{GenerateSubMenus}{news.html}
+
+{ArtistSubMenuReplace}{<li><a href="artists/artistsubitemtemp.html">ArtistSubItemTemp</a></li>}
+{ReleaseSubMenuReplace}{<li><a href="releases/subitemtemp.html">SubItemTemp</a></li>}
+
+{InsertArtistIndexOnEveryPage}{true}
+{InsertReleaseIndexOnEveryPage}{true}
+
+
+{IncludeSubLabels}{false}
+{ArtistIndex}{<li><a href="Artist_%ARTISTNAME%.html">%ARTISTNAME%</a></li>}
+{ReleaseIndex}{<li><a href="Release_%RELCODE%.html">%RELEASENAME%</a></li>}
+
+{GetArtistsFromParentLabel}{false}
+
+{LatestReleasesList}{<a href="Release_%RELCODE%.html">%RELEASENAME%</a><br>}
+
+{ArtistList}{<a href="Artist_%ARTISTNAME%.html">%ARTISTNAME%</a> - %ARTISTCOUNTRY%}
+
+
+{GroupReleasesByYear}{false}
+{BuildArtistsFromReleases}{true}
+
+{LabelsTitle}{<h2 class="title">Our sublabels:</h2><br>}
+
+
+{NoBio}{No biography available for this artist.}
+
+{AliasesMarkup}{<h3><strong>Aliases:<br />
+</strong></h3>
+<p>%ALIASES%</p>}
+
+{NoReleases}{This artist has not released anything on our label yet.}
+
+{ReleaseListing}{<a href="Release_%RELCODE%.html">%RELEASEARTIST% - %RELEASETITLE%</a>, %RELDATE%, %RECORDLABEL%<br>}
+
+{UpcomingReleaseList}{%RELEASEARTIST% - %RELEASETITLE% (%RELDATE%, %RECORDLABEL%)<br>}

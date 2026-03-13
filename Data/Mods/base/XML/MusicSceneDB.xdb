@@ -1,0 +1,113 @@
+<?xml version="1.0"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xdb="http://www.borland.com/schemas/delphi/6.0/XMLDataBinding">
+	<xs:element name="MusicSceneDB" type="MusicSceneDBType"/>
+	<xs:complexType name="MusicSceneDBType"><xs:annotation>
+			<xs:appinfo xdb:docElement="MusicSceneDB"/>
+		</xs:annotation>
+		<xs:sequence>
+			<xs:element name="SceneRelease" type="SceneReleaseType" maxOccurs="unbounded"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="SceneReleaseType"><xs:annotation>
+			<xs:appinfo xdb:repeated="True"/>
+		</xs:annotation>
+		<xs:sequence>
+			<xs:element name="Name" type="xs:string"/>
+			<xs:element name="ReleaseGroup" type="xs:string"/>
+			<xs:element name="StoreDate" type="xs:string"/>
+			<xs:element name="RipDate" type="xs:string"/>
+			<xs:element name="Format" type="xs:string"/>
+			<xs:element name="Bitrate" type="xs:integer"/>
+			<xs:element name="IsProperRelease" type="xs:string"><xs:annotation>
+					<xs:appinfo xdb:dataType="Boolean"/>
+				</xs:annotation>
+			</xs:element>
+			<xs:element name="ProperReleaseSource" type="xs:string"/>
+			<xs:element name="Totalsize" type="xs:integer"><xs:annotation>
+					<xs:appinfo xdb:dataType="Int64"/>
+				</xs:annotation>
+			</xs:element>
+			<xs:element name="Source" type="xs:string"/>
+			<xs:element name="Flags" type="FlagsType"/>
+			<xs:element name="ReleaseSrc" type="xs:string"/>
+			<xs:element name="FileSystem" type="FileSystemType"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="FlagsType">
+		<xs:sequence>
+			<xs:element name="Promo" type="xs:string"><xs:annotation>
+					<xs:appinfo xdb:dataType="Boolean"/>
+				</xs:annotation>
+			</xs:element>
+			<xs:element name="Retail" type="xs:string"><xs:annotation>
+					<xs:appinfo xdb:dataType="Boolean"/>
+				</xs:annotation>
+			</xs:element>
+			<xs:element name="Bootleg" type="xs:string"><xs:annotation>
+					<xs:appinfo xdb:dataType="Boolean"/>
+				</xs:annotation>
+			</xs:element>
+			<xs:element name="Live" type="xs:string"><xs:annotation>
+					<xs:appinfo xdb:dataType="Boolean"/>
+				</xs:annotation>
+			</xs:element>
+			<xs:element name="Mixed" type="xs:string"><xs:annotation>
+					<xs:appinfo xdb:dataType="Boolean"/>
+				</xs:annotation>
+			</xs:element>
+			<xs:element name="SourceMixed" type="xs:string"><xs:annotation>
+					<xs:appinfo xdb:dataType="Boolean"/>
+				</xs:annotation>
+			</xs:element>
+			<xs:element name="EncodedAsVBR" type="xs:string"><xs:annotation>
+					<xs:appinfo xdb:dataType="Boolean"/>
+				</xs:annotation>
+			</xs:element>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="FileSystemType">
+		<xs:sequence>
+			<xs:element name="FSFile" type="FSFileType" maxOccurs="unbounded"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="FSFileType">
+		<xs:sequence>
+			<xs:element name="Name" type="xs:string"/>
+			<xs:element name="Contents" type="xs:string"/>
+			<xs:element name="ImageSrc" type="xs:string"/>
+			<xs:element name="TrackHasSkips" type="xs:string"><xs:annotation>
+					<xs:appinfo xdb:dataType="Boolean"/>
+				</xs:annotation></xs:element>
+			<xs:element name="TrackSkipOffset" type="xs:integer"/>
+			<xs:element name="ID3Tag" type="ID3TagType" minOccurs="0"/>
+		</xs:sequence>
+		<xs:attribute name="size" type="xs:integer"><xs:annotation>
+				<xs:appinfo xdb:dataType="Int64"/>
+			</xs:annotation>
+		</xs:attribute>
+		<xs:attribute name="content-type" type="xs:string"/>
+	</xs:complexType>
+	<xs:complexType name="ID3TagType">
+		<xs:sequence>
+			<xs:element name="Artist" type="xs:string"/>
+			<xs:element name="Title" type="xs:string"/>
+			<xs:element name="Album" type="xs:string"/>
+			<xs:element name="Length" type="xs:integer"/>
+			<xs:element name="Year" type="xs:integer"/>
+			<xs:element name="Bitrate" type="xs:integer"/>
+			<xs:element name="Genre" type="xs:string"/>
+			<xs:element name="BPM" type="xs:string"/>
+			<xs:element name="Encoder" type="xs:string"/>
+			<xs:element name="Comment" type="xs:string"/>
+			<xs:element name="Publisher" type="xs:string"/>
+			<xs:element name="Tracknum" type="xs:string"><xs:annotation>
+					<xs:appinfo xdb:dataType="Integer"/>
+				</xs:annotation>
+			</xs:element>
+			<xs:element name="Discnum" type="xs:string"><xs:annotation>
+					<xs:appinfo xdb:dataType="Integer"/>
+				</xs:annotation>
+			</xs:element>
+		</xs:sequence>
+	</xs:complexType>
+</xs:schema>

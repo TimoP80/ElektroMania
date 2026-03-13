@@ -1,0 +1,9 @@
+BiographyRandomText.xml
+EmailText.xml
+HelpText.xml
+MasterGameText.xml
+PlayerActionDiaryEntries.xml
+ReleaseFlavourText.xml
+ReleaseReviewText.xml
+SongNameGenerators.xml
+WorldEventText.xml

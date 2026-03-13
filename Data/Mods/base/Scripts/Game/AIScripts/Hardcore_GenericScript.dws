@@ -1,0 +1,75 @@
+// ElektroMania Generic AI Script
+// 
+// Genre: Hardcore / all subgenres
+//
+var 
+AI_Self: TBandInfo;
+
+// This event occurs when the band gets signed to a record label
+procedure OnBandSigned;
+begin
+end;
+
+// This event occurs when the game world is being simulated
+procedure OnGameWorldSimulate;
+var numinqueue: integer;
+choice: integer;
+begin
+
+// - Get current band executing this script
+AI_Self := Band_CurrentScriptExecutor;
+DebugMessage('Calling AI script on '+AI_Self.Name);
+
+choice := RandomInt(1360);
+DebugMessage('Choice = '+inttostr(choice));
+if (choice < 45)  then
+begin
+DebugMessage('Generating New Single');
+CurrentAI_GenerateSingle(1+RandomInt(11));
+end else
+if (choice > 100) and (choice < 102) then
+begin
+DebugMessage('Generating New Album');
+CurrentAI_GenerateAlbum(1+RandomInt(7));
+end;
+
+
+
+end;
+
+// This event occurs whenever a song name is generated
+// this is a workaround for having different songname pools for
+// artists's aliases
+// 
+// The parameter artistname is passed from the script engine
+// 
+function OnGenerateSongName (artistname: string): string;
+var choice: integer;
+begin
+AI_Self := Band_CurrentScriptExecutor;
+Result := Game_GenerateDefaultTrackname('Hardcore');
+debugmessage('OnGenerateSongname '+AI_Self.name+': '+result); 
+end;
+
+// This event occurs when the player requests a remix from
+// this band
+//
+// If the band has no script assigned, a default action occurs
+procedure OnPlayerRemixRequest;
+begin
+end;
+
+// This event occurs when the band's contract expires
+//
+// Code can be written here to determine what to do next
+// => Get new contract
+// => Renew contract with existing label etc
+procedure OnBandContractExpire;
+begin
+end;
+
+// This event occurs when the band's latest single/album/etc has
+// been released
+procedure OnBandRelease;
+begin
+end;

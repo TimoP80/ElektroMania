@@ -1,0 +1,27 @@
+{NewsEntry}{<li>
+<h3>%DATE%</h3><p><a href="#">%NEWS%</a>
+</p>
+</li>}
+{LatestReleasesList}{<li><a href="#">%RELEASENAME%</a></li>}
+
+{ArtistList}{<a href="Artist_%ARTISTNAME%.html">%ARTISTNAME%</a> - %ARTISTCOUNTRY%}
+
+{ArtistIndex}{<a href="Artist_%ARTISTNAME%.html">%ARTISTNAME%</a>}
+
+
+{NoBio}{No biography available for this artist.}
+
+{AliasesMarkup}{<h3><strong>Aliases:<br />
+</strong></h3>
+<p>%ALIASES%</p>}
+
+{Dateformat}{dd-mm-yyyy}
+
+{FormatStr_Vinyl}{12"}
+{FormatStr_CD}{CD}
+{FormatStr_Digital}{Digital Download}
+
+
+{ReleaseListing}{<blockquote><h4 class="title"><a href="Release_%RELCODE%.html">%RELEASENAME%</a></h4><h5>Release Date: %RELDATE% // Cat. No: %RELCODE%</h5> <p>Format: %RELFORMAT%</p> <p>%TRACKLIST%</p></blockquote>}
+
+{UpcomingReleaseList}{%RELCODE% // %RELDATE% // %RELEASENAME%<br />}

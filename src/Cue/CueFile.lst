@@ -1,0 +1,28 @@
+
+================================================================================
+Grammar Tests:
+  Deletable symbols:        -- none --
+  Undefined nonterminals:   -- none --
+  Unreachable nonterminals: -- none --
+  Circular derivations:     -- none --
+  Underivable nonterminals: -- none --
+  LL(1) conditions:         --  ok  --
+
+================================================================================
+Time Compiled: 17. maaliskuuta 2010 @ 9:48:08
+
+Statistics:
+  number of terminals:        14 (limit   513)
+  number of non-terminals:     4 (limit   499)
+  number of pragmas:           0 (limit   499)
+  number of symbolnodes:      18 (limit   513)
+  number of graphnodes:       40 (limit  3001)
+  number of conditionsets:     1 (limit   101)
+  number of charactersets:    16 (limit   501)
+
+================================================================================
+Options:
+  Generate Delphi test project
+  Generate console app
+
+

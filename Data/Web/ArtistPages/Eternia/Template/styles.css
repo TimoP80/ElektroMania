@@ -1,0 +1,50 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #eaeaea; /* Light gray background */
+}
+
+header {
+    background: #1a1a1a; /* Dark background for header */
+    color: #ffcc00; /* Gold text color */
+    padding: 10px 0;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: #ffcc00; /* Gold link color */
+    text-decoration: none;
+    transition: color 0.3s; /* Smooth transition for hover effect */
+}
+
+nav ul li a:hover {
+    color: #ffffff; /* White color on hover */
+}
+
+main {
+    padding: 20px;
+    background-color: #ffffff; /* White background for main content */
+    border-radius: 8px; /* Rounded corners */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+}
+
+footer {
+    text-align: center;
+    padding: 10px 0;
+    background: #1a1a1a; /* Dark background for footer */
+    color: #ffcc00; /* Gold text color */
+    position: relative;
+    bottom: 0;
+    width: 100%;
+} 

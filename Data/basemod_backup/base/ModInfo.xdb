@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xdb="http://www.borland.com/schemas/delphi/6.0/XMLDataBinding">
+  <xs:element name="ModInfoDB" type="ModInfoDBType"/>
+  <xs:complexType name="ModInfoDBType"><xs:annotation>
+      <xs:appinfo xdb:docElement="ModInfoDB"/>
+    </xs:annotation>
+    
+    <xs:sequence>
+      <xs:element name="Title" type="xs:string"/>
+      <xs:element name="Author" type="xs:string"/>
+      <xs:element name="ModPic" type="xs:string"/>
+      <xs:element name="Description" type="xs:string"/>
+    </xs:sequence>
+  </xs:complexType>
+</xs:schema>

@@ -1,0 +1,155 @@
+{
+  "TextDB": {
+    "@version": "1.0",
+    "@creator": "Dj Unique",
+    "StaticTextDB": {
+      "StaticText": [
+        {
+          "@id": "COLLAB_ALIASES_Melodic Trance",
+          "#text": "%SELECTOR_MELODIC_TRANCE%"
+        },
+        {
+          "@id": "COLLAB_ALIASES_Tech Trance",
+          "#text": "%SELECTOR_TECH_TRANCE%"
+        },
+        {
+          "@id": "COLLAB_ALIASES_Suomisaundi",
+          "#text": "%SELECTOR_PSYKE%"
+        }
+      ]
+    },
+    "RandomTextDB": {
+      "RandomText": [
+        {
+          "@id": "SELECTOR_MELODIC_TRANCE",
+          "RandomString": [
+            "Trancesonic",
+            "Deep Forest Warriors",
+            "Antarctic",
+            "Majestic 12",
+            "Apollonica",
+            "Constellation",
+            "Source Code",
+            "Dream Fields",
+            "Melodya",
+            "Trance Stompers",
+            "Forces Of Light",
+            "Painkiller",
+            "Lords Of Trance",
+            "Beautiful Future",
+            "Underground Circle",
+            "Trancecorps",
+            "Halcyon",
+            "Code Red",
+            "Sahara",
+            "Solid Bass",
+            "Balearic Beach",
+            "Summer Lovers",
+            "Beach X",
+            "Xylophonica",
+            "Lost Emotions",
+            "Lush Spirit",
+            "Lounge Lizards",
+            "San Antonio",
+            "Holy Land Spirit",
+            "Florida Sunset",
+            "Beach Freaks",
+            "Slipstream",
+            "Project 9",
+            "Zone Troopers",
+            "Liquidator",
+            "Nu Wave Trancers",
+            "Carabella",
+            "Sunrise Surfers",
+            "Liberator",
+            "Lunar Fiction",
+            "Mars Attacks",
+            "The Perculator",
+            "Trance Airwaves",
+            "Particle Flow",
+            "Showrunner",
+            "Antarctica"
+          ]
+        },
+        {
+          "@id": "SELECTOR_TECH_TRANCE",
+          "RandomString": [
+            "Bass Pumper",
+            "Pimp This Beat",
+            "Stormcore",
+            "Bass Monsta",
+            "Zone Two",
+            "Seventh Gate",
+            "Tech Warriors",
+            "Lords Of Techno",
+            "Melody Molesters",
+            "Synthesizer Abuse",
+            "Noise Control",
+            "Muthafuckas",
+            "Bass Pounder",
+            "Custom Noise",
+            "Static Pump",
+            "Chainsaw Mayhem",
+            "Landline",
+            "Plate X",
+            "Core Cocktail",
+            "Bulldozer",
+            "Fire & Fuel",
+            "The Prestige",
+            "Warp Factor 9",
+            "Hellbound",
+            "Chaos & Control",
+            "Lord Of Bass",
+            "Evil Plot",
+            "The Dominatorz"
+          ]
+        },
+        {
+          "@id": "SELECTOR_PSYKE",
+          "RandomString": [
+            "Eräsmies",
+            "Smällinki",
+            "The Tumpelo Connection",
+            "Smallville Och Storkalle",
+            "Tamppo Rauno Mäkynen",
+            "Runosuoni",
+            "Sojottava Siili",
+            "Saikkone",
+            "Pakker Kulli",
+            "Kupper Kalli",
+            "Small Dik",
+            "Yrymystys",
+            "Hölömöt Homppelit",
+            "Henkka Och Maukka",
+            "Morning Trancelords",
+            "The Rajaloikkarit",
+            "Speedy Ja Saku",
+            "Jarruvalo",
+            "Ristipää Lukki",
+            "Poronkakka",
+            "Hornan Kukkaset",
+            "Meiramin Airami",
+            "LAN Party",
+            "Urinating Ulcer",
+            "UFO-kopla",
+            "Viikonlopun Morkkis",
+            "Jurnuttajat",
+            "Seppäsimon Seppo",
+            "Sombreros Habaneros",
+            "Kinky Kabaret",
+            "Spugedelic Coalition",
+            "Rauman Murtajat",
+            "Ant Attak",
+            "Hangon Keksi",
+            "Sikariporras",
+            "The Isot Pamput",
+            "Skene Police",
+            "Freestyle Partytrancers",
+            "Smirnoff Ice",
+            "Vodka Vollotus"
+          ]
+        }
+      ]
+    }
+  }
+}

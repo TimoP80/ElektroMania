@@ -1,0 +1,7 @@
+ClearConnectors(GetSelectedDeviceName);
+AddIOConnector ('Midi Input','In','Midi',GetSelectedDeviceName,'midi_in');
+AddIOConnector ('Midi Output','Out','Midi',GetSelectedDeviceName,'midi_out');
+AddIOConnector ('Audio Output','Out','Audio',GetSelectedDeviceName,'audio_out');
+AddIOConnector ('Power Connector','In','AC Power',GetSelectedDeviceName,'acpowerin');
+RefreshConnectors;
+    

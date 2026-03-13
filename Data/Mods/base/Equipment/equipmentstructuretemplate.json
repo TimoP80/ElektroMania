@@ -1,0 +1,237 @@
+{
+  "EquipmentDB": {
+    "GearItem": {
+      "Name": "Hardware Template Example",
+      "Price": {
+        "BasicPrice": "500",
+        "DynamicPrice": "True",
+        "PriceChanges": {
+          "Year": [
+            {
+              "@value": "1990",
+              "#text": "521"
+            },
+            {
+              "@value": "1993",
+              "#text": "232"
+            },
+            {
+              "@value": "1996",
+              "#text": "843"
+            },
+            {
+              "@value": "1998",
+              "#text": "616"
+            }
+          ]
+        }
+      },
+      "ManufacturingStart": "1985",
+      "ManufacturingEnd": "1987",
+      "SynthesisType": "None",
+      "HasIOConnectors": "True",
+      "EquipmentFlags": {
+        "HasKeyboard": "False",
+        "Synth": "True",
+        "Effect": "False",
+        "Computer": "True",
+        "Sequencer": "True",
+        "Workstation": "True",
+        "DrumMachine": "False",
+        "Sampler": "False",
+        "MidiController": "False",
+        "MidiCable": "False",
+        "PCISoundCard": "False",
+        "USBSoundCard": "False",
+        "HardDrive": "True",
+        "Processor": "True",
+        "MemoryModule": "True",
+        "DJMidiController": "False",
+        "VinylTurntable": "False",
+        "CDTurntable": "False",
+        "DigitalTurntable": "False",
+        "PowerSupply": "False",
+        "StereoAudioCable": "False",
+        "XLRAudioCable": "False",
+        "Microphone": "False",
+        "Speaker": "False",
+        "Amplifier": "False",
+        "DisplayCard": "False",
+        "Mixer": "False"
+      },
+      "HasAttachedHardware": "True",
+      "ProcessorData": {
+        "Speed": "3460",
+        "NumCores": "4",
+        "L1CacheCode": "64",
+        "L1CacheData": "64",
+        "L2Cache": "1024",
+        "Socket": "775",
+        "Technologies": {
+          "@data": "SSE2,SSE3,3dNow!+,EIST"
+        }
+      },
+      "ComputerData": {
+        "CPUSocket": "AM2",
+        "ProcessorInstalled": "AMD Athlon 64 X2 4600+",
+        "DisplayCard": "Club3d GeForce 8500GT",
+        "HardDrives": {
+          "HDChannel": {
+            "@chtype": "SATA2",
+            "@num": "0",
+            "#text": "Seagate 160gb SATA2 Hard Drive"
+          }
+        },
+        "OperatingSystem": {
+          "@platform": "win32",
+          "#text": "Windows XP SP2 32-bit"
+        },
+        "MemoryType": "DDR2",
+        "NumMemorySlots": "4",
+        "MemoryBanks": {
+          "Slot": [
+            {
+              "@memory_installed": "true",
+              "@num": "0",
+              "#text": "Kingston DDR2 1024mb"
+            },
+            {
+              "@memory_installed": "true",
+              "@num": "1",
+              "#text": "Kingston DDR2 1024mb"
+            },
+            {
+              "@memory_installed": "false",
+              "@num": "2",
+              "#text": "Free"
+            },
+            {
+              "@memory_installed": "false",
+              "@num": "3",
+              "#text": "Free"
+            }
+          ]
+        }
+      },
+      "SpeakerData": {
+        "FrequencyResponse": {
+          "@low": "16",
+          "@high": "25000"
+        },
+        "RMSPower": "250W",
+        "SpeakerType": "Active nearfield  monitor",
+        "NumSpeakers": "2.1",
+        "Subwoofer": "true",
+        "Surround": "false"
+      },
+      "DisplayCardData": {
+        "Interface": "PCI-E",
+        "GraphicsChip": "G92",
+        "GPUFreq": "725",
+        "MemoryFreq": "1100",
+        "ShaderProcessors": "96",
+        "BusWidth": "512",
+        "ROPs": "8",
+        "ShaderModel": "4.0",
+        "DirectXVersion": "10"
+      },
+      "SynthData": {
+        "Monophonic": "False",
+        "Polyphony": "16",
+        "Filters": {
+          "Filter": [
+            {
+              "@db": "12",
+              "@type": "low pass"
+            },
+            {
+              "@db": "12",
+              "@type": "band pass"
+            }
+          ]
+        },
+        "VCOCount": "1",
+        "Oscillators": {
+          "Osc": [
+            {
+              "@type": "analog",
+              "@count": "1",
+              "#text": "osc"
+            },
+            {
+              "@type": "vector",
+              "@count": "1",
+              "#text": "osc 2"
+            }
+          ]
+        }
+      },
+      "HDData": {
+        "StorageCapacity": "46000",
+        "Interface": "IDE",
+        "External": "False",
+        "RPM": "7200",
+        "CacheSize": "16",
+        "SeekTime": "8.7"
+      },
+      "MemoryData": {
+        "ModuleSize": "0",
+        "Type": "",
+        "Speed": "0",
+        "ECC": "False",
+        "CASLatency": "CL5",
+        "Latencies": {
+          "@TCL": "0",
+          "@Trcd": "0",
+          "@Trp": "0",
+          "@Tras": "0"
+        }
+      },
+      "Manufacturer": "Roland",
+      "Categorization": {
+        "MainCategory": "Hardware Analogue Synth",
+        "SubCategory": "Monophonic Synth"
+      },
+      "IOConnectors": {
+        "Connector": [
+          {
+            "@id": "test1",
+            "@direction": "In",
+            "@interface": "Midi",
+            "#text": "test 1"
+          },
+          {
+            "@id": "test2",
+            "@direction": "In",
+            "@interface": "AC Power",
+            "#text": "test 2"
+          },
+          {
+            "@id": "test3",
+            "@direction": "In",
+            "@interface": "XLR",
+            "#text": "test 3"
+          }
+        ]
+      },
+      "AttachedHardware": {
+        "Attachment": [
+          {
+            "@attached_input": "test1",
+            "#text": "Roland Hardware Template Example"
+          },
+          {
+            "@attached_input": "test2",
+            "#text": "Roland Hardware Template Example"
+          },
+          {
+            "@attached_input": "test3",
+            "#text": "Roland Hardware Template Example"
+          }
+        ]
+      },
+      "Description": "this is just to add more stuff to the xml data structure!",
+      "PurchaseDiaryAction": ""
+    }
+  }
+}

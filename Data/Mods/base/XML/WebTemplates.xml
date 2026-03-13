@@ -1,0 +1,9 @@
+<TemplatesDB>
+<Template name="kaleidos">Data\HTMLPages\templates\kaleidos</Template>
+<Template name="boxybox">Data\HTMLPages\templates\boxybox</Template>
+<Template name="burned">Data\HTMLPages\templates\boxybox</Template>
+<Template name="foundation">Data\HTMLPages\templates\foundation</Template>
+<Template name="subwoofer">Data\HTMLPages\templates\subwoofer</Template>
+<Template name="rational">Data\HTMLPages\templates\rational</Template>
+<Template name="illusion">Data\HTMLPages\templates\illusion</Template>
+</TemplatesDB>

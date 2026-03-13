@@ -1,0 +1,43 @@
+<?xml version="1.0"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xdb="http://www.borland.com/schemas/delphi/6.0/XMLDataBinding">
+	<xs:element name="CompilationNames" type="CompilationNamesType"/>
+	<xs:complexType name="CompilationNamesType"><xs:annotation>
+			<xs:appinfo xdb:docElement="CompilationNames"/>
+		</xs:annotation>
+		<xs:sequence>
+			<xs:element name="CompNameGroup" type="CompNameGroupType" maxOccurs="unbounded"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="CompNameGroupType">
+		<xs:sequence>
+			<xs:element name="LabelNamePool" type="LabelNamePoolType" maxOccurs="unbounded"/>
+		</xs:sequence>
+		<xs:attribute name="genre" type="xs:string"/>
+		<xs:attribute name="subgenre" type="xs:string"/>
+	</xs:complexType>
+	<xs:complexType name="LabelNamePoolType">
+		<xs:sequence>
+			<xs:element name="Compilation" type="CompilationType" maxOccurs="unbounded"/>
+		</xs:sequence>
+		<xs:attribute name="reclabel" type="xs:string"/>
+	</xs:complexType>
+	<xs:complexType name="CompilationType"><xs:annotation>
+			<xs:appinfo xdb:repeated="True"/>
+		</xs:annotation>
+		<xs:simpleContent>
+			<xs:restriction base="xs:string">
+				<xs:attribute name="labelsamplerflag" type="xs:string"><xs:annotation>
+						<xs:appinfo xdb:dataType="Boolean"/>
+					</xs:annotation>
+				</xs:attribute>
+				<xs:attribute name="oneshotcomp" type="xs:string"><xs:annotation>
+						<xs:appinfo xdb:dataType="Boolean"/>
+					</xs:annotation>
+				</xs:attribute>
+				<xs:attribute name="vol_format" type="xs:string"/>
+				<xs:attribute name="cover_image" type="xs:string"/>
+				<xs:attribute name="cover_filepattern" type="xs:string"/>
+			</xs:restriction>
+		</xs:simpleContent>
+	</xs:complexType>
+</xs:schema>

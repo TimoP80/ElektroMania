@@ -1,0 +1,51 @@
+<?xml version="1.0"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xdb="http://www.borland.com/schemas/delphi/6.0/XMLDataBinding">
+  <xs:element name="Genrelist" type="GenrelistType"/>
+  <xs:complexType name="GenrelistType"><xs:annotation>
+      <xs:appinfo xdb:docElement="Genrelist"/>
+    </xs:annotation>
+    
+    <xs:sequence>
+      <xs:element name="Genre" type="GenreType" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="GenreType">
+    <xs:sequence>
+      <xs:element name="Subgenre" type="SubgenreType" maxOccurs="unbounded"/>
+    </xs:sequence>
+    <xs:attribute name="name" type="xs:string"/>
+  </xs:complexType>
+  <xs:complexType name="SubgenreType">
+    <xs:sequence>
+      <xs:element name="BPM" type="BPMType"/>
+      <xs:element name="Length" type="LengthType"/>
+      <xs:element name="Popularity" type="PopularityType"/>
+      <xs:element name="GenreAttributes" type="GenreAttributesType" minOccurs="0"/>
+    </xs:sequence>
+    <xs:attribute name="name" type="xs:string"/>
+  </xs:complexType>
+  <xs:complexType name="BPMType">
+    <xs:sequence>
+      <xs:element name="min" type="xs:integer"/>
+      <xs:element name="max" type="xs:integer"/>
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="LengthType">
+    <xs:sequence>
+      <xs:element name="min" type="xs:integer"/>
+      <xs:element name="max" type="xs:integer"/>
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="PopularityType">
+    <xs:simpleContent>
+      <xs:restriction base="xs:string">
+        <xs:attribute name="modifier" type="xs:integer"/>
+      </xs:restriction>
+    </xs:simpleContent>
+  </xs:complexType>
+  <xs:complexType name="GenreAttributesType">
+    <xs:sequence>
+      <xs:element name="Attrib" type="xs:string" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+</xs:schema>

@@ -1,0 +1,17 @@
+{NewsEntry}{<li>
+<h3>%DATE%</h3><p><a href="#">%NEWS%</a>
+</p>
+</li>}
+{LatestReleasesList}{<li><a href="#">%RELEASENAME%</a></li>}
+
+{ArtistList}{<a href="Artist_%ARTISTNAME%.html">%ARTISTNAME%</a> - %ARTISTCOUNTRY%}
+
+{ArtistIndex}{<a href="Artist_%ARTISTNAME%.html">%ARTISTNAME%</a><br>}
+
+{NoBio}{No further information available about this artist.}
+
+{AliasesMarkup}{  <h3><strong>Aliases:<br />
+</strong></h3>
+<p>%ALIASES%</p>}
+
+{NoReleases}{This artist has no releases on our label yet.}

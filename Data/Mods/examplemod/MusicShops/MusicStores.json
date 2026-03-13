@@ -1,0 +1,295 @@
+{
+  "MusicStoresDB": {
+    "Store": [
+      {
+        "Name": "Audiojelly",
+        "MediaType": "Digital",
+        "AllowAllGenres": "True",
+        "GenreFixed": "False",
+        "Established": "10.6.2004",
+        "DigitalFormats": {
+          "Format": [
+            {
+              "@pricepertrack": "1.49",
+              "#text": "mp3"
+            },
+            {
+              "@pricepertrack": "4.99",
+              "#text": "wav"
+            },
+            {
+              "@pricepertrack": "2.49",
+              "#text": "flac"
+            }
+          ]
+        },
+        "Founders": {
+          "Person": [
+            "Ricky Simmonds",
+            "Stephen Jones"
+          ]
+        },
+        "AcceptGenres": "",
+        "MSG_Established": "WE_AUDIOJELLY_FOUNDED",
+        "MSG_OrderReceipt": "AUDIOJELLY_RECEIPT",
+        "MSG_NewsLetter": "AUDIOJELLY_NEWSLETTER",
+        "AboutUs": "Audiojelly was founded in 2004 by songwriters and producers Ricky Simmonds and Stephen Jones. Together, they are the driving force behind major acts such as Lustral, The Space Brothers, Chakra, The Realm, Oxygen, Kaleidoscope and Ascension.\n\nOver the last decade they have released over 50 singles with independent and major labels including Manifesto, Virgin, Zomba, Perfecto, MCA, Ministry Of Sound, 3Beat Breaks, Hooj Choons, East West, Platipus, Ultra, Media, Sony, AM:PM, Cheeky, ZTT, Captivating Sounds, Additive, Xtravaganza, Boss and Warner Brothers. They have had 13 top 40 hits in the UK, and their songs have featured on compilations that have sold in excess of 14 million units worldwide.\n\nThe motivation behind building a download store was to have a platform to sell dance music without relying on major record companies, distributors, record shops and the traditional channels of getting music heard by a broad audience.",
+        "MusicStockList": {
+          "ReleaseID": [
+            "DAIFR001",
+            "DAIFR002",
+            "DAIFR003",
+            "DAIFR004",
+            "DAIFR005",
+            "DAIFR006"
+          ]
+        }
+      },
+      {
+        "Name": "Gabber Heaven",
+        "AllowAllGenres": "False",
+        "GenreFixed": "True",
+        "MSG_Established": "",
+        "MSG_OrderReceipt": "",
+        "MSG_NewsLetter": "",
+        "Established": "7.5.1993",
+        "DigitalFormats": "",
+        "Founders": {
+          "Person": "Shane Smith"
+        },
+        "MediaType": "Vinyl,CD",
+        "AboutUs": "Gabber Heaven offers you the very best in the hardest genres of the electronica scene! We've got gabber, nustyle hardcore, speedcore, noisecore, terrorcore, ANY fucking core you want! We are 'Gabber Heaven', accept no substitutes! \n\n\n\nGabber Heaven has been there since May 1993 and we're still going strong.",
+        "AcceptGenres": {
+          "Accept": [
+            "Hardcore / Gabber",
+            "Hardcore / Nustyle Hardcore",
+            "Hardcore / Speedcore",
+            "Hardcore / Noisecore",
+            "Hard Dance / UK Hardcore",
+            "Hardcore / Terrorcore"
+          ]
+        }
+      },
+      {
+        "Name": "Spugedelia Finlandica",
+        "AllowAllGenres": "False",
+        "GenreFixed": "True",
+        "MSG_Established": "WE_BAND_RELEASE_SINGLE_12INCH",
+        "MSG_OrderReceipt": "",
+        "MSG_NewsLetter": "",
+        "Established": "12.12.1997",
+        "DigitalFormats": {
+          "Format": [
+            {
+              "@pricepertrack": "1.49",
+              "#text": "mp3"
+            },
+            {
+              "@pricepertrack": "3.6",
+              "#text": "wav"
+            }
+          ]
+        },
+        "Founders": {
+          "Person": "Sepi Höyry"
+        },
+        "MediaType": "Vinyl,CD,Digital",
+        "AboutUs": "Spugedelia Finlandica is one of the best places to get your fix for finnish psytrance and suomisaundi madness.",
+        "AcceptGenres": {
+          "Accept": "Finnish Psytrance / Suomisaundi"
+        }
+      },
+      {
+        "Name": "Beatport",
+        "AllowAllGenres": "True",
+        "GenreFixed": "False",
+        "MSG_Established": "",
+        "MSG_OrderReceipt": "",
+        "MSG_NewsLetter": "",
+        "Established": "4.1.2004",
+        "DigitalFormats": {
+          "Format": [
+            {
+              "@pricepertrack": "1.49",
+              "#text": "mp3"
+            },
+            {
+              "@pricepertrack": "3.49",
+              "#text": "wav"
+            }
+          ]
+        },
+        "Founders": {
+          "Person": "John Collins"
+        },
+        "MediaType": "Digital",
+        "AboutUs": "",
+        "AcceptGenres": ""
+      },
+      {
+        "Name": "Digital Hardcore",
+        "AllowAllGenres": "False",
+        "GenreFixed": "True",
+        "MSG_Established": "WE_AUDIOJELLY_FOUNDED",
+        "MSG_OrderReceipt": "",
+        "MSG_NewsLetter": "",
+        "Established": "9.4.2002",
+        "DigitalFormats": {
+          "Format": [
+            {
+              "@pricepertrack": "0.99",
+              "#text": "mp3"
+            },
+            {
+              "@pricepertrack": "2.35",
+              "#text": "flac"
+            }
+          ]
+        },
+        "Founders": {
+          "Person": "Jack Frost"
+        },
+        "MediaType": "Digital",
+        "AboutUs": "Digital Hardcore offers the very best in harder side of dance music in pristine, crystal clear digital audio quality. In our selections we have the latest releases from the scene and also some digital reissues of older classics. \n\n\n\nThe formats in which we deliver the music are 192-320kbps mp3 and FLAC.",
+        "AcceptGenres": {
+          "Accept": [
+            "Hardcore / Gabber",
+            "Hardcore / Speedcore",
+            "Hardcore / Nustyle Hardcore",
+            "Hardcore / Terrorcore",
+            "Hardcore / Noisecore",
+            "Hard Dance / Hard House",
+            "Hard Dance / Hardstyle",
+            "Hard Dance / Freeform",
+            "Hard Dance / UK Hardcore",
+            "Hard Dance / Hard Trance"
+          ]
+        }
+      },
+      {
+        "Name": "Vinyl Village",
+        "AllowAllGenres": "True",
+        "GenreFixed": "False",
+        "MSG_Established": "",
+        "MSG_OrderReceipt": "",
+        "MSG_NewsLetter": "",
+        "Established": "24.7.1997",
+        "DigitalFormats": "",
+        "Founders": {
+          "Person": [
+            "Jack Stone",
+            "Jim White"
+          ]
+        },
+        "MediaType": "Vinyl",
+        "AboutUs": "",
+        "AcceptGenres": ""
+      },
+      {
+        "Name": "The CD Paradise",
+        "AllowAllGenres": "True",
+        "GenreFixed": "False",
+        "MSG_Established": "",
+        "MSG_OrderReceipt": "",
+        "MSG_NewsLetter": "",
+        "Established": "14.6.1996",
+        "DigitalFormats": "",
+        "Founders": {
+          "Person": [
+            "Tina Hewitt",
+            "Laura Lopez"
+          ]
+        },
+        "MediaType": "CD",
+        "AboutUs": "",
+        "AcceptGenres": ""
+      },
+      {
+        "Name": "Psyshop",
+        "AllowAllGenres": "False",
+        "GenreFixed": "True",
+        "MSG_Established": "",
+        "MSG_OrderReceipt": "",
+        "MSG_NewsLetter": "",
+        "Established": "12.2.1997",
+        "DigitalFormats": {
+          "Format": [
+            {
+              "@pricepertrack": "1.49",
+              "#text": "mp3"
+            },
+            {
+              "@pricepertrack": "2.39",
+              "#text": "flac"
+            }
+          ]
+        },
+        "Founders": {
+          "Person": "Jan Stevens"
+        },
+        "MediaType": "Vinyl,CD,Digital",
+        "AboutUs": "Psyshop concentrates only on the best of psychedelic trance and it's various subgenres. Here you can buy music in absolutely any format you like!",
+        "AcceptGenres": {
+          "Accept": [
+            "Psychedelic / Dark psy",
+            "Psychedelic / Full On",
+            "Psychedelic / Goa Trance",
+            "Psychedelic / Progressive Psytrance"
+          ]
+        }
+      },
+      {
+        "Name": "Juno Downloads",
+        "AllowAllGenres": "False",
+        "GenreFixed": "True",
+        "MSG_Established": "",
+        "MSG_OrderReceipt": "",
+        "MSG_NewsLetter": "",
+        "Established": "24.5.2006",
+        "DigitalFormats": {
+          "Format": [
+            {
+              "@pricepertrack": "1.49",
+              "#text": "mp3"
+            },
+            {
+              "@pricepertrack": "2.3",
+              "#text": "flac"
+            }
+          ]
+        },
+        "Founders": {
+          "Person": "Lars Kerskis"
+        },
+        "MediaType": "Digital",
+        "AboutUs": "",
+        "AcceptGenres": {
+          "Accept": [
+            "Psychedelic / Dark psy",
+            "Trance / Progressive Trance",
+            "Trance / Melodic Trance",
+            "Trance / Tech Trance",
+            "Hard Dance / Hard House",
+            "Hard Dance / Hardstyle",
+            "Hard Dance / UK Hardcore",
+            "Hard Dance / Hard Trance",
+            "Hardcore / Nustyle Hardcore",
+            "Hardcore / Speedcore",
+            "Hardcore / Gabber",
+            "House / Electro House",
+            "House / Disco House",
+            "Drum'n'Bass / Hardstep",
+            "Psychedelic / Full On",
+            "Psychedelic / Progressive Psytrance",
+            "Psychedelic / Goa Trance",
+            "Breakbeat / Big Beat",
+            "Breakbeat / Nu skool breaks",
+            "Finnish Psytrance / Suomisaundi",
+            "Acid / Acid House",
+            "Acid / Acid Trance"
+          ]
+        }
+      }
+    ]
+  }
+}

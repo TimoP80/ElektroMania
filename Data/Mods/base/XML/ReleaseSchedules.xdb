@@ -1,0 +1,80 @@
+<?xml version="1.0"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xdb="http://www.borland.com/schemas/delphi/6.0/XMLDataBinding">
+	<xs:element name="ReleaseScheduleDB" type="ReleaseScheduleDBType"/>
+	<xs:complexType name="ReleaseScheduleDBType"><xs:annotation>
+			<xs:appinfo xdb:docElement="ReleaseScheduleDB"/>
+		</xs:annotation>
+		<xs:sequence>
+			<xs:element name="Schedule" type="ScheduleType" maxOccurs="unbounded"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="ScheduleType">
+		<xs:sequence>
+			<xs:element name="GenRelease" type="GenReleaseType" maxOccurs="unbounded" minOccurs="0"/>
+		</xs:sequence>
+		<xs:attribute name="label" type="xs:string"/>
+	</xs:complexType>
+	<xs:complexType name="GenReleaseType">
+		<xs:sequence>
+			<xs:element name="HypeText" type="xs:string"/>
+			<xs:element name="DiscInfo" type="DiscInfoType" minOccurs="0"/>
+		</xs:sequence>
+		<xs:attribute name="labelsamplerflag" type="xs:string"><xs:annotation>
+        <xs:appinfo xdb:dataType="Boolean"/>
+      </xs:annotation>
+      
+    </xs:attribute>
+		<xs:attribute name="rlstype" type="xs:string"/>
+		<xs:attribute name="date" type="xs:string"/>
+		<xs:attribute name="nameoverride" type="xs:string"/>
+		<xs:attribute name="mintracks" type="xs:integer"/>
+		<xs:attribute name="maxtracks" type="xs:integer"/>
+		<xs:attribute name="max_exclusives" type="xs:integer"/>
+		<xs:attribute name="promoonlyflag" type="xs:string"><xs:annotation>
+        <xs:appinfo xdb:dataType="Boolean"/>
+      </xs:annotation>
+      
+    </xs:attribute>
+		<xs:attribute name="ReleaseDateMinDays" type="xs:string"><xs:annotation>
+        <xs:appinfo xdb:dataType="Integer"/>
+      </xs:annotation>
+      
+    </xs:attribute>
+		<xs:attribute name="ReleaseDateMaxDays" type="xs:string"><xs:annotation>
+        <xs:appinfo xdb:dataType="Integer"/>
+      </xs:annotation>
+      
+    </xs:attribute>
+		<xs:attribute name="formatoverride" type="xs:string"/>
+		<xs:attribute name="CoverImageFront" type="xs:string"/>
+		<xs:attribute name="CoverImageBack" type="xs:string"/>
+		<xs:attribute name="IsTriggered" type="xs:string"><xs:annotation>
+        <xs:appinfo xdb:dataType="Boolean"/>
+      </xs:annotation>
+      
+    </xs:attribute>
+		<xs:attribute name="disccount" type="xs:string"><xs:annotation>
+        <xs:appinfo xdb:dataType="Integer"/>
+      </xs:annotation>
+      
+    </xs:attribute>
+		<xs:attribute name="generatemixedcompilation" type="xs:string"><xs:annotation>
+        <xs:appinfo xdb:dataType="Boolean"/>
+      </xs:annotation>
+      
+    </xs:attribute>
+	</xs:complexType>
+	<xs:complexType name="DiscInfoType">
+		<xs:sequence>
+			<xs:element name="InfoEntry" type="InfoEntryType" maxOccurs="unbounded"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="InfoEntryType">
+		<xs:simpleContent>
+			<xs:restriction base="xs:string">
+				<xs:attribute name="disc" type="xs:integer"/>
+				<xs:attribute name="band" type="xs:string"/>
+			</xs:restriction>
+		</xs:simpleContent>
+	</xs:complexType>
+</xs:schema>

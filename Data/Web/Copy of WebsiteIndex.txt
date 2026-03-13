@@ -1,0 +1,105 @@
+/*
+
+This file uses a global ConfigScript format and is only
+present in binary format for the final build
+
+This is to save some parsing time for the main application
+
+Website index that maps virtual URLs to web sites
+
+This file can be edited in the editor
+
+predefined parameters:
+
+RecordLabel		- Record Label defined in param2 is used
+Artist			- Artist defined in param2 is used
+GMDB			- All relevant data is used
+
+NOTE:
+When specifying something in param1, the given data must exist
+in the database it is retrieved from
+
+predefined generator types:
+
+record_label_site
+artist_site
+scenerelease_site
+special_gmdb
+special_start_page
+
+
+*/
+
+ConfigGroup:WebSites (
+DATA:website TITLE:"Dutch Master Works" {
+[complete_url] := "http://www.dmw-music.nl";
+[mapped_to] := "{gamepath}\Data\Web\LabelSites\www.dmw-music.nl\index.html";
+[update_on_visit] := true;
+[generator_type] := "record_label_site";
+[generator_param1] := "RecordLabel";
+[generator_param2] := "Dutch Master Works";
+[ip_address] := "83.116.35.100";
+[description] := "The website of the dutch hardstyle label. Here you can find information about the artists and the releases.";
+}
+
+
+
+DATA:website TITLE:"Start Page" {
+[complete_url] := "http://www.theopenwebdirectory.com";
+[mapped_to] := "{gamepath}\Data\Web\StartPage\index.html";
+[update_on_visit] := true;
+[generator_type] := "special_start_page";
+[generator_param1] := "";
+[generator_param2] := "";
+[ip_address] := "52.12.40.188";
+[description] := "This is the page you're currently on.";
+}
+
+
+DATA:website TITLE:"Global Music Database" {
+[complete_url] := "http://www.gmdb.org";
+[mapped_to] := "{gamepath}\Data\Web\GMDB\index.html";
+[update_on_visit] := true;
+[generator_type] := "special_gmdb";
+[generator_param1] := "";
+[generator_param2] := "";
+[ip_address] := "194.55.35.12";
+[description] := "The GMDB provides you with a complete database of all music that has ever been released and the people who create it.";
+}
+
+
+DATA:website TITLE:"Emotive Sounds" {
+[complete_url] := "http://www.emotivesounds.com";
+[mapped_to] := "{gamepath}\Data\Web\LabelSites\www.emotivesounds.com\index.html";
+[update_on_visit] := true;
+[generator_type] := "record_label_site";
+[generator_param1] := "RecordLabel";
+[generator_param2] := "Emotive Sounds";
+[ip_address] := "212.45.100.128";
+[description] := "Website for the melodic trance label Emotive Sounds. Information on artists, releases and more.";
+}
+
+DATA:website TITLE:"Stoned Mursu Productions" {
+[complete_url] := "http://www.stonedmursu.fi";
+[mapped_to] := "{gamepath}\Data\Web\LabelSites\www.stonedmursu.fi\index.html";
+[update_on_visit] := true;
+[generator_type] := "record_label_site";
+[generator_param1] := "RecordLabel";
+[generator_param2] := "Stoned Mursu Productions";
+[ip_address] := "77.219.35.109";
+[description] := "This is the website of a finnish Suomisaundi label, producing weird psychedelic trance music in the unique Suomi style, with some incredibly funny song titles that make only sense to those who speak Finnish.";
+}
+
+DATA:website TITLE:"Blue Trance Records" {
+[complete_url] := "http://www.bluetrance.com";
+[mapped_to] := "{gamepath}\Data\Web\LabelSites\www.bluetrance.com\index.html";
+[update_on_visit] := true;
+[generator_type] := "record_label_site";
+[generator_param1] := "RecordLabel";
+[generator_param2] := "Blue Trance Records";
+[description] := "Website of the finnish trance label run by Teppo Herttuainen. Contains information on signed artists, current and upcoming releases and a lot more.";
+[ip_address] := "217.149.52.101";
+}
+
+)
+

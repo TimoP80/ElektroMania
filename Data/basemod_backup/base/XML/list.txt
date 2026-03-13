@@ -1,0 +1,14 @@
+ArtistGeneratorRules.xml
+artistnames_random.xml
+artistpool_predefined.xml
+ArtistRoles.xml
+countries.xml
+Genres.xml
+locales.xml
+MusicReleaseTypes.xml
+NameGenDatabase.xml
+PredefinedReleases.xml
+predefined_songs.xml
+RecordLabels.xml
+SongGeneratorDatabase.xml
+songnames.xml

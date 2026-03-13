@@ -1,0 +1,137 @@
+{
+  "TextDB": {
+    "@version": "1.0",
+    "@creator": "Dj Unique",
+    "StaticTextDB": "",
+    "RandomTextDB": {
+      "RandomText": [
+        {
+          "@id": "MIX_NAMES_SUOMISAUNDI",
+          "RandomString": [
+            "The Sienisalaatti Mix",
+            "Spugedelic Kyntömix",
+            "Suomisaundia Kansalle",
+            "Vieterin Veivaus Mix",
+            "Paskaa Musaa Maailmalta",
+            "Psychedelic Sounds From The Metsä",
+            "Suomitrance Special",
+            "Tracks From The Perse",
+            "Psytrance Mix For Spuges",
+            "Special Perseily Mix",
+            "Neekerin Flow Podcast",
+            "Saunatrance Mix",
+            "Pili Pali Peipponen Psymix",
+            "Kurvittelevat Hillit Mix",
+            "Denso Gutzeit Special Spugedelic Mix",
+            "Vamos A La Maximos Trances Mix",
+            "Homopoika Sessions",
+            "Perseenreikä Sessions",
+            "Metsätrancea Kansalle",
+            "Maximum Molotus Mix",
+            "Sputnik Satellite Psytrance Sessions",
+            "Jorman Jorahdus Mix",
+            "Hulttiomusiikkia Hipeille",
+            "Jumalatonta Jyystöä Mix",
+            "Stygettelyy",
+            "Persreikä Sessions",
+            "Pannahisen Panoraidat"
+          ]
+        },
+        {
+          "@id": "MIX_NAMES_HARDCORE",
+          "RandomString": [
+            "Hardcore For The Headstrong",
+            "Extreme Gabber Sounds",
+            "Hardcore Will Never Die",
+            "Lunatic Bass Force",
+            "Gabbertrauma",
+            "HC Fuckers Mix",
+            "Gabber Insanity",
+            "Feel The Hardcore Force",
+            "Massive Bass Destruction",
+            "Fucking Loud As Hell",
+            "Da Hardcore Massive Crew Podcast",
+            "True Creators Of Core",
+            "Best Of Core To The Max",
+            "Hardcore Frenzy Mix",
+            "Play This Shit Loud",
+            "Bass Management Sessions",
+            "Distorted Kicks And Heavy Breaks",
+            "Fuck The Loudness",
+            "Core Wars",
+            "Harder Dan De Rest",
+            "Suckers On Beats",
+            "Core Force Massive Mix",
+            "Loud Gabber Noise",
+            "Bassdrum Terrorism"
+          ]
+        },
+        {
+          "@id": "MIX_NAMES_TRANCE",
+          "RandomString": [
+            "Trance Euphoria Mix",
+            "Uplifiting Trance Gems",
+            "Trance Dreams Mix",
+            "The State Of Trance",
+            "Best Of Trance",
+            "Maximum Trance Power Mix"
+          ]
+        },
+        {
+          "@id": "MIX_NAMES_GENERIC",
+          "RandomString": [
+            "On The Decks Tonight",
+            "Mixing Madness",
+            "Flavor Of The Month Mix",
+            "Deck Fuel",
+            "Fierce Fucking Traks",
+            "Le Generic Mixage",
+            "This Is Music"
+          ]
+        },
+        {
+          "@id": "MIX_NAMES_PSYCHEDELIC",
+          "RandomString": [
+            "In Search Of Psychedelics",
+            "Psytrance Journey",
+            "Through The Forest",
+            "Kinetic Visions",
+            "Galaxy Of Psytrance",
+            "Banging Psysessions",
+            "Big Room Psysounds",
+            "Release The PsyBeast",
+            "Don't Fear The Reaper Mix",
+            "LSD Overdose Mix",
+            "Suck On Psychedelics",
+            "Reach For The Stars Mix",
+            "Journey To The Center Of The Earrth",
+            "High Tek Psytrance",
+            "Psytrance For The Masses Mix",
+            "High On Dope Mix",
+            "Caffeine Power",
+            "Substance Abuse Mix",
+            "Powerful Mushroom Trance Mix",
+            "Fucking Psychedelic!",
+            "Ultimate Psymix",
+            "Dropping Psytrance",
+            "Mushroom Sessions"
+          ]
+        },
+        {
+          "@id": "MIX_NAMES_BLONDIORKESTERI",
+          "RandomString": [
+            "Jumalaton Jyystömix",
+            "Speedy Hastee",
+            "The Reikäleipämix",
+            "The Mixed Meat Sessions",
+            "Blondit Lauteilla Mix",
+            "Turpasauna Mixaatio",
+            "Paskoja Biisejä Kansalle",
+            "Spugedelic Poetry",
+            "Maximum Vittujeamix"
+          ]
+        }
+      ]
+    }
+  }
+}

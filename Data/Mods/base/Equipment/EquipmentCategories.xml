@@ -1,0 +1,177 @@
+<EquipmentCategoryDB>
+	<HardwareManufacturers>
+		<Company>Roland</Company>
+		<Company>Korg</Company>
+		<Company>Access</Company>
+		<Company>Kurzweil</Company>
+		<Company>Yamaha</Company>
+		<Company>Alesis</Company>
+		<Company>E-mu</Company>
+		<Company>Ensoniq</Company>
+		<Company>Clavia</Company>
+		<Company>Novation</Company>
+		<Company>Oberheim</Company>
+		<Company>Quasimidi</Company>
+		<Company>Club3D</Company>
+		<Company>Palit</Company>
+		<Company>MSI</Company>
+		<Company>Gainward</Company>
+		<Company>Gigabyte</Company>
+		<Company>XFX</Company>
+		<Company>Sapphire</Company>
+		<Company>Connect3D</Company>
+		<Company>Cybertech</Company>
+		<Company>Intel</Company>
+		<Company>AMD</Company>
+		<Company>Waldorf</Company>
+		<Company>Pulsetronic</Company>
+		<Company>TechnoFreax</Company>
+		<Company>Ultimate DJ Tools</Company>
+		<Company>Panasonic</Company>
+		<Company>Numark</Company>
+		<Company>Kingston</Company>
+		<Company>PQi</Company>
+		<Company>Corsair</Company>
+		<Company>Samsung</Company>
+		<Company>Western Digital</Company>
+		<Company>Seagate</Company>
+		<Company>IBM</Company>
+		<Company>Hewlett Packard</Company>
+		<Company>AKG</Company>
+		<Company>Boss</Company>
+		<Company>M-Audio</Company>
+		<Company>OCZ</Company>
+		<Company>Rocktron</Company>
+		<Company>The Sssnake</Company>
+		<Company>Miditech</Company>
+		<Company>Technics</Company>
+		<Company>Denon</Company>
+		<Company>Allen &amp; Heath</Company>
+		<Company>Behringer</Company>
+		<Company>Gemini</Company>
+		<Company>Fairlight</Company>
+		<Company>Akai</Company>
+		<Company>Steinberg</Company><Company>Native Instruments</Company><Company>Spectrasonics</Company><Company>Tone2</Company><Company>ReFX</Company><Company>Vember Audio</Company><Company>Audioholics</Company><Company>Audiorealism</Company><Company>d16 Group</Company><Company>RGCAudio</Company><Company>Funky Logic</Company><Company>FXPansion</Company><Company>Ueberschall</Company><Company>Loopmasters</Company><Company>Zero-G</Company><Company>Best Service</Company><Company>Monster Sounds</Company><Company>Jeskola</Company><Company>Madwave</Company><Company>Trancemaniacs</Company><Company>Sample Fusion</Company><Company>Soundboyz</Company><Company>Vengeance</Company><Company>nVidia</Company><Company>AMG</Company><Company>Sample Magic</Company><Company>Vipzone</Company><Company>Hartmann</Company><Company>Kawai</Company><Company>Starbreeze Studios</Company><Company>Triton</Company><Company>Taktik &amp; Phazze</Company><Company>Mutekki Media</Company><Company>Propellerheads</Company><Company>Synthation</Company><Company>DriveSmart</Company><Company>Pioneer</Company></HardwareManufacturers>
+	<MainCategory id="hw_analogue" name="Hardware Analogue Synth">
+		<Subcategories>
+			<Subcategory id="monoseq">Monophonic Step Sequencer</Subcategory>
+			<Subcategory id="monosynth">Monophonic Synth</Subcategory>
+			<Subcategory id="polysynth">Polyphonic Synth</Subcategory>
+			<Subcategory id="monophonicsequencer">Monophonic Sequencer</Subcategory>
+			<Subcategory id="subtractivevirtualanalog">Subtractive Virtual Analog</Subcategory>
+			<Subcategory id="fmsynth">FM Synthesizer</Subcategory>
+			<Subcategory id="mono_rack">Monophonic Rack Synthesizer</Subcategory>
+			<Subcategory id="poly_rack">Polyphonic Rack Synthesizer</Subcategory>
+			<Subcategory id="analogsynthmodule">Analog Synth Module</Subcategory></Subcategories>
+	</MainCategory>
+	<MainCategory id="hw_workstation" name="Hardware Synth Workstations">
+		<Subcategories>
+			<Subcategory id="multisyn_ws">Multisynthesis Workstation</Subcategory>
+			<Subcategory id="vamodeling">Virtual Analog Modeling</Subcategory>
+			<Subcategory id="subsyn">Subtractive Synthesizer</Subcategory>
+			<Subcategory id="pmsynth">Physical Modeling Synthesizer</Subcategory>
+			<Subcategory id="cyberaisyn">Cybernetic AI Synth</Subcategory>
+		</Subcategories>
+	</MainCategory>
+	<MainCategory name="Hardware Drum Machine" id="hwdrums">
+		<Subcategories>
+			<Subcategory id="adm">Analogue Drum Machine</Subcategory>
+			<Subcategory id="pcm">PCM Sample-based Drum Machine</Subcategory>
+			<Subcategory id="pm">Physical Modelling Drum Machine</Subcategory>
+			<Subcategory id="qp_drummachine">Quantum Physics Drum Machine</Subcategory>
+		</Subcategories>
+	</MainCategory>
+	<MainCategory name="Hardware Digital Synth" id="digisyn">
+		<Subcategories>
+			<Subcategory id="subsyn">Subtractive Synthesizer</Subcategory>
+			<Subcategory id="wavetable">Wavetable Synthesizer</Subcategory>
+			<Subcategory id="samplesyn">Sample-based Synthesizer</Subcategory>
+			<Subcategory id="hybridsyn">Hybrid Synthesizer</Subcategory>
+			<Subcategory id="vectorsyn">Vector Synthesizer</Subcategory>
+			<Subcategory id="fmsynth">FM Synthesizer</Subcategory><Subcategory id="neuralnet">Neural Network Synthesizer</Subcategory></Subcategories>
+	</MainCategory>
+	<MainCategory name="Sample Libraries" id="samplecdmulti">
+		<Subcategories>
+			<Subcategory id="vocals">Vocals</Subcategory>
+			<Subcategory id="drumloops">Drum Loops</Subcategory>
+			<Subcategory id="orchestral">Orchestral</Subcategory>
+			<Subcategory id="instrloops">Instrument Loops</Subcategory>
+			<Subcategory id="assortedsamples">Assorted Samples</Subcategory>
+			<Subcategory id="instmulti">Instrument Multisamples</Subcategory>
+			<Subcategory id="ethnicsounds">Ethnic Sounds</Subcategory>
+		</Subcategories>
+	</MainCategory>
+	<MainCategory name="Audio Sample CD's" id="samplecdaudio">
+		<Subcategories>
+			<Subcategory id="loops">Loops</Subcategory>
+			<Subcategory id="dumhits">Drum Hits</Subcategory>
+			<Subcategory id="vocals">Vocals</Subcategory>
+			<Subcategory id="various">Various</Subcategory>
+		</Subcategories>
+	</MainCategory>
+	<MainCategory name="Virtual Instruments" id="virtualins">
+		<Subcategories>
+			<Subcategory id="ambientvinst">Ambient Sounds</Subcategory>
+			<Subcategory id="analogsounds">Analogue Sounds</Subcategory>
+			<Subcategory id="realinstruments">Real Instruments</Subcategory>
+		</Subcategories>
+	</MainCategory>
+	<MainCategory name="PC Workstations" id="pcworkstation">
+		<Subcategories>
+			<Subcategory id="intelbased">Intel-based Computer</Subcategory>
+			<Subcategory id="amdbased">AMD-based Computer</Subcategory>
+			<Subcategory id="cybertechbased">Cybertech-based Computer</Subcategory></Subcategories>
+	</MainCategory>
+	<MainCategory name="MAC Workstations" id="macworkstation">
+		<Subcategories>
+			<Subcategory id="powerpc">PowerPC-based Computer</Subcategory>
+			<Subcategory id="macpro">Mac Pro Workstation</Subcategory>
+		</Subcategories>
+	</MainCategory>
+	<MainCategory name="Hardware Effects" id="hardwareeffects">
+		<Subcategories>
+			<Subcategory id="reverb">Reverb</Subcategory>
+			<Subcategory id="phaser">Phaser</Subcategory>
+			<Subcategory id="flanger">Flanger</Subcategory>
+			<Subcategory id="multifx">Multi-FX</Subcategory>
+			<Subcategory id="vocoder">Vocoder</Subcategory>
+			<Subcategory id="distortion">Distortion</Subcategory>
+		</Subcategories>
+	</MainCategory>
+	<MainCategory name="DJ Equipment" id="djequipment">
+		<Subcategories>
+			<Subcategory id="vinylturntable">Vinyl Turntable System</Subcategory>
+			<Subcategory id="cdturntable">CD Turntable System</Subcategory>
+			<Subcategory id="digitalturntable">Digital Turntable System</Subcategory>
+			<Subcategory id="usb_dj_controller">USB DJ Controller</Subcategory>
+			<Subcategory id="combo_system">DJ Combo System</Subcategory></Subcategories>
+	</MainCategory>
+	<MainCategory name="Accessories" id="computer_accessory">
+		<Subcategories>
+			<Subcategory id="">Memory Module</Subcategory>
+			<Subcategory id="">Hard Drive</Subcategory>
+			<Subcategory id="">USB Cable</Subcategory>
+			<Subcategory id="midicable">MIDI cable</Subcategory>
+			<Subcategory id="display_card">Display Card</Subcategory>
+			<Subcategory id="sound_card_pci">PCI Sound Card</Subcategory>
+			<Subcategory id="usb_sound_card">USB Sound Card</Subcategory>
+			<Subcategory id="processorsinglecore">Single-Core Processor</Subcategory>
+			<Subcategory id="processormulticore">Multi-Core Processor</Subcategory>
+			<Subcategory id="rom_exp">ROM Expansion Card</Subcategory><Subcategory id="power_cable">Power Cable</Subcategory></Subcategories>
+	</MainCategory>
+	<MainCategory name="Software" id="software">
+		<Subcategories>
+			<Subcategory id="soft_os">Operating Systems</Subcategory>
+			<Subcategory id="daw_seq">DAW Sequencers</Subcategory>
+			<Subcategory id="tracker">Tracker Software</Subcategory>
+			<Subcategory id="modularseq">Modular Sequencers</Subcategory>
+			<Subcategory id="vsti">VST Instruments</Subcategory>
+		</Subcategories>
+	</MainCategory>
+	<MainCategory name="Robotics" id="robotics">
+		<Subcategories>
+			<Subcategory id="cyborg">Cyborgs</Subcategory>
+			<Subcategory id="android">Androids</Subcategory>
+		</Subcategories>
+	</MainCategory>
+	<MainCategory name="Audio Equipment" id="audioeq"><Subcategories><Subcategory id="studiomon">Studio Monitor</Subcategory><Subcategory id="mmspeaker">Multimedia Speaker</Subcategory><Subcategory id="headphone">Headphone</Subcategory><Subcategory id="mixer">Mixing Desk</Subcategory></Subcategories></MainCategory></EquipmentCategoryDB>

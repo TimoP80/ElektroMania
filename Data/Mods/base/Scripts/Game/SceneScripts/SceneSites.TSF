@@ -1,0 +1,31 @@
+/*
+
+Scene site configuration file
+
+Contains:
+
+- Scene site names
+- Scene site screens and directory listing config
+
+*/
+
+
+  Site name="GabberMP3 Elite FTP"
+  {
+  
+  acceptGenres = (
+  "Hardcore / Gabber",
+  "Hard Dance / Hard House",
+  
+  fileSystemFolders = {
+  
+  "incoming",
+  "CD",
+  "Vinyl"
+  "WEB",  
+
+  }
+
+  }
+
+

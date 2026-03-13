@@ -1,0 +1,190 @@
+
+================================================================================
+Grammar Tests:
+  Deletable symbols:        -- none --
+  Undefined nonterminals:   -- none --
+  Unreachable nonterminals: -- none --
+  Circular derivations:     -- none --
+  Underivable nonterminals: -- none --
+  LL(1) conditions:
+     LL(1) error in ConfigGroup: "DATA" is the start & successor of a deletable structure
+
+================================================================================
+Time Compiled: 26. toukokuuta 2009 @ 19:57:12
+
+Statistics:
+  number of terminals:        22 (limit   513)
+  number of non-terminals:     5 (limit   491)
+  number of pragmas:           0 (limit   491)
+  number of symbolnodes:      27 (limit   513)
+  number of graphnodes:       49 (limit  3001)
+  number of conditionsets:     1 (limit   101)
+  number of charactersets:    16 (limit   501)
+
+================================================================================
+Options:
+  -- None --
+
+
+
+================================================================================
+Listing
+
+    1  COMPILER ConfigScript    
+    2  (*
+    3    Template for creating new parsers
+    4    
+    5    *)
+    6  
+    7  DELPHI
+    8    PRIVATE
+    9      fOutputStream : TMemoryStream;
+   10      fSubSelectDepth : integer;
+   11      fInNaturalJoin : boolean;
+   12              
+   13      procedure Init;
+   14      procedure Final;
+   15                  
+   16      property OutputStream : TMemoryStream read fOutputStream write fOutputStream;
+   17      CREATE 
+   18      fOutputStream := TMemoryStream.Create;
+   19    DESTROY                     
+   20      fOutputStream.Free;
+   21    ERRORS
+   22   
+   23  END_DELPHI
+   24  
+   25  (* Arbitrary Code *)   
+   26  type nsfield = record
+   27     fieldname: string;
+   28     fielddata: variant;
+   29    end;
+   30    
+   31   type grpnamespace = record
+   32       namespacetype: string;
+   33       namespacetitle: string;
+   34       fields: array of nsfield;
+   35       fieldcnt: integer;
+   36    end;
+   37    
+   38  type ConfigGroup = record
+   39        grpname: string;
+   40        namespaces: array of grpnamespace;
+   41        namespacecnt: integer;
+   42       end;
+   43  
+   44  
+   45  var configgroups: array of ConfigGroup;
+   46  configgroupcnt: integer;
+   47  
+   48  const
+   49    PadLen = 20;
+   50                          
+   51  function PadR(S : string; Ch : char; L : integer) : string;
+   52  var
+   53    i : integer;
+   54  begin
+   55    for i := 1 to L - (Length(s)) do
+   56      s := s + Ch;
+   57    Result := s;
+   58  end;
+   59  
+   60  procedure T-->Grammar<--.Init;
+   61  begin
+   62    OutputStream.Clear;
+   63  
+   64   end;
+   65  
+   66  procedure T-->Grammar<--.Final;
+   67  begin
+   68     OutputStream.Position := 0;
+   69    OutputStream.SaveToStream(ListStream);
+   70    OutputStream.Clear;
+   71  end;
+   72                                   
+   73  function parse_string(zstr: string): string;
+   74  var t:    integer;
+   75  var temp: string;
+   76  var len:  integer;
+   77  begin;
+   78    len := 0;
+   79    temp:='';
+   80    //writeln ('Parsing string: ',zstr);
+   81    t   := pos('"', zstr) + 1;
+   82    len := length(zstr);
+   83    while (zstr[t] <> '"') do
+   84    begin;
+   85      //writeln (zstr[t]);
+   86      if (zstr[t] = '\') and (zstr[t + 1] = '"') then
+   87      begin;
+   88        temp := temp + '"';
+   89        Inc(t, 1);
+   90      end else
+   91      if (zstr[t] = '\') and (zstr[t + 1] = 't') then
+   92      begin;
+   93        temp := temp + #9;
+   94        Inc(t, 1);
+   95      end else
+   96      if (zstr[t] = '\') and (zstr[t + 1] = 'n') then
+   97      begin;
+   98        temp := temp + #13#10;
+   99        Inc(t, 1);
+  100      end else
+  101  
+  102        temp := temp + zstr[t];
+  103  
+  104      Inc(t);
+  105    end;
+  106    Result := temp;
+  107  end;
+  108  
+  109  
+  110  
+  111  (* End of Arbitrary Code *)
+  112  
+  113  IGNORE CASE
+  114  
+  115  CHARACTERS
+  116    letter   = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz" .
+  117    digit    = "0123456789" .
+  118    hexdigit = digit + "ABCDEFabcdef" .
+  119    tab      = CHR(9) .
+  120    lf       = CHR(10) .
+  121    eol      = CHR(13) .
+  122    files    = letter + digit + ":\." .
+  123    chars    = CHR(32) .. CHR(255) - "'" .
+  124    strings  = CHR(32) .. CHR(255) - '"'.
+  125    macros   = ANY - eol .
+  126  
+  127  COMMENTS FROM "/*" TO "*/"
+  128  
+  129  IGNORE
+  130    tab + eol + lf
+  131  
+  132  TOKENS
+  133    identifier = ( "_" | letter) { "_" | letter | digit } .
+  134    number     = digit { digit } [ "." { digit }] [ "U" | "u" | "L" | "l" ] .
+  135    hexnumber  = "0" ( "x" | "X" ) hexdigit { hexdigit } [ "U" | "u" | "L" | "l" ] .
+  136    _string     = '"' { strings } '"' .
+  137    char       = "'" [ "\" ] chars "'" .
+  138    _library    = "<" files { files } ">" .
+  139  
+  140  IGNORE CHR(1)..CHR(32)
+  141  
+  142  PRODUCTIONS
+  143  
+  144  configkey = "[" identifier (. writeln('Config key: '+lexstring);.) "]" ":" "=" ( _string (. writeln('String value: ',parse_String(lexstring)); .) | number(.writeln('Numeric value: ',lexstring); .) | "true" (. writeln('boolean - TRUE'); .) | "false" (. writeln('boolean - FALSE');  .)) ";".
+  145  
+  146  NameSpaceEntry = "DATA" ":" identifier (. writeln('Namespace Entry: '+lexstring); .) "TITLE" ":" _string (.writeln('title = ',parse_String(lexstring)); .)"{" configkey {configkey} "}" .
+*****  ^  in ConfigGroup:  "DATA" is the start & successor of a deletable structure
+  147  
+  148  ConfigGroup = NameSpaceEntry {NameSpaceEntry}  .
+  149  
+  150  ConfigGroupMain = "ConfigGroup" ":" identifier (. writeln('Config group: '+lexstring); .) "(" ConfigGroup {ConfigGroup} ")" .
+  151  
+  152  ConfigScript = ConfigGroupMain {ConfigGroupMain}.
+  153                                                                  
+  154  END ConfigScript.
+
+    1 LL(1) error
+

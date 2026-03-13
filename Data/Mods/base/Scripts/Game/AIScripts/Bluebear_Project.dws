@@ -1,0 +1,163 @@
+// ElektroMania Band AI Script
+// 
+// Band name: Bluebear Project
+// Genre:     Trance / Melodic Trance
+//
+var 
+AI_Self: TBandInfo;
+var  choice: integer;
+var gotdrunk: boolean;
+var drunkchoose: integer;
+var  beersconsumed: integer;
+var boozeconsumed: integer;
+var msgtext:  string;
+var titletext: string;
+var newstitle: string;
+
+var msg_lookup: string;
+// This event occurs when the band gets signed to a record label
+procedure OnBandSigned;
+begin
+end;
+
+// This event occurs when the game world is being simulated
+procedure OnGameWorldSimulate;
+var 
+newrelease: TReleaseInfo;
+
+begin
+
+// - Get current band executing this script
+AI_Self := Band_CurrentScriptExecutor;
+DebugMessage('Calling AI script on '+AI_Self.Name);
+
+
+
+choice := RandomInt(60);
+DebugMessage('Choice = '+inttostr(choice));
+if (choice < 15)  then
+begin
+DebugMessage('Generating New Single');
+
+// Here we should get the actual release info
+newrelease := CurrentAI_GenerateSingle(4+RandomInt(15));
+
+drunkchoose := RandomInt(160);
+if (drunkchoose<125) then
+begin
+DebugMessage('Bluebear Project got drunk while making their next release!');
+beersconsumed := 6 + randomint(32);
+boozeconsumed:= 2+randomint(6);
+DebugMessage('They had '+inttostr(beersconsumed)+' beers and '+inttostr(boozeconsumed)+' bottles of booze');
+newstitle := 'BLUEBEAR_RANDOMNEWS_TITLEDRUNK';
+msg_lookup := 'BLUEBEAR_RANDOMNEWS_NEWRELDRUNK';
+titletext := GetStaticTextString(newstitle, 'game_worldevents');
+msgtext := GetStaticTextString(msg_lookup, 'game_worldevents');
+msgtext := ReplaceString(msgtext, '%RECORDLABEL%', newrelease.recordlabel);
+msgtext := ReplaceString(msgtext, '%NEWRELEASENAME%', newrelease.releasename);
+msgtext := ReplaceString(msgtext, '%RELEASEDATE%', newrelease.releasedate);
+msgtext := ReplaceString(msgtext, '%BEER%', IntToStr(beersconsumed));
+msgtext := ReplaceString(msgtext, '%BOOZE%', IntToStr(boozeconsumed));
+
+end else
+begin
+DebugMessage('Bluebear Project was sober while making their next release!');
+msg_lookup := 'BLUEBEAR_RANDOMNEWS_NEWRELSOBER';
+newstitle := 'BLUEBEAR_RANDOMNEWS_TITLESOBER';
+titletext := GetStaticTextString(newstitle, 'game_worldevents');
+msgtext := GetStaticTextString(msg_lookup, 'game_worldevents');
+msgtext := ReplaceString(msgtext, '%RECORDLABEL%', newrelease.recordlabel);
+msgtext := ReplaceString(msgtext, '%NEWRELEASENAME%', newrelease.releasename);
+msgtext := ReplaceString(msgtext, '%RELEASEDATE%', newrelease.releasedate);
+end;
+
+AddGameWorldNews(game_date, titletext, msgtext);
+end else
+if (choice >= 100) and (choice < 122) then
+begin
+DebugMessage('Generating New Album');
+CurrentAI_GenerateAlbum(RandomInt(5));
+end;
+
+
+end;
+
+// This event occurs whenever a song name is generated
+// this is a workaround for having different songname pools for
+// artists's aliases
+// 
+// The parameter artistname is passed from the script engine
+// 
+function OnGenerateSongName (artistname: string): string;
+begin
+DebugMessage('Generating song name for alias: '+artistname);
+if artistname = 'Sinytal' then
+     begin
+      result :=Game_GenerateDefaultTrackname('Trance');
+     end else
+if artistname = 'Dudley & London' then
+     begin
+      result := Game_UseSongGenerator('SONG_NAME_GEN_Bluebear Project');
+     end else
+if artistname = 'Violent Vibes' then
+     begin
+       result := Game_UseSongGenerator('SONG_NAME_GEN_Violent Vibes');
+     end else
+if artistname = 'Timbor & Tebic' then
+     begin
+        result := Game_UseSongGenerator('SONG_NAME_GEN_Timbor and Tebic')
+     end else
+if artistname = 'Teppo ja Heiluvat Kulmakarvat' then
+     begin
+
+    result := Game_UseSongGenerator('SONG_NAME_GEN_Heiluvat')
+     end else
+if artistname = 'Liquid Soul' then
+     begin
+      result := Game_GenerateDefaultTrackname('Trance');
+      
+     end else
+if artistname = 'Rotterdam Terminators' then
+     begin
+        result := Game_UseSongGenerator('SONG_NAME_GEN_Tech Trance Global');
+     end else
+if artistname = 'Känniääliöt' then
+     begin
+       result := Game_UseSongGenerator('SONG_NAME_GEN_Heiluvat')
+     end else
+if artistname = 'Melbourne Lightning' then
+     begin
+       result := Game_GenerateDefaultTrackname('Trance');
+     end else
+if artistname = 'Turun Sinappi' then
+     begin
+       result := Game_GenerateDefaultTrackname('Finnish Psytrance');
+     end else
+      result := Game_UseSongGenerator('SONG_NAME_GEN_Bluebear Project');
+
+
+
+end;
+
+// This event occurs when the player requests a remix from
+// this band
+//
+// If the band has no script assigned, a default action occurs
+procedure OnPlayerRemixRequest;
+begin
+end;
+
+// This event occurs when the band's contract expires
+//
+// Code can be written here to determine what to do next
+// => Get new contract
+// => Renew contract with existing label etc
+procedure OnBandContractExpire;
+begin
+end;
+
+// This event occurs when the band's latest single/album/etc has
+// been released
+procedure OnBandRelease;
+begin
+end;

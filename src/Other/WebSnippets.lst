@@ -1,0 +1,28 @@
+
+================================================================================
+Grammar Tests:
+  Deletable symbols:        -- none --
+  Undefined nonterminals:   -- none --
+  Unreachable nonterminals: -- none --
+  Circular derivations:     -- none --
+  Underivable nonterminals: -- none --
+  LL(1) conditions:         --  ok  --
+
+================================================================================
+Time Compiled: 22. toukokuuta 2009 @ 13:19:41
+
+Statistics:
+  number of terminals:        10 (limit   513)
+  number of non-terminals:     2 (limit   503)
+  number of pragmas:           0 (limit   503)
+  number of symbolnodes:      12 (limit   513)
+  number of graphnodes:       10 (limit  3001)
+  number of conditionsets:     1 (limit   101)
+  number of charactersets:    18 (limit   501)
+
+================================================================================
+Options:
+  Generate console app
+  Use Hash functions to lookup literals
+
+

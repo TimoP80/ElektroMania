@@ -1,0 +1,119 @@
+<TextDB version="1.0" creator="Dj Unique">
+	<StaticTextDB>
+		<StaticText id="DIARYACTION_ENTER_WORLD_PRODUCER">I have entered the world at %CITY% in %COUNTRY%. My music project is called %PROJECTNAME% and I'm primarily a producer. It's time to get busy with the music business! I have chosen some gear to start with but I might need some more. I've got %MONEY% out of %STARTMONEY% after doing my purchases.</StaticText>
+		<StaticText id="DIARYACTION_ADD_ALIAS_GENREOVERRIDE">I created a new alias %ALIAS_NAME% to make different style of music, which is %GENRE%. </StaticText>
+		<StaticText id="DIARYACTION_ADD_ALIAS_NOOVERRIDE">I created a new alias %ALIAS_NAME% just to create some music under a disguise.</StaticText>
+		<StaticText id="DIARYACTION_ENTER_WORLD_DJ">I have entered the world at %CITY% in %COUNTRY%. My music project is called %PROJECTNAME%, but my main thing is DJ'ing. It's time to get busy with the music business! First things first, I need to grab some gear such as turntables and mixers from the local music shops. Fortunately I have been given %STARTMONEY% of cash to start with.</StaticText>
+		<StaticText id="DIARYACTION_SOLO_BEGIN_NEW_SONG">I began working on a new song called %SONGNAME%.</StaticText>
+		<StaticText id="DIARYACTION_SOLO_FINISH_NEW_SONG">I have finished composing and producing the %GENRE% song %SONGNAME%. It turned out %SONGRATING%. The duration of this tune is %LENGTH% and BPM is %BPM%.</StaticText>
+		<StaticText id="DIARYACTION_MULTI_BEGIN_NEW_SONG">We began working on a new song called %SONGNAME%.</StaticText>
+		<StaticText id="DIARYACTION_MULTI_FINISH_NEW_SONG">We have finished composing and producing the %GENRE% song %SONGNAME%. It turned out %SONGRATING%. The duration of this tune is %LENGTH% and BPM is %BPM%.</StaticText>
+		<StaticText id="DIARYACTION_BOUGHT_HARDWARE_SYNTH">%BUYSYNTH_RANDOM% %FORMAT_BOUGHTSTRING%. %FORMAT_PRICESTRING%. %RANDOM_SYNTHSPECULATE%</StaticText>
+		<StaticText id="DIARYACTION_BOUGHT_HARDWARE_EFFECT">I bought a new hardware effect: %MODEL% by %MANUFACTURER% for %PRICE%. %RANDOM_FXSPECULATE%</StaticText>
+		<StaticText id="DIARYACTION_BOUGHT_HARDWARE_TURNTABLE">I bought some dj equipmet: %MODEL% by %MANUFACTURER% for %PRICE%. %RANDOM_DJSPECULATE%</StaticText>
+		<StaticText id="DIARYACTION_BOUGHTRECORDS">I bought the following records from %STORENAME% for a total price of %TOTALPRICE:
+		
+%LISTPURCHASES</StaticText>
+		<StaticText id="DIARYACTION_SENT_DEMO_SOLO">I sent a demo of my recent productions to %PERSON% at %RECORDLABEL%. %DEMOSOLOSPECULATE%</StaticText>
+		<StaticText id="DIARYACTION_SENT_DEMO_MULTI">We sent a demo of our recent productions to %PERSON% at %RECORDLABEL%. %DEMOMULTISPECULATE%</StaticText>
+		<StaticText id="DIARYACTION_SIGNED_DEAL_SOLO">%WOOHOO%! I just signed a record deal with %RECORDLABEL% starting from %CONTRACTSTARTDATE%. My contract is in effect until %EXPIRYDATE%. This contract requires me to release %NUMSINGLES% singles and %NUMALBUMS% albums. Royalty rate for releases is %ARTISTPERCENT% to me and %LABELPERCENT% for %RECORDLABEL%. Additionally, live performance royalty rate is %LIVEARTISTPERCENT% for me and %LIVELABELPERCENT% for %RECORDLABEL%.</StaticText>
+		<StaticText id="DIARYACTION_SIGNED_DEAL_MULTI">%WOOHOO%! We just signed a record deal with %RECORDLABEL% starting from %CONTRACTSTARTDATE%. Our contract is in effect until %EXPIRYDATE%. This contract requires us to release %NUMSINGLES% singles and %NUMALBUMS% albums. Royalty rate for releases is %ARTISTPERCENT% to us and %LABELPERCENT% for %RECORDLABEL%. Additionally, live performance royalty rate is %LIVEARTISTPERCENT% for us and %LIVELABELPERCENT% for %RECORDLABEL%.</StaticText>
+		<StaticText id="DIARYACTION_NOTIFIED_COMPILATIONAPPEARANCE_SOLO_FOREIGNLABEL">I just received word from %RECORDLABEL% that my song %SONGNAME% will be included in an upcoming compilation called %COMPNAME% to be released by %RECORDLABEL%.</StaticText>
+		<StaticText id="DIARYACTION_NOTIFIED_COMPILATIONAPPEARANCE_SOLO_OWNLABEL">I just received word from %RECORDLABEL% that my song %SONGNAME% will be included in their upcoming compilation called %COMPNAME%.</StaticText>
+		<StaticText id="DIARYACTION_NOTIFIED_COMPILATIONAPPEARANCE_MULTI_FOREIGNLABEL">We have just received word from %RECORDLABEL% that our song %SONGNAME% will be included in an upcoming compilation called %COMPNAME% to be released by %RECORDLABEL%.</StaticText>
+		<StaticText id="DIARYACTION_NOTIFIED_COMPILATIONAPPEARANCE_MULTI_OWNLABEL">We have just received word from %RECORDLABEL% that our song %SONGNAME% will be included in their upcoming compilation called %COMPNAME%.</StaticText>
+		<StaticText id="DIARYACTION_SETTINGS_SOLO_CHANGE_GENRE_NAME">I have decided to change my main genre from %OLDGENRE% to %NEWGENRE%. %RANDOM_GENRETEXT%</StaticText>
+		<StaticText id="DIARYACTION_SETTINGS_SOLO_CHANGE_SUBGENRE_ISFIXED">I have decided to focus on only one subgenre in %GENRE%. %RANDOM_SUBGFTEXT%</StaticText>
+		<StaticText id="DIARYACTION_SETTINGS_SOLO_CHANGE_SUBGENRE_NAME">My subgenre focus is now %SUBGENRE%. %RANDOM_SUGCTEXT%</StaticText>
+		<StaticText id="DIARYACTION_BOUGHT_303">Wow! I got my hands on the legendary Silverbox Roland TB-303! For the price of %PRICE%. I can't believe this. Time to make some acid! Woohoo!</StaticText>
+		<StaticText id="DIARYACTION_BOUGHT_JP8000">I just purchased the Roland JP-8000. The ultimate trance synth. Time to make use of the legendary supersaw waveform. This baby cost me %PRICE%, which is an okay price for such a great synth.</StaticText>
+		<StaticText id="DIARYACTION_BOUGHT_HARDWARE_MIDICABLE">Went out to buy a midi cable (%MANUFACTURER% %MODEL%) for %PRICE%.</StaticText>
+		<StaticText id="DIARYACTION_BOUGHT_HARDWARE_WORKSTATION">Oh boy! I bought me a %MANUFACTURER% %MODEL% workstation for %PRICE%! %RANDOM_WORKSTATIONSPECULATE%</StaticText>
+		<StaticText id="DIARYACTION_BOUGHT_HARDWARE_POWERSUPPLY">Went to buy a %MANUFACTURER% %MODEL% for %PRICE%. Just what I needed.</StaticText>
+		<StaticText id="DIARYACTION_BOUGHT_HARDWARE_TR909">Can't believe it! I got my hands on the legendary Roland TR-909. %FORMAT_PRICESTRING% Time to get those drums spiced up!</StaticText>
+		<StaticText id="DIARYACTION_BOUGHT_HARDWARE_DRUMMACHINE">I bought a new drum machine: %FORMAT_BOUGHTSTRING%. %FORMAT_PRICESTRING%</StaticText>
+		<StaticText id="DIARYACTION_BOUGHT_HARDWARE_RACKSYNTH">%BUYRACKSYNTH_RANDOM% %FORMAT_BOUGHTSTRING%. %FORMAT_PRICESTRING%. %RANDOM_SYNTHSPECULATE%</StaticText>
+		<StaticText id="DIARYACTION_BOUGHT_HARDWARE_PC">Bought me a new %SUBCATEGORY% system! It cost %PRICE%.</StaticText>
+		<StaticText id="DIARYACTION_BOUGHT_HARDWARE_VINYLTURNTABLE">Bought me a %MANUFACTURER% %MODEL% dj system for %PRICE%. %RANDOM_DJSPECULATE%</StaticText>
+		<StaticText id="DIARYACTION_BOUGHT_HARDWARE_MEMORY">Bought some memory for the computer: %MANUFACTURER% %MODEL%, should be plenty enough.</StaticText>
+		<StaticText id="DIARYACTION_BOUGHT_HARDWARE_CPU">Hot damn! It's upgrading time. Bought an %MANUFACTURER% cpu, model %MODEL%! It cost %PRICE%. I hope I am able to install it without much troubles.</StaticText>
+		<StaticText id="DIARYACTION_BOUGHT_HARDWARE_ULTRASYNTH">Oh my goodness! I got my hands on a %MANUFACTURER% %MODEL%, the ultimate cybernetic AI synth workstation. The price was a bit too much %PRICE% but hey, since I bought it now it means I'm loaded with cash! Woohoo!</StaticText>
+		<StaticText id="DIARYACTION_RELEASED_SINGLE_SOLO">My single %SINGLENAME% has now been released by %RECORDLABEL. This release will be  the %FORMAT% version. The tracklist is as follows:
+
+%RELEASETRACKLIST%</StaticText>
+		<StaticText id="DIARYACTION_RELEASED_SINGLE_MULTI">Our single %SINGLENAME% has now been released by %RECORDLABEL. This release will be  the %FORMAT% version. The tracklist is as follows:
+
+%RELEASETRACKLIST%</StaticText>
+		<StaticText id="DIARYACTION_BOUGHT_SOFTWARE_SEQUENCER">Bought a sequencer called %MODEL% by %MANUFACTURER%. Time to hook up the synths and start working on some music!</StaticText>
+		<StaticText id="DIARYACTION_BOUGHT_BUZZ">Whee! I got Jeskola Buzz off the net. It's freeware. Time to get sequencing.</StaticText>
+		<StaticText id="DIARYACTION_BOUGHT_SAMPLELIBRARY">Bought a new samplelibrary called %MANUFACTURER% %NAME% for %PRICE%.</StaticText>
+		<StaticText id="DIARYACTION_BOUGHT_FT2">I got myself a freeware music making program called Fast Tracker II. Too bad I can't use my awesome gear with it but at least I can sample them.</StaticText>
+		<StaticText id="DIARYACTION_BOUGHT_DISPLAYCARD">I bought a display card,  %MODEL% from %MANUFACTURER%. Time to install it and get playing. It doesn't have to be music making all the time.</StaticText>
+		<StaticText id="DIARYACTION_BOUGHT_HARDWARE_MIXER">Bought a new mixer %MANUFACTURER% %MODEL% for %PRICE%.</StaticText>
+		<StaticText id="DIARYACTION_BOUGHT_HARDWARE_SPEAKERS">Got me a pair of %MANUFACTURER% %MODEL% speakers for %PRICE%.</StaticText>
+		<StaticText id="DIARYACTION_REJECTED_DEAL_SOLO">I rejected a record deal offer with %RECORDLABEL%. The contract would have started in %CONTRACTSTARTDATE%. My contract would have been in effect until %EXPIRYDATE%. This contract would have allowed me to release %NUMSINGLES% singles and %NUMALBUMS% albums. Royalty rate for releases was %ARTISTPERCENT% to me and %LABELPERCENT% for %RECORDLABEL%. But... %RANDOM_DECIDE%</StaticText><StaticText id="DIARYACTION_REJECTED_DEAL_MULTI">We turned down a record deal offer with %RECORDLABEL%. The contract would have started in %CONTRACTSTARTDATE%. Our contract would have been in effect until %EXPIRYDATE%. This contract would have allowed us to release %NUMSINGLES% singles and %NUMALBUMS% albums. Royalty rate for releases was %ARTISTPERCENT% to us and %LABELPERCENT% for %RECORDLABEL%. But... %RANDOM_MULTISPECULATE%.</StaticText><StaticText id="DIARYACTION_BOUGHT_HARDWARE_SOUNDCARD">I bought a new %MANUFACTURER% soundcard called %MODEL% for %PRICE%.</StaticText></StaticTextDB>
+	<RandomTextDB>
+		<RandomText id="RANDOM_SYNTHSPECULATE">
+			<RandomString>I wonder what kind of sounds it makes.</RandomString>
+			<RandomString>I hope it's good.</RandomString>
+			<RandomString>Now I can really start making kickass tunes.</RandomString>
+			<RandomString>Time to get this thing up and running in the studio.</RandomString>
+			<RandomString>This should be a monster synth!</RandomString>
+			<RandomString>I'm sure it'll come in handy.</RandomString>
+			<RandomString>This one will certainly inspire me with it's sounds.</RandomString>
+			<RandomString>I hope this damn thing actually works...</RandomString>
+			<RandomString>Yet another weapon in my arsenal.</RandomString>
+			<RandomString>This is sure to spice up my future productions.</RandomString>
+			<RandomString>I hope it was worth the money.</RandomString>
+			<RandomString>Kickass!</RandomString>
+			<RandomString>At this price, it can't suck. At least not much.</RandomString>
+			<RandomString>Time to put in some sick sounds to my latest tunes with this baby!</RandomString>
+			<RandomString>This will definitely kick some serious ass.</RandomString>
+			<RandomString>Sweet!</RandomString>
+			<RandomString>Always great to invest in some new hardware.</RandomString>
+			<RandomString>This will probably boost my inspiration.</RandomString>
+			<RandomString>New hardware is always welcome.</RandomString>
+			<RandomString>Can't wait to try this one out!</RandomString>
+			<RandomString>I wonder what this %SUBCATEGORY% means here.</RandomString>
+		</RandomText>
+		<RandomText id="RANDOM_WORKSTATIONSPECULATE">
+			<RandomString>Rock'n'roll!</RandomString>
+			<RandomString>This will be the beginning of a new direction in my music career!</RandomString>
+			<RandomString>Can't wait to try out the sounds on this one!</RandomString>
+			<RandomString>Let's make some music already!</RandomString>
+		</RandomText>
+		<RandomText id="FORMAT_BOUGHTSTRING">
+			<RandomString>%MANUFACTURER% %MODEL%</RandomString>
+			<RandomString>%MODEL% by %MANUFACTURER%</RandomString>
+			<RandomString>%MODEL% from %MANUFACTURER%</RandomString>
+		</RandomText>
+		<RandomText id="FORMAT_PRICESTRING">
+			<RandomString>I paid %PRICE% for it.</RandomString>
+			<RandomString>It cost me %PRICE%.</RandomString>
+			<RandomString>I spent %PRICE% on this one.</RandomString>
+			<RandomString>It cost %PRICE%.</RandomString>
+			<RandomString>The price tag was %PRICE%.</RandomString>
+		</RandomText>
+		<RandomText id="BUYSYNTH_RANDOM">
+			<RandomString>Went to shopping, got a new synth: </RandomString>
+			<RandomString>Bought a new synth: </RandomString>
+			<RandomString>I went out and got some new synth gear, </RandomString>
+			<RandomString>The gearlist keeps expanding! This time I got</RandomString>
+		</RandomText>
+		<RandomText id="BUYRACKSYNTH_RANDOM">
+			<RandomString>Got me a new rack synth: </RandomString>
+			<RandomString>Went out to buy a rack synth: </RandomString>
+			<RandomString>Bought a rack synth, </RandomString>
+			<RandomString>I got me a rack synth, </RandomString>
+		</RandomText>
+		<RandomText id="RANDOM_DJSPECULATE">
+			<RandomString>Time to get mixing!</RandomString>
+			<RandomString>Finally I can rock the clubs with my new dj equipment!</RandomString>
+			<RandomString>Let's get in the mix!</RandomString>
+			<RandomString>Fuckin' Ay!</RandomString>
+			<RandomString>Boyakah!</RandomString>
+			<RandomString>Here comes your new DJ!</RandomString>
+			<RandomString>About time I started DJ'ing.</RandomString>
+		</RandomText>
+		<RandomText id="RANDOM_DECIDE"><RandomString>That just wasn't good enough.</RandomString><RandomString>I though this deal was a fucking piece of crap. Fuck 'em.</RandomString><RandomString>I can get a better deal elsewhere.</RandomString><RandomString>I hated those terms, that's why I didn't take it.</RandomString><RandomString>The contract was just bullshit.</RandomString></RandomText><RandomText id="RANDOM_MULTISPECULATE"><RandomString>We thought this kind of a deal is for losers.</RandomString><RandomString>What a crappy deal.</RandomString><RandomString>They can screw someone else over.</RandomString><RandomString>Something tells me this was a good choice. Who knows what kind of cheating crooks these guys are.</RandomString></RandomText><RandomText id="WOOHOO"><RandomString>Kickass</RandomString><RandomString>Yeah</RandomString><RandomString>Excellent</RandomString><RandomString>Great news</RandomString><RandomString>Sweet</RandomString><RandomString>Wicked</RandomString><RandomString>All right</RandomString><RandomString>Cool</RandomString></RandomText></RandomTextDB>
+</TextDB>

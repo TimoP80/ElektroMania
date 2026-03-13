@@ -1,0 +1,56 @@
+<TextDB version="1.0" creator="Dj Unique">
+	<StaticTextDB>
+		<StaticText id="WE_BAND_SIGN_DEAL">%RANDOMDEALTEXT%
+
+%RANDOMMEMBERSTEXT%</StaticText>
+		<StaticText id="WE_HARDWARE_NEWSYNTH">%MANUFACTURER% has just released a new synth called %MODEL%. It is immediately available for purchase from all major equipment retailers. The price is about %PRICE%.</StaticText>
+		<StaticText id="WE_HARDWARE_NEWCPU">%MANUFACTURER% has released a new socket %SOCKET% cpu model called %MODEL%. The processor speed is %MHZ%, %IS_IT_MULTICORE% with %L1CACHE% of Level 1 Cache and %L2CACHE% of Level 2 Cache. The price tag is %PRICE%.</StaticText>
+		<StaticText id="WE_SOUNDS_NEWSAMPLELIB">%MANUFACTURER% has released a new sample library called %NAME%. The price is %PRICE%. More info can be found from the sample library browser.</StaticText>
+		<StaticText id="WE_NEW_RECORDLABEL_NO_ROSTER">A new %GENRE% record label has been founded by %LABELMANAGERS%. The label is called %LABELNAME%. %RANDOMNOROSTERTEXT%</StaticText>
+		<StaticText id="WE_BAND_RELEASE_SINGLE_12INCH">%ARTIST% has released a new 12" single called %RELNAME%. This record was published by %LABEL%. Retail price for this release is %RETPRICE%. The release contains the following tracks:
+
+%DESCRIPTION%
+
+%TRACKLIST%
+The release is available to buy from a number of vinyl record stores.</StaticText>
+		<StaticText id="WE_BAND_RELEASE_SINGLE_CD">%ARTIST% has released a new cd single called %RELNAME%. This record was published by %LABEL%. Retail price for this release is %RETPRICE%. The release contains the following tracks:
+
+%DESCRIPTION%
+
+%TRACKLIST%
+The release is available to buy from a number of compact disc music stores.</StaticText>
+		<StaticText id="WE_BAND_RELEASE_SINGLE_DIGITAL">%ARTIST% has released a new digital single called %RELNAME%. This record was published by %LABEL%. 
+
+%DESCRIPTION%
+
+The release contains the following tracks:
+
+%TRACKLIST%
+The release is available to buy from various digital download shops.</StaticText>
+		<StaticText id="WE_BAND_RELEASE_ALBUM_CD">%ARTIST% has released a new CD album called %RELNAME%. This record was published by %LABEL%. Retail price for this release is %RETPRICE%. The release contains the following tracks:
+
+%DESCRIPTION%
+
+%TRACKLIST%
+The release is available to buy from various music CD retailers.</StaticText>
+		<StaticText id="WE_BAND_RELEASE_ALBUM_DIGITAL">%ARTIST% has released a new digital album called %RELNAME%. This record was published by %LABEL%. The release contains the following tracks:
+
+%DESCRIPTION%
+
+%TRACKLIST%
+The release is available to buy from various digital download shops.</StaticText>
+		<StaticText id="WE_AUDIOJELLY_FOUNDED">Today marks the day when songwriters/producers Ricky Simmonds and Stephen Jones decided to start a digital download store. The motivation behind building this new channel of music downloads is to have a platform to sell music without relying on major record companies, distributors record shops and the traditional channels of getting music heard by a broad audience.
+
+Audiojelly offers music downloads in a broad range of genres so be sure to come by and pick up some releases.</StaticText>
+		<StaticText id="WE_AUDIOJELLY_FOUNDED_TOPIC">A new digital download store has emerged - Audiojelly</StaticText>
+		<StaticText id="WE_LABEL_RELEASE_COMPILATION_CD">%LABEL% has released a new CD compilation called %RELNAME%. The following tracks appear on the compilation:
+
+%TRACKLIST%
+The retail price for this compilation is %RETPRICE%.</StaticText><StaticText id="WE_LABEL_RELEASE_COMPILATION_DIGITAL">%LABEL% has released a new digital compilation called %RELNAME%. The following tracks appear on the compilation:
+
+%TRACKLIST%
+The retail price for this compilation is %RETPRICE%.</StaticText><StaticText id="WE_NEW_RECORDLABEL_HAS_ROSTER">A new %GENRE% record label has been founded by %LABELMANAGERS%. The label is called %LABELNAME%. %RANDOMROSTERTEXT%</StaticText><StaticText id="WE_BAND_SIGN_DEAL_FIRSTARTIST">%RANDOMDEALTEXTNOARTISTS%
+
+%RANDOMMEMBERSTEXT%</StaticText><StaticText id="BLUEBEAR_RANDOMNEWS_TITLEDRUNK">%BBPTITLESDRUNK%</StaticText><StaticText id="BLUEBEAR_RANDOMNEWS_TITLESOBER">%BBPTITLESSOBER%</StaticText><StaticText id="BLUEBEAR_RANDOMNEWS_NEWRELDRUNK">%BBPSTORYDRUNK%</StaticText><StaticText id="BLUEBEAR_RANDOMNEWS_NEWRELSOBER">%BBPSTORYSOBER%</StaticText><StaticText id="WE_BEATPORT_FOUNDED">Today marks the day when a new digital music store has been launched. It is called Beatport and it offers a variety of genres for DJs and regular listeners to choose from.</StaticText><StaticText id="WE_BEATPORT_FOUNDED_TOPIC">A new digital download store, Beatpot, emerges </StaticText></StaticTextDB>
+	<RandomTextDB><RandomText id="RANDOMDEALTEXT"><RandomString>A %GENRE% project named %BANDNAME% has signed a record deal with %RECORDLABEL%. The contract lasts %DURATION% years. During this time, %BANDNAME% can release %SINGLESREL% singles and %ALBUMSREL% albums. Other artists from %RECORDLABEL% include %ARTISTLIST%, %BANDNAME% will be bringing the total number of artists now to %ARTISTCNT%.</RandomString><RandomString>%BANDNAME%, a %GENRE% project from %COUNTRY% has signed a record deal with %RECORDLABEL%. The duration of the contract is %DURATION% years. The contract allows %BANDNAME% to release %SINGLESREL% singles and %ALBUMSREL% albums. %THEIR_UC% debut release should be coming out soon. %BANDNAME% joins the ranks of %ARTISTLIST%.</RandomString><RandomString>%BANDNAME%, a %GENRE% project from %COUNTRY% has signed a record deal with %RECORDLABEL%. The duration of the contract is %DURATION% years. The contract allows %BANDNAME% to release %SINGLESREL% singles and %ALBUMSREL% albums. %THEYREUC% looking forward to releasing their first single on the label soon. %BANDNAME% becomes a part of the posse among %ARTISTLIST%.</RandomString></RandomText><RandomText id="RANDOMMEMBERSTEXT"><RandomString>%BANDNAME% consists of %MEMBERLIST%.</RandomString><RandomString>%BANDNAME% is made up of the following people: %MEMBERLIST%.</RandomString><RandomString>%BANDNAME% is: %MEMBERLIST%.</RandomString></RandomText><RandomText id="RANDOMROSTERTEXT"><RandomString>So far the label has signed the following artists: %LABELARTISTS%. They are also looking forward to getting more talent to join their forces.</RandomString><RandomString>%LABELNAME% has already signed %LABELARTISTS% as their initial talent, but they are looking for some new artsts as well.</RandomString></RandomText><RandomText id="RANDOMNOROSTERTEXT"><RandomString>At the moment the label has no artists in its roster so make sure you send in your demos to %CONTACTMAIL%.</RandomString><RandomString>%LABELNAME% has no signed artists yet so if you want to be a part of it, send your productions to %CONTACTMAIL%.</RandomString><RandomString>There are no artists signed for the label yet. So send your demos to %CONTACTMAIL%.</RandomString><RandomString>No one has been signed as the label has just started so be sure to send your demos to %CONTACTMAIL%.</RandomString></RandomText><RandomText id="RANDOMDEALTEXTNOARTISTS"><RandomString>A %GENRE% project named %BANDNAME% has signed a record deal with %RECORDLABEL%. The contract lasts %DURATION% years. During this time, %BANDNAME% can release %SINGLESREL% singles and %ALBUMSREL% albums. %BANDNAME% is the first artist to be signed on this label. More may be coming aboard in the near future.</RandomString><RandomString>%BANDNAME%, a %GENRE% project from %COUNTRY% has signed a record deal with %RECORDLABEL%. The duration of the contract is %DURATION% years. The contract allows %BANDNAME% to release %SINGLESREL% singles and %ALBUMSREL% albums. %THEIR_UC% debut release should be coming out soon. %BANDNAME% is the very first artist to be signed on %RECORDLABEL%.</RandomString><RandomString>%BANDNAME%, a %GENRE% project from %COUNTRY% has signed a record deal with %RECORDLABEL%. The duration of the contract is %DURATION% years. The contract allows %BANDNAME% to release %SINGLESREL% singles and %ALBUMSREL% albums. %THEYREUC% looking forward to releasing their first single on the label soon. %BANDNAME% is among the first artists to be signed on this label.</RandomString><RandomString>%RECORDLABEL% has signed their first resident artist: %BANDNAME%.</RandomString><RandomString>%BANDNAME% from %COUNTRY% becomes the first resident artist on %RECORDLABEL%.</RandomString></RandomText><RandomText id="BBPTITLESDRUNK"><RandomString>New stuff coming from Bluebear Project</RandomString><RandomString>Bluebear Project strikes again, drunk as hell</RandomString><RandomString>New music coming up from Bluebear Project</RandomString><RandomString>Bluebear Project's next single coming soon</RandomString><RandomString>More music from Bluebear Project</RandomString><RandomString>New single from Bluebear Project due out soon</RandomString><RandomString>Bluebear's drunken adventures conitnue</RandomString><RandomString>Beer + Music = Another Hit Single!</RandomString><RandomString>Bluebear Project got busy and drunk again...</RandomString></RandomText><RandomText id="BBPTITLESSOBER"><RandomString>New stuff coming from Bluebear Project</RandomString><RandomString>Bluebear Project strikes again, shockingly not drunk at all this time!</RandomString><RandomString>New music coming up from Bluebear Project</RandomString><RandomString>Bluebear Project's next single coming soon</RandomString><RandomString>More music from Bluebear Project</RandomString><RandomString>New single from Bluebear Project due out soon</RandomString><RandomString>Bluebear's sober adventures conitnue</RandomString><RandomString>Shocking news! Bluebear Project was sober!</RandomString><RandomString>Bluebear Project got busy again... Sober this time</RandomString></RandomText><RandomText id="BBPSTORYDRUNK"><RandomString>Yesterday, the guys from Bluebear Project got busy and made their next single. They consumed %BEER% cans of beer and %BOOZE% bottles of booze. The results can be heard in the single called %NEWRELEASENAME%, to be released by %RECORDLABEL%. It's amazing what these guys can do totally wasted!</RandomString></RandomText><RandomText id="BBPSTORYSOBER"><RandomString>Yesterday, the guys from Bluebear Project got busy and made their next single. The results can be heard in the single called %NEWRELEASENAME%, to be released by %RECORDLABEL%. Surprisingly, they didn't consume any alcohol, which is strange because these guys are notorious for downing a few beers while producing.</RandomString></RandomText></RandomTextDB>
+</TextDB>

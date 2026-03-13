@@ -1,0 +1,4 @@
+<TextDB version="1.0" creator="Dj Unique">
+	<StaticTextDB><StaticText id="BIOGRAPHY_TEMPLATE_1">%NAME% was born in %YEAR% in %CITY%. %GenerateRandomFacts(RANDOM_FACT,5)%</StaticText></StaticTextDB>
+	<RandomTextDB><RandomText id="RANDOM_FACT"><RandomString>%HE% is a big fan of %RANDOMARTIST%.</RandomString></RandomText></RandomTextDB>
+</TextDB>

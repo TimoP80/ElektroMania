@@ -1,0 +1,62 @@
+{
+  "TextDBMapping": {
+    "MapFile": [
+      {
+        "@name": "MasterGameText.xml",
+        "#text": "Main Game Text Database"
+      },
+      {
+        "@name": "HelpText.xml",
+        "#text": "Game Help Text"
+      },
+      {
+        "@name": "ReleaseFlavourText.xml",
+        "#text": "Generated Flavour Text Chunks"
+      },
+      {
+        "@name": "ReleaseReviewText.xml",
+        "#text": "Generated Review Text Chunks"
+      },
+      {
+        "@name": "WorldEventText.xml",
+        "#text": "World Event Text"
+      },
+      {
+        "@name": "PlayerActionDiaryEntries.xml",
+        "#text": "Player action diary entries"
+      },
+      {
+        "@name": "EmailText.xml",
+        "#text": "E-mail text entries"
+      },
+      {
+        "@name": "SongNameGenerators.xml",
+        "#text": "Song Name Generators"
+      },
+      {
+        "@name": "BiographyRandomText.xml",
+        "#text": "Artist Biography Random Text"
+      },
+      {
+        "@name": "JointAliases.xml",
+        "#text": "Collaboration Aliases"
+      },
+      {
+        "@name": "YearDescriptions.xml",
+        "#text": "Year Descriptions"
+      },
+      {
+        "@name": "RemixTitles.xml",
+        "#text": "Artist Remix Titles"
+      },
+      {
+        "@name": "MixTitles.xml",
+        "#text": "Live Set Titles"
+      },
+      {
+        "@name": "RandomMessages.xml",
+        "#text": "Random In-game Messages"
+      }
+    ]
+  }
+}

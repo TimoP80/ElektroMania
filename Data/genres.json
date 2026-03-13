@@ -1,0 +1,111 @@
+[
+  {
+    "name": "Trance",
+    "subgenres": [
+      "Progressive Trance",
+      "Melodic Trance",
+      "Tech Trance",
+      "Uplifting Trance",
+      "Epic Trance",
+      "Heroic Trance"
+    ]
+  },
+  {
+    "name": "Hard Dance",
+    "subgenres": [
+      "Hard House",
+      "Hard Trance",
+      "Hardstyle",
+      "Nu-NRG",
+      "Hard NRG",
+      "Freeform",
+      "UK Hardcore",
+      "Jumpstyle"
+    ]
+  },
+  {
+    "name": "Hardcore",
+    "subgenres": [
+      "Gabber",
+      "Nustyle Hardcore",
+      "Speedcore",
+      "Metalcore",
+      "Terrorcore",
+      "Noisecore",
+      "Rave"
+    ]
+  },
+  {
+    "name": "House",
+    "subgenres": [
+      "Disco House",
+      "Electro House",
+      "French House",
+      "Filter House",
+      "Tech House",
+      "Progressive House"
+    ]
+  },
+  {
+    "name": "Drum'n'Bass",
+    "subgenres": [
+      "Techstep",
+      "Hardstep"
+    ]
+  },
+  {
+    "name": "Dance",
+    "subgenres": [
+      "Eurodance",
+      "Eurotrance",
+      "Hands Up",
+      "Club Trance"
+    ]
+  },
+  {
+    "name": "Psychedelic",
+    "subgenres": [
+      "Dark psy",
+      "Full On",
+      "Goa Trance",
+      "Progressive Psytrance"
+    ]
+  },
+  {
+    "name": "Breakbeat",
+    "subgenres": [
+      "Big Beat",
+      "Nu skool breaks",
+      "Raggacore",
+      "Chemical breaks",
+      "Progressive breaks"
+    ]
+  },
+  {
+    "name": "Acid",
+    "subgenres": [
+      "Acid House",
+      "Acid Trance"
+    ]
+  },
+  {
+    "name": "Finnish Psytrance",
+    "subgenres": [
+      "Suomisaundi"
+    ]
+  },
+  {
+    "name": "Techno",
+    "subgenres": [
+      "Detroit Techno",
+      "Minimal Techno",
+      "Schranz"
+    ]
+  },
+  {
+    "name": "Ambient",
+    "subgenres": [
+      "Downtempo"
+    ]
+  }
+]

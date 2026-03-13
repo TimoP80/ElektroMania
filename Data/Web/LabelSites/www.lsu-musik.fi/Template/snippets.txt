@@ -1,0 +1,50 @@
+{NewsEntry}{<h4>%POSTDATE% - %NEWS_TITLE%</h4><p>%NEWS_TEXT%</p>}
+
+{DateFormat}{dd.mm.yyyy}
+
+{LatestReleasesList}{<a href="Release_%RELCODE%.html">%RELEASENAME%</a><br>}
+
+{ArtistIndex}{<a href="Artist_%ARTISTNAME%.html">%ARTISTNAME%</a><br>}
+
+
+{ArtistList}{<a href="Artist_%ARTISTNAME%.html">%ARTISTNAME%</a> - %ARTISTCOUNTRY%}
+
+{ArtisteerTemplate}{false}
+
+{IncludeNewsPosts}{true}
+
+{GroupReleasesByYear}{false}
+
+{LabelsTitle}{<h2>Our sublabels:</h2><br>}
+
+
+{NoBio}{No biography available for this artist.}
+
+{AliasesMarkup}{<h3><strong>Aliases:<br />
+</strong></h3>
+%ALIASES%}
+
+{NoReleases}{This artist has not released anything on our label yet.}
+
+{ReleaseListing}{<a href="Release_%RELCODE%.html">%RELEASEARTIST% - %RELEASETITLE%</a>, %RELDATE%, %RECORDLABEL%<br>}
+
+{UpcomingReleaseList}{%RELEASEARTIST% - %RELEASETITLE% (%RELDATE%, %RECORDLABEL%)<br>}
+
+
+{OldReleaseListing}{<p><center><table width="498" border="0" cellpadding="8" cellspacing="8" class="table" id="">
+       <tr>
+         <td width="128" height="128" rowspan="3" align="center" class="table">%COVERIMAGE%</td>
+         <td width="302" align="center"><h3><a href="Artist_%LABELARTIST%.html">%RELEASEARTIST%</a></h31></td>
+          </tr>
+       <tr>
+         <td align="center" valign="middle"><h4><a href="Release_%RELCODE%.html">%RELEASETITLE%</a></h4></td>
+          </tr>
+       <tr>
+         <td align="center"><p class="tddown"><strong>%RELCODE% // %RELDATE% // %RELFORMAT% // %RECORDLABEL%</strong></p></td>
+          </tr>
+       <tr>
+         <td height="112" colspan="2"><h4>%TRACKLIST%</h4></td>
+          </tr>
+      </table></center></p>}
+
+{OldUpcomingReleaseList}{<h1 align="left">%RELEASEARTIST%</h1><h3 align="left">%RELEASETITLE%</h3><h3 align="left">%RELCODE% // %RELDATE% // %RELFORMAT%</h3><h4 align="left">%TRACKLIST%</h4><br>}

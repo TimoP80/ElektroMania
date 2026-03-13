@@ -1,0 +1,13 @@
+var d, cnt: integer;
+var RLInfo: TRecordLabelInfo;
+cnt := Editor_GetRecordLabelCount;
+DisplayDebugScreen;
+for d:=0 to cnt-1 do
+begin
+    rlinfo := Editor_GetRecordLabelInfo(d);
+	if rlinfo.LogoImage='' then
+	begin
+	DebugMessage(rlinfo.name);
+	end;
+
+end;

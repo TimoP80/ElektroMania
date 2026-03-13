@@ -1,0 +1,44 @@
+{Navigation}{<dl class="nav">
+ <dt>Music related sites</dt>
+        <dd><a href="recordlabels.html">Record Labels</a></dd>
+        <dd><a href="artists.html">Artist sites</a></dd>
+        <dd><a href="musiccommunities.html">Music communities</a></dd>
+        <dd><a href="hardware.html">Hardware vendors</a></dd>
+        <dd><a href="samples.html">Sample libraries</a></dd>
+      </dl>
+      <dl class="nav">
+        <dt>Miscellaneous</dt>
+        <dd><a href="forums.html">Forums</a></dd>
+        <dd><a href="scene.html">Music download sites</a></dd>
+      </dl>
+      <dl class="nav">
+        <dt>Special sites</dt>
+        <dd><a href="http://www.globalmusicdatabase.org">Global Music Database [GMDB]</a></dd>
+        <dd><a href="validsites.html">Debug - List of sites in virtual DNS</a></dd>
+      </dl>
+}
+
+{SideBarTitle}{Advertisements}
+{SideBarText}{No ads here.}
+
+{RecordLabelSiteList}{<p><h3><a href="%complete_url%">%TITLE%</a></h3>
+
+   <blockquote>
+   <p>%description%</p>
+   </blockquote>}
+
+{ArtistSiteList}{<p><h3><a href="%complete_url%">%TITLE%</a></h3>
+
+   <blockquote>
+   <p>%description%</p>
+   </blockquote>}
+
+{SiteList}{<p><h3><a href="%complete_url%">%TITLE%</a></h3>
+<p><strong>IP Address:</strong> %ip_address%<br />
+   <strong>URL:</strong> %complete_url%<br />
+   <strong>Autoupdate on visit: </strong> %update_on_visit%<br />
+   <strong>Local HD folder:</strong> %mapped_base%<br />
+   <strong>Initial page:</strong> %startpage%</p>
+   <blockquote>
+   <p>%description%</p>
+   </blockquote></p>}

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "tg1d68udq",
+    "name": "Professional Synthesizer",
+    "type": "hardware",
+    "category": "synth",
+    "quality": 85,
+    "price": 2000,
+    "maintenance_cost": 50,
+    "owned": false
+  },
+  {
+    "id": "4v5prjirk",
+    "name": "DAW Software Pro",
+    "type": "software",
+    "category": "daw",
+    "quality": 90,
+    "price": 500,
+    "maintenance_cost": 20,
+    "owned": false
+  },
+  {
+    "id": "pqfa1933s",
+    "name": "Mixing Console",
+    "type": "hardware",
+    "category": "mixing",
+    "quality": 75,
+    "price": 1500,
+    "maintenance_cost": 40,
+    "owned": false
+  },
+  {
+    "id": "lxvssuo6e",
+    "name": "Audio Interface",
+    "type": "hardware",
+    "category": "interface",
+    "quality": 70,
+    "price": 800,
+    "maintenance_cost": 15,
+    "owned": false
+  },
+  {
+    "id": "m7ialuh16",
+    "name": "Studio Monitors",
+    "type": "hardware",
+    "category": "monitors",
+    "quality": 80,
+    "price": 1200,
+    "maintenance_cost": 30,
+    "owned": false
+  },
+  {
+    "id": "v3v0pf5h2",
+    "name": "MIDI Controller",
+    "type": "hardware",
+    "category": "controller",
+    "quality": 65,
+    "price": 600,
+    "maintenance_cost": 10,
+    "owned": false
+  }
+]

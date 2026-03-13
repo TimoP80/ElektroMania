@@ -1,0 +1,98 @@
+// ElektroMania Band AI Script
+// 
+// Band name: The Doomsday Project
+// Genre:     Hardcore / Gabber
+//
+var 
+AI_Self: TBandInfo;
+
+// This event occurs when the band gets signed to a record label
+procedure OnBandSigned;
+begin
+end;
+
+// This event occurs when the game world is being simulated
+procedure OnGameWorldSimulate;
+var choice: integer;
+begin
+
+// - Get current band executing this script
+AI_Self := Band_CurrentScriptExecutor;
+DebugMessage('Calling AI script on '+AI_Self.Name);
+
+
+if AI_Self.is_signed = false then
+begin
+DebugMessage('Artist is not signed to a label, so exiting the proc');
+end else
+
+begin
+
+choice := RandomInt(4800);
+DebugMessage('Choice = '+inttostr(choice));
+if (choice < 56)  then
+begin
+DebugMessage('TDP RELEASING New Single');
+CurrentAI_GenerateSingle(1+RandomInt(30));
+end else
+if (choice >= 100) and (choice < 102) then
+begin
+DebugMessage('TDP RELEASING New Album');
+CurrentAI_GenerateAlbum(1+RandomInt(30));
+end;
+end;
+
+end;
+
+// This event occurs whenever a song name is generated
+// this is a workaround for having different songname pools for
+// artists's aliases
+// 
+// The parameter artistname is passed from the script engine
+// 
+function OnGenerateSongName (artistname: string): string;
+begin
+
+     if artistname = 'Gangsta Raver' then
+     begin
+           result :=  Game_GenerateDefaultTrackname('Hardcore');
+ 
+     end else
+     if artistname = 'Niggas Of Brooklyn' then
+     begin
+         result :=  Game_GenerateDefaultTrackname('Hardcore');
+     end else
+     // Genre: Hardcore / Speedcore
+     if artistname = 'Low Power Circuit' then
+     begin
+          result := Game_UseSongGenerator('SONG_NAME_GEN_Speedcore Global');
+     end else
+     if artistname = 'Terror Invaders' then
+     begin
+         result :=  Game_GenerateDefaultTrackname('Hardcore');
+     end else   result := Game_UseSongGenerator('SONG_NAME_GEN_The Doomsday Project');
+
+end;
+
+// This event occurs when the player requests a remix from
+// this band
+//
+// If the band has no script assigned, a default action occurs
+procedure OnPlayerRemixRequest;
+begin
+end;
+
+// This event occurs when the band's contract expires
+//
+// Code can be written here to determine what to do next
+// => Get new contract
+// => Renew contract with existing label etc
+procedure OnBandContractExpire;
+begin
+end;
+
+// This event occurs when the band's latest single/album/etc has
+// been released
+procedure OnBandRelease;
+begin
+end;

@@ -1,0 +1,42 @@
+{GenerateStudioPage}{false}
+
+{ProcessAdditionalPages}{false}
+
+{Image}{<img src="%PARAMETER%">}
+{ImageLeft}{<img src="%PARAMETER%" class="leftimg">}
+{ImageRight}{<img src="%PARAMETER%" class="rightimg">}
+
+{NewsPost}{<div class="post">
+<div class="posttop"></div>
+<div class="postitem">
+<h2><a href="">%PoSTTITLE%</a><span class="postinfo">Posted by %POSTER% on %POSTDATE%</span> </h2>
+%POSTCONTENT%
+</div>
+  <div class="postbottom"></div>
+  </div>}
+
+{ReleasesRemovable_ReleaseList}{}
+
+{ReleasesRemovable_RemixesList}{<div class="post">
+  <div class="posttop"></div>
+  <div class="postitem">
+    <h2>Remixes</h2>
+   <p>%REMIXESLIST%</p> </div>
+</div>}
+
+{NoReleases}{Right now we haven't made any releases but check back later to see if we actually did something.}
+
+
+{ReleasesRemovable_CoProducedList}{<div class="post">
+  <div class="posttop"></div>
+  <div class="postitem">
+    <h2>Co-productions</h2>
+    <p>%COPRODUCEDLIST%</p> </div>
+</div>}
+
+{ReleasesRemovable_CompilationList}{<div class="post">
+        <div class="posttop"></div>
+        <div class="postitem">
+        <h2>Compilation Appearances</h2>
+        <p>%COMPILATIONLIST%</p></div>
+        </div><p><br></p></div>}

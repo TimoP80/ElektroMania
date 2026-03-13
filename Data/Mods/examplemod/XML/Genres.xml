@@ -1,0 +1,445 @@
+<Genrelist>
+	<Genre name="Trance">
+		<Subgenre name="Progressive Trance">
+			<BPM>
+				<min>125</min>
+				<max>135</max>
+			</BPM>
+			<Length>
+				<min>340</min>
+				<max>590</max>
+			</Length>
+			<Popularity modifier="20">29</Popularity>
+			<GenreAttributes>
+				<Attrib>Ambient sounds</Attrib>
+				<Attrib>Sidechained bassline</Attrib>
+				<Attrib>Sidechained pads</Attrib>
+				<Attrib>Cut up vocal samples</Attrib>
+				<Attrib>Slow Buildup</Attrib>
+				<Attrib>Anthem</Attrib>
+				<Attrib>Movie samples</Attrib>
+			</GenreAttributes>
+		</Subgenre>
+		<Subgenre name="Melodic Trance">
+			<BPM>
+				<min>135</min>
+				<max>140</max>
+			</BPM>
+			<Length>
+				<min>380</min>
+				<max>579</max>
+			</Length>
+			<Popularity modifier="3">28</Popularity>
+			<GenreAttributes><Attrib>Epic melody</Attrib><Attrib>Supersaw</Attrib><Attrib>Catchy vocals</Attrib><Attrib>Epic buildup</Attrib></GenreAttributes></Subgenre>
+		<Subgenre name="Tech Trance">
+			<BPM>
+				<min>138</min>
+				<max>145</max>
+			</BPM>
+			<Length>
+				<min>323</min>
+				<max>550</max>
+			</Length>
+			<Popularity modifier="46">15</Popularity>
+			<GenreAttributes><Attrib>Raw lead sound</Attrib><Attrib>Monster bassline</Attrib><Attrib>Distorted sounds</Attrib><Attrib>Pounding Beat</Attrib><Attrib>Monotonic Progression</Attrib><Attrib>Focus on rhythm</Attrib></GenreAttributes></Subgenre>
+		<Subgenre name="Uplifting Trance">
+			<BPM>
+				<min>137</min>
+				<max>140</max>
+			</BPM>
+			<Length>
+				<min>360</min>
+				<max>636</max>
+			</Length>
+			<Popularity modifier="48">18</Popularity>
+			<GenreAttributes/></Subgenre>
+		<Subgenre name="Epic Trance"><BPM><min>138</min><max>142</max></BPM><Length><min>352</min><max>542</max></Length><Popularity modifier="25">35</Popularity><GenreAttributes/></Subgenre><Subgenre name="Heroic Trance"><BPM><min>136</min><max>143</max></BPM><Length><min>363</min><max>583</max></Length><Popularity modifier="15">45</Popularity><GenreAttributes/></Subgenre></Genre>
+	<Genre name="Hard Dance">
+		<Subgenre name="Hard House">
+			<BPM>
+				<min>143</min>
+				<max>155</max>
+			</BPM>
+			<Length>
+				<min>300</min>
+				<max>541</max>
+			</Length>
+			<Popularity modifier="26">57</Popularity>
+			<GenreAttributes/></Subgenre>
+		<Subgenre name="Hard Trance">
+			<BPM>
+				<min>144</min>
+				<max>149</max>
+			</BPM>
+			<Length>
+				<min>330</min>
+				<max>589</max>
+			</Length>
+			<Popularity modifier="48">46</Popularity>
+			<GenreAttributes/></Subgenre>
+		<Subgenre name="Hardstyle">
+			<BPM>
+				<min>144</min>
+				<max>155</max>
+			</BPM>
+			<Length>
+				<min>259</min>
+				<max>539</max>
+			</Length>
+			<Popularity modifier="36">26</Popularity>
+			<GenreAttributes/></Subgenre>
+		<Subgenre name="Nu-NRG">
+			<BPM>
+				<min>150</min>
+				<max>155</max>
+			</BPM>
+			<Length>
+				<min>300</min>
+				<max>480</max>
+			</Length>
+			<Popularity modifier="36">35</Popularity>
+			<GenreAttributes/></Subgenre>
+		<Subgenre name="Hard NRG">
+			<BPM>
+				<min>144</min>
+				<max>149</max>
+			</BPM>
+			<Length>
+				<min>200</min>
+				<max>567</max>
+			</Length>
+			<Popularity modifier="25">25</Popularity>
+			<GenreAttributes/></Subgenre>
+		<Subgenre name="Freeform">
+			<BPM>
+				<min>160</min>
+				<max>190</max>
+			</BPM>
+			<Length>
+				<min>180</min>
+				<max>480</max>
+			</Length>
+			<Popularity modifier="48">56</Popularity>
+			<GenreAttributes/></Subgenre>
+		<Subgenre name="UK Hardcore">
+			<BPM>
+				<min>170</min>
+				<max>200</max>
+			</BPM>
+			<Length>
+				<min>180</min>
+				<max>350</max>
+			</Length>
+			<Popularity modifier="36">53</Popularity>
+			<GenreAttributes/></Subgenre>
+		<Subgenre name="Jumpstyle">
+			<BPM>
+				<min>134</min>
+				<max>140</max>
+			</BPM>
+			<Length>
+				<min>180</min>
+				<max>328</max>
+			</Length>
+			<Popularity modifier="26">68</Popularity>
+			<GenreAttributes/></Subgenre>
+	</Genre>
+	<Genre name="Hardcore">
+		<Subgenre name="Gabber">
+			<BPM>
+				<min>160</min>
+				<max>210</max>
+			</BPM>
+			<Length>
+				<min>251</min>
+				<max>392</max>
+			</Length>
+			<Popularity modifier="36">35</Popularity>
+			<GenreAttributes><Attrib>Hoovers</Attrib><Attrib>Distorted bassdrum</Attrib><Attrib>Movie samples</Attrib><Attrib>Fast lead riff</Attrib><Attrib>Breakbeats</Attrib><Attrib>Oldschool samples</Attrib></GenreAttributes></Subgenre>
+		<Subgenre name="Nustyle Hardcore">
+			<BPM>
+				<min>140</min>
+				<max>170</max>
+			</BPM>
+			<Length>
+				<min>260</min>
+				<max>410</max>
+			</Length>
+			<Popularity modifier="36">26</Popularity>
+			<GenreAttributes/></Subgenre>
+		<Subgenre name="Speedcore">
+			<BPM>
+				<min>200</min>
+				<max>450</max>
+			</BPM>
+			<Length>
+				<min>121</min>
+				<max>472</max>
+			</Length>
+			<Popularity modifier="46">15</Popularity>
+			<GenreAttributes/></Subgenre>
+		<Subgenre name="Metalcore">
+			<BPM>
+				<min>180</min>
+				<max>260</max>
+			</BPM>
+			<Length>
+				<min>252</min>
+				<max>400</max>
+			</Length>
+			<Popularity modifier="8">15</Popularity>
+			<GenreAttributes/></Subgenre>
+		<Subgenre name="Terrorcore">
+			<BPM>
+				<min>190</min>
+				<max>270</max>
+			</BPM>
+			<Length>
+				<min>350</min>
+				<max>450</max>
+			</Length>
+			<Popularity modifier="35">24</Popularity>
+			<GenreAttributes/></Subgenre>
+		<Subgenre name="Noisecore">
+			<BPM>
+				<min>210</min>
+				<max>290</max>
+			</BPM>
+			<Length>
+				<min>270</min>
+				<max>400</max>
+			</Length>
+			<Popularity modifier="25">15</Popularity>
+			<GenreAttributes/></Subgenre>
+		<Subgenre name="Rave">
+			<BPM>
+				<min>150</min>
+				<max>175</max>
+			</BPM>
+			<Length>
+				<min>185</min>
+				<max>542</max>
+			</Length>
+			<Popularity modifier="35">24</Popularity>
+			<GenreAttributes/></Subgenre>
+	</Genre>
+	<Genre name="House">
+		<Subgenre name="Disco House">
+			<BPM>
+				<min>125</min>
+				<max>129</max>
+			</BPM>
+			<Length>
+				<min>300</min>
+				<max>460</max>
+			</Length>
+			<Popularity modifier="26">46</Popularity>
+			<GenreAttributes/></Subgenre>
+		<Subgenre name="Electro House">
+			<BPM>
+				<min>125</min>
+				<max>129</max>
+			</BPM>
+			<Length>
+				<min>300</min>
+				<max>600</max>
+			</Length>
+			<Popularity modifier="14">24</Popularity>
+		</Subgenre>
+		<Subgenre name="French House">
+			<BPM>
+				<min>125</min>
+				<max>125</max>
+			</BPM>
+			<Length>
+				<min>300</min>
+				<max>560</max>
+			</Length>
+			<Popularity modifier="35">24</Popularity>
+		</Subgenre>
+		<Subgenre name="Filter House">
+			<BPM>
+				<min>125</min>
+				<max>125</max>
+			</BPM>
+			<Length>
+				<min>300</min>
+				<max>504</max>
+			</Length>
+			<Popularity modifier="21">37</Popularity>
+		</Subgenre>
+		<Subgenre name="Tech House">
+			<BPM>
+				<min>125</min>
+				<max>125</max>
+			</BPM>
+			<Length>
+				<min>300</min>
+				<max>560</max>
+			</Length>
+			<Popularity modifier="52">24</Popularity>
+		</Subgenre>
+		<Subgenre name="Progressive House">
+			<BPM>
+				<min>125</min>
+				<max>125</max>
+			</BPM>
+			<Length>
+				<min>360</min>
+				<max>569</max>
+			</Length>
+			<Popularity modifier="36">24</Popularity>
+		</Subgenre>
+	</Genre>
+	<Genre name="Drum'n'Bass">
+		<Subgenre name="Techstep">
+			<BPM>
+				<min>160</min>
+				<max>180</max>
+			</BPM>
+			<Length>
+				<min>260</min>
+				<max>532</max>
+			</Length>
+			<Popularity modifier="74">16</Popularity>
+		</Subgenre>
+		<Subgenre name="Hardstep">
+			<BPM>
+				<min>180</min>
+				<max>192</max>
+			</BPM>
+			<Length>
+				<min>382</min>
+				<max>458</max>
+			</Length>
+			<Popularity modifier="48">27</Popularity>
+		</Subgenre>
+	</Genre>
+	<Genre name="Dance">
+		<Subgenre name="Eurodance">
+			<BPM>
+				<min>130</min>
+				<max>137</max>
+			</BPM>
+			<Length>
+				<min>170</min>
+				<max>300</max>
+			</Length>
+			<Popularity modifier="30">40</Popularity>
+		</Subgenre>
+		<Subgenre name="Eurotrance">
+			<BPM>
+				<min>132</min>
+				<max>140</max>
+			</BPM>
+			<Length>
+				<min>340</min>
+				<max>461</max>
+			</Length>
+			<Popularity modifier="25">50</Popularity>
+		</Subgenre>
+		<Subgenre name="Hands Up"><BPM><min>142</min><max>150</max></BPM><Length><min>300</min><max>568</max></Length><Popularity modifier="18">60</Popularity></Subgenre><Subgenre name="Club Trance"><BPM><min>140</min><max>147</max></BPM><Length><min>300</min><max>480</max></Length><Popularity modifier="25">50</Popularity></Subgenre></Genre>
+	<Genre name="Psychedelic">
+		<Subgenre name="Dark psy">
+			<BPM>
+				<min>140</min>
+				<max>155</max>
+			</BPM>
+			<Length>
+				<min>320</min>
+				<max>578</max>
+			</Length>
+			<Popularity modifier="26">3</Popularity>
+			<GenreAttributes/></Subgenre>
+		<Subgenre name="Full On">
+			<BPM>
+				<min>144</min>
+				<max>149</max>
+			</BPM>
+			<Length>
+				<min>360</min>
+				<max>595</max>
+			</Length>
+			<Popularity modifier="15">18</Popularity>
+			<GenreAttributes/></Subgenre>
+		<Subgenre name="Goa Trance">
+			<BPM>
+				<min>139</min>
+				<max>146</max>
+			</BPM>
+			<Length>
+				<min>340</min>
+				<max>650</max>
+			</Length>
+			<Popularity modifier="5">19</Popularity>
+			<GenreAttributes/></Subgenre>
+		<Subgenre name="Progressive Psytrance">
+			<BPM>
+				<min>125</min>
+				<max>130</max>
+			</BPM>
+			<Length>
+				<min>350</min>
+				<max>600</max>
+			</Length>
+			<Popularity modifier="4">7</Popularity>
+			<GenreAttributes/></Subgenre>
+	</Genre>
+	<Genre name="Breakbeat">
+		<Subgenre name="Big Beat">
+			<BPM>
+				<min>110</min>
+				<max>128</max>
+			</BPM>
+			<Length>
+				<min>240</min>
+				<max>470</max>
+			</Length>
+			<Popularity modifier="24">55</Popularity>
+		</Subgenre>
+		<Subgenre name="Nu skool breaks">
+			<BPM>
+				<min>135</min>
+				<max>145</max>
+			</BPM>
+			<Length>
+				<min>300</min>
+				<max>590</max>
+			</Length>
+			<Popularity modifier="57">35</Popularity>
+		</Subgenre>
+		<Subgenre name="Raggacore">
+			<BPM>
+				<min>170</min>
+				<max>190</max>
+			</BPM>
+			<Length>
+				<min>200</min>
+				<max>400</max>
+			</Length>
+			<Popularity modifier="46">24</Popularity>
+		</Subgenre>
+		<Subgenre name="Chemical breaks">
+			<BPM>
+				<min>135</min>
+				<max>145</max>
+			</BPM>
+			<Length>
+				<min>266</min>
+				<max>477</max>
+			</Length>
+			<Popularity modifier="35">25</Popularity>
+		</Subgenre>
+		<Subgenre name="Progressive breaks">
+			<BPM>
+				<min>125</min>
+				<max>130</max>
+			</BPM>
+			<Length>
+				<min>288</min>
+				<max>599</max>
+			</Length>
+			<Popularity modifier="35">25</Popularity>
+		</Subgenre>
+	</Genre>
+	<Genre name="Acid"><Subgenre name="Acid House"><BPM><min>125</min><max>133</max></BPM><Length><min>300</min><max>750</max></Length><Popularity modifier="5">4</Popularity><GenreAttributes><Attrib>Distorted 303 acid line</Attrib><Attrib>Plain 303 with reverb</Attrib><Attrib>Monotonic</Attrib></GenreAttributes></Subgenre><Subgenre name="Acid Trance"><BPM><min>135</min><max>142</max></BPM><Length><min>355</min><max>600</max></Length><Popularity modifier="6">35</Popularity><GenreAttributes/></Subgenre></Genre><Genre name="Finnish Psytrance"><Subgenre name="Suomisaundi"><BPM><min>138</min><max>155</max></BPM><Length><min>312</min><max>525</max></Length><Popularity modifier="14">4</Popularity><GenreAttributes><Attrib>Funk influence</Attrib><Attrib>Silly vocals</Attrib><Attrib>Psychedelic structure</Attrib><Attrib>Finnish vocal samples</Attrib><Attrib>Retro video game samples</Attrib><Attrib>Organ sounds</Attrib><Attrib>8 bit sounds</Attrib><Attrib>C64 SID</Attrib><Attrib>Lo Fi Effects</Attrib><Attrib>Jazz influence</Attrib><Attrib>Blues influence</Attrib><Attrib>Exotic instruments</Attrib><Attrib>Female Vocals</Attrib><Attrib>Spoken word</Attrib><Attrib>Psychedelic effects</Attrib><Attrib>Weird noises</Attrib></GenreAttributes></Subgenre></Genre><Genre name="Techno"><Subgenre name="Detroit Techno"><BPM><min>127</min><max>134</max></BPM><Length><min>349</min><max>583</max></Length><Popularity modifier="36">12</Popularity></Subgenre><Subgenre name="Minimal Techno"><BPM><min>125</min><max>133</max></BPM><Length><min>351</min><max>692</max></Length><Popularity modifier="36">12</Popularity></Subgenre><Subgenre name="Schranz"><BPM><min>147</min><max>157</max></BPM><Length><min>309</min><max>579</max></Length><Popularity modifier="14">24</Popularity></Subgenre></Genre><Genre name="Ambient"><Subgenre name="Downtempo"><BPM><min>60</min><max>110</max></BPM><Length><min>400</min><max>800</max></Length><Popularity modifier="0">0</Popularity><GenreAttributes/></Subgenre></Genre></Genrelist>

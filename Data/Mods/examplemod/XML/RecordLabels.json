@@ -1,0 +1,3118 @@
+{
+  "PredefRecordLabels": {
+    "RecordLabel": [
+      {
+        "Name": "Black Hole Recordings",
+        "FoundedYear": "1997",
+        "LabelManagers": {
+          "Person": [
+            "Tijs Verwest",
+            "Arny Bink"
+          ]
+        },
+        "Releasecodes": {
+          "Vinyl": "Black Hole %0.3d-5",
+          "CD": "Black Hole CD %0.3d",
+          "Digital": "Black Hole MP3 %0.4d"
+        },
+        "Contact": "info@blackholerecordings.com",
+        "SubLabels": {
+          "SubLabel": [
+            {
+              "@releasecode_vinyl": "FBILP%0.4d",
+              "@releasecode_CD": "FBICD%0.4d",
+              "@releasecode_mp3": "FBIMP3%0.4d",
+              "@genre": "Trance",
+              "@subgenre": "Tech Trance",
+              "#text": "Future Beat Instructions"
+            },
+            {
+              "@releasecode_vinyl": "BTD-%0.4d",
+              "@releasecode_CD": "BTDCD%0.4d",
+              "@releasecode_mp3": "BTDDIG%0.4d",
+              "@genre": "Trance",
+              "@subgenre": "Melodic Trance",
+              "#text": "Bite The Dust"
+            },
+            {
+              "@releasecode_vinyl": "FATAL-LP %0.3d",
+              "@releasecode_CD": "FATAL-CD %0.3d",
+              "@releasecode_mp3": "FATAL-DIGI %0.3d",
+              "@genre": "House",
+              "@subgenre": "Progressive House",
+              "#text": "Fatal Tracks"
+            }
+          ]
+        },
+        "Staffsize": "10",
+        "LogoImage": "blackhole.gif",
+        "ReleasesMainGenre": "Trance",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesSubGenre": "Melodic Trance",
+        "SignedArtists": "",
+        "Cash": "557640",
+        "FoundedDate": "27.1.1997",
+        "ArtistAgeLimit": "18",
+        "DemoQualityMinimum": "52",
+        "LabelURL": "www.blackholerecordings.net",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Dope On Plastic",
+        "FoundedYear": "2000",
+        "LabelManagers": {
+          "Person": "John Silver"
+        },
+        "Releasecodes": {
+          "Vinyl": "DOPELP-%0.3d",
+          "CD": "DOPECD-%0.3d",
+          "Digital": "DOPEDIGITAL-%0.3d"
+        },
+        "Contact": "info@dopeonplastic.com",
+        "Staffsize": "8",
+        "SignedArtists": "",
+        "SubLabels": {
+          "SubLabel": {
+            "@genre": "Hard Dance",
+            "@releasecode_vinyl": "BASS12INCH-%0.3d",
+            "@releasecode_CD": "BASSCD-%0.3d",
+            "@releasecode_mp3": "BASSMP3-%0.3d",
+            "@subgenre": "Hardstyle",
+            "#text": "Bass Traxx"
+          }
+        },
+        "ReleasesMainGenre": "Hard Dance",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesSubGenre": "Hard House",
+        "LogoImage": "dopeonplastic.gif",
+        "Cash": "312200",
+        "FoundedDate": "30.5.2000",
+        "ArtistAgeLimit": "19",
+        "DemoQualityMinimum": "85",
+        "LabelURL": "www.dope-on-plastic.co.uk",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Trance Base Records",
+        "FoundedYear": "2002",
+        "LabelManagers": {
+          "Person": [
+            "Michael Woods",
+            "James Morrison"
+          ]
+        },
+        "Releasecodes": {
+          "Vinyl": "TB-Vinyl-%0.3d",
+          "CD": "TB-CD-%0.3d",
+          "Digital": "TB-Digital-%0.3d"
+        },
+        "Contact": "management@trancebaserecords.com",
+        "Staffsize": "17",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesMainGenre": "Trance",
+        "ReleasesFixSubGenre": "True",
+        "LogoImage": "trancebase.gif",
+        "ReleasesSubGenre": "Melodic Trance",
+        "Cash": "32533",
+        "FoundedDate": "4.7.2002",
+        "ArtistAgeLimit": "19",
+        "DemoQualityMinimum": "68",
+        "LabelURL": "www.trance-base.nu",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Shockwave Recordings",
+        "FoundedYear": "2001",
+        "LabelManagers": {
+          "Person": [
+            "Martin Damm",
+            "Michael Zosel"
+          ]
+        },
+        "Releasecodes": {
+          "Vinyl": "SHLP-%0.3d",
+          "CD": "SH-%0.3d",
+          "Digital": "SHMP3%0.4d"
+        },
+        "Contact": "info@shockwave.net",
+        "Staffsize": "14",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesMainGenre": "Hardcore",
+        "ReleasesFixSubGenre": "True",
+        "LogoImage": "shockwave.gif",
+        "ReleasesSubGenre": "Speedcore",
+        "Cash": "528360",
+        "FoundedDate": "30.12.2001",
+        "ArtistAgeLimit": "18",
+        "DemoQualityMinimum": "55",
+        "LabelURL": "www.shockwave-recordings.de",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Maniac Psycho Records",
+        "FoundedYear": "1999",
+        "LabelManagers": {
+          "Person": "Jim Viennes"
+        },
+        "Releasecodes": {
+          "Vinyl": "MPR %0.3d-LP",
+          "CD": "MPR %0.3d-CD",
+          "Digital": "MPR %0.3d-DIGI"
+        },
+        "Contact": "info@maniacpsycho.com",
+        "Staffsize": "5",
+        "SignedArtists": "",
+        "SubLabels": {
+          "SubLabel": [
+            {
+              "@genre": "Hardcore",
+              "@releasecode_vinyl": "FFT %0.3d V",
+              "@releasecode_CD": "FFT %0.3d",
+              "@subgenre": "Terrorcore",
+              "@releasecode_mp3": "FFT %0.3d D",
+              "#text": "Fuckface Trax"
+            },
+            {
+              "@genre": "Hardcore",
+              "@releasecode_vinyl": "XNOIZE%0.3dLP",
+              "@releasecode_CD": "XNOIZE%0.3dCD",
+              "@subgenre": "Speedcore",
+              "@releasecode_mp3": "XNOIZE%0.3dD",
+              "#text": "Xtreme Noizefunk"
+            }
+          ]
+        },
+        "ReleasesMainGenre": "Hardcore",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesSubGenre": "Terrorcore",
+        "LogoImage": "maniacpsycho.jpg",
+        "Cash": "510755",
+        "FoundedDate": "22.3.1999",
+        "ArtistAgeLimit": "20",
+        "DemoQualityMinimum": "79",
+        "LabelURL": "www.maniacpsycho.com",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Acid Maniacs Publishing",
+        "FoundedYear": "2001",
+        "LabelManagers": {
+          "Person": [
+            "John McGraw",
+            "Leslie Hansen"
+          ]
+        },
+        "Releasecodes": {
+          "Vinyl": "ACID-LP-%0.4d",
+          "CD": "ACID-CD-%0.4d",
+          "Digital": "ACID-MP3-%0.4d"
+        },
+        "Contact": "management@acidmaniacspublishing.net",
+        "Staffsize": "8",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesMainGenre": "Acid",
+        "ReleasesFixSubGenre": "True",
+        "LogoImage": "acidmaniacs.gif",
+        "ReleasesSubGenre": "Acid House",
+        "Cash": "351402",
+        "FoundedDate": "19.10.2001",
+        "ArtistAgeLimit": "18",
+        "DemoQualityMinimum": "36",
+        "LabelURL": "www.acidmaniacs.net",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Skint Records",
+        "FoundedYear": "1997",
+        "LabelManagers": {
+          "Person": "George Miles"
+        },
+        "Releasecodes": {
+          "Vinyl": "SKINT%0.3dLP",
+          "CD": "SKINT%0.3dCD",
+          "Digital": "SKINT%0.3dMP3"
+        },
+        "Contact": "info@skint.net",
+        "Staffsize": "6",
+        "SignedArtists": "",
+        "SubLabels": {
+          "SubLabel": {
+            "@genre": "Breakbeat",
+            "@releasecode_vinyl": "FDT%0.3dLP",
+            "@releasecode_CD": "FDT%0.3dCD",
+            "@releasecode_mp3": "FDT%0.3dDIGI",
+            "@subgenre": "Nu skool breaks",
+            "#text": "Fresh Dope Traxx"
+          }
+        },
+        "ReleasesMainGenre": "Breakbeat",
+        "ReleasesFixSubGenre": "True",
+        "LogoImage": "skint.gif",
+        "ReleasesSubGenre": "Big Beat",
+        "Cash": "509766",
+        "FoundedDate": "27.12.1997",
+        "ArtistAgeLimit": "19",
+        "DemoQualityMinimum": "43",
+        "LabelURL": "www.skint.net",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Armada Music",
+        "FoundedYear": "2002",
+        "LabelManagers": {
+          "Person": [
+            "Armin van Buuren",
+            "Maykel Piron",
+            "David Lewis"
+          ]
+        },
+        "Releasecodes": {
+          "Vinyl": "ARMA%0.3dLP",
+          "CD": "ARMA%0.3dCD",
+          "Digital": "ARMA%0.3dMP3"
+        },
+        "Contact": "info@armada.com",
+        "Staffsize": "14",
+        "SignedArtists": "",
+        "SubLabels": {
+          "SubLabel": [
+            {
+              "@genre": "Trance",
+              "@releasecode_vinyl": "ASOTLP%0.3d",
+              "@releasecode_CD": "ASOTCD%0.3d",
+              "@releasecode_mp3": "ASOTDIGI%0.3d",
+              "@subgenre": "Melodic Trance",
+              "#text": "A State Of Trance"
+            },
+            {
+              "@genre": "Trance",
+              "@releasecode_vinyl": "CVS%0.3d",
+              "@releasecode_CD": "CVS%0.3d CD",
+              "@releasecode_mp3": "CVSDIGITAL%0.3d",
+              "@subgenre": "Progressive Trance",
+              "#text": "Captivating Sounds"
+            },
+            {
+              "@genre": "House",
+              "@releasecode_vinyl": "ELEL%0.3d",
+              "@releasecode_CD": "ELEL%0.3dCD",
+              "@releasecode_mp3": "ELEL%0.3dMP3",
+              "@subgenre": "Progressive House",
+              "#text": "Electronic Elements"
+            },
+            {
+              "@genre": "Trance",
+              "@releasecode_vinyl": "CLHR%0.3d",
+              "@releasecode_CD": "CLHR%0.3d-CD",
+              "@releasecode_mp3": "CLHR%0.3d-DIGI",
+              "@subgenre": "Progressive Trance",
+              "#text": "Coldharbour Recordings"
+            }
+          ]
+        },
+        "ReleasesMainGenre": "Trance",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesSubGenre": "Melodic Trance",
+        "LogoImage": "armadamusic2.gif",
+        "Cash": "886065",
+        "FoundedDate": "6.11.2002",
+        "ArtistAgeLimit": "20",
+        "DemoQualityMinimum": "56",
+        "LabelURL": "www.armada.nl",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Anjunabeats",
+        "FoundedYear": "2000",
+        "LabelManagers": {
+          "Person": [
+            "Jonathan Grant",
+            "Paavo Siljamäki",
+            "Tony McGuinness"
+          ]
+        },
+        "Releasecodes": {
+          "Vinyl": "ANJ-%0.3dLP",
+          "CD": "ANJ-%0.3dCD",
+          "Digital": "ANJ-%0.3dMP3"
+        },
+        "Contact": "jonogrant@anjunabeats.com",
+        "Staffsize": "9",
+        "SignedArtists": "",
+        "SubLabels": {
+          "SubLabel": [
+            {
+              "@genre": "Trance",
+              "@releasecode_vinyl": "ANJDEE%0.3d",
+              "@releasecode_CD": "ANJDEE-CD%0.3d",
+              "@releasecode_mp3": "ANJDEEDIG%0.3d",
+              "@subgenre": "Progressive Trance",
+              "#text": "Anjunadeep"
+            },
+            {
+              "@genre": "Trance",
+              "@releasecode_vinyl": "ANJDIGILP-%0.3d",
+              "@releasecode_CD": "ANJDIGICD-%0.3d",
+              "@releasecode_mp3": "ANJDIGI-%0.3d",
+              "@subgenre": "Melodic Trance",
+              "#text": "AnjunaDigital"
+            },
+            {
+              "@genre": "Hard Dance",
+              "@releasecode_vinyl": "HDON %0.3d",
+              "@releasecode_CD": "HDON %0.3d CD",
+              "@releasecode_mp3": "HDON %0.3d DIGI",
+              "@subgenre": "Hard House",
+              "#text": "Hard On Recordings"
+            }
+          ]
+        },
+        "ReleasesMainGenre": "Trance",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesSubGenre": "Melodic Trance",
+        "LogoImage": "anjunabeats.gif",
+        "Cash": "984138",
+        "FoundedDate": "22.1.2000",
+        "ArtistAgeLimit": "20",
+        "DemoQualityMinimum": "66",
+        "LabelURL": "www.anjunabeats.com",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Wavelength Records",
+        "FoundedYear": "1999",
+        "LabelManagers": {
+          "Person": "Graham Jones"
+        },
+        "Releasecodes": {
+          "Vinyl": "WAVELP-%0.3d",
+          "CD": "WAVECD-%0.3d",
+          "Digital": "WAVEDIGI-%0.3d"
+        },
+        "Contact": "graham@wavelengthrecords.com",
+        "Staffsize": "6",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesMainGenre": "Psychedelic",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesSubGenre": "Full On",
+        "LogoImage": "wavelength.gif",
+        "Cash": "278337",
+        "FoundedDate": "7.10.1999",
+        "ArtistAgeLimit": "18",
+        "DemoQualityMinimum": "36",
+        "LabelURL": "www.wavelength.net",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "euphonic",
+        "FoundedYear": "2000",
+        "LabelManagers": {
+          "Person": [
+            "Ralph Kyau",
+            "Steven Moebius Albert"
+          ]
+        },
+        "Releasecodes": {
+          "Vinyl": "euphonic%d lp",
+          "CD": "euphonic%d cd",
+          "Digital": "euphonic%d mp3"
+        },
+        "Contact": "info@euphonic.de",
+        "Staffsize": "9",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Trance",
+        "ReleasesSubGenre": "Melodic Trance",
+        "LogoImage": "euphonic2.gif",
+        "Cash": "623252",
+        "FoundedDate": "17.1.2000",
+        "ArtistAgeLimit": "19",
+        "DemoQualityMinimum": "38",
+        "LabelURL": "www.euphonic.de",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "High Contrast Recordings",
+        "FoundedYear": "2000",
+        "LabelManagers": {
+          "Person": [
+            "Gabe Landis",
+            "Amber Jolee"
+          ]
+        },
+        "Releasecodes": {
+          "Vinyl": "HCR-%0.3d-LP",
+          "CD": "HCR-%0.3d-CD",
+          "Digital": "HCRDIGI%0.3d"
+        },
+        "Contact": "amber@hcr-recordings.com",
+        "Staffsize": "9",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Trance",
+        "ReleasesSubGenre": "Melodic Trance",
+        "LogoImage": "highcontrast.gif",
+        "Cash": "241089",
+        "FoundedDate": "20.12.2000",
+        "ArtistAgeLimit": "19",
+        "DemoQualityMinimum": "82",
+        "LabelURL": "www.hcr-music.com",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Trashcan Records",
+        "FoundedYear": "1996",
+        "LabelManagers": {
+          "Person": "Jeroen Steen"
+        },
+        "Releasecodes": {
+          "Vinyl": "GARBAGE%0.3dLP",
+          "CD": "GARBAGE%0.3dCD",
+          "Digital": "GARBAGE%0.3dMP3"
+        },
+        "Contact": "jeroensteen@gmail.com",
+        "Staffsize": "3",
+        "SignedArtists": "",
+        "SubLabels": {
+          "SubLabel": [
+            {
+              "@genre": "Hardcore",
+              "@releasecode_vinyl": "FILTH%0.3dLP",
+              "@releasecode_CD": "FILTH%0.3d",
+              "@subgenre": "Nustyle Hardcore",
+              "@releasecode_mp3": "FILTH%0.3dMP3",
+              "#text": "Pure Filth"
+            },
+            {
+              "@genre": "Hardcore",
+              "@releasecode_vinyl": "STA %0.3d LP",
+              "@releasecode_CD": "STA %0.3d CD",
+              "@subgenre": "Speedcore",
+              "@releasecode_mp3": "STA %0.3d MP3",
+              "#text": "Speedcore Transistor Alliance"
+            }
+          ]
+        },
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Hardcore",
+        "ReleasesSubGenre": "Gabber",
+        "LogoImage": "trashcan.gif",
+        "Cash": "665012",
+        "FoundedDate": "12.8.1996",
+        "ArtistAgeLimit": "19",
+        "DemoQualityMinimum": "72",
+        "LabelURL": "www.trashcan.nl",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Metro Tech Records",
+        "FoundedYear": "1999",
+        "LabelManagers": {
+          "Person": "Tom Langley"
+        },
+        "Releasecodes": {
+          "Vinyl": "MTECH%0.3dLP",
+          "CD": "MTECH%0.3dCD",
+          "Digital": "MTECH%0.3dDIGI"
+        },
+        "Contact": "tom@metrotech.net",
+        "Staffsize": "15",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Trance",
+        "ReleasesSubGenre": "Tech Trance",
+        "LogoImage": "metrotech.gif",
+        "Cash": "50362",
+        "FoundedDate": "6.1.1999",
+        "ArtistAgeLimit": "18",
+        "DemoQualityMinimum": "79",
+        "LabelURL": "www.metro-tech.net",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "High Spirit Records",
+        "FoundedYear": "1999",
+        "LabelManagers": {
+          "Person": [
+            "Jen Troems",
+            "Frank Lopez"
+          ]
+        },
+        "Releasecodes": {
+          "Vinyl": "HSR %0.4d-LP",
+          "CD": "HSR %0.4d-CD",
+          "Digital": "HSR %0.4d-DIGITAL"
+        },
+        "Contact": "info@highspirit.de",
+        "Staffsize": "6",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Psychedelic",
+        "ReleasesSubGenre": "Progressive Psytrance",
+        "LogoImage": "highspirit.gif",
+        "Cash": "515972",
+        "FoundedDate": "28.9.1999",
+        "ArtistAgeLimit": "18",
+        "DemoQualityMinimum": "49",
+        "LabelURL": "www.highspiritrecordings.com",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Deep Bass 9",
+        "FoundedYear": "2001",
+        "LabelManagers": {
+          "Person": "Manfred Eichmann"
+        },
+        "Releasecodes": {
+          "Vinyl": "DEEPBASSLP-%0.3d",
+          "CD": "DEEPBASSCD-%0.3d",
+          "Digital": "DB-DIGI-%0.3d"
+        },
+        "Contact": "manfred@deepbassnine.net",
+        "Staffsize": "13",
+        "SignedArtists": "",
+        "SubLabels": {
+          "SubLabel": {
+            "@genre": "Hard Dance",
+            "@releasecode_vinyl": "BT %0.2d LP",
+            "@releasecode_CD": "BT %0.2d CD",
+            "@subgenre": "Hardstyle",
+            "@releasecode_mp3": "BT %0.2d DIGI",
+            "#text": "Bass Torture"
+          }
+        },
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Hard Dance",
+        "ReleasesSubGenre": "Hard House",
+        "LogoImage": "deepbass9.gif",
+        "Cash": "839347",
+        "FoundedDate": "13.4.2001",
+        "ArtistAgeLimit": "19",
+        "DemoQualityMinimum": "34",
+        "LabelURL": "www.deepbasenine.net",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "United Hardcore Hippies",
+        "FoundedYear": "1995",
+        "LabelManagers": {
+          "Person": "Steven Krozel"
+        },
+        "Releasecodes": {
+          "Vinyl": "UHC %0.3d VINYL",
+          "CD": "UHC %0.3d CD",
+          "Digital": "UHC %0.3d FILE"
+        },
+        "Contact": "info@uhc.net",
+        "Staffsize": "11",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Hardcore",
+        "ReleasesSubGenre": "Speedcore",
+        "LogoImage": "unitedhardcore.gif",
+        "Cash": "187993",
+        "FoundedDate": "18.3.1995",
+        "ArtistAgeLimit": "18",
+        "DemoQualityMinimum": "68",
+        "LabelURL": "www.hchippies.com",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Acid Gangsters LTD",
+        "FoundedYear": "1995",
+        "LabelManagers": {
+          "Person": "Johnny Dope"
+        },
+        "Releasecodes": {
+          "Vinyl": "ACD %0.3d LP",
+          "CD": "ACD %0.3d CD",
+          "Digital": "ACD %0.3d MP3"
+        },
+        "Contact": "johnnydope@acidgangsters.org",
+        "Staffsize": "10",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Acid",
+        "ReleasesSubGenre": "Acid House",
+        "LogoImage": "acidgangsta.gif",
+        "Cash": "615697",
+        "FoundedDate": "9.10.1995",
+        "ArtistAgeLimit": "19",
+        "DemoQualityMinimum": "67",
+        "LabelURL": "www.ag-music.net",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Euphoric Visions",
+        "FoundedYear": "2000",
+        "LabelManagers": {
+          "Person": "Lenny Manson"
+        },
+        "Releasecodes": {
+          "Vinyl": "EUPH%0.3d-LP",
+          "CD": "EUPH%0.3d",
+          "Digital": "EUPH%0.3d-MP3"
+        },
+        "Contact": "info@euphoricvisions.com",
+        "Staffsize": "14",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Trance",
+        "ReleasesSubGenre": "Melodic Trance",
+        "LogoImage": "euphoric.gif",
+        "Cash": "554759",
+        "FoundedDate": "5.2.2000",
+        "ArtistAgeLimit": "20",
+        "DemoQualityMinimum": "76",
+        "LabelURL": "www.euphoric-visions.net",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Hellfury Records",
+        "FoundedYear": "1998",
+        "LabelManagers": {
+          "Person": "David Hues"
+        },
+        "Releasecodes": {
+          "Vinyl": "HELL-LP%0.3d",
+          "CD": "HELL-CD%0.3d",
+          "Digital": "HELD%0.3d"
+        },
+        "Contact": "dave@hellfuryrecords.com",
+        "Staffsize": "10",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Hard Dance",
+        "ReleasesSubGenre": "Hard House",
+        "LogoImage": "hellfury.gif",
+        "Cash": "393666",
+        "FoundedDate": "25.2.1998",
+        "ArtistAgeLimit": "20",
+        "DemoQualityMinimum": "51",
+        "LabelURL": "www.hellfury.co.uk",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Acid Genocide",
+        "FoundedYear": "2003",
+        "LabelManagers": {
+          "Person": "Håkan Lidbo"
+        },
+        "Releasecodes": {
+          "Vinyl": "ALP %0.3d-303",
+          "CD": "ACD %0.3d-303",
+          "Digital": "ADG %0.3d-303"
+        },
+        "Contact": "info@acidgenocide.com",
+        "Staffsize": "12",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Acid",
+        "ReleasesSubGenre": "Acid Trance",
+        "LogoImage": "acidgenocide.png",
+        "Cash": "260513",
+        "FoundedDate": "26.10.2003",
+        "ArtistAgeLimit": "20",
+        "DemoQualityMinimum": "83",
+        "LabelURL": "www.acidgenocide.com",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Full Moon Records",
+        "FoundedYear": "1998",
+        "LabelManagers": {
+          "Person": "Avi Hurad"
+        },
+        "Releasecodes": {
+          "Vinyl": "FULLMOON %0.3d LP",
+          "CD": "FULLMOON %0.3d CD",
+          "Digital": "FULLMOON %0.3d DIGI"
+        },
+        "Contact": "info@fullmoonrecords.net",
+        "Staffsize": "2",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Psychedelic",
+        "ReleasesSubGenre": "Goa Trance",
+        "LogoImage": "fullmoon.gif",
+        "Cash": "978061",
+        "FoundedDate": "26.1.1998",
+        "ArtistAgeLimit": "20",
+        "DemoQualityMinimum": "31",
+        "LabelURL": "www.fullmoonrecords.net",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Darkness Records",
+        "FoundedYear": "2003",
+        "LabelManagers": {
+          "Person": "Heidi Kaufmann"
+        },
+        "Releasecodes": {
+          "Vinyl": "DARK-%0.3dLP",
+          "CD": "DARK-%0.3dCD",
+          "Digital": "DARK-%0.3dDIGI"
+        },
+        "Contact": "contact@darknessrecords.com",
+        "Staffsize": "4",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Psychedelic",
+        "ReleasesSubGenre": "Dark psy",
+        "LogoImage": "darknessrecords.png",
+        "Cash": "840978",
+        "FoundedDate": "27.9.2003",
+        "ArtistAgeLimit": "18",
+        "DemoQualityMinimum": "57",
+        "LabelURL": "www.darknessrecords.com",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "LSD Countdown",
+        "FoundedYear": "2004",
+        "LabelManagers": {
+          "Person": "Göran Petrell"
+        },
+        "Releasecodes": {
+          "Vinyl": "LSD %0.3d LP",
+          "CD": "LSD %0.3d",
+          "Digital": "LSD %0.3d MP3"
+        },
+        "Contact": "info@lsdcountdown.net",
+        "Staffsize": "2",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Psychedelic",
+        "ReleasesSubGenre": "Dark psy",
+        "LogoImage": "lsdcountdown.gif",
+        "Cash": "574681",
+        "FoundedDate": "26.7.2004",
+        "ArtistAgeLimit": "19",
+        "DemoQualityMinimum": "85",
+        "LabelURL": "www.lsdcountdown.net",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Yellow Sunshine Explosion",
+        "FoundedYear": "2000",
+        "LabelManagers": {
+          "Person": "Steen Griel"
+        },
+        "Releasecodes": {
+          "Vinyl": "YSE%0.3dLP",
+          "CD": "YSE%0.3dCD",
+          "Digital": "YSE%0.3dMP3"
+        },
+        "Contact": "info@yse-recordings.net",
+        "Staffsize": "2",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Psychedelic",
+        "ReleasesSubGenre": "Full On",
+        "LogoImage": "yserec.gif",
+        "Cash": "804854",
+        "FoundedDate": "5.6.2000",
+        "ArtistAgeLimit": "19",
+        "DemoQualityMinimum": "80",
+        "LabelURL": "www.yse.com",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Goa Mantra Records",
+        "FoundedYear": "1997",
+        "LabelManagers": {
+          "Person": "Ghai Ghouge"
+        },
+        "Releasecodes": {
+          "Vinyl": "GM %0.3d LP",
+          "CD": "GM %0.3d CD",
+          "Digital": "GM %0.3d DIGI"
+        },
+        "Contact": "info@goamantra.net",
+        "Staffsize": "15",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Psychedelic",
+        "ReleasesSubGenre": "Goa Trance",
+        "LogoImage": "goamantra.png",
+        "Cash": "344318",
+        "FoundedDate": "28.11.1997",
+        "ArtistAgeLimit": "18",
+        "DemoQualityMinimum": "59",
+        "LabelURL": "www.goamantra.net",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Mokum Records",
+        "FoundedYear": "1993",
+        "LabelManagers": {
+          "Person": "Francois Prijt"
+        },
+        "Releasecodes": {
+          "Vinyl": "MOKUM LP %0.3d",
+          "CD": "MOKUM %0.3d",
+          "Digital": "MOKDIGI %0.3d"
+        },
+        "Contact": "info@mokum.nl",
+        "Staffsize": "16",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Hardcore",
+        "ReleasesSubGenre": "Gabber",
+        "LogoImage": "mokum2.gif",
+        "Cash": "136243",
+        "FoundedDate": "9.10.1993",
+        "ArtistAgeLimit": "19",
+        "DemoQualityMinimum": "78",
+        "LabelURL": "www.mokum.nl",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Midtown Records",
+        "FoundedYear": "1995",
+        "LabelManagers": {
+          "Person": "Jens Hoffren"
+        },
+        "Releasecodes": {
+          "Vinyl": "MID %0.3d LP",
+          "CD": "MID %0.3d",
+          "Digital": "MID %0.3d MP3"
+        },
+        "Contact": "info@midtownrecords.nl",
+        "Staffsize": "45",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Hardcore",
+        "ReleasesSubGenre": "Gabber",
+        "LogoImage": "midtown.gif",
+        "Cash": "576947",
+        "FoundedDate": "20.6.1995",
+        "ArtistAgeLimit": "20",
+        "DemoQualityMinimum": "89",
+        "LabelURL": "www.midtown.nl",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Masters Of Hardcore",
+        "FoundedYear": "1996",
+        "LabelManagers": {
+          "Person": [
+            "Rob Gee",
+            "Jonathan Anderson"
+          ]
+        },
+        "Releasecodes": {
+          "Vinyl": "MOH LP %0.3d",
+          "CD": "MOH CD %0.3d",
+          "Digital": "MOH MP3 %0.3d"
+        },
+        "Contact": "info@moh.nl",
+        "Staffsize": "35",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Hardcore",
+        "ReleasesSubGenre": "Nustyle Hardcore",
+        "LogoImage": "mastersofhardcore.gif",
+        "Cash": "476150",
+        "FoundedDate": "12.6.1996",
+        "ArtistAgeLimit": "20",
+        "DemoQualityMinimum": "44",
+        "LabelURL": "www.moh.nl",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Third Movement",
+        "FoundedYear": "1998",
+        "LabelManagers": {
+          "Person": "Sleibe Grous"
+        },
+        "Releasecodes": {
+          "Vinyl": "3MV%0.3dLP",
+          "CD": "3MV%0.3dCD",
+          "Digital": "3MV%0.3dDIGI"
+        },
+        "Contact": "info@thirdmovement.nl",
+        "Staffsize": "35",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Hardcore",
+        "ReleasesSubGenre": "Nustyle Hardcore",
+        "LogoImage": "thirdmovement.gif",
+        "Cash": "152005",
+        "FoundedDate": "10.10.1998",
+        "ArtistAgeLimit": "19",
+        "DemoQualityMinimum": "47",
+        "LabelURL": "www.thirdmovement.nl",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "United Ravers Records",
+        "FoundedYear": "2001",
+        "LabelManagers": {
+          "Person": "Hans Groeneveld"
+        },
+        "Releasecodes": {
+          "Vinyl": "URLP%0.3d",
+          "CD": "URCD%0.3d",
+          "Digital": "URDIGI%0.3d"
+        },
+        "Contact": "info@urr-records.net",
+        "Staffsize": "14",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Hardcore",
+        "ReleasesSubGenre": "Speedcore",
+        "LogoImage": "unitedravers.gif",
+        "Cash": "187556",
+        "FoundedDate": "23.8.2001",
+        "ArtistAgeLimit": "19",
+        "DemoQualityMinimum": "75",
+        "LabelURL": "www.unitedravers.com",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Hardcore Motherfucker Records",
+        "FoundedYear": "1999",
+        "LabelManagers": {
+          "Person": "Lars Erik Gunstav"
+        },
+        "Releasecodes": {
+          "Vinyl": "HMR %0.3d-LP",
+          "CD": "HMR %0.3d-CD",
+          "Digital": "HMR %0.3d-DIGI"
+        },
+        "Contact": "info@hcmfrecords.com",
+        "Staffsize": "13",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Hardcore",
+        "ReleasesSubGenre": "Gabber",
+        "LogoImage": "hcmf.gif",
+        "Cash": "682100",
+        "FoundedDate": "18.12.1999",
+        "ArtistAgeLimit": "18",
+        "DemoQualityMinimum": "85",
+        "LabelURL": "www.hcmf.nl",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Lithium Acid Foundation",
+        "FoundedYear": "2000",
+        "LabelManagers": {
+          "Person": [
+            "Mark Allen",
+            "James Winter"
+          ]
+        },
+        "Releasecodes": {
+          "Vinyl": "LAF %0.3d-LP",
+          "CD": "LAF %0.3d-CD",
+          "Digital": "LAF %0.3d-DIGI"
+        },
+        "Contact": "contact@lithiumacidfoundation.net",
+        "Staffsize": "8",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Acid",
+        "ReleasesSubGenre": "Acid Trance",
+        "LogoImage": "lithiumacid.gif",
+        "Cash": "165744",
+        "FoundedDate": "22.7.2000",
+        "ArtistAgeLimit": "19",
+        "DemoQualityMinimum": "51",
+        "LabelURL": "www.lithiumacidfoundation.net",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Interactive Beat Records",
+        "FoundedYear": "2000",
+        "LabelManagers": {
+          "Person": "Marcus Storhammar"
+        },
+        "Releasecodes": {
+          "Vinyl": "IBR %0.3d-LP",
+          "CD": "IBR %0.3d-CD",
+          "Digital": "IBR %0.3d-DIGI"
+        },
+        "Contact": "contact@interactivebeat.com",
+        "Staffsize": "9",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Trance",
+        "ReleasesSubGenre": "Melodic Trance",
+        "LogoImage": "interactivebeat.gif",
+        "Cash": "23611",
+        "FoundedDate": "13.5.2000",
+        "ArtistAgeLimit": "20",
+        "DemoQualityMinimum": "53",
+        "LabelURL": "www.interactivebeat.com",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "New Age Of Sound Records",
+        "FoundedYear": "2000",
+        "LabelManagers": {
+          "Person": "Harlan Monet"
+        },
+        "Releasecodes": {
+          "Vinyl": "NAOSR %0.3d-LP",
+          "CD": "NAOSR %0.3d-CD",
+          "Digital": "NAOSR %0.3d-DIGI"
+        },
+        "Contact": "info@newageofsound.org",
+        "Staffsize": "9",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Psychedelic",
+        "ReleasesSubGenre": "Full On",
+        "LogoImage": "newageofsound.gif",
+        "Cash": "686229",
+        "FoundedDate": "18.12.2000",
+        "ArtistAgeLimit": "18",
+        "DemoQualityMinimum": "48",
+        "LabelURL": "www.naosr.net",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Breakbeat Troopers Incorporated",
+        "FoundedYear": "2000",
+        "LabelManagers": {
+          "Person": "James Hobson"
+        },
+        "Releasecodes": {
+          "Vinyl": "BTI %0.3d-LP",
+          "CD": "BTI %0.3d-CD",
+          "Digital": "BTI %0.3d-DIGI"
+        },
+        "Contact": "info@bti.net",
+        "Staffsize": "12",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Breakbeat",
+        "ReleasesSubGenre": "Big Beat",
+        "LogoImage": "bbtroopers.gif",
+        "Cash": "990981",
+        "FoundedDate": "24.5.2000",
+        "ArtistAgeLimit": "19",
+        "DemoQualityMinimum": "48",
+        "LabelURL": "www.bti.co.uk",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Jaegermeister Records",
+        "FoundedYear": "2000",
+        "LabelManagers": {
+          "Person": "Jim Stevens"
+        },
+        "Releasecodes": {
+          "Vinyl": "JR %0.3d-LP",
+          "CD": "JR %0.3d-CD",
+          "Digital": "JR %0.3d-DIGI"
+        },
+        "Contact": "info@jaegermeister.de",
+        "Staffsize": "3",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Breakbeat",
+        "ReleasesSubGenre": "Nu skool breaks",
+        "LogoImage": "jaegermeister.gif",
+        "Cash": "349273",
+        "FoundedDate": "19.8.2000",
+        "ArtistAgeLimit": "18",
+        "DemoQualityMinimum": "65",
+        "LabelURL": "www.jaegermeister-records.net",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Nu Skool Gangsters",
+        "FoundedYear": "2000",
+        "LabelManagers": {
+          "Person": "Larry Douglas"
+        },
+        "Releasecodes": {
+          "Vinyl": "NSG %0.3d-LP",
+          "CD": "NSG %0.3d-CD",
+          "Digital": "NSG %0.3d-DIGI"
+        },
+        "Contact": "info@nsg-music.net",
+        "Staffsize": "10",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Breakbeat",
+        "ReleasesSubGenre": "Nu skool breaks",
+        "LogoImage": "nuskoolgangsters.gif",
+        "Cash": "944499",
+        "FoundedDate": "25.7.2000",
+        "ArtistAgeLimit": "18",
+        "DemoQualityMinimum": "56",
+        "LabelURL": "www.nuskoolgangstas.com",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Full On Psychedelic Sounds",
+        "FoundedYear": "2003",
+        "LabelManagers": {
+          "Person": "Matt Keller"
+        },
+        "Releasecodes": {
+          "Vinyl": "FOPS %0.3d-LP",
+          "CD": "FOPS %0.3d-CD",
+          "Digital": "FOPS %0.3d-DIGI"
+        },
+        "Contact": "mattkeller@fops.org",
+        "Staffsize": "8",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Psychedelic",
+        "ReleasesSubGenre": "Full On",
+        "LogoImage": "fullonpsychedelic.gif",
+        "Cash": "344967",
+        "FoundedDate": "16.7.2003",
+        "ArtistAgeLimit": "18",
+        "DemoQualityMinimum": "78",
+        "LabelURL": "www.fops-music.net",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Leaping Frog Productions",
+        "FoundedYear": "1998",
+        "LabelManagers": {
+          "Person": "Larry Graves"
+        },
+        "Releasecodes": {
+          "Vinyl": "LFP %0.3d-LP",
+          "CD": "LFP %0.3d-CD",
+          "Digital": "LFP %0.3d-DIGI"
+        },
+        "Contact": "info@lpf.net",
+        "Staffsize": "12",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Psychedelic",
+        "ReleasesSubGenre": "Dark psy",
+        "LogoImage": "leapingfrog.gif",
+        "Cash": "746569",
+        "FoundedDate": "14.5.1998",
+        "ArtistAgeLimit": "18",
+        "DemoQualityMinimum": "51",
+        "LabelURL": "www.lfp.org",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Acid Skunk Records",
+        "FoundedYear": "1998",
+        "LabelManagers": {
+          "Person": "Jack Grisham"
+        },
+        "Releasecodes": {
+          "Vinyl": "ASR %0.3d-LP",
+          "CD": "ASR %0.3d-CD",
+          "Digital": "ASR %0.3d-DIGI"
+        },
+        "Contact": "info@acidskunk.com",
+        "Staffsize": "3",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Psychedelic",
+        "ReleasesSubGenre": "Full On",
+        "LogoImage": "acidskunk.gif",
+        "Cash": "388854",
+        "FoundedDate": "19.7.1998",
+        "ArtistAgeLimit": "19",
+        "DemoQualityMinimum": "66",
+        "LabelURL": "www.asr-music.com",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Hard Dance Hustlers",
+        "FoundedYear": "1998",
+        "LabelManagers": {
+          "Person": "Lenny Hetwig"
+        },
+        "Releasecodes": {
+          "Vinyl": "HDH %0.3d-LP",
+          "CD": "HDH %0.3d-CD",
+          "Digital": "HDH %0.3d-DIGI"
+        },
+        "Contact": "info@harddancehustlers.co.uk",
+        "Staffsize": "12",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Hard Dance",
+        "LogoImage": "harddancehustlers.png",
+        "ReleasesSubGenre": "Hard Trance",
+        "Cash": "211334",
+        "FoundedDate": "12.12.1998",
+        "ArtistAgeLimit": "19",
+        "DemoQualityMinimum": "76",
+        "LabelURL": "www.harddancehustlers.com",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Tidy Trax",
+        "FoundedYear": "2000",
+        "LabelManagers": {
+          "Person": [
+            "Lisa Lashes",
+            "Andy Whitby"
+          ]
+        },
+        "Releasecodes": {
+          "Vinyl": "TIDY %0.3d-LP",
+          "CD": "TIDY %0.3d-CD",
+          "Digital": "TIDY %0.3d-DIGI"
+        },
+        "Contact": "info@tidy.co.uk",
+        "Staffsize": "15",
+        "SignedArtists": "",
+        "SubLabels": {
+          "SubLabel": {
+            "@genre": "Hard Dance",
+            "@releasecode_vinyl": "",
+            "@releasecode_CD": "",
+            "@subgenre": "Hard House",
+            "@releasecode_mp3": "",
+            "#text": "Tidy Digital"
+          }
+        },
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Hard Dance",
+        "ReleasesSubGenre": "Hard House",
+        "LogoImage": "tidytrax.gif",
+        "Cash": "827501",
+        "FoundedDate": "11.1.2000",
+        "ArtistAgeLimit": "19",
+        "DemoQualityMinimum": "63",
+        "LabelURL": "www.tidy.co.uk",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Banging Bass Traxx",
+        "FoundedYear": "2003",
+        "LabelManagers": "",
+        "Releasecodes": {
+          "Vinyl": "BBT %0.3d-LP",
+          "CD": "BBT %0.3d-CD",
+          "Digital": "BBT %0.3d-DIGI"
+        },
+        "Contact": "info@bbt.net",
+        "Staffsize": "12",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Hard Dance",
+        "LogoImage": "banginbass.gif",
+        "ReleasesSubGenre": "Hard House",
+        "Cash": "919617",
+        "FoundedDate": "23.2.2003",
+        "ArtistAgeLimit": "19",
+        "DemoQualityMinimum": "34",
+        "LabelURL": "www.bangingbasstraxx.com",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "AVA Recordings",
+        "FoundedYear": "2006",
+        "LabelManagers": {
+          "Person": "Andy Moor"
+        },
+        "Releasecodes": {
+          "Vinyl": "AVA %0.3d-LP",
+          "CD": "AVA %0.3d-CD",
+          "Digital": "AVA %0.3d-DIGI"
+        },
+        "Contact": "info@ava-recordings.com",
+        "Staffsize": "16",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Trance",
+        "ReleasesSubGenre": "Progressive Trance",
+        "LogoImage": "ava_recordings.gif",
+        "Cash": "148741",
+        "FoundedDate": "28.12.2006",
+        "ArtistAgeLimit": "20",
+        "DemoQualityMinimum": "43",
+        "LabelURL": "www.ava-recordings.com",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Ligaya Recordings",
+        "FoundedYear": "2002",
+        "LabelManagers": {
+          "Person": [
+            "Lance Groving",
+            "Heidi Forsch"
+          ]
+        },
+        "Releasecodes": {
+          "Vinyl": "LIGAYA %0.3d LP",
+          "CD": "LIGAYA %0.3d",
+          "Digital": "LIGAYADIGITAL%0.3d"
+        },
+        "Contact": "info@ligaya.com",
+        "Staffsize": "7",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Trance",
+        "ReleasesSubGenre": "Melodic Trance",
+        "LogoImage": "ligaya.gif",
+        "Cash": "947881",
+        "FoundedDate": "5.5.2002",
+        "ArtistAgeLimit": "20",
+        "DemoQualityMinimum": "60",
+        "LabelURL": "www.ligaya-recordings.com",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Nebula Records",
+        "FoundedYear": "2002",
+        "LabelManagers": {
+          "Person": "Darren Stevens"
+        },
+        "Releasecodes": {
+          "Vinyl": "NEBDJ %0.3d-LP",
+          "CD": "NEBDJ %0.3d-CD",
+          "Digital": "NEBDJR %0.3d-DIGI"
+        },
+        "Contact": "info@nebularecords.com",
+        "Staffsize": "12",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Trance",
+        "ReleasesSubGenre": "Melodic Trance",
+        "LogoImage": "nebularecords.gif",
+        "Cash": "515126",
+        "FoundedDate": "6.2.2002",
+        "ArtistAgeLimit": "19",
+        "DemoQualityMinimum": "40",
+        "LabelURL": "www.nebula.com",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Dark Matter",
+        "FoundedYear": "1998",
+        "LabelManagers": {
+          "Person": "Doug Hazel"
+        },
+        "Releasecodes": {
+          "Vinyl": "DM %0.3d-LP",
+          "CD": "DM %0.3d-CD",
+          "Digital": "DM %0.3d-DIGI"
+        },
+        "Contact": "info@darkmatter.net",
+        "Staffsize": "8",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Psychedelic",
+        "ReleasesSubGenre": "Dark psy",
+        "LogoImage": "darkmatter.gif",
+        "Cash": "978850",
+        "FoundedDate": "13.3.1998",
+        "ArtistAgeLimit": "20",
+        "DemoQualityMinimum": "76",
+        "LabelURL": "www.darkmatter.net",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Flow Records",
+        "FoundedYear": "2001",
+        "LabelManagers": {
+          "Person": "Greg Lindberg"
+        },
+        "Releasecodes": {
+          "Vinyl": "NTU %0.3d-LP",
+          "CD": "NTU %0.3d-CD",
+          "Digital": "NTU %0.3d-DIGI"
+        },
+        "Contact": "info@flowrecords.com",
+        "Staffsize": "14",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Psychedelic",
+        "ReleasesSubGenre": "Dark psy",
+        "LogoImage": "flowrecords.gif",
+        "Cash": "533845",
+        "FoundedDate": "14.9.2001",
+        "ArtistAgeLimit": "18",
+        "DemoQualityMinimum": "68",
+        "LabelURL": "www.flowrecords.com",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Psyplanet Technologies Records",
+        "FoundedYear": "2004",
+        "LabelManagers": {
+          "Person": "Radhi Mosaba"
+        },
+        "Releasecodes": {
+          "Vinyl": "PTR %0.3d-LP",
+          "CD": "PTR %0.3d-CD",
+          "Digital": "PTR %0.3d-DIGI"
+        },
+        "Contact": "info@ptr-recordings.net",
+        "Staffsize": "15",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Psychedelic",
+        "ReleasesSubGenre": "Dark psy",
+        "LogoImage": "psyplanet.gif",
+        "Cash": "235084",
+        "FoundedDate": "28.4.2004",
+        "ArtistAgeLimit": "19",
+        "DemoQualityMinimum": "70",
+        "LabelURL": "www.psyplanet.com",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Hypnotraxx",
+        "FoundedYear": "2006",
+        "LabelManagers": {
+          "Person": "Hans Hellsten"
+        },
+        "Releasecodes": {
+          "Vinyl": "HYPNO%0.3dLP",
+          "CD": "HYPNO%0.3dCD",
+          "Digital": "HYPNO%0.3dDIGITAL"
+        },
+        "Contact": "info@hypnotraxx.com",
+        "Staffsize": "15",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Psychedelic",
+        "ReleasesSubGenre": "Full On",
+        "LogoImage": "hypnotraxx.gif",
+        "Cash": "344529",
+        "FoundedDate": "5.12.2006",
+        "ArtistAgeLimit": "19",
+        "DemoQualityMinimum": "56",
+        "LabelURL": "www.hypnotraxx.com",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Unknown Terror Records",
+        "FoundedYear": "2005",
+        "LabelManagers": {
+          "Person": [
+            "Heini Kaufmann",
+            "George Russell"
+          ]
+        },
+        "Releasecodes": {
+          "Vinyl": "UTR %0.3d-LP",
+          "CD": "UTR %0.3d-CD",
+          "Digital": "UTR %0.3d-DIGI"
+        },
+        "Contact": "info@utr.com",
+        "Staffsize": "12",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Psychedelic",
+        "ReleasesSubGenre": "Dark psy",
+        "LogoImage": "unknownterror.gif",
+        "Cash": "17616",
+        "FoundedDate": "30.8.2005",
+        "ArtistAgeLimit": "20",
+        "DemoQualityMinimum": "51",
+        "LabelURL": "www.unknownterror.org",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Looney Toons United",
+        "FoundedYear": "2002",
+        "LabelManagers": {
+          "Person": "Lance Emmerich"
+        },
+        "Releasecodes": {
+          "Vinyl": "LTU %0.3d-LP",
+          "CD": "LTU %0.3d-CD",
+          "Digital": "LTU %0.3d-DIGI"
+        },
+        "Contact": "info@looneytoonsunited.co.il",
+        "Staffsize": "7",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Psychedelic",
+        "ReleasesSubGenre": "Dark psy",
+        "LogoImage": "looneytoons.gif",
+        "Cash": "810466",
+        "FoundedDate": "20.8.2002",
+        "ArtistAgeLimit": "20",
+        "DemoQualityMinimum": "50",
+        "LabelURL": "www.looneytoons.net",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Bouncing Frogs On Acid",
+        "FoundedYear": "2003",
+        "LabelManagers": {
+          "Person": [
+            "Henrik Kortezmann",
+            "Adele Sundin"
+          ]
+        },
+        "Releasecodes": {
+          "Vinyl": "BFOA %0.3d-LP",
+          "CD": "BFOA %0.3d-CD",
+          "Digital": "BFOA %0.3d-DIGI"
+        },
+        "Contact": "info@bfoa-music.net",
+        "Staffsize": "11",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Psychedelic",
+        "ReleasesSubGenre": "Dark psy",
+        "LogoImage": "",
+        "Cash": "152253",
+        "FoundedDate": "5.8.2003",
+        "ArtistAgeLimit": "18",
+        "DemoQualityMinimum": "61",
+        "LabelURL": "www.bfoa-music.com",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Encrypted Records",
+        "FoundedYear": "2003",
+        "LabelManagers": {
+          "Person": [
+            "Laura Block",
+            "Ahmed Gonzales"
+          ]
+        },
+        "Releasecodes": {
+          "Vinyl": "ER %0.3d-LP",
+          "CD": "ER %0.3d-CD",
+          "Digital": "ER %0.3d-DIGI"
+        },
+        "Contact": "info@encrypted.com",
+        "Staffsize": "15",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Psychedelic",
+        "ReleasesSubGenre": "Dark psy",
+        "LogoImage": "",
+        "Cash": "201283",
+        "FoundedDate": "30.4.2003",
+        "ArtistAgeLimit": "19",
+        "DemoQualityMinimum": "74",
+        "LabelURL": "www.encrypted-records.org",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Clouds In My Coffee",
+        "FoundedYear": "2003",
+        "LabelManagers": {
+          "Person": "Leroy Jackson"
+        },
+        "Releasecodes": {
+          "Vinyl": "CIMC %0.3d-LP",
+          "CD": "CIMC %0.3d-CD",
+          "Digital": "CIMC %0.3d-DIGI"
+        },
+        "Contact": "info@cimc-music.com",
+        "Staffsize": "11",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Psychedelic",
+        "ReleasesSubGenre": "Progressive Psytrance",
+        "LogoImage": "",
+        "Cash": "658855",
+        "FoundedDate": "17.1.2003",
+        "ArtistAgeLimit": "19",
+        "DemoQualityMinimum": "85",
+        "LabelURL": "www.cloudsinmycoffee.com",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Dubplate Gangsters Music",
+        "FoundedYear": "2000",
+        "LabelManagers": {
+          "Person": "Jimmy Dope"
+        },
+        "Releasecodes": {
+          "Vinyl": "DGM %0.3d-LP",
+          "CD": "DGM %0.3d-CD",
+          "Digital": "DGM %0.3d-DIGI"
+        },
+        "Contact": "info@dgm.net",
+        "Staffsize": "6",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Psychedelic",
+        "ReleasesSubGenre": "Full On",
+        "LogoImage": "",
+        "Cash": "818641",
+        "FoundedDate": "3.1.2000",
+        "ArtistAgeLimit": "20",
+        "DemoQualityMinimum": "66",
+        "LabelURL": "www.dubplategangsters.com",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Acid Science Records",
+        "FoundedYear": "2000",
+        "LabelManagers": {
+          "Person": "Peter Hammer"
+        },
+        "Releasecodes": {
+          "Vinyl": "ASR20-%0.4d",
+          "CD": "ASR%0.4d",
+          "Digital": "ASR30-%0.4d"
+        },
+        "Contact": "info@acidscience.com",
+        "Staffsize": "13",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Trance",
+        "ReleasesSubGenre": "Tech Trance",
+        "LogoImage": "",
+        "Cash": "276279",
+        "FoundedDate": "3.8.2000",
+        "ArtistAgeLimit": "20",
+        "DemoQualityMinimum": "71",
+        "LabelURL": "www.acidscience.com",
+        "UseSingleReleaseCode": "True"
+      },
+      {
+        "Name": "Oldskool Gangsta Sound",
+        "FoundedYear": "2000",
+        "LabelManagers": {
+          "Person": "Jerome Heathfield"
+        },
+        "Releasecodes": {
+          "Vinyl": "OGS %0.3d-LP",
+          "CD": "OGS %0.3d-CD",
+          "Digital": "OGS %0.3d-DIGI"
+        },
+        "Contact": "info@ogs.com",
+        "Staffsize": "12",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Hard Dance",
+        "ReleasesSubGenre": "Hard House",
+        "LogoImage": "",
+        "Cash": "603383",
+        "FoundedDate": "14.1.2000",
+        "ArtistAgeLimit": "18",
+        "DemoQualityMinimum": "89",
+        "LabelURL": "www.ogs.net",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Funky Ass House Records",
+        "FoundedYear": "2003",
+        "LabelManagers": {
+          "Person": "Gabriel Lopez"
+        },
+        "Releasecodes": {
+          "Vinyl": "FAHR %0.3d-LP",
+          "CD": "FAHR %0.3d-CD",
+          "Digital": "FAHR %0.3d-DIGI"
+        },
+        "Contact": "info@fahr.net",
+        "Staffsize": "8",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "House",
+        "LogoImage": "",
+        "ReleasesSubGenre": "Disco House",
+        "Cash": "410259",
+        "FoundedDate": "15.6.2003",
+        "ArtistAgeLimit": "18",
+        "DemoQualityMinimum": "49",
+        "LabelURL": "www.funkyasshouse.net",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Daif Records",
+        "FoundedYear": "2006",
+        "LabelManagers": {
+          "Person": [
+            "Joakim Daif",
+            "Aimee Bailey"
+          ]
+        },
+        "Releasecodes": {
+          "Vinyl": "DAIFR%0.3dLP",
+          "CD": "DAIFR%0.3dCD",
+          "Digital": "DAIFR%0.3d"
+        },
+        "Contact": "info@daif.com",
+        "Staffsize": "3",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Trance",
+        "ReleasesSubGenre": "Melodic Trance",
+        "LogoImage": "daif.gif",
+        "Cash": "435458",
+        "FoundedDate": "13.4.2006",
+        "ArtistAgeLimit": "20",
+        "DemoQualityMinimum": "56",
+        "LabelURL": "www.daifrecords.com",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Noizecore Cunt Fuckers",
+        "FoundedYear": "1997",
+        "LabelManagers": {
+          "Person": "Erick Lybenez"
+        },
+        "Releasecodes": {
+          "Vinyl": "NCF %0.3d-LP",
+          "CD": "NCF %0.3d-CD",
+          "Digital": "NCF %0.3d-DIGI"
+        },
+        "Contact": "info@ncf.net",
+        "Staffsize": "3",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Hardcore",
+        "ReleasesSubGenre": "Noisecore",
+        "LogoImage": "",
+        "Cash": "435719",
+        "FoundedDate": "17.11.1997",
+        "ArtistAgeLimit": "20",
+        "DemoQualityMinimum": "67",
+        "LabelURL": "www.noizecore.nl",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Eat My Shit Records",
+        "FoundedYear": "1998",
+        "LabelManagers": {
+          "Person": "Johnny Terror"
+        },
+        "Releasecodes": {
+          "Vinyl": "EMSR %0.3d-LP",
+          "CD": "EMSR %0.3d-CD",
+          "Digital": "EMSR %0.3d-DIGI"
+        },
+        "Contact": "demos@eatmyshitrecords.com",
+        "Staffsize": "11",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Hardcore",
+        "ReleasesSubGenre": "Noisecore",
+        "LogoImage": "",
+        "Cash": "659188",
+        "FoundedDate": "30.10.1998",
+        "ArtistAgeLimit": "20",
+        "DemoQualityMinimum": "44",
+        "LabelURL": "www.emsr-records.nl",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Original Crapcore Productions",
+        "FoundedYear": "1997",
+        "LabelManagers": {
+          "Person": "James Noiseblasta"
+        },
+        "Releasecodes": {
+          "Vinyl": "OCP %0.3d-LP",
+          "CD": "OCP %0.3d-CD",
+          "Digital": "OCP %0.3d-DIGI"
+        },
+        "Contact": "info@ocp.de",
+        "Staffsize": "5",
+        "SignedArtists": "",
+        "SubLabels": {
+          "SubLabel": {
+            "@genre": "Hardcore",
+            "@releasecode_vinyl": "PTERROR%0.3dLP",
+            "@releasecode_CD": "PTERROR%0.3dCD",
+            "@subgenre": "Terrorcore",
+            "@releasecode_mp3": "PTERROR%0.3dMP3",
+            "#text": "Pussylicking Trax"
+          }
+        },
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Hardcore",
+        "ReleasesSubGenre": "Noisecore",
+        "LogoImage": "",
+        "Cash": "391509",
+        "FoundedDate": "22.2.1997",
+        "ArtistAgeLimit": "20",
+        "DemoQualityMinimum": "73",
+        "LabelURL": "www.ocp.org",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Freakdance Records",
+        "FoundedYear": "1998",
+        "LabelManagers": {
+          "Person": "Sepi Kontula"
+        },
+        "Releasecodes": {
+          "Vinyl": "FREAK%0.3d-LP",
+          "CD": "FREAK%0.3d-CD",
+          "Digital": "FREAK%0.3d-DIGI"
+        },
+        "Contact": "info@freakdance.fi",
+        "Staffsize": "8",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Finnish Psytrance",
+        "ReleasesSubGenre": "Suomisaundi",
+        "LogoImage": "freakdance.gif",
+        "Cash": "898727",
+        "FoundedDate": "26.6.1998",
+        "ArtistAgeLimit": "20",
+        "DemoQualityMinimum": "43",
+        "LabelURL": "www.freakdance.fi",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Vinku Intia Productions",
+        "FoundedYear": "1996",
+        "LabelManagers": {
+          "Person": "Jankko Maigur"
+        },
+        "Releasecodes": {
+          "Vinyl": "VIP %0.3d-LP",
+          "CD": "VIP %0.3d-CD",
+          "Digital": "VIP %0.3d-DIGI"
+        },
+        "Contact": "info@vinkuintia.com",
+        "Staffsize": "15",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Finnish Psytrance",
+        "ReleasesSubGenre": "Suomisaundi",
+        "LogoImage": "vinkuintia.gif",
+        "Cash": "766642",
+        "FoundedDate": "10.2.1996",
+        "ArtistAgeLimit": "19",
+        "DemoQualityMinimum": "86",
+        "LabelURL": "www.vip-music.net",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Stoned Mursu Productions",
+        "FoundedYear": "1999",
+        "LabelManagers": {
+          "Person": "Leipuri Hiiva"
+        },
+        "Releasecodes": {
+          "Vinyl": "SMP %0.3d-LP",
+          "CD": "SMP %0.3d-CD",
+          "Digital": "SMP %0.3d-DIGI"
+        },
+        "Contact": "info@stonedmursu.fi",
+        "Staffsize": "5",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Finnish Psytrance",
+        "ReleasesSubGenre": "Suomisaundi",
+        "LogoImage": "stoned_mursu.gif",
+        "Cash": "534161",
+        "FoundedDate": "17.6.1999",
+        "ArtistAgeLimit": "18",
+        "DemoQualityMinimum": "73",
+        "LabelURL": "www.stonedmursu.fi",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Sammakon Kurnutus Records",
+        "FoundedYear": "1996",
+        "LabelManagers": {
+          "Person": "Jyrki Murder"
+        },
+        "Releasecodes": {
+          "Vinyl": "SKR %0.3d-LP",
+          "CD": "SKR %0.3d-CD",
+          "Digital": "SKR %0.3d-DIGI"
+        },
+        "Contact": "info@sk-records.net",
+        "Staffsize": "2",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Finnish Psytrance",
+        "ReleasesSubGenre": "Suomisaundi",
+        "LogoImage": "sammakonkurnutus.gif",
+        "Cash": "605454",
+        "FoundedDate": "17.3.1996",
+        "ArtistAgeLimit": "19",
+        "DemoQualityMinimum": "49",
+        "LabelURL": "www.skr-music.fi",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Spugedelic Spankology",
+        "FoundedYear": "1994",
+        "LabelManagers": {
+          "Person": "Erno Heikkilä"
+        },
+        "Releasecodes": {
+          "Vinyl": "SS %0.3d-LP",
+          "CD": "SS %0.3d-CD",
+          "Digital": "SS %0.3d-DIGI"
+        },
+        "Contact": "info@ss-music.fi",
+        "Staffsize": "10",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Finnish Psytrance",
+        "ReleasesSubGenre": "Suomisaundi",
+        "LogoImage": "spankology.gif",
+        "Cash": "850375",
+        "FoundedDate": "29.5.1994",
+        "ArtistAgeLimit": "20",
+        "DemoQualityMinimum": "76",
+        "LabelURL": "www.spugedelicspankology.fi",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Liimatrance Sounds United",
+        "FoundedYear": "1998",
+        "LabelManagers": {
+          "Person": [
+            "Pekko Soikko",
+            "Mari Silmukka"
+          ]
+        },
+        "Releasecodes": {
+          "Vinyl": "LSU %0.3d-LP",
+          "CD": "LSU %0.3d-CD",
+          "Digital": "LSU %0.3d-DIGI"
+        },
+        "Contact": "management@liimatrance.net",
+        "Staffsize": "4",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Finnish Psytrance",
+        "ReleasesSubGenre": "Suomisaundi",
+        "LogoImage": "liimatrance.gif",
+        "Cash": "367115",
+        "FoundedDate": "2.8.1998",
+        "ArtistAgeLimit": "18",
+        "DemoQualityMinimum": "84",
+        "LabelURL": "www.lsu-musik.fi",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Spugedelic Trancekarva Records",
+        "FoundedYear": "2003",
+        "LabelManagers": {
+          "Person": "Timo Pitkänen"
+        },
+        "Releasecodes": {
+          "Vinyl": "STR%0.3d-LP",
+          "CD": "STR%0.3d-CD",
+          "Digital": "STR%0.3d-DIGI"
+        },
+        "Contact": "info@str-music.net",
+        "Staffsize": "14",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Finnish Psytrance",
+        "LogoImage": "trancekarva.gif",
+        "ReleasesSubGenre": "Suomisaundi",
+        "Cash": "910767",
+        "FoundedDate": "11.9.2003",
+        "ArtistAgeLimit": "20",
+        "DemoQualityMinimum": "66",
+        "LabelURL": "www.spugedeliktrancekarva.fi",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Audioflow Records",
+        "FoundedYear": "2003",
+        "LabelManagers": {
+          "Person": "Manfred Schumacher"
+        },
+        "Releasecodes": {
+          "Vinyl": "AR %0.3d-LP",
+          "CD": "AR %0.3d-CD",
+          "Digital": "AR %0.3d-DIGI"
+        },
+        "Contact": "info@audioflow.net",
+        "Staffsize": "5",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Drum'n'Bass",
+        "LogoImage": "",
+        "ReleasesSubGenre": "Techstep",
+        "Cash": "97185",
+        "FoundedDate": "22.9.2003",
+        "ArtistAgeLimit": "19",
+        "DemoQualityMinimum": "88",
+        "LabelURL": "www.audioflow.co.uk",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Bass Creators",
+        "FoundedYear": "2001",
+        "LabelManagers": {
+          "Person": "Fredrich Aufschlagen"
+        },
+        "Releasecodes": {
+          "Vinyl": "BC %0.3d-LP",
+          "CD": "BC %0.3d-CD",
+          "Digital": "BC %0.3d-DIGI"
+        },
+        "Contact": "info@basscreators.com",
+        "Staffsize": "11",
+        "SignedArtists": "",
+        "SubLabels": {
+          "SubLabel": [
+            {
+              "@genre": "Hard Dance",
+              "@releasecode_vinyl": "HSLP%0.4d",
+              "@releasecode_CD": "HSCD%0.4d",
+              "@subgenre": "Hardstyle",
+              "@releasecode_mp3": "HSDIGI%0.4d",
+              "#text": "Hardstyle Stompers"
+            },
+            {
+              "@genre": "Trance",
+              "@releasecode_vinyl": "MFR%0.3dLP",
+              "@releasecode_CD": "MFR%0.3d",
+              "@subgenre": "Tech Trance",
+              "@releasecode_mp3": "MFR%0.3dFILE",
+              "#text": "Muthafuck Records"
+            }
+          ]
+        },
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Hard Dance",
+        "LogoImage": "basscreators.gif",
+        "ReleasesSubGenre": "Hardstyle",
+        "Cash": "175909",
+        "FoundedDate": "26.11.2001",
+        "ArtistAgeLimit": "18",
+        "DemoQualityMinimum": "37",
+        "LabelURL": "www.basscreators.nl",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Monster Tunes",
+        "FoundedYear": "2002",
+        "LabelManagers": {
+          "Person": "Simon Briggs"
+        },
+        "Releasecodes": {
+          "Vinyl": "MT %0.3d-LP",
+          "CD": "MT %0.3d-CD",
+          "Digital": "MT %0.3d-DIGI"
+        },
+        "Contact": "info@monstertunes.com",
+        "Staffsize": "24",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Trance",
+        "LogoImage": "",
+        "ReleasesSubGenre": "Melodic Trance",
+        "Cash": "218351",
+        "FoundedDate": "4.4.2002",
+        "ArtistAgeLimit": "19",
+        "DemoQualityMinimum": "72",
+        "LabelURL": "www.monstertunes.nl",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Nukleuz",
+        "FoundedYear": "2000",
+        "LabelManagers": {
+          "Person": "Luke Foley"
+        },
+        "Releasecodes": {
+          "Vinyl": "0%0.3dWNUK-VINYL",
+          "CD": "0%0.3dWNUK-CD",
+          "Digital": "0%0.3dWNUK-MP3"
+        },
+        "Contact": "info@nukleuz.co.uk",
+        "Staffsize": "7",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Hard Dance",
+        "LogoImage": "nukleuz.gif",
+        "ReleasesSubGenre": "Hard House",
+        "Cash": "230570",
+        "FoundedDate": "12.6.2000",
+        "ArtistAgeLimit": "18",
+        "DemoQualityMinimum": "78",
+        "LabelURL": "www.nukleuz.com",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Sheffield Tunes",
+        "FoundedYear": "1998",
+        "LabelManagers": {
+          "Person": "H. P. Baxxter"
+        },
+        "Releasecodes": {
+          "Vinyl": "STU %0.3d-LP",
+          "CD": "STU %0.3d-CD",
+          "Digital": "STU %0.3d-DIGI"
+        },
+        "Contact": "info@sheffieldtunes.com",
+        "Staffsize": "9",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Trance",
+        "LogoImage": "",
+        "ReleasesSubGenre": "Melodic Trance",
+        "Cash": "321251",
+        "FoundedDate": "7.1.1998",
+        "ArtistAgeLimit": "20",
+        "DemoQualityMinimum": "50",
+        "LabelURL": "www.sheffieldtunes.com",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Club Tools",
+        "FoundedYear": "1994",
+        "LabelManagers": {
+          "Person": "Clive Howell"
+        },
+        "Releasecodes": {
+          "Vinyl": "%0.4d CLULP",
+          "CD": "%0.4d CLU",
+          "Digital": "%0.4d CLU-D"
+        },
+        "Contact": "info@club-tools.de",
+        "Staffsize": "16",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Trance",
+        "LogoImage": "",
+        "ReleasesSubGenre": "Melodic Trance",
+        "Cash": "320289",
+        "FoundedDate": "27.11.1994",
+        "ArtistAgeLimit": "20",
+        "DemoQualityMinimum": "59",
+        "LabelURL": "www.club-tools.de",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Funkatech",
+        "FoundedYear": "1999",
+        "LabelManagers": {
+          "Person": [
+            "DJ Cubit",
+            "MC Incyte"
+          ]
+        },
+        "Releasecodes": {
+          "Vinyl": "FTECH%0.3d",
+          "CD": "FTECHC%0.3d",
+          "Digital": "FTECHD%0.3d"
+        },
+        "Contact": "info@funkatech.com",
+        "Staffsize": "2",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Breakbeat",
+        "LogoImage": "funkatech.gif",
+        "ReleasesSubGenre": "Nu skool breaks",
+        "Cash": "282183",
+        "FoundedDate": "20.10.1999",
+        "ArtistAgeLimit": "19",
+        "DemoQualityMinimum": "37",
+        "LabelURL": "www.funkatech.com",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Discodroid Records",
+        "FoundedYear": "2000",
+        "LabelManagers": {
+          "Person": "Danny Howells"
+        },
+        "Releasecodes": {
+          "Vinyl": "DRD %0.3d-LP",
+          "CD": "DRD %0.3d-CD",
+          "Digital": "DRD %0.3d-DIGI"
+        },
+        "Contact": "info@discodroid.net",
+        "Staffsize": "4",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "House",
+        "LogoImage": "",
+        "ReleasesSubGenre": "Disco House",
+        "Cash": "367796",
+        "FoundedDate": "13.12.2000",
+        "ArtistAgeLimit": "18",
+        "DemoQualityMinimum": "59",
+        "LabelURL": "www.discodroid.com",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Chemical Blackout",
+        "FoundedYear": "2001",
+        "LabelManagers": {
+          "Person": "John Stevens"
+        },
+        "Releasecodes": {
+          "Vinyl": "CBL %0.3d LP",
+          "CD": "CBL %0.3d",
+          "Digital": "CBL %0.3d DIGI"
+        },
+        "Contact": "info@chemicalblackout.com",
+        "Staffsize": "6",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Breakbeat",
+        "LogoImage": "",
+        "Cash": "639693",
+        "ReleasesSubGenre": "Nu skool breaks",
+        "FoundedDate": "18.3.2001",
+        "ArtistAgeLimit": "18",
+        "DemoQualityMinimum": "71",
+        "LabelURL": "www.chemicalblackout.com",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Canadian Speedcore Resistance",
+        "FoundedYear": "1995",
+        "LabelManagers": {
+          "Person": [
+            "Pierre Girard",
+            "John Hopkins"
+          ]
+        },
+        "Releasecodes": {
+          "Vinyl": "CSR %0.3d-LP",
+          "CD": "CSR %0.3d-CD",
+          "Digital": "CSR %0.3d-DIGI"
+        },
+        "Contact": "info@csr-recordings.ca",
+        "Staffsize": "9",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Hardcore",
+        "LogoImage": "",
+        "Cash": "2639693",
+        "ReleasesSubGenre": "Speedcore",
+        "FoundedDate": "22.2.1995",
+        "ArtistAgeLimit": "18",
+        "DemoQualityMinimum": "36",
+        "LabelURL": "www.csr-music.ca",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Hardcore Overdose",
+        "FoundedYear": "2002",
+        "LabelManagers": {
+          "Person": "Jan Voerhous"
+        },
+        "Releasecodes": {
+          "Vinyl": "HCO %0.3d-LP",
+          "CD": "HCO %0.3d-CD",
+          "Digital": "HCO %0.3d-DIGI"
+        },
+        "Contact": "info@hcoverdose.net",
+        "Cash": "21519",
+        "Staffsize": "6",
+        "SignedArtists": "",
+        "SubLabels": {
+          "SubLabel": [
+            {
+              "@genre": "Hardcore",
+              "@releasecode_vinyl": "",
+              "@releasecode_CD": "",
+              "@subgenre": "Terrorcore",
+              "@releasecode_mp3": "",
+              "#text": "Space Wax"
+            },
+            {
+              "@genre": "Hardcore",
+              "@releasecode_vinyl": "",
+              "@releasecode_CD": "",
+              "@subgenre": "Speedcore",
+              "@releasecode_mp3": "",
+              "#text": "London Traxx"
+            }
+          ]
+        },
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Hardcore",
+        "LogoImage": "hcoverdose.png",
+        "ReleasesSubGenre": "Terrorcore",
+        "FoundedDate": "23.10.2002",
+        "ArtistAgeLimit": "18",
+        "DemoQualityMinimum": "79",
+        "LabelURL": "www.hcoverdose.nl",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Brain Damage Recordings",
+        "FoundedYear": "1997",
+        "LabelManagers": {
+          "Person": "Frederik Vogel"
+        },
+        "Releasecodes": {
+          "Vinyl": "BDR %0.3d-LP",
+          "CD": "BDR %0.3d-CD",
+          "Digital": "BDR %0.3d-DIGI"
+        },
+        "Contact": "info@bdr.net",
+        "Cash": "15212",
+        "Staffsize": "16",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Hardcore",
+        "LogoImage": "",
+        "ReleasesSubGenre": "Gabber",
+        "FoundedDate": "7.2.1997",
+        "ArtistAgeLimit": "19",
+        "DemoQualityMinimum": "67",
+        "LabelURL": "www.bdr-music.nl",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Traxtorm Records",
+        "FoundedYear": "1998",
+        "LabelManagers": {
+          "Person": [
+            "Massimilliano Monopoli",
+            "Gianluca Rossi"
+          ]
+        },
+        "Releasecodes": {
+          "Vinyl": "TRAX 15-%0.3d",
+          "CD": "TRAX 10-%0.3d",
+          "Digital": "TRAX 20-%0.3d"
+        },
+        "Contact": "info@traxtorm.it",
+        "Cash": "250000",
+        "Staffsize": "13",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Hardcore",
+        "LogoImage": "",
+        "ReleasesSubGenre": "Nustyle Hardcore",
+        "FoundedDate": "17.10.1998",
+        "ArtistAgeLimit": "18",
+        "DemoQualityMinimum": "76",
+        "LabelURL": "www.traxtorm.it",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Terror Traxx",
+        "FoundedYear": "1999",
+        "LabelManagers": {
+          "Person": "Ed Bout"
+        },
+        "Releasecodes": {
+          "Vinyl": "TT %0.3d-LP",
+          "CD": "TT %0.3d-CD",
+          "Digital": "TT %0.3d-DIGI"
+        },
+        "Contact": "info@terrortraxx.com",
+        "Cash": "0",
+        "Staffsize": "4",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Hardcore",
+        "LogoImage": "",
+        "ReleasesSubGenre": "Gabber",
+        "FoundedDate": "27.4.1999",
+        "ArtistAgeLimit": "20",
+        "DemoQualityMinimum": "68",
+        "LabelURL": "www.terrortraxx.nl",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "H2OH Recordings",
+        "FoundedYear": "1999",
+        "LabelManagers": {
+          "Person": "Omar Santana"
+        },
+        "Releasecodes": {
+          "Vinyl": "H2O %d",
+          "CD": "H2OHCD%0.3d",
+          "Digital": "H2O %0.3d-DIGI"
+        },
+        "Contact": "info@h2oh.nl",
+        "Cash": "832112",
+        "Staffsize": "6",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ReleasesMainGenre": "Hardcore",
+        "LogoImage": "",
+        "ReleasesSubGenre": "Gabber",
+        "FoundedDate": "17.9.1999",
+        "ArtistAgeLimit": "20",
+        "DemoQualityMinimum": "69",
+        "LabelURL": "www.h2oh-music.nl",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Noisegabba Productions",
+        "FoundedYear": "1999",
+        "LabelManagers": {
+          "Person": "Hector Schwartz"
+        },
+        "Releasecodes": {
+          "Vinyl": "NP %0.3d-LP",
+          "CD": "NP %0.3d-CD",
+          "Digital": "NP %0.3d-DIGI"
+        },
+        "Contact": "staff@ngp.com",
+        "Cash": "234161",
+        "Staffsize": "7",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "FoundedDate": "12.6.1999",
+        "ReleasesMainGenre": "Hardcore",
+        "LogoImage": "",
+        "ReleasesSubGenre": "Noisecore",
+        "ArtistAgeLimit": "20",
+        "DemoQualityMinimum": "86",
+        "LabelURL": "www.noisegabba.com",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Blue Murder Music",
+        "FoundedYear": "1999",
+        "LabelManagers": {
+          "Person": "Jack Kimmel"
+        },
+        "Releasecodes": {
+          "Vinyl": "BMM %0.3d-LP",
+          "CD": "BMM %0.3d-CD",
+          "Digital": "BMM %0.3d-DIGI"
+        },
+        "Contact": "info@bluemurder.net",
+        "Cash": "41412",
+        "Staffsize": "16",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "FoundedDate": "6.2.1999",
+        "ReleasesMainGenre": "Hardcore",
+        "LogoImage": "",
+        "ReleasesSubGenre": "Gabber",
+        "ArtistAgeLimit": "20",
+        "DemoQualityMinimum": "52",
+        "LabelURL": "www.bluemurder.net",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Distorted Noize Records",
+        "FoundedYear": "2002",
+        "LabelManagers": {
+          "Person": "Erwin van den Bosch"
+        },
+        "Releasecodes": {
+          "Vinyl": "DNR %0.3d-LP",
+          "CD": "DNR %0.3d-CD",
+          "Digital": "DNR %0.3d-DIGI"
+        },
+        "Contact": "info@dnr-records.net",
+        "Cash": "528598",
+        "Staffsize": "11",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "FoundedDate": "16.1.2002",
+        "ReleasesMainGenre": "Hardcore",
+        "LogoImage": "",
+        "ReleasesSubGenre": "Speedcore",
+        "ArtistAgeLimit": "20",
+        "DemoQualityMinimum": "80",
+        "LabelURL": "www.distortednoize.net",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Scantraxx",
+        "FoundedYear": "2002",
+        "LabelManagers": {
+          "Person": "Dov Elkabas"
+        },
+        "Releasecodes": {
+          "Vinyl": "SCANTRAXX  %0.3d",
+          "CD": "STCD %0.3d",
+          "Digital": "ST %0.3d-DIGI"
+        },
+        "Contact": "demos@scantraxx.nl",
+        "Cash": "6829362",
+        "Staffsize": "2",
+        "SignedArtists": "",
+        "SubLabels": {
+          "SubLabel": [
+            {
+              "@genre": "Hard Dance",
+              "@releasecode_vinyl": "EVO %0.3d",
+              "@releasecode_CD": "EVO %0.3d CD",
+              "@subgenre": "Hardstyle",
+              "@releasecode_mp3": "EVO %0.3d MP3",
+              "#text": "Scantraxx Evolutionz"
+            },
+            {
+              "@genre": "Hard Dance",
+              "@releasecode_vinyl": "ST RELOADED %0.3d LP",
+              "@releasecode_CD": "ST RELOADED %0.3d CD",
+              "@subgenre": "Hardstyle",
+              "@releasecode_mp3": "ST RELOADED %0.3d MP3",
+              "#text": "Scantraxx Reloaded"
+            },
+            {
+              "@genre": "Hard Dance",
+              "@releasecode_vinyl": "SSL%0.3dLP",
+              "@releasecode_CD": "SSL%0.3d",
+              "@subgenre": "Hardstyle",
+              "@releasecode_mp3": "SSL%0.3dMP3",
+              "#text": "Scantraxx Silver"
+            }
+          ]
+        },
+        "ReleasesFixSubGenre": "True",
+        "ArtistAgeLimit": "19",
+        "DemoQualityMinimum": "51",
+        "FoundedDate": "12.1.2002",
+        "ReleasesMainGenre": "Hard Dance",
+        "LogoImage": "scantraxx.jpeg",
+        "ReleasesSubGenre": "Hardstyle",
+        "LabelURL": "www.scantraxx.nl",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Flux Delux",
+        "FoundedYear": "2004",
+        "LabelManagers": {
+          "Person": [
+            "Lars Force",
+            "Mark Matheson"
+          ]
+        },
+        "Releasecodes": {
+          "Vinyl": "FDELUX%0.3d",
+          "CD": "FDELUX%0.3dCD",
+          "Digital": "FDELUX%0.3dMP3"
+        },
+        "Contact": "contact@fluxdelux.net",
+        "Cash": "71928529",
+        "Staffsize": "8",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ArtistAgeLimit": "20",
+        "DemoQualityMinimum": "64",
+        "FoundedDate": "26.8.2004",
+        "ReleasesMainGenre": "Trance",
+        "LogoImage": "fluxdelux.jpeg",
+        "ReleasesSubGenre": "Melodic Trance",
+        "LabelURL": "www.fluxdelux.com",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Captured Music",
+        "FoundedYear": "2004",
+        "LabelManagers": {
+          "Person": [
+            "Mike Shiver",
+            "Johan Bergström"
+          ]
+        },
+        "Releasecodes": {
+          "Vinyl": "CM%0.3dLP",
+          "CD": "CM%0.3dCD",
+          "Digital": "CM%0.3dDIGI"
+        },
+        "Contact": "demos@capturedmusic.com",
+        "Cash": "0",
+        "Staffsize": "12",
+        "SignedArtists": "",
+        "SubLabels": {
+          "SubLabel": {
+            "@genre": "Trance",
+            "@releasecode_vinyl": "CMDIGI%0.3dLP",
+            "@releasecode_CD": "CMDIGI%0.3dCD",
+            "@subgenre": "Melodic Trance",
+            "@releasecode_mp3": "CMDIGI%0.3dMP3",
+            "#text": "Captured Digital"
+          }
+        },
+        "ReleasesFixSubGenre": "True",
+        "ArtistAgeLimit": "18",
+        "DemoQualityMinimum": "58",
+        "FoundedDate": "19.7.2004",
+        "ReleasesMainGenre": "Trance",
+        "LogoImage": "capturedmusic.gif",
+        "ReleasesSubGenre": "Melodic Trance",
+        "LabelURL": "www.capturedmusic.com",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Blue Trance Records",
+        "FoundedYear": "2007",
+        "LabelManagers": {
+          "Person": "Teppo Herttuainen"
+        },
+        "Releasecodes": {
+          "Vinyl": "BLUTR%0.3d",
+          "CD": "BLUTR%0.3d",
+          "Digital": "BLUTR%0.3d"
+        },
+        "Contact": "demos@bluetrance.com",
+        "Cash": "124141",
+        "Staffsize": "3",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ArtistAgeLimit": "18",
+        "DemoQualityMinimum": "38",
+        "FoundedDate": "19.3.2007",
+        "ReleasesMainGenre": "Trance",
+        "LogoImage": "bluetrance.png",
+        "ReleasesSubGenre": "Melodic Trance",
+        "LabelURL": "www.bluetrance.com",
+        "UseSingleReleaseCode": "True"
+      },
+      {
+        "Name": "ID&T",
+        "FoundedYear": "1998",
+        "LabelManagers": {
+          "Person": [
+            "Irfan van Ewijk",
+            "Duncan Stutterheim",
+            "Theo Lelie"
+          ]
+        },
+        "Releasecodes": {
+          "Vinyl": "IDT%0.3d-LP",
+          "CD": "IDT%0.3d-CD",
+          "Digital": "IDT%0.3d-DIGI"
+        },
+        "Contact": "info@thunderdome.com",
+        "Cash": "62367",
+        "Staffsize": "4",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ArtistAgeLimit": "20",
+        "DemoQualityMinimum": "77",
+        "FoundedDate": "15.3.1998",
+        "ReleasesMainGenre": "Hardcore",
+        "LogoImage": "",
+        "ReleasesSubGenre": "Gabber",
+        "LabelURL": "www.id-t.nl",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Emotive Sounds",
+        "FoundedYear": "2005",
+        "LabelManagers": {
+          "Person": "Andrea Martini"
+        },
+        "Releasecodes": {
+          "Vinyl": "em%0.4dLP",
+          "CD": "em%0.4dCD",
+          "Digital": "em%0.4d"
+        },
+        "Contact": "demos@emotivesounds.com",
+        "Cash": "347372",
+        "Staffsize": "6",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ArtistAgeLimit": "20",
+        "DemoQualityMinimum": "86",
+        "FoundedDate": "20.4.2005",
+        "ReleasesMainGenre": "Trance",
+        "LabelURL": "www.emotivesounds.com",
+        "LogoImage": "",
+        "ReleasesSubGenre": "Melodic Trance",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Perceptive Recordings",
+        "FoundedYear": "2000",
+        "LabelManagers": {
+          "Person": [
+            "Luke Jennings",
+            "Nick Miller"
+          ]
+        },
+        "Releasecodes": {
+          "Vinyl": "PR%0.3dLP",
+          "CD": "PR%0.3dCD",
+          "Digital": "PR%0.3d"
+        },
+        "Contact": "info@perceptiverecordings.com",
+        "Cash": "86126",
+        "Staffsize": "13",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ArtistAgeLimit": "18",
+        "DemoQualityMinimum": "67",
+        "FoundedDate": "20.10.2000",
+        "ReleasesMainGenre": "Trance",
+        "LabelURL": "www.perceptiverecordings.com",
+        "LogoImage": "",
+        "ReleasesSubGenre": "Melodic Trance",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Blutonium Records",
+        "FoundedYear": "2001",
+        "LabelManagers": {
+          "Person": "Lars Kors"
+        },
+        "Releasecodes": {
+          "Vinyl": "BLT%0.3dLP",
+          "CD": "BLT%0.3dCD",
+          "Digital": "BLT%0.3d"
+        },
+        "Contact": "info@blutonium-music.nl",
+        "Cash": "1829318",
+        "Staffsize": "15",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ArtistAgeLimit": "22",
+        "DemoQualityMinimum": "88",
+        "FoundedDate": "8.2.2001",
+        "ReleasesMainGenre": "Hard Dance",
+        "LabelURL": "www.blutonium-music.nl",
+        "LogoImage": "",
+        "ReleasesSubGenre": "Hardstyle",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Global Hardstyle Records",
+        "FoundedYear": "2002",
+        "LabelManagers": "",
+        "Releasecodes": {
+          "Vinyl": "GHR%0.3d-LP",
+          "CD": "GHR%0.3d-CD",
+          "Digital": "GHR%0.3d-DIGI"
+        },
+        "Contact": "info@globalhardstyle.com",
+        "Cash": "0",
+        "Staffsize": "3",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ArtistAgeLimit": "19",
+        "DemoQualityMinimum": "64",
+        "FoundedDate": "6.12.2002",
+        "ReleasesMainGenre": "Hard Dance",
+        "LabelURL": "www.globalhardstyle.com",
+        "LogoImage": "",
+        "ReleasesSubGenre": "Hardstyle",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Droppin' Beats",
+        "FoundedYear": "2002",
+        "LabelManagers": "",
+        "Releasecodes": {
+          "Vinyl": "DB%0.3d-LP",
+          "CD": "DB%0.3d-CD",
+          "Digital": "DB%0.3d-DIGI"
+        },
+        "Contact": "contact@droppinbeats.net",
+        "Cash": "0",
+        "Staffsize": "12",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ArtistAgeLimit": "19",
+        "DemoQualityMinimum": "49",
+        "FoundedDate": "20.5.2002",
+        "ReleasesMainGenre": "Hard Dance",
+        "LabelURL": "www.droppinbeats.net",
+        "LogoImage": "",
+        "ReleasesSubGenre": "Hardstyle",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Dutch Master Works",
+        "FoundedYear": "2005",
+        "LabelManagers": "",
+        "Releasecodes": {
+          "Vinyl": "DMW%0.3d",
+          "CD": "DMW%0.3dCD",
+          "Digital": "DMW%0.3dDIGI"
+        },
+        "Contact": "info@dmw-music.nl",
+        "Cash": "0",
+        "Staffsize": "3",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ArtistAgeLimit": "18",
+        "DemoQualityMinimum": "70",
+        "FoundedDate": "20.12.2005",
+        "ReleasesMainGenre": "Hard Dance",
+        "LabelURL": "www.dmw-music.nl",
+        "LogoImage": "",
+        "ReleasesSubGenre": "Hardstyle",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Green Force",
+        "FoundedYear": "2004",
+        "LabelManagers": "",
+        "Releasecodes": {
+          "Vinyl": "GF %0.3d-LP",
+          "CD": "GF %0.3d-CD",
+          "Digital": "GF %0.3d-DIGI"
+        },
+        "Contact": "info@greenforce.com",
+        "Cash": "0",
+        "Staffsize": "6",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ArtistAgeLimit": "18",
+        "DemoQualityMinimum": "52",
+        "FoundedDate": "25.5.2004",
+        "ReleasesMainGenre": "Hard Dance",
+        "LabelURL": "www.greenforce.com",
+        "LogoImage": "",
+        "ReleasesSubGenre": "Hardstyle",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Eardrumz",
+        "FoundedYear": "2001",
+        "LabelManagers": "",
+        "Releasecodes": {
+          "Vinyl": "EDRUMZ%0.3d-LP",
+          "CD": "EDRUMZ%0.3d-CD",
+          "Digital": "EDRUMZ%0.3d-DIGI"
+        },
+        "Contact": "info@eardrumz.nl",
+        "Cash": "0",
+        "Staffsize": "8",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ArtistAgeLimit": "18",
+        "DemoQualityMinimum": "82",
+        "FoundedDate": "21.4.2001",
+        "ReleasesMainGenre": "Hard Dance",
+        "LabelURL": "www.eardrumz.nl",
+        "LogoImage": "",
+        "ReleasesSubGenre": "Hardstyle",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Q-Dance",
+        "FoundedYear": "2001",
+        "LabelManagers": "",
+        "Releasecodes": {
+          "Vinyl": "QD%0.3dLP",
+          "CD": "QD%0.3dCD",
+          "Digital": "QD%0.3dDIGI"
+        },
+        "Contact": "info@q-dance.net",
+        "Cash": "0",
+        "Staffsize": "6",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ArtistAgeLimit": "20",
+        "DemoQualityMinimum": "31",
+        "FoundedDate": "17.7.2001",
+        "ReleasesMainGenre": "Hard Dance",
+        "LabelURL": "www.q-dance.net",
+        "LogoImage": "",
+        "ReleasesSubGenre": "Hardstyle",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Seismic Records",
+        "FoundedYear": "2002",
+        "LabelManagers": "",
+        "Releasecodes": {
+          "Vinyl": "SR%0.3d",
+          "CD": "SR%0.3dCD",
+          "Digital": "SR%0.3dDIGI"
+        },
+        "Contact": "info@seismicrecords.com",
+        "Cash": "0",
+        "Staffsize": "13",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ArtistAgeLimit": "20",
+        "DemoQualityMinimum": "41",
+        "FoundedDate": "8.1.2002",
+        "ReleasesMainGenre": "Hard Dance",
+        "LabelURL": "www.seismicrecords.com",
+        "LogoImage": "",
+        "ReleasesSubGenre": "Hardstyle",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Sigma Traxx",
+        "FoundedYear": "2002",
+        "LabelManagers": "",
+        "Releasecodes": {
+          "Vinyl": "ST %0.3d-LP",
+          "CD": "ST %0.3d-CD",
+          "Digital": "ST %0.3d-DIGI"
+        },
+        "Contact": "info@sigmatraxx.com",
+        "Cash": "0",
+        "Staffsize": "4",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ArtistAgeLimit": "20",
+        "DemoQualityMinimum": "61",
+        "FoundedDate": "22.8.2002",
+        "ReleasesMainGenre": "Hard Dance",
+        "LabelURL": "www.sigmatraxx.com",
+        "LogoImage": "",
+        "ReleasesSubGenre": "Hardstyle",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Zoom Records",
+        "FoundedYear": "2001",
+        "LabelManagers": "",
+        "Releasecodes": {
+          "Vinyl": "ZR %0.3d-LP",
+          "CD": "ZR %0.3d-CD",
+          "Digital": "ZR %0.3d-DIGI"
+        },
+        "Contact": "info@zoomrecords.nl",
+        "Cash": "0",
+        "Staffsize": "3",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ArtistAgeLimit": "18",
+        "DemoQualityMinimum": "84",
+        "FoundedDate": "16.1.2001",
+        "ReleasesMainGenre": "Hard Dance",
+        "LabelURL": "www.zoomrecords.nl",
+        "LogoImage": "",
+        "ReleasesSubGenre": "Hardstyle",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Industrial Strength Records",
+        "FoundedYear": "1995",
+        "LabelManagers": {
+          "Person": "Lenny Dee"
+        },
+        "Releasecodes": {
+          "Vinyl": "IS%0.3d",
+          "CD": "IS%0.3dCD",
+          "Digital": "IS%0.3dDIGI"
+        },
+        "Contact": "info@industrialstrengthrecords.com",
+        "Cash": "36123616",
+        "Staffsize": "14",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ArtistAgeLimit": "20",
+        "DemoQualityMinimum": "81",
+        "FoundedDate": "11.1.1995",
+        "ReleasesMainGenre": "Hardcore",
+        "LabelURL": "www.industrialstrengthrecords.com",
+        "LogoImage": "",
+        "ReleasesSubGenre": "Gabber",
+        "UseSingleReleaseCode": "False"
+      },
+      {
+        "Name": "Antiscarp Records",
+        "FoundedYear": "2000",
+        "LabelManagers": {
+          "Person": "Jyrki Jyrä"
+        },
+        "Releasecodes": {
+          "Vinyl": "ASR%0.3dLP",
+          "CD": "ASR%0.3dCD",
+          "Digital": "ASR%0.3dDIGI"
+        },
+        "Contact": "info@antiscarp.com",
+        "Cash": "0",
+        "Staffsize": "9",
+        "SignedArtists": "",
+        "SubLabels": "",
+        "ReleasesFixSubGenre": "True",
+        "ArtistAgeLimit": "19",
+        "DemoQualityMinimum": "67",
+        "FoundedDate": "11.2.2000",
+        "ReleasesMainGenre": "Finnish Psytrance",
+        "LabelURL": "www.antiscarp.com",
+        "LogoImage": "antiscarp.png",
+        "ReleasesSubGenre": "Suomisaundi",
+        "UseSingleReleaseCode": "False"
+      }
+    ]
+  }
+}

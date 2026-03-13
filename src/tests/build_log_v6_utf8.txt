@@ -1,0 +1,111 @@
+﻿Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2018 Embarcadero Technologies, Inc.
+C:\CodeProjects\ElektroMania\src\Other\FileIOFunctions.pas(64) Warning: W1057 Implicit string cast from 'AnsiString' to 'string'
+C:\CodeProjects\ElektroMania\src\Other\FileIOFunctions.pas(51) Hint: H2164 Variable 'len' is declared but never used in 'ReadHeader'
+C:\CodeProjects\ElektroMania\src\Other\FileIOFunctions.pas(84) Hint: H2164 Variable 't' is declared but never used in 'ReadStringUnicode'
+C:\CodeProjects\ElektroMania\src\Other\FileIOFunctions.pas(85) Hint: H2164 Variable 'wc' is declared but never used in 'ReadStringUnicode'
+C:\CodeProjects\ElektroMania\src\Other\FileIOFunctions.pas(105) Hint: H2164 Variable 't' is declared but never used in 'ReadString'
+C:\CodeProjects\ElektroMania\src\Other\FileIOFunctions.pas(108) Hint: H2164 Variable 's' is declared but never used in 'ReadString'
+C:\CodeProjects\ElektroMania\src\Other\uHashedStringList.pas(142) Hint: H2164 Variable 'StringData' is declared but never used in 'TurboHashedStringList.Clear'
+C:\CodeProjects\ElektroMania\src\Other\uHashedStringList.pas(191) Hint: H2077 Value assigned to 'Item2' never used
+C:\CodeProjects\ElektroMania\src\Other\uHashedStringList.pas(190) Hint: H2077 Value assigned to 'Item1' never used
+C:\CodeProjects\ElektroMania\src\Other\uHashedStringList.pas(189) Hint: H2077 Value assigned to 'TempI' never used
+C:\CodeProjects\ElektroMania\src\Other\uHashedStringList.pas(188) Hint: H2077 Value assigned to 'Item2' never used
+C:\CodeProjects\ElektroMania\src\Other\uHashedStringList.pas(187) Hint: H2077 Value assigned to 'Item1' never used
+C:\CodeProjects\ElektroMania\src\Other\strutils_.pas(218) Warning: W1050 WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'SysUtils' unit.
+C:\CodeProjects\ElektroMania\src\Other\strutils_.pas(431) Warning: W1050 WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'SysUtils' unit.
+C:\CodeProjects\ElektroMania\src\Other\strutils_.pas(435) Warning: W1050 WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'SysUtils' unit.
+C:\CodeProjects\ElektroMania\src\Other\strutils_.pas(449) Warning: W1050 WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'SysUtils' unit.
+C:\CodeProjects\ElektroMania\src\Other\strutils_.pas(453) Warning: W1050 WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'SysUtils' unit.
+C:\CodeProjects\ElektroMania\src\Other\strutils_.pas(469) Warning: W1050 WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'SysUtils' unit.
+C:\CodeProjects\ElektroMania\src\Other\strutils_.pas(476) Warning: W1050 WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'SysUtils' unit.
+C:\CodeProjects\ElektroMania\src\Other\strutils_.pas(491) Warning: W1050 WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'SysUtils' unit.
+C:\CodeProjects\ElektroMania\src\Other\strutils_.pas(512) Warning: W1050 WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'SysUtils' unit.
+C:\CodeProjects\ElektroMania\src\Other\strutils_.pas(535) Warning: W1050 WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'SysUtils' unit.
+C:\CodeProjects\ElektroMania\src\Other\strutils_.pas(553) Warning: W1050 WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'SysUtils' unit.
+C:\CodeProjects\ElektroMania\src\Other\strutils_.pas(556) Warning: W1050 WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'SysUtils' unit.
+C:\CodeProjects\ElektroMania\src\Other\strutils_.pas(746) Warning: W1050 WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'SysUtils' unit.
+C:\CodeProjects\ElektroMania\src\Other\strutils_.pas(751) Warning: W1050 WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'SysUtils' unit.
+C:\CodeProjects\ElektroMania\src\Other\strutils_.pas(1078) Warning: W1050 WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'SysUtils' unit.
+C:\CodeProjects\ElektroMania\src\Game\GameEngineConfig.pas(98) Warning: W1058 Implicit string cast with potential data loss from 'string' to 'AnsiString'
+C:\CodeProjects\ElektroMania\src\Game\GameEngineConfig.pas(105) Warning: W1058 Implicit string cast with potential data loss from 'string' to 'AnsiString'
+C:\CodeProjects\ElektroMania\src\Game\GameEngineConfig.pas(110) Warning: W1058 Implicit string cast with potential data loss from 'string' to 'AnsiString'
+C:\CodeProjects\ElektroMania\src\Game\GameEngineConfig.pas(137) Warning: W1058 Implicit string cast with potential data loss from 'string' to 'AnsiString'
+C:\CodeProjects\ElektroMania\src\Game\GameEngineConfig.pas(204) Warning: W1057 Implicit string cast from 'AnsiString' to 'string'
+C:\CodeProjects\ElektroMania\src\Game\GameEngineConfig.pas(211) Warning: W1058 Implicit string cast with potential data loss from 'string' to 'AnsiString'
+C:\CodeProjects\ElektroMania\src\Game\GameEngineConfig.pas(272) Warning: W1057 Implicit string cast from 'AnsiString' to 'string'
+C:\CodeProjects\ElektroMania\src\Game\GameEngineConfig.pas(277) Warning: W1058 Implicit string cast with potential data loss from 'string' to 'AnsiString'
+C:\CodeProjects\ElektroMania\src\Game\GameEngineConfig.pas(282) Warning: W1057 Implicit string cast from 'AnsiString' to 'string'
+C:\CodeProjects\ElektroMania\src\Game\GameEngineConfig.pas(287) Warning: W1058 Implicit string cast with potential data loss from 'string' to 'AnsiString'
+C:\CodeProjects\ElektroMania\src\Game\GameEngineConfig.pas(292) Warning: W1057 Implicit string cast from 'AnsiString' to 'string'
+C:\CodeProjects\ElektroMania\src\Game\GameEngineConfig.pas(297) Warning: W1058 Implicit string cast with potential data loss from 'string' to 'AnsiString'
+C:\CodeProjects\ElektroMania\src\Game\GameEngineConfig.pas(306) Warning: W1058 Implicit string cast with potential data loss from 'string' to 'AnsiString'
+C:\CodeProjects\ElektroMania\src\Other\OllamaLib.pas(92) Warning: W1036 Variable 'ResponseJson' might not have been initialized
+C:\CodeProjects\ElektroMania\src\Other\OllamaLib.pas(129) Hint: H2443 Inline function 'TJSONArray.GetValue' has not been expanded because unit 'System.Generics.Collections' is not specified in USES list
+C:\CodeProjects\ElektroMania\src\Other\OllamaLib.pas(148) Warning: W1036 Variable 'ResponseJson' might not have been initialized
+C:\CodeProjects\ElektroMania\src\Other\OllamaLib.pas(199) Warning: W1036 Variable 'ResponseJson' might not have been initialized
+C:\CodeProjects\ElektroMania\src\Other\OllamaLib.pas(159) Hint: H2164 Variable 'Response' is declared but never used in 'TOllamaLocalAPI.GenerateText'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(753) Error: E2029 Declaration expected but identifier 'artistpool' found
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(757) Error: E2003 Undeclared identifier: 'Result'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(758) Error: E2029 '.' expected but ';' found
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(2640) Error: E2004 Identifier redeclared: 'GetSongFromRelease'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3780) Error: E2003 Undeclared identifier: 'thedisc'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3781) Error: E2066 Missing operator or semicolon
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3786) Error: E2003 Undeclared identifier: 'thetrack'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3786) Error: E2066 Missing operator or semicolon
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3787) Error: E2066 Missing operator or semicolon
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3788) Error: E2066 Missing operator or semicolon
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3790) Error: E2066 Missing operator or semicolon
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3792) Error: E2066 Missing operator or semicolon
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3793) Error: E2066 Missing operator or semicolon
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3794) Error: E2066 Missing operator or semicolon
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3795) Error: E2066 Missing operator or semicolon
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3798) Error: E2066 Missing operator or semicolon
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3801) Error: E2066 Missing operator or semicolon
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3803) Error: E2029 'THEN' expected but identifier 'Featuring' found
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3805) Error: E2066 Missing operator or semicolon
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3811) Error: E2066 Missing operator or semicolon
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3815) Error: E2066 Missing operator or semicolon
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3816) Error: E2066 Missing operator or semicolon
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3818) Error: E2066 Missing operator or semicolon
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3819) Error: E2066 Missing operator or semicolon
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3820) Error: E2066 Missing operator or semicolon
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3869) Error: E2003 Undeclared identifier: 'NewRelease'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3871) Error: E2066 Missing operator or semicolon
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3873) Error: E2066 Missing operator or semicolon
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3875) Error: E2066 Missing operator or semicolon
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3876) Error: E2066 Missing operator or semicolon
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3889) Error: E2066 Missing operator or semicolon
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3890) Error: E2010 Incompatible types: 'IXMLBandType' and 'string'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3896) Error: E2066 Missing operator or semicolon
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3897) Error: E2066 Missing operator or semicolon
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3899) Error: E2066 Missing operator or semicolon
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3899) Error: E2010 Incompatible types: 'IXMLBandType' and 'string'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3901) Error: E2029 ')' expected but identifier 'ReleaseAlias' found
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3901) Error: E2029 'END' expected but ')' found
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3903) Error: E2029 ')' expected but identifier 'artist' found
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3907) Error: E2029 Declaration expected but 'FOR' found
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3909) Error: E2003 Undeclared identifier: 'releasecredit'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3909) Error: E2003 Undeclared identifier: 'NewRelease'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3909) Error: E2066 Missing operator or semicolon
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3909) Error: E2066 Missing operator or semicolon
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3910) Error: E2066 Missing operator or semicolon
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3910) Error: E2003 Undeclared identifier: 'predef'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3910) Error: E2066 Missing operator or semicolon
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3911) Error: E2003 Undeclared identifier: 'x'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3912) Error: E2066 Missing operator or semicolon
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3912) Error: E2066 Missing operator or semicolon
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3912) Error: E2066 Missing operator or semicolon
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3912) Error: E2066 Missing operator or semicolon
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3920) Error: E2066 Missing operator or semicolon
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3920) Error: E2029 ')' expected but identifier 'Text' found
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3920) Error: E2010 Incompatible types: 'string' and 'Text'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3921) Error: E2066 Missing operator or semicolon
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3921) Error: E2029 'END' expected but ')' found
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3922) Warning: W1011 Text after final 'END.' - ignored by compiler
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(332) Error: E2065 Unsatisfied forward or external declaration: 'FormatDuration'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(333) Error: E2065 Unsatisfied forward or external declaration: 'GetSubGenreIndex'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(334) Error: E2065 Unsatisfied forward or external declaration: 'MaxStarPower'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(338) Error: E2065 Unsatisfied forward or external declaration: 'CalculateRating'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(340) Error: E2065 Unsatisfied forward or external declaration: 'SongRemixExists'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(341) Fatal: E2226 Compilation terminated; too many errors

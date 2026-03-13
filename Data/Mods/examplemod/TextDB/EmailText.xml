@@ -1,0 +1,96 @@
+<TextDB version="1.0" creator="Dj Unique">
+	<StaticTextDB><StaticText id="AUDIOJELLY_RECEIPT">Thank you for shopping at Audiojelly.
+
+List of purchases:
+
+%PURCHASELIST%
+
+Regards,
+The Audiojelly Team</StaticText><StaticText id="AUDIOJELLY_RECEIPT_SUBJECT">Audiojelly Order Receipt #%ORDERNUM%</StaticText><StaticText id="LABELMAIL_RESPONSE_SUBMITTED_REMIXES_REQUESTED">Hi %PLAYERNAME%,
+
+%THANKSFORRELEASE%. %RANDOMTEXTREMIXES%.
+
+Best regards,
+
+%LABELMANAGERS%</StaticText><StaticText id="LABELMAIL_RESPONSE_SUBMITTED_NO_REMIXES">Hi %PLAYERNAME%,
+
+%THANKSFORRELEASE%. %RANDOMTEXTNOREMIXES%.
+
+Best regards,
+
+%LABELMANAGERS%</StaticText><StaticText id="LABELMAIL_FINAL_RELEASE_DETAILS_REMIXES">Hi %PLAYERNAME%,
+
+We have finalized the details on your release "%RELEASENAME%".
+
+We have gotten you %REMIXES% from %REMIXERLIST%. If you wish to change these,
+please let us know.
+
+Here are the details:
+
+%RELEASETITLEFULL%
+Cat. No: %CATNO%
+Genre: %GENRE%
+Number of tracks: %NUMTRACKS%
+Format: %FORMAT%
+
+We have set the release date to %RELEASEDATE%.
+
+The release will be distributed to the following retailers:
+
+%STOCKSHOPS%
+
+Tracklist:
+
+%TRACKLIST%
+
+Best regards,
+
+%LABELMANAGERS%</StaticText><StaticText id="LABELMAIL_FINAL_RELEASE_DETAILS_NO_REMIXES">Hi %PLAYERNAME%,
+
+We have finalized the details on your release "%RELEASENAME%".
+
+Here are the details:
+
+%RELEASETITLEFULL%
+Cat. No: %CATNO%
+Genre: %GENRE%
+Number of tracks: %NUMTRACKS%
+Format: %FORMAT%
+
+We have set the release date to %RELEASEDATE%.
+
+The release will be distributed to the following retailers:
+
+%STOCKSHOPS%
+
+Tracklist:
+
+%TRACKLIST%
+
+Best regards,
+
+%LABELMANAGERS%</StaticText><StaticText id="LABELMAIL_COMPILATION_APPEARANCE_OWNLABEL">Hello %PLAYERNAME%,
+
+We'd like to inform you that we are going to include the following tracks in a future compilation:
+
+%TRACKSLIST%
+
+The compilation will be called %COMPILATIONNAME% and it's coming out on %RELEASEDATE%.
+
+Best regards,
+
+The %RECORDLABEL% team</StaticText><StaticText id="LABELMAIL_COMPILATION_APPEARANCE_FOREIGNLABEL">Greetings %PLAYERNAME%,
+
+This is %ONEMANAGER% from %RECORDLABEL% approaching you on the following matter:
+
+We are releasing a new compilation and we would like to include these tracks by you in this compilation:
+
+%TRACKSLIST%
+
+The compilation will be called %COMPILATIONNAME% and it's coming out on %RELEASEDATE%.
+
+Best regards,
+%ONEMANAGER%, %RECORDLABEL%
+</StaticText></StaticTextDB>
+	<RandomTextDB><RandomText id="THANKSFORRELEASE"><RandomString>Thank you for submitting your latest release for us. %HYPEITUP%</RandomString><RandomString>We received your release submission %RELEASENAME% yesterday. %HYPEITUP%.</RandomString></RandomText><RandomText id="HYPEITUP"><RandomString>Looks like this is going to be one hell of a release!</RandomString><RandomString>We really liked the tracks you've made here.</RandomString><RandomString>Kickass tracks you've done!</RandomString><RandomString>Great material!</RandomString><RandomString>Excellent stuff.</RandomString><RandomString>We had a listen to your tracks and they sounded great.</RandomString><RandomString>Top stuff you've done! At this rate you're going to be a superstar, no doubt about it.</RandomString><RandomString>Great stuff.</RandomString><RandomString>Fantastic material!</RandomString><RandomString>Great tracks, you're a very talented artist.</RandomString><RandomString>Top material. I bet these will get lots of support from top name DJ's.</RandomString></RandomText><RandomText id="RANDOMTEXTNOREMIXES"><RandomString>Since you have decided to make this an EP release, we'll get this release out very soon.</RandomString><RandomString>We'll do our best to get your release out as soon as possible.</RandomString><RandomString>Give us a few days to assign a catalog number and arrange some other things. We'll let you know about the final details on the release soon enough.</RandomString></RandomText><RandomText id="RANDOMTEXTREMIXES"><RandomString>We'll contact a few artists to see who'll be up for remixing your tracks. This will take some time so please be patient.</RandomString><RandomString>We'll start contacting remixers for this release so it'll take a few days so just sit back and relax. We'll let you know who we've gotten.</RandomString><RandomString>Now it's up to us to get you some remixes for this release. We'll let you know who we got soon enough.</RandomString></RandomText></RandomTextDB>
+</TextDB>

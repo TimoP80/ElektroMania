@@ -1,0 +1,71 @@
+<?xml version="1.0"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xdb="http://www.borland.com/schemas/delphi/6.0/XMLDataBinding">
+	<xs:element name="ReleaseGroupDB" type="ReleaseGroupDBType"/>
+	<xs:complexType name="ReleaseGroupDBType"><xs:annotation>
+			<xs:appinfo xdb:docElement="ReleaseGroupDB"/>
+		</xs:annotation>
+		<xs:sequence>
+			<xs:element name="SceneGroup" type="SceneGroupType" maxOccurs="unbounded"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="SceneGroupType">
+		<xs:sequence>
+			<xs:element name="ReleaseCommentMessages" type="ReleaseCommentMessagesType" minOccurs="0"/>
+			<xs:element name="ReleaseNoteMessages" type="ReleaseNoteMessagesType" minOccurs="0"/>
+			<xs:element name="NFOSettings" type="NFOSettingsType" minOccurs="0"/>
+			<xs:element name="Name" type="xs:string"/>
+			<xs:element name="Abbreviation" type="xs:string"/>
+			<xs:element name="ReleaseGenres" type="ReleaseGenresType"/>
+			<xs:element name="ReleaseFormats" type="ReleaseFormatsType"/>
+			<xs:element name="GroupSkill" type="xs:integer"/>
+			<xs:element name="OutputFormats" type="OutputFormatsType"/>
+			<xs:element name="GroupComment" type="xs:string"/>
+			<xs:element name="NFOTemplate" type="xs:string"/>
+			<xs:element name="IncludeCatalogNo" type="xs:string"><xs:annotation>
+					<xs:appinfo xdb:dataType="Boolean"/>
+				</xs:annotation>
+			</xs:element>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="ReleaseCommentMessagesType">
+		<xs:sequence>
+			<xs:element name="MsgData" type="MsgDataType" maxOccurs="unbounded"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="MsgDataType">
+		<xs:sequence>
+			<xs:element name="RandomMsg" type="xs:string" maxOccurs="unbounded" minOccurs="0"/>
+		</xs:sequence>
+		<xs:attribute name="id" type="xs:string"/>
+	</xs:complexType>
+	<xs:complexType name="ReleaseNoteMessagesType">
+		<xs:sequence>
+			<xs:element name="MsgData" type="MsgDataType" maxOccurs="unbounded"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="NFOSettingsType">
+		<xs:sequence>
+			<xs:element name="WordWrapWidth" type="xs:integer"/>
+			<xs:element name="CenteringLength" type="xs:integer"/>
+			<xs:element name="MaxTitleLength" type="xs:integer"/>
+			<xs:element name="TrackListFormatLine" type="xs:string"/>
+			<xs:element name="TrackListTotalsOneCD" type="xs:string"/>
+			<xs:element name="TrackListTotalsMultiCD" type="xs:string"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="ReleaseGenresType">
+		<xs:sequence>
+			<xs:element name="RelGenreData" type="xs:string" maxOccurs="unbounded"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="ReleaseFormatsType">
+		<xs:sequence>
+			<xs:element name="RelFMT" type="xs:string" maxOccurs="unbounded"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="OutputFormatsType">
+		<xs:sequence>
+			<xs:element name="OutFMT" type="xs:string" maxOccurs="unbounded"/>
+		</xs:sequence>
+	</xs:complexType>
+</xs:schema>

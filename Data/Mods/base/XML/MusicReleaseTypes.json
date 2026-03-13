@@ -1,0 +1,258 @@
+{
+  "ReleaseFormats": {
+    "ReleaseFormat": [
+      {
+        "InternalType": "RELTYPE_VINYL",
+        "DisplayName": "Vinyl",
+        "DigitalFormatData": "",
+        "BecomesAvailable": "1970",
+        "Subtypes": {
+          "Subtype": [
+            {
+              "@digitalfiles": "False",
+              "@isvinyl": "True",
+              "@compilation": "False",
+              "@maxdiscdurationsecs": "2700",
+              "@maxtracksperdisc": "4",
+              "@sides": "1",
+              "@maxdiscs": "1",
+              "#text": "Single"
+            },
+            {
+              "@digitalfiles": "False",
+              "@isvinyl": "True",
+              "@compilation": "False",
+              "@maxdiscdurationsecs": "3000",
+              "@maxtracksperdisc": "6",
+              "@sides": "2",
+              "@maxdiscs": "1",
+              "#text": "EP"
+            },
+            {
+              "@digitalfiles": "False",
+              "@isvinyl": "True",
+              "@compilation": "False",
+              "@maxdiscdurationsecs": "2000",
+              "@maxtracksperdisc": "4",
+              "@sides": "2",
+              "@maxdiscs": "2",
+              "#text": "Maxi"
+            },
+            {
+              "@digitalfiles": "False",
+              "@compilation": "True",
+              "@maxdiscdurationsecs": "4100",
+              "@maxtracksperdisc": "4",
+              "@sides": "2",
+              "@maxdiscs": "2",
+              "@isvinyl": "True",
+              "#text": "Compilation"
+            }
+          ]
+        }
+      },
+      {
+        "InternalType": "RELTYPE_CD",
+        "DisplayName": "CD",
+        "DigitalFormatData": "",
+        "BecomesAvailable": "1980",
+        "Subtypes": {
+          "Subtype": [
+            {
+              "@digitalfiles": "false",
+              "@isvinyl": "False",
+              "@compilation": "false",
+              "@maxdiscdurationsecs": "3450",
+              "@maxtracksperdisc": "8",
+              "@sides": "1",
+              "@maxdiscs": "1",
+              "#text": "Single"
+            },
+            {
+              "@digitalfiles": "false",
+              "@isvinyl": "False",
+              "@compilation": "false",
+              "@maxdiscdurationsecs": "4200",
+              "@maxtracksperdisc": "12",
+              "@sides": "1",
+              "@maxdiscs": "1",
+              "#text": "Maxi"
+            },
+            {
+              "@digitalfiles": "false",
+              "@isvinyl": "false",
+              "@compilation": "False",
+              "@maxdiscdurationsecs": "4800",
+              "@maxtracksperdisc": "18",
+              "@sides": "1",
+              "@maxdiscs": "2",
+              "#text": "Album"
+            },
+            {
+              "@digitalfiles": "false",
+              "@isvinyl": "False",
+              "@compilation": "True",
+              "@maxdiscdurationsecs": "4800",
+              "@maxtracksperdisc": "20",
+              "@sides": "1",
+              "@maxdiscs": "4",
+              "#text": "Compilation"
+            }
+          ]
+        }
+      },
+      {
+        "InternalType": "RELTYPE_MP3",
+        "DisplayName": "Digital",
+        "BecomesAvailable": "2004",
+        "DigitalFormatData": {
+          "Extension": [
+            {
+              "@name": "mp3",
+              "@formatdesc": "MP3",
+              "Bitrate": [
+                {
+                  "@bitdepth": "16",
+                  "@samplerate": "44100",
+                  "@amount": "192",
+                  "@sizepersecond": "26230",
+                  "#text": "192 kbps"
+                },
+                {
+                  "@bitdepth": "16",
+                  "@samplerate": "44100",
+                  "@amount": "320",
+                  "@sizepersecond": "40128",
+                  "#text": "320 kbps"
+                }
+              ]
+            },
+            {
+              "@name": "wav",
+              "@formatdesc": "WAV",
+              "Bitrate": [
+                {
+                  "@bitdepth": "16",
+                  "@samplerate": "44100",
+                  "@amount": "1411",
+                  "@sizepersecond": "176506",
+                  "#text": "16-bit, 1411 kbps"
+                },
+                {
+                  "@bitdepth": "24",
+                  "@samplerate": "44100",
+                  "@amount": "2110",
+                  "@sizepersecond": "264706",
+                  "#text": "24-bit, 2110 kbps"
+                },
+                {
+                  "@bitdepth": "16",
+                  "@samplerate": "44100",
+                  "@amount": "2822",
+                  "@sizepersecond": "353012",
+                  "#text": "32-bit, 2822 kbps"
+                }
+              ]
+            },
+            {
+              "@name": "flac",
+              "@formatdesc": "FLAC",
+              "Bitrate": [
+                {
+                  "@bitdepth": "16",
+                  "@samplerate": "44100",
+                  "@amount": "1107",
+                  "@sizepersecond": "147019",
+                  "#text": "FLAC, Low Compression"
+                },
+                {
+                  "@bitdepth": "16",
+                  "@samplerate": "44100",
+                  "@amount": "890",
+                  "@sizepersecond": "111258",
+                  "#text": "FLAC, High Compression"
+                }
+              ]
+            },
+            {
+              "@name": "wv",
+              "@formatdesc": "WavPack",
+              "Bitrate": {
+                "@bitdepth": "16",
+                "@samplerate": "44100",
+                "@amount": "935",
+                "@sizepersecond": "111226",
+                "#text": "WAVPACK Standard"
+              }
+            },
+            {
+              "@name": "ape",
+              "@formatdesc": "Monkey's Audio",
+              "Bitrate": {
+                "@bitdepth": "16",
+                "@samplerate": "44100",
+                "@amount": "770",
+                "@sizepersecond": "128263",
+                "#text": "APE Standard"
+              }
+            }
+          ]
+        },
+        "Subtypes": {
+          "Subtype": [
+            {
+              "@digitalfiles": "True",
+              "@compilation": "False",
+              "@maxdiscdurationsecs": "9000",
+              "@maxtracksperdisc": "25",
+              "@sides": "0",
+              "@maxdiscs": "1",
+              "@isvinyl": "False",
+              "#text": "Single"
+            },
+            {
+              "@digitalfiles": "True",
+              "@compilation": "False",
+              "@maxdiscdurationsecs": "15000",
+              "@maxtracksperdisc": "28",
+              "@sides": "0",
+              "@maxdiscs": "1",
+              "@isvinyl": "False",
+              "#text": "Album"
+            },
+            {
+              "@digitalfiles": "True",
+              "@compilation": "True",
+              "@maxdiscdurationsecs": "36000",
+              "@maxtracksperdisc": "120",
+              "@sides": "0",
+              "@maxdiscs": "1",
+              "@isvinyl": "False",
+              "#text": "Compilation"
+            },
+            {
+              "@digitalfiles": "True",
+              "@compilation": "True",
+              "@maxdiscdurationsecs": "36000",
+              "@maxtracksperdisc": "120",
+              "@sides": "0",
+              "@maxdiscs": "1",
+              "@isvinyl": "False",
+              "#text": "Mix"
+            },
+            {
+              "@digitalfiles": "True",
+              "@compilation": "True",
+              "@maxdiscdurationsecs": "36000",
+              "@maxtracksperdisc": "120",
+              "@sides": "0",
+              "@maxdiscs": "0",
+              "@isvinyl": "False",
+              "#text": "Radio Show"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

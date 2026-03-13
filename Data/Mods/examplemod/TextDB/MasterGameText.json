@@ -1,0 +1,31 @@
+{
+  "TextDB": {
+    "@version": "1.0",
+    "@creator": "Dj Unique",
+    "StaticTextDB": {
+      "StaticText": [
+        {
+          "@id": "MSG_READY_TO_CONTINUE",
+          "#text": "You have now completed the first phase of character creation.\n\nDetails for your character:\nName: %FIRSTNAME% %LASTNAME%\nHandle: %HANDLE%\nAge: %AGE%\nLocation: %CITY%, %COUNTRY%\nBand genre: %GENRE%\n\nThe next phase before entering the game is choosing your starting gear. You\nare given a specific amount of money to start with. Not all hardware is\navailable as of %STARTYEAR% but as the game progresses, new\nhardware such as synths, computers, etc. will be released. Follow the\nworld news closely to catch these new releases."
+        },
+        {
+          "@id": "MSG_WELCOME",
+          "#text": "Welcome to Elektromania Beta!\n\nThe game has been in development since 30.8.2007 when I got the idea to do an\nartist simulation game that focuses on electronic music genres. I do know that\nsuch games already exist but I don't think any of them has gone into such a deep\ndetail with everything. I mean, in this game you have to actually buy an entire set \nof studio equipment ranging from synthesizers to speakers and computers and\nsuch.\n\nThis game comes with an editor that can be used to modify just about everything appearing\nin the game. It is the exact same editor that I used to create the basic data.\nCurrently no modding architecture is programmed into the engine but that may change soon\nenough.\n\nSince you're reading this message, I suppose you got this beta version directly from me,\nand you are one of my trusted beta testers. Well, what are you waiting for? Get testing!\n\n- T. Pitkänen, the developer"
+        },
+        {
+          "@id": "MSG_CREDITS",
+          "#text": "ElektroMania\n\nAn Electronic Music Artist RPG Simulation Game\n\nAll programming, graphics && sound:by T. Pitkänen\nThanks to Teppo \"Tebic\" Herttuainen for help with \nsome of the art contained in the game.\n\nProgrammed with Delphi 7 SE\n\n(c) 2007-2008 T. Pitkänen"
+        },
+        {
+          "@id": "MSG_GAME_START",
+          "#text": "You have now completed the character creation and gear selection steps.\nIt's time for you to enter the world of ElektroMania.\n\nNext we're going to populate the world with existing releases, artists and\nrecord labels so that you may have some music to buy, for example as a DJ.\n\nThis process will take a while so it is recommended you go grab a coffee\nor a beer or whatever floats your boat. When you come back, the main screen\nshould already be presented to you. If not, wait some more!"
+        },
+        {
+          "@id": "MSG_MAIL_WELCOMETOGAME",
+          "#text": "Hello and welcome to Elektromania Beta - an electronic music artist and dj simulation game.\n\nThe game is still in a very rough state so not everything works as it should but hey, it hasn't been that long in development. So far you are able to create new songs, buy music to your record collection (for performing as a DJ), simulate the game world one day at a time (better screen for this coming up later) etc. Not much you can do really but it'll change soon enough. Even this message is not final, just something i whipped up in the interim.\n\nHope you like this shit,\nTimo P. - developer"
+        }
+      ]
+    },
+    "RandomTextDB": ""
+  }
+}

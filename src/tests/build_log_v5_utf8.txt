@@ -1,0 +1,138 @@
+﻿Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2018 Embarcadero Technologies, Inc.
+C:\CodeProjects\ElektroMania\src\Other\FileIOFunctions.pas(64) Warning: W1057 Implicit string cast from 'AnsiString' to 'string'
+C:\CodeProjects\ElektroMania\src\Other\FileIOFunctions.pas(51) Hint: H2164 Variable 'len' is declared but never used in 'ReadHeader'
+C:\CodeProjects\ElektroMania\src\Other\FileIOFunctions.pas(84) Hint: H2164 Variable 't' is declared but never used in 'ReadStringUnicode'
+C:\CodeProjects\ElektroMania\src\Other\FileIOFunctions.pas(85) Hint: H2164 Variable 'wc' is declared but never used in 'ReadStringUnicode'
+C:\CodeProjects\ElektroMania\src\Other\FileIOFunctions.pas(105) Hint: H2164 Variable 't' is declared but never used in 'ReadString'
+C:\CodeProjects\ElektroMania\src\Other\FileIOFunctions.pas(108) Hint: H2164 Variable 's' is declared but never used in 'ReadString'
+C:\CodeProjects\ElektroMania\src\Other\uHashedStringList.pas(142) Hint: H2164 Variable 'StringData' is declared but never used in 'TurboHashedStringList.Clear'
+C:\CodeProjects\ElektroMania\src\Other\uHashedStringList.pas(191) Hint: H2077 Value assigned to 'Item2' never used
+C:\CodeProjects\ElektroMania\src\Other\uHashedStringList.pas(190) Hint: H2077 Value assigned to 'Item1' never used
+C:\CodeProjects\ElektroMania\src\Other\uHashedStringList.pas(189) Hint: H2077 Value assigned to 'TempI' never used
+C:\CodeProjects\ElektroMania\src\Other\uHashedStringList.pas(188) Hint: H2077 Value assigned to 'Item2' never used
+C:\CodeProjects\ElektroMania\src\Other\uHashedStringList.pas(187) Hint: H2077 Value assigned to 'Item1' never used
+C:\CodeProjects\ElektroMania\src\Other\strutils_.pas(218) Warning: W1050 WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'SysUtils' unit.
+C:\CodeProjects\ElektroMania\src\Other\strutils_.pas(431) Warning: W1050 WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'SysUtils' unit.
+C:\CodeProjects\ElektroMania\src\Other\strutils_.pas(435) Warning: W1050 WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'SysUtils' unit.
+C:\CodeProjects\ElektroMania\src\Other\strutils_.pas(449) Warning: W1050 WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'SysUtils' unit.
+C:\CodeProjects\ElektroMania\src\Other\strutils_.pas(453) Warning: W1050 WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'SysUtils' unit.
+C:\CodeProjects\ElektroMania\src\Other\strutils_.pas(469) Warning: W1050 WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'SysUtils' unit.
+C:\CodeProjects\ElektroMania\src\Other\strutils_.pas(476) Warning: W1050 WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'SysUtils' unit.
+C:\CodeProjects\ElektroMania\src\Other\strutils_.pas(491) Warning: W1050 WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'SysUtils' unit.
+C:\CodeProjects\ElektroMania\src\Other\strutils_.pas(512) Warning: W1050 WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'SysUtils' unit.
+C:\CodeProjects\ElektroMania\src\Other\strutils_.pas(535) Warning: W1050 WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'SysUtils' unit.
+C:\CodeProjects\ElektroMania\src\Other\strutils_.pas(553) Warning: W1050 WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'SysUtils' unit.
+C:\CodeProjects\ElektroMania\src\Other\strutils_.pas(556) Warning: W1050 WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'SysUtils' unit.
+C:\CodeProjects\ElektroMania\src\Other\strutils_.pas(746) Warning: W1050 WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'SysUtils' unit.
+C:\CodeProjects\ElektroMania\src\Other\strutils_.pas(751) Warning: W1050 WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'SysUtils' unit.
+C:\CodeProjects\ElektroMania\src\Other\strutils_.pas(1078) Warning: W1050 WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'SysUtils' unit.
+C:\CodeProjects\ElektroMania\src\Game\GameEngineConfig.pas(98) Warning: W1058 Implicit string cast with potential data loss from 'string' to 'AnsiString'
+C:\CodeProjects\ElektroMania\src\Game\GameEngineConfig.pas(105) Warning: W1058 Implicit string cast with potential data loss from 'string' to 'AnsiString'
+C:\CodeProjects\ElektroMania\src\Game\GameEngineConfig.pas(110) Warning: W1058 Implicit string cast with potential data loss from 'string' to 'AnsiString'
+C:\CodeProjects\ElektroMania\src\Game\GameEngineConfig.pas(137) Warning: W1058 Implicit string cast with potential data loss from 'string' to 'AnsiString'
+C:\CodeProjects\ElektroMania\src\Game\GameEngineConfig.pas(204) Warning: W1057 Implicit string cast from 'AnsiString' to 'string'
+C:\CodeProjects\ElektroMania\src\Game\GameEngineConfig.pas(211) Warning: W1058 Implicit string cast with potential data loss from 'string' to 'AnsiString'
+C:\CodeProjects\ElektroMania\src\Game\GameEngineConfig.pas(272) Warning: W1057 Implicit string cast from 'AnsiString' to 'string'
+C:\CodeProjects\ElektroMania\src\Game\GameEngineConfig.pas(277) Warning: W1058 Implicit string cast with potential data loss from 'string' to 'AnsiString'
+C:\CodeProjects\ElektroMania\src\Game\GameEngineConfig.pas(282) Warning: W1057 Implicit string cast from 'AnsiString' to 'string'
+C:\CodeProjects\ElektroMania\src\Game\GameEngineConfig.pas(287) Warning: W1058 Implicit string cast with potential data loss from 'string' to 'AnsiString'
+C:\CodeProjects\ElektroMania\src\Game\GameEngineConfig.pas(292) Warning: W1057 Implicit string cast from 'AnsiString' to 'string'
+C:\CodeProjects\ElektroMania\src\Game\GameEngineConfig.pas(297) Warning: W1058 Implicit string cast with potential data loss from 'string' to 'AnsiString'
+C:\CodeProjects\ElektroMania\src\Game\GameEngineConfig.pas(306) Warning: W1058 Implicit string cast with potential data loss from 'string' to 'AnsiString'
+C:\CodeProjects\ElektroMania\src\Other\OllamaLib.pas(92) Warning: W1036 Variable 'ResponseJson' might not have been initialized
+C:\CodeProjects\ElektroMania\src\Other\OllamaLib.pas(129) Hint: H2443 Inline function 'TJSONArray.GetValue' has not been expanded because unit 'System.Generics.Collections' is not specified in USES list
+C:\CodeProjects\ElektroMania\src\Other\OllamaLib.pas(148) Warning: W1036 Variable 'ResponseJson' might not have been initialized
+C:\CodeProjects\ElektroMania\src\Other\OllamaLib.pas(199) Warning: W1036 Variable 'ResponseJson' might not have been initialized
+C:\CodeProjects\ElektroMania\src\Other\OllamaLib.pas(159) Hint: H2164 Variable 'Response' is declared but never used in 'TOllamaLocalAPI.GenerateText'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(751) Error: E2004 Identifier redeclared: 'Xml.XMLIntf'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(2738) Error: E2004 Identifier redeclared: 'GetSongFromRelease'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3771) Error: E2003 Undeclared identifier: 'NewRelease'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3773) Error: E2066 Missing operator or semicolon
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3774) Error: E2066 Missing operator or semicolon
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3775) Error: E2066 Missing operator or semicolon
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3777) Error: E2066 Missing operator or semicolon
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3789) Error: E2066 Missing operator or semicolon
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3796) Error: E2066 Missing operator or semicolon
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3797) Error: E2066 Missing operator or semicolon
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3799) Error: E2066 Missing operator or semicolon
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3801) Error: E2029 ')' expected but identifier 'ReleaseAlias' found
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3801) Error: E2029 'END' expected but ')' found
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3808) Error: E2066 Missing operator or semicolon
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3808) Error: E2066 Missing operator or semicolon
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3823) Error: E2029 ';' expected but 'ELSE' found
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3830) Error: E2003 Undeclared identifier: 'artistind'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3830) Error: E2003 Undeclared identifier: 'NewRelease'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3830) Error: E2250 There is no overloaded version of 'GetArtistIndex' that can be called with these arguments
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3830) Error: E2029 'END' expected but ',' found
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3832) Error: E2029 '.' expected but 'IF' found
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(3834) Warning: W1011 Text after final 'END.' - ignored by compiler
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(410) Error: E2065 Unsatisfied forward or external declaration: 'QuickCalculateRatings'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(421) Error: E2065 Unsatisfied forward or external declaration: 'GenerateSongStatsFromGenre'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(424) Error: E2065 Unsatisfied forward or external declaration: 'ArtistHasContractOnLabel'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(427) Error: E2065 Unsatisfied forward or external declaration: 'ArtistHasContract'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(429) Error: E2065 Unsatisfied forward or external declaration: 'ArtistIsCoproducerOnRelease'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(431) Error: E2065 Unsatisfied forward or external declaration: 'BinSearchArtist'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(433) Error: E2065 Unsatisfied forward or external declaration: 'AddSongWriters'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(434) Error: E2065 Unsatisfied forward or external declaration: 'SongWriterExists'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(442) Error: E2065 Unsatisfied forward or external declaration: 'SelectRandomArtistFromGenreOnSameLabel'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(448) Error: E2065 Unsatisfied forward or external declaration: 'XMLGenerateNewTrack'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(452) Error: E2065 Unsatisfied forward or external declaration: 'ChooseLabelXML'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(457) Error: E2065 Unsatisfied forward or external declaration: 'EditorGenerateTrackName'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(462) Error: E2065 Unsatisfied forward or external declaration: 'GenerateTrackName'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(463) Error: E2065 Unsatisfied forward or external declaration: 'FormatDurationHourMinSec'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(467) Error: E2065 Unsatisfied forward or external declaration: 'HTMLGetReleaseCredits'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(469) Error: E2065 Unsatisfied forward or external declaration: 'ReturnStringFromPath'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(471) Error: E2065 Unsatisfied forward or external declaration: 'ReturnStringFromPathSeparator'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(473) Error: E2065 Unsatisfied forward or external declaration: 'ReturnGenreFromPath'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(475) Error: E2065 Unsatisfied forward or external declaration: 'FindTrackByUID'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(478) Error: E2065 Unsatisfied forward or external declaration: 'SelectRandomArtistFromGenre'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(481) Error: E2065 Unsatisfied forward or external declaration: 'SongNameExists'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(482) Error: E2065 Unsatisfied forward or external declaration: 'BuildTrackTitleNoArtist'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(483) Error: E2065 Unsatisfied forward or external declaration: 'SongExtractVersion'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(487) Error: E2065 Unsatisfied forward or external declaration: 'FasterGetRecordContractInLabel'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(491) Error: E2065 Unsatisfied forward or external declaration: 'ManufactureReleaseCopies'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(495) Error: E2065 Unsatisfied forward or external declaration: 'GetRecordContractInLabel'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(497) Error: E2065 Unsatisfied forward or external declaration: 'GetArtistLabelIndex'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(500) Error: E2065 Unsatisfied forward or external declaration: 'SignArtist'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(503) Error: E2065 Unsatisfied forward or external declaration: 'GetPossibleLabels'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(507) Error: E2065 Unsatisfied forward or external declaration: 'BuildRelease'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(512) Error: E2065 Unsatisfied forward or external declaration: 'SuitableRecordLabelExists'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(513) Error: E2065 Unsatisfied forward or external declaration: 'GetBandVocalist'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(514) Error: E2065 Unsatisfied forward or external declaration: 'ReturnSubGenreFromPath'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(516) Error: E2065 Unsatisfied forward or external declaration: 'DivideSales'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(519) Error: E2065 Unsatisfied forward or external declaration: 'GetReleaseTitle'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(526) Error: E2065 Unsatisfied forward or external declaration: 'CalculateAge'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(527) Error: E2065 Unsatisfied forward or external declaration: 'SongExtractArtist'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(536) Error: E2065 Unsatisfied forward or external declaration: 'CalculateReleaseSalesPotential'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(543) Error: E2065 Unsatisfied forward or external declaration: 'BuildCollaboratorString'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(545) Error: E2065 Unsatisfied forward or external declaration: 'SongNameExistsEX'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(548) Error: E2065 Unsatisfied forward or external declaration: 'SelectRandomVocalistFromGenre'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(555) Error: E2065 Unsatisfied forward or external declaration: 'CalculateReleaseSalesPotentialByCountry'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(563) Error: E2065 Unsatisfied forward or external declaration: 'BuildTrackTitle'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(566) Error: E2065 Unsatisfied forward or external declaration: 'ArtistAppearsOnCompilation'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(569) Error: E2065 Unsatisfied forward or external declaration: 'GPUCalculateMemoryBandWidth'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(571) Error: E2065 Unsatisfied forward or external declaration: 'GetCatalogNo'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(575) Error: E2065 Unsatisfied forward or external declaration: 'GenerateReleaseName'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(576) Error: E2065 Unsatisfied forward or external declaration: 'InitSongCache'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(577) Error: E2065 Unsatisfied forward or external declaration: 'UpdateSongCache'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(578) Error: E2065 Unsatisfied forward or external declaration: 'ReturnThirdStringFromPath'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(580) Error: E2065 Unsatisfied forward or external declaration: 'GetReleaseArtist'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(582) Error: E2065 Unsatisfied forward or external declaration: 'GetArtistTrackOnRelease'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(584) Error: E2065 Unsatisfied forward or external declaration: 'GetArtistRemixOnRelease'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(586) Error: E2065 Unsatisfied forward or external declaration: 'GenerateTrackNameEX'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(587) Error: E2065 Unsatisfied forward or external declaration: 'SongExtractTitle'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(589) Error: E2065 Unsatisfied forward or external declaration: 'FindNextRecordLabelTrackID'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(592) Error: E2065 Unsatisfied forward or external declaration: 'GetNumArtistsInGenre'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(596) Error: E2065 Unsatisfied forward or external declaration: 'BandGetHTMLDiscographySummary'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(603) Error: E2065 Unsatisfied forward or external declaration: 'BuildCollaboratorList'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(605) Error: E2065 Unsatisfied forward or external declaration: 'GetRecordContracts'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(607) Error: E2065 Unsatisfied forward or external declaration: 'ChooseLabel'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(609) Error: E2065 Unsatisfied forward or external declaration: 'BuildReleaseCode'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(611) Error: E2065 Unsatisfied forward or external declaration: 'GetRecordContractsWithSignedYear'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(612) Error: E2065 Unsatisfied forward or external declaration: 'HTMLListCoProducers'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(613) Error: E2065 Unsatisfied forward or external declaration: 'ReturnFirstStringFromPath'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(614) Error: E2065 Unsatisfied forward or external declaration: 'ReturnSecondStringFromPath'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(617) Error: E2065 Unsatisfied forward or external declaration: 'GetNumVocalistsInGenre'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(624) Error: E2065 Unsatisfied forward or external declaration: 'CalculateReleaseSalesGlobal'
+C:\CodeProjects\ElektroMania\src\Game\GameStructures.pas(626) Fatal: E2226 Compilation terminated; too many errors

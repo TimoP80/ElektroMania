@@ -1,0 +1,2 @@
+This folder will contain title images for the various mods that are intended
+to be shipped with the final game, including the one for the base game

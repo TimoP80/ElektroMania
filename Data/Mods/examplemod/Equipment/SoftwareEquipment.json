@@ -1,0 +1,174 @@
+{
+  "SoftwareDB": {
+    "SoftwareItem": [
+      {
+        "Name": "Cubase SX3",
+        "Manufacturer": "Steinberg",
+        "DiskSpaceRequired": "121000",
+        "MultiThreadingSupport": "True",
+        "Price": "399",
+        "ReleaseYear": "2005",
+        "Platform": "win32",
+        "Categorization": {
+          "MainCategory": "Software",
+          "SubCategory": "DAW Sequencers"
+        },
+        "SoftwareFlags": {
+          "Sequencer": "True",
+          "OperatingSystem": "False",
+          "WaveEditor": "False",
+          "Tracker": "False",
+          "ModularTracker": "False",
+          "VSTEffect": "False",
+          "VSTInstrument": "False"
+        },
+        "PurchaseDiaryAction": "DIARYACTION_BOUGHT_SOFTWARE_SEQUENCER",
+        "ProductDescription": ""
+      },
+      {
+        "Name": "Buzz",
+        "DiskSpaceRequired": "32000",
+        "MultiThreadingSupport": "False",
+        "Price": "0",
+        "ReleaseYear": "1997",
+        "SoftwareFlags": {
+          "Sequencer": "True",
+          "OperatingSystem": "False",
+          "WaveEditor": "False",
+          "Tracker": "True",
+          "ModularTracker": "True",
+          "VSTEffect": "False",
+          "VSTInstrument": "False"
+        },
+        "Manufacturer": "Jeskola",
+        "PurchaseDiaryAction": "DIARYACTION_BOUGHT_SOFTWARE_SEQUENCER",
+        "Categorization": {
+          "MainCategory": "Software",
+          "SubCategory": "Modular Sequencers"
+        },
+        "Platform": "win32",
+        "ProductDescription": "Jeskola Buzz is a proprietary modular software music studio environment centered around a modular plugin-based machine view and a multiple pattern sequencer tracker (as opposed to a single pattern sequencer tracker). The long term future of the program is uncertain because the original sources have been lost. Nevertheless, it remains interesting historically since many applications have been derived from or inspired by the concepts, interfaces, and formats of Buzz, the \"Buzz clones\"."
+      },
+      {
+        "Name": "Nuendo",
+        "DiskSpaceRequired": "175000",
+        "MultiThreadingSupport": "True",
+        "Price": "399",
+        "ReleaseYear": "2003",
+        "SoftwareFlags": {
+          "Sequencer": "True",
+          "OperatingSystem": "False",
+          "WaveEditor": "False",
+          "Tracker": "False",
+          "ModularTracker": "False",
+          "VSTEffect": "False",
+          "VSTInstrument": "False"
+        },
+        "Manufacturer": "Steinberg",
+        "PurchaseDiaryAction": "DIARYACTION_BOUGHT_SOFTWARE_SEQUENCER",
+        "Categorization": {
+          "MainCategory": "Software",
+          "SubCategory": "DAW Sequencers"
+        },
+        "Platform": "win32",
+        "ProductDescription": ""
+      },
+      {
+        "Name": "Fast Tracker II",
+        "DiskSpaceRequired": "2721",
+        "MultiThreadingSupport": "False",
+        "Price": "0",
+        "ReleaseYear": "1994",
+        "SoftwareFlags": {
+          "Sequencer": "True",
+          "OperatingSystem": "False",
+          "WaveEditor": "False",
+          "Tracker": "True",
+          "ModularTracker": "False",
+          "VSTEffect": "False",
+          "VSTInstrument": "False"
+        },
+        "Manufacturer": "Triton",
+        "PurchaseDiaryAction": "DIARYACTION_BOUGHT_FT2",
+        "Categorization": {
+          "MainCategory": "Software",
+          "SubCategory": "Tracker Software"
+        },
+        "Platform": "win32",
+        "ProductDescription": "FastTracker 2 used to be one of the most widely used trackers in the world. It was created by Fredrik \"Mr. H\" Huss and Magnus \"Vogue\" Högdahl, two members of a PC demo group called Triton (now commonly known as Starbreeze Studios) which set about releasing their own tracker after breaking into the scene in 1992 and winning several demo competitions. The source code of FastTracker 2 is written for BP7 and TASM."
+      },
+      {
+        "Name": "Cubase VST 3.5",
+        "DiskSpaceRequired": "64261",
+        "MultiThreadingSupport": "False",
+        "Price": "159",
+        "ReleaseYear": "1997",
+        "SoftwareFlags": {
+          "Sequencer": "True",
+          "OperatingSystem": "False",
+          "WaveEditor": "False",
+          "Tracker": "False",
+          "ModularTracker": "False",
+          "VSTEffect": "False",
+          "VSTInstrument": "False"
+        },
+        "Manufacturer": "Steinberg",
+        "PurchaseDiaryAction": "DIARYACTION_BOUGHT_SOFTWARE_SEQUENCER",
+        "Categorization": {
+          "MainCategory": "Software",
+          "SubCategory": "DAW Sequencers"
+        },
+        "Platform": "win32",
+        "ProductDescription": ""
+      },
+      {
+        "Name": "Reason 1.0",
+        "DiskSpaceRequired": "845727",
+        "MultiThreadingSupport": "False",
+        "Price": "299",
+        "ReleaseYear": "2000",
+        "SoftwareFlags": {
+          "Sequencer": "True",
+          "OperatingSystem": "False",
+          "WaveEditor": "False",
+          "Tracker": "False",
+          "ModularTracker": "False",
+          "VSTEffect": "False",
+          "VSTInstrument": "False"
+        },
+        "Manufacturer": "Propellerheads",
+        "PurchaseDiaryAction": "DIARYACTION_BOUGHT_SOFTWARE_SEQUENCER",
+        "Categorization": {
+          "MainCategory": "Software",
+          "SubCategory": "DAW Sequencers"
+        },
+        "Platform": "win32",
+        "ProductDescription": ""
+      },
+      {
+        "Name": "Reason 2.0",
+        "DiskSpaceRequired": "14225612",
+        "MultiThreadingSupport": "False",
+        "Price": "299",
+        "ReleaseYear": "2002",
+        "SoftwareFlags": {
+          "Sequencer": "False",
+          "OperatingSystem": "False",
+          "WaveEditor": "False",
+          "Tracker": "False",
+          "ModularTracker": "False",
+          "VSTEffect": "False",
+          "VSTInstrument": "False"
+        },
+        "Manufacturer": "Propellerheads",
+        "PurchaseDiaryAction": "",
+        "Categorization": {
+          "MainCategory": "Software",
+          "SubCategory": "DAW Sequencers"
+        },
+        "Platform": "",
+        "ProductDescription": ""
+      }
+    ]
+  }
+}

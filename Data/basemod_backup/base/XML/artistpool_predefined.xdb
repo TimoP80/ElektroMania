@@ -1,0 +1,178 @@
+<?xml version="1.0"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xdb="http://www.borland.com/schemas/delphi/6.0/XMLDataBinding">
+	<xs:element name="PreDefinedArtists" type="PreDefinedArtistsType"/>
+	<xs:complexType name="PreDefinedArtistsType"><xs:annotation>
+			<xs:appinfo xdb:docElement="PreDefinedArtists"/>
+		</xs:annotation>
+		<xs:sequence>
+			<xs:element name="Band" type="BandType" maxOccurs="unbounded"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="BandType">
+		<xs:sequence>
+			<xs:element name="Name" type="xs:string"/>
+			<xs:element name="BandFame" type="xs:integer"/>
+			<xs:element name="BandStartYear" type="xs:integer"/>
+			<xs:element name="BandBiographyText" type="xs:string" minOccurs="0"/>
+			<xs:element name="AIScript" type="xs:string"/>
+			<xs:element name="VocalistOnlyFlag" type="xs:string"><xs:annotation>
+					<xs:appinfo xdb:dataType="Boolean"/>
+				</xs:annotation>
+			</xs:element>
+			<xs:element name="BandMainGenre" type="xs:string"/>
+			<xs:element name="BandFixedSubGenre" type="xs:string"><xs:annotation>
+					<xs:appinfo xdb:dataType="Boolean"/>
+				</xs:annotation>
+			</xs:element>
+			<xs:element name="Alt_Aliases" type="Alt_AliasesType" minOccurs="0"/>
+			<xs:element name="SoloProject" type="xs:integer"/>
+			<xs:element name="Members" type="MembersType"/>
+			<xs:element name="BandSubGenre" type="xs:string"/>
+			<xs:element name="IsPlayerBand" type="xs:string"><xs:annotation>
+					<xs:appinfo xdb:dataType="Boolean"/>
+				</xs:annotation>
+			</xs:element>
+			<xs:element name="PreferAliases" type="xs:string"><xs:annotation>
+					<xs:appinfo xdb:dataType="Boolean"/>
+				</xs:annotation>
+			</xs:element>
+			<xs:element name="ExcludeMainAliasFromWebsite" type="xs:string"><xs:annotation>
+					<xs:appinfo xdb:dataType="Boolean"/>
+				</xs:annotation>
+			</xs:element>
+			<xs:element name="UseCustomNames" type="xs:string"><xs:annotation>
+					<xs:appinfo xdb:dataType="Boolean"/>
+				</xs:annotation>
+			</xs:element>
+			<xs:element name="Cash" type="xs:integer"><xs:annotation>
+					<xs:appinfo xdb:dataType="Int64"/>
+				</xs:annotation>
+			</xs:element>
+			<xs:element name="GearList" type="GearListType" minOccurs="0"/>
+			<xs:element name="RemixTitleGeneratorID" type="xs:string" minOccurs="0"/>
+			<xs:element name="SongNameGeneratorID" type="xs:string" minOccurs="0"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="Alt_AliasesType">
+		<xs:sequence>
+			<xs:element name="Alias" type="AliasType" maxOccurs="unbounded" minOccurs="0"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="AliasType">
+		<xs:simpleContent>
+			<xs:restriction base="xs:string">
+				<xs:attribute name="diff_genre" type="xs:string"><xs:annotation>
+						<xs:appinfo xdb:dataType="Boolean"/>
+					</xs:annotation>
+				</xs:attribute>
+				<xs:attribute name="genreoverride" type="xs:string"/>
+				<xs:attribute name="GroupMemberLoopback" type="xs:string"/>
+				<xs:attribute name="GroupMembers" type="xs:string"/>
+				<xs:attribute name="HideMembersInTitle" type="xs:string"><xs:annotation>
+						<xs:appinfo xdb:dataType="Boolean"/>
+					</xs:annotation></xs:attribute>
+				<xs:attribute name="AliasIsGroup" type="xs:string"><xs:annotation>
+						<xs:appinfo xdb:dataType="Boolean"/>
+					</xs:annotation>
+				</xs:attribute>
+			</xs:restriction>
+		</xs:simpleContent>
+	</xs:complexType>
+	<xs:complexType name="MembersType">
+		<xs:sequence>
+			<xs:element name="Artist" type="ArtistType" maxOccurs="unbounded"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="ArtistType">
+		<xs:sequence>
+			<xs:element name="FirstName" type="xs:string"/>
+			<xs:element name="LastName" type="xs:string"/>
+			<xs:element name="BirthYear" type="xs:integer"/>
+			<xs:element name="ArtistBio" type="xs:string" minOccurs="0"/>
+			<xs:element name="BandLeader" type="xs:integer" minOccurs="0"/>
+			<xs:element name="MemberPhoto" type="xs:string" minOccurs="0"/>
+			<xs:element name="MemberJoinYear" type="xs:integer"/>
+			<xs:element name="MemberWillLeaveBand" type="xs:integer"/>
+			<xs:element name="Handle" type="xs:string"/>
+			<xs:element name="Gender" type="xs:string"/>
+			<xs:element name="Country" type="xs:string"/>
+			<xs:element name="City" type="xs:string"/>
+			<xs:element name="email" type="xs:string" minOccurs="0"/>
+			<xs:element name="FavouriteGenre" type="xs:string"/>
+			<xs:element name="PrimaryRole" type="xs:string"/>
+			<xs:element name="SecondaryRole" type="xs:string"/>
+			<xs:element name="Turntables" type="xs:integer"/>
+			<xs:element name="Playing" type="xs:integer"/>
+			<xs:element name="StagePresence" type="xs:integer"/>
+			<xs:element name="Mixing" type="xs:integer"/>
+			<xs:element name="Composing" type="xs:integer"/>
+			<xs:element name="Hardware" type="xs:integer"/>
+			<xs:element name="Software" type="xs:integer"/>
+			<xs:element name="Business" type="xs:integer"/>
+			<xs:element name="Inspiration" type="xs:integer"/>
+			<xs:element name="MemberLeaveYear" type="xs:string" minOccurs="0"><xs:annotation>
+					<xs:appinfo xdb:dataType="Integer"/>
+				</xs:annotation>
+			</xs:element>
+			<xs:element name="Voice" type="xs:integer"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="GearListType">
+		<xs:sequence>
+			<xs:element name="Hardware" type="HardwareType"/>
+			<xs:element name="SoundLibs" type="SoundLibsType"/>
+			<xs:element name="Software" type="SoftwareType"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="HardwareType">
+		<xs:sequence>
+			<xs:element name="HWItem" type="HWItemType" maxOccurs="unbounded"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="HWItemType">
+		<xs:sequence>
+			<xs:element name="Connections" type="ConnectionsType"/>
+		</xs:sequence>
+		<xs:attribute name="priceoverride" type="xs:string"><xs:annotation>
+				<xs:appinfo xdb:dataType="Int64"/>
+			</xs:annotation>
+		</xs:attribute>
+		<xs:attribute name="proto" type="xs:string"/>
+		<xs:attribute name="title" type="xs:string"/>
+	</xs:complexType>
+	<xs:complexType name="ConnectionsType">
+		<xs:sequence>
+			<xs:element name="InputOverride" type="InputOverrideType" maxOccurs="unbounded"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="InputOverrideType">
+		<xs:sequence/>
+		<xs:attribute name="source_port" type="xs:string"/>
+		<xs:attribute name="connect_device" type="xs:string"/>
+		<xs:attribute name="connect_port" type="xs:string"/>
+	</xs:complexType>
+	<xs:complexType name="SoundLibsType">
+		<xs:sequence>
+			<xs:element name="LibItem" type="LibItemType" maxOccurs="unbounded"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="LibItemType">
+		<xs:simpleContent>
+			<xs:restriction base="xs:string">
+				<xs:attribute name="priceoverride" type="xs:string"/>
+			</xs:restriction>
+		</xs:simpleContent>
+	</xs:complexType>
+	<xs:complexType name="SoftwareType">
+		<xs:sequence>
+			<xs:element name="SWItem" type="SWItemType" maxOccurs="unbounded"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="SWItemType">
+		<xs:simpleContent>
+			<xs:restriction base="xs:string">
+				<xs:attribute name="priceoverride" type="xs:string"/>
+			</xs:restriction>
+		</xs:simpleContent>
+	</xs:complexType>
+</xs:schema>

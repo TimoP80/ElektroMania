@@ -1,0 +1,50 @@
+/*
+
+This is a format example for a dialogue file
+
+Dialogues are used for communicating with members of bands,
+either individually or as groups.
+
+The speakers are defined in the editor where it has access to band member
+information so it's not recommended to do this by hand.
+
+Each bandmember will have their own dialogue id and it is only visible per band
+member basis so lookup functions should not become confused.
+
+This script file format is loaded in as plain text by the parser
+
+*/
+
+DialogueID "BlondiOrkesteri" 
+
+Variables = {
+  boolean SpokenTo;
+}
+
+Nodes = {
+
+Node "FirstMet" {
+
+Speaker = dlgid_heidi;
+NPCText = "Hello there, stranger. I don't think I've met you before. I am Heidi from the Suomisaundi band Blondiorkesteri. We like to go crazy with all kinds of sounds and come up with silly titles for our tracks, such as '%GENERATETRACKNAME%'. Doesn't that just sound funny to you? Never mind. So tell me about yourself. Where are you from, what kind of music do you do and so on.";
+
+	PlayerOptions {
+		Option {
+		conditions: (PlayerBand_SameGenre=true);
+		text = "My name is %PLAYER_FIRSTNAME% and I am from %PLAYER_COUNTRY%. My current music project is %PLAYER_BANDNAME%.";
+		actions: (SetVariable(SpokenTo)=true);
+           	}
+
+	}
+
+}
+
+dialogueflow = {
+
+first_contact_node = "FirstMet";
+subsequent_contact_node = "SubSequent";
+
+
+}
+
+}

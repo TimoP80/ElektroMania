@@ -1,0 +1,475 @@
+/*
+
+This file uses a global ConfigScript format and is only
+present in binary format for the final build
+
+This is to save some parsing time for the main application
+
+Website index that maps virtual URLs to web sites
+
+This file can be edited in the editor
+
+predefined parameters:
+
+RecordLabel		- Record Label defined in param2 is used
+Artist			- Artist defined in param2 is used
+GMDB			- All relevant data is used
+
+NOTE:
+When specifying something in param1, the given data must exist
+in the database it is retrieved from
+
+predefined generator types:
+
+record_label_site
+artist_site
+scenerelease_site
+special_gmdb
+special_start_page
+
+The original script file can be maintained using the WebIndexEditor
+application developed specifically for this purpose
+
+Last updated: 4.3.2025 13.22.19
+
+*/
+
+ConfigGroup:WebSites (
+DATA:website TITLE:"Dutch Master Works" {
+[complete_url] := "http://www.dmw-music.nl"
+[mapped_to] := "{gamepath}\Data\Web\LabelSites\www.dmw-music.nl\index.html";
+[mapped_base] := "{gamepath}\Data\Web\LabelSites\www.dmw-music.nl";
+[update_on_visit] := True;
+[generator_type] := "record_label_site";
+[generator_param1] := "RecordLabel";
+[generator_param2] := "Dutch Master Works";
+[ip_address] := "83.116.35.100";
+[mask_pages] := True;
+[mask_ext] := "php";
+[releaseparam] := "releaseid={RelCode}";
+[artistparam] := "artistid={ListIndex}";
+[description] := "The website of the dutch hardstyle label. Here you can find information about the artists and the releases.";
+
+}
+
+
+DATA:website TITLE:"Start Page" {
+[complete_url] := "http://www.theopenwebdirectory.com"
+[mapped_to] := "{gamepath}\Data\Web\StartPage\index.html";
+[mapped_base] := "{gamepath}\Data\Web\StartPage";
+[update_on_visit] := True;
+[generator_type] := "special_start_page";
+[generator_param1] := "";
+[generator_param2] := "";
+[ip_address] := "124.42.24.35";
+[mask_pages] := False;
+[mask_ext] := "";
+[releaseparam] := "";
+[artistparam] := "";
+[description] := "This is the page you're currently on.";
+
+}
+
+
+DATA:website TITLE:"Global Music Database" {
+[complete_url] := "http://www.globalmusicdatabase.org"
+[mapped_to] := "{gamepath}\Data\Web\GMDB\index.html";
+[mapped_base] := "{gamepath}\Data\Web\GMDB";
+[update_on_visit] := True;
+[generator_type] := "special_gmdb";
+[generator_param1] := "";
+[generator_param2] := "";
+[ip_address] := "194.55.35.12";
+[mask_pages] := False;
+[mask_ext] := "";
+[releaseparam] := "";
+[artistparam] := "";
+[description] := "The GMDB provides you with a complete database of all music that has ever been released and the people who create it.";
+
+}
+
+
+DATA:website TITLE:"Emotive Sounds" {
+[complete_url] := "http://www.emotivesounds.com"
+[mapped_to] := "{gamepath}\Data\Web\LabelSites\www.emotivesounds.com\index.html";
+[mapped_base] := "{gamepath}\Data\Web\LabelSites\www.emotivesounds.com";
+[update_on_visit] := True;
+[generator_type] := "record_label_site";
+[generator_param1] := "RecordLabel";
+[generator_param2] := "Emotive Sounds";
+[ip_address] := "212.45.100.128";
+[mask_pages] := False;
+[mask_ext] := "";
+[releaseparam] := "";
+[artistparam] := "";
+[description] := "Website for the melodic trance label Emotive Sounds. Information on artists, releases and more.";
+
+}
+
+
+DATA:website TITLE:"Stoned Mursu Productions" {
+[complete_url] := "http://www.stonedmursu.fi"
+[mapped_to] := "{gamepath}\Data\Web\LabelSites\www.stonedmursu.fi\index.html";
+[mapped_base] := "{gamepath}\Data\Web\LabelSites\www.stonedmursu.fi";
+[update_on_visit] := True;
+[generator_type] := "record_label_site";
+[generator_param1] := "RecordLabel";
+[generator_param2] := "Stoned Mursu Productions";
+[ip_address] := "77.219.35.109";
+[mask_pages] := False;
+[mask_ext] := "";
+[releaseparam] := "";
+[artistparam] := "";
+[description] := "This is the website of a finnish Suomisaundi label, producing weird psychedelic trance music in the unique Suomi style, with some incredibly funny song titles that make only sense to those who speak Finnish.";
+
+}
+
+
+DATA:website TITLE:"Blue Trance Records" {
+[complete_url] := "http://www.bluetrance.com"
+[mapped_to] := "{gamepath}\Data\Web\LabelSites\www.bluetrance.com\index.html";
+[mapped_base] := "{gamepath}\Data\Web\LabelSites\www.bluetrance.com";
+[update_on_visit] := True;
+[generator_type] := "record_label_site";
+[generator_param1] := "RecordLabel";
+[generator_param2] := "Blue Trance Records";
+[ip_address] := "217.149.52.101";
+[mask_pages] := False;
+[mask_ext] := "";
+[releaseparam] := "";
+[artistparam] := "";
+[description] := "Website of the finnish trance label run by Teppo Herttuainen. Contains information on signed artists, current and upcoming releases and a lot more.";
+
+}
+
+
+DATA:website TITLE:"Q-Dance" {
+[complete_url] := "http://www.q-dance.net"
+[mapped_to] := "{gamepath}\Data\Web\LabelSites\www.q-dance.net\index.html";
+[mapped_base] := "{gamepath}\Data\Web\LabelSites\www.q-dance.net";
+[update_on_visit] := True;
+[generator_type] := "record_label_site";
+[generator_param1] := "RecordLabel";
+[generator_param2] := "Q-Dance";
+[ip_address] := "218.95.72.231";
+[mask_pages] := False;
+[mask_ext] := "";
+[releaseparam] := "";
+[artistparam] := "";
+[description] := "This is a test lol";
+
+}
+
+
+DATA:website TITLE:"Tidy Trax" {
+[complete_url] := "http://www.tidy.co.uk"
+[mapped_to] := "{gamepath}\Data\Web\LabelSites\www.tidy.co.uk\index.html";
+[mapped_base] := "{gamepath}\Data\Web\LabelSites\www.tidy.co.uk";
+[update_on_visit] := True;
+[generator_type] := "record_label_site";
+[generator_param1] := "RecordLabel";
+[generator_param2] := "Tidy Trax";
+[ip_address] := "0.0.0.0";
+[mask_pages] := False;
+[mask_ext] := "";
+[releaseparam] := "";
+[artistparam] := "";
+[description] := "This is the website of the well known UK Hard House label Tidy Trax. Expect to see some kick ass releases listed here.";
+
+}
+
+
+DATA:website TITLE:"Industrial Strength Records" {
+[complete_url] := "http://www.industrialstrengthrecords.com"
+[mapped_to] := "{gamepath}\Data\Web\LabelSites\www.industrialstrengthrecords.com\index.html";
+[mapped_base] := "{gamepath}\Data\Web\LabelSites\www.industrialstrengthrecords.com";
+[update_on_visit] := True;
+[generator_type] := "record_label_site";
+[generator_param1] := "RecordLabel";
+[generator_param2] := "Industrial Strength Records";
+[ip_address] := "201.41.181.12";
+[mask_pages] := False;
+[mask_ext] := "";
+[releaseparam] := "";
+[artistparam] := "";
+[description] := "Motherfucking New York City speedcore! Here's a bad ass hardcore label from straight from the US of A. These guys are insane and they should be put into a mental institution for being so weird.";
+
+}
+
+
+DATA:website TITLE:"l33thax0rz United" {
+[complete_url] := "http://www.leethaxor.com"
+[mapped_to] := "{gamepath}\Data\Web\Miscellaneous\leethaxors\index.html";
+[mapped_base] := "{gamepath}\Data\Web\Miscellaneous\leethaxors";
+[update_on_visit] := True;
+[generator_type] := "cms_blog";
+[generator_param1] := "";
+[generator_param2] := "";
+[ip_address] := "233.134.119.86";
+[mask_pages] := False;
+[mask_ext] := "";
+[releaseparam] := "";
+[artistparam] := "";
+[description] := "<p>l33thAx0rZ uNiTed is a community site for all kinds of hackers and script kiddies all across the globe. We aim to provide you with information on the best hax0ring targets and also advice on how to hax0r more efficiently. </p><p>Cops better stay the phuck out of this place, niggas!</p>";
+
+}
+
+
+DATA:website TITLE:"Acid Science Records" {
+[complete_url] := "http://www.acidscience.com"
+[mapped_to] := "{gamepath}\Data\Web\LabelSites\www.acidscience.com\index.html";
+[mapped_base] := "{gamepath}\Data\Web\LabelSites\www.acidscience.com";
+[update_on_visit] := True;
+[generator_type] := "record_label_site";
+[generator_param1] := "RecordLabel";
+[generator_param2] := "Acid Science Records";
+[mask_pages] := False;
+[mask_ext] := "";
+[ip_address] := "126.171.24.152";
+[description] := "<p>This is the home of the tech trance label that has been rocking the clubs with their pounding tech trance releases.</p><p>Check out the artists section to see who we have signed, the releases section for details about all of our releases and also how to get them and lastly the about section for more information about us.</p>";
+
+}
+
+
+DATA:website TITLE:"Antiscarp Records" {
+[complete_url] := "http://www.antiscarp.com"
+[mapped_to] := "{gamepath}\Data\Web\LabelSites\www.antiscarp.com\index.html";
+[mapped_base] := "{gamepath}\Data\Web\LabelSites\www.antiscarp.com";
+[update_on_visit] := True;
+[generator_type] := "record_label_site";
+[generator_param1] := "RecordLabel";
+[generator_param2] := "Antiscarp Records";
+[mask_pages] := False;
+[mask_ext] := "";
+[ip_address] := "96.41.74.178";
+[description] := "Antiscarp records sound specialities from Finland with antiscarped music for all freakadelic listeners since 2001. Antiscarp Records is run by Team Antiscarp for freestyle psysounds & dancefloor pumping beats.";
+
+}
+
+
+DATA:website TITLE:"Music Scene Archive" {
+[complete_url] := "http://www.musicscenearchive.com"
+[mapped_to] := "{gamepath}\data\web\Scene\www.musicscenearchive.com\index.html";
+[mapped_base] := "{gamepath}\data\web\Scene\www.musicscenearchive.com";
+[update_on_visit] := True;
+[generator_type] := "scenerelease_site";
+[generator_param1] := "";
+[generator_param2] := "";
+[mask_pages] := False;
+[mask_ext] := "";
+[ip_address] := "170.169.90.154";
+[description] := "The Music Scene Archive is a comprehensive database of music scene releases made in the past years. We also provide you with information on how to obtain some of these releases so come on over y'all!";
+
+}
+
+
+DATA:website TITLE:"Stoned Mursu Digital" {
+[complete_url] := "http://www.digitalmursu.fi"
+[mapped_to] := "{gamepath}\Data\Web\LabelSites\www.digitalmursu.fi\index.html";
+[mapped_base] := "{gamepath}\Data\Web\LabelSites\www.digitalmursu.fi";
+[update_on_visit] := True;
+[generator_type] := "record_label_site";
+[generator_param1] := "RecordLabel";
+[generator_param2] := "Stoned Mursu Digital";
+[mask_pages] := False;
+[mask_ext] := "";
+[ip_address] := "0.0.0.0";
+[description] := "";
+
+}
+
+
+DATA:website TITLE:"Spugedelic Spankology" {
+[complete_url] := "http://www.spugedelicspankology.fi"
+[mapped_to] := "{gamepath}\Data\Web\LabelSites\www.spugedelicspankology.fi\index.html";
+[mapped_base] := "{gamepath}\Data\Web\LabelSites\www.spugedelicspankology.fi";
+[update_on_visit] := True;
+[generator_type] := "record_label_site";
+[generator_param1] := "RecordLabel";
+[generator_param2] := "Spugedelic Spankology";
+[mask_pages] := False;
+[mask_ext] := "";
+[ip_address] := "157.144.72.116";
+[description] := "Spugedelic Spankology is a sublabel of Stoned Mursu Productions.";
+
+}
+
+
+DATA:website TITLE:"Blondiorkesteri - Spugedelia Finlandica" {
+[complete_url] := "http://www.blondiorkesteri.com"
+[mapped_to] := "{gamepath}\data\web\ArtistPages\Blondiorkesteri\index.html";
+[mapped_base] := "{gamepath}\data\web\ArtistPages\Blondiorkesteri";
+[update_on_visit] := True;
+[generator_type] := "artist_site";
+[generator_param1] := "Artist";
+[generator_param2] := "Blondiorkesteri";
+[mask_pages] := False;
+[mask_ext] := "";
+[ip_address] := "0.0.0.0Q";
+[description] := "";
+
+}
+
+
+DATA:website TITLE:"Elite Hackers Club" {
+[complete_url] := "http://www.elitehackersclub.org"
+[mapped_to] := "http://localhost/JoomlaTest";
+[mapped_base] := "http://localhost/JoomlaTest";
+[update_on_visit] := False;
+[generator_type] := "nothing";
+[generator_param1] := "";
+[generator_param2] := "";
+[mask_pages] := False;
+[mask_ext] := "";
+[ip_address] := "139.25.91.137";
+[description] := "This is a test with local webserver for advanced web sites. Distribution of these will probably be fucking tricky but I don't care. I'll just have to test it and mess with it.";
+
+}
+
+
+DATA:website TITLE:"Spankology Digital" {
+[complete_url] := "http://www.spankologydigital.org"
+[mapped_to] := "{gamepath}\Data\Web\LabelSites\www.spankologydigital.org\index.html";
+[mapped_base] := "{gamepath}\Data\Web\LabelSites\www.spankologydigital.org";
+[update_on_visit] := True;
+[generator_type] := "record_label_site";
+[generator_param1] := "RecordLabel";
+[generator_param2] := "Spankology Digital";
+[mask_pages] := False;
+[mask_ext] := "";
+[ip_address] := "100.166.23.213";
+[description] := "";
+
+}
+
+
+DATA:website TITLE:"Stoned Vortex" {
+[complete_url] := "http://www.stonedvortex.co.uk"
+[mapped_to] := "{gamepath}\data\web\LabelSites\www.stonedvortex.co.uk\index.html";
+[mapped_base] := "{gamepath}\data\web\LabelSites\www.stonedvortex.co.uk";
+[update_on_visit] := True;
+[generator_type] := "record_label_site";
+[generator_param1] := "RecordLabel";
+[generator_param2] := "Stoned Vortex";
+[mask_pages] := False;
+[mask_ext] := "";
+[ip_address] := "171.15.56.168";
+[description] := "Website for the british darkpsy label Stoned Vortex";
+
+}
+
+
+DATA:website TITLE:"Hardcore Blasters" {
+[complete_url] := "http://www.hardcoreblasters.com"
+[mapped_to] := "{gamepath}\Data\Web\LabelSites\www.hardcoreblasters.com\index.html";
+[mapped_base] := "{gamepath}\Data\Web\LabelSites\www.hardcoreblasters.com";
+[update_on_visit] := True;
+[generator_type] := "record_label_site";
+[generator_param1] := "RecordLabel";
+[generator_param2] := "Hardcore Blasters";
+[mask_pages] := False;
+[mask_ext] := "";
+[ip_address] := "144.69.15.164";
+[description] := "Italian Hardcore label. Kristanna Loken releases some of her stuff her. She is a fictional element of the EDM scene in ElektroMania because I am just having fun with this shit!";
+
+}
+
+
+DATA:website TITLE:"Stoned Mursu Goa Division" {
+[complete_url] := "http://www.smgdmusic.fi"
+[mapped_to] := "{gamepath}\Data\Web\LabelSites\www.smgdmusic.fi\index.html";
+[mapped_base] := "{gamepath}\Data\Web\LabelSites\www.smgdmusic.fi";
+[update_on_visit] := True;
+[generator_type] := "record_label_site";
+[generator_param1] := "RecordLabel";
+[generator_param2] := "Stoned Mursu Goa Division";
+[mask_pages] := False;
+[mask_ext] := "";
+[ip_address] := "0.0.0.0";
+[description] := "Recently launched goa trance label from Stoned Mursu Productions. Quality Goa Sounds for all you goa hippies out there!";
+
+}
+
+
+DATA:website TITLE:"Liimatrance Sounds United" {
+[complete_url] := "http://www.lsu-musik.fi"
+[mapped_to] := "{gamepath}\Data\Web\LabelSites\www.lsu-musik.fi\index.html";
+[mapped_base] := "{gamepath}\Data\Web\LabelSites\www.lsu-musik.fi";
+[update_on_visit] := True;
+[generator_type] := "record_label_site";
+[generator_param1] := "RecordLabel";
+[generator_param2] := "Liimatrance Sounds United";
+[mask_pages] := False;
+[mask_ext] := "";
+[ip_address] := "130.68.22.228";
+[description] := "Spugedelik Mets  Sounds from Helsinki, Finland.";
+
+}
+
+
+DATA:website TITLE:"Global Liveset Archive" {
+[complete_url] := "http://www.global-liveset-archive.org"
+[mapped_to] := "{gamepath}\data\web\Miscellaneous\GlobalLivesetArchive\index.html";
+[mapped_base] := "{gamepath}\data\web\Miscellaneous\GlobalLivesetArchive";
+[update_on_visit] := True;
+[generator_type] := "livesets_archive";
+[generator_param1] := "";
+[generator_param2] := "";
+[mask_pages] := False;
+[mask_ext] := "";
+[ip_address] := "154.17.11.228";
+[description] := "Global liveset archive is a place for all your tracklist needs. Check it out!";
+
+}
+
+
+DATA:website TITLE:"Faerie Dragon Records" {
+[complete_url] := "http://www.faerie-dragon.net"
+[mapped_to] := "{gamepath}\Data\Web\LabelSites\www.faerie-dragon.net\index.html";
+[mapped_base] := "{gamepath}\Data\Web\LabelSites\www.faerie-dragon.net";
+[update_on_visit] := True;
+[generator_type] := "record_label_site";
+[generator_param1] := "RecordLabel";
+[generator_param2] := "Faerie Dragon Records";
+[mask_pages] := False;
+[mask_ext] := "";
+[ip_address] := "178.84.7.113";
+[description] := "Faerie Dragon Records is a subsidiary of Sonic Dragon Records, specializing in suomisaundi releases.";
+
+}
+
+
+DATA:website TITLE:"Eternia" {
+[complete_url] := "http://www.eternia.com"
+[mapped_to] := "{gamepath}\data\web\ArtistPages\Eternia\index.html";
+[mapped_base] := "{gamepath}\data\web\ArtistPages\Eternia";
+[update_on_visit] := True;
+[generator_type] := "artist_site";
+[generator_param1] := "Artist";
+[generator_param2] := "Eternia";
+[mask_pages] := False;
+[mask_ext] := "";
+[ip_address] := "113.46.90.165";
+[description] := "Step into the mystical world of Eternia, where time stands still and the heart beats with the rhythm of the ancient Finnish forests. Weave your way through the enchanted tapestry of our realm as we transport you to a mesmerizing era of medieval fantasy, set against the pulsating backdrop of Psytrance music.";
+
+}
+
+
+DATA:website TITLE:"Leipomon Posse" {
+[complete_url] := "http://www.leipomonposse.org"
+[mapped_to] := "{gamepath}\data\web\ArtistPages\Leipomon Posse\index.html";
+[mapped_base] := "{gamepath}\data\web\ArtistPages\Leipomon Posse";
+[update_on_visit] := True;
+[generator_type] := "artist_site";
+[generator_param1] := "Artist";
+[generator_param2] := "Leipomon Posse";
+[mask_pages] := False;
+[mask_ext] := "";
+[ip_address] := "157.194.37.136";
+[description] := "";
+
+}
+
+
+
+)

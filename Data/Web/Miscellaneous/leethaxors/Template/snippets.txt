@@ -1,0 +1,45 @@
+{Database_BlogPosts}{BlogPosts.xml}
+{Database_Users}{Users.xml}
+{Database_Articles}{Articles.xml}
+
+{BlogPost}{<div class="post"><div class="post_title">
+        <h2><a href="blog_post_%Index%.html">%BlogPostTitle%</a></h2>
+      </div>
+      <div class="post_date">Posted on %Date% by %BlogPoster%</div>
+      
+      <div class="post_body">
+         %PostBody%      
+      </div>
+      
+      <div class="post_meta">
+       <a href="blog_post_%Index%.html">%CommentCount% comments</a> - Tags: %Tags%
+      </div>
+
+     </div>}
+
+{Comment}{
+                              <div class="comment%alt%">
+
+                                          <div class="comment_gravatar left">
+                                                 <img alt="" src="sample-gravatar.jpg" height="32" width="32" />
+                                          </div>
+                                          
+                                          <div class="comment_author left">
+                                                 %UserName%
+                                                 <div class="comment_date">%CommentDate%</div>
+                                          </div>
+
+                                          <div class="clearer">&nbsp;</div>
+                                          
+                                          <div class="comment_body"><p>%CommentBody%</p></div>
+              
+                                   </div>
+
+}
+
+
+{SubNav}{<div id="nav2"><ul><li class="current_page_item"><a href="#">First subpage</a></li><li><a href="#">Second subpage</a></li><li><a href="#">Third subpage</a></li><li><a href="#">And so on..</a></li></ul><div class="clearer">&nbsp;</div> </div>}
+
+{PostForm}{<form action="blog_post_%PostIndex%.html" method="post" name="reply" id="reply"><fieldset><div class="legend"><h3>Leave a Reply</h3></div><input type="hidden" name="formdatatype" value="blogcomment" /><input type="hidden" name="postIndex" value="%PostIndex%" /><div class="form_row"><div class="form_property form_required">Your name</div><div class="form_value"><input type="text" size="32" name="name" value="" /></div><div class="clearer">&nbsp;</div></div><div class="form_row"><div class="form_property form_required">Comment</div><div class="form_value"><textarea rows="10" cols="46" name="comment"></textarea></div<div class="clearer">&nbsp;</div></div><div class="form_row form_row_submit"><div class="form_value"><input type="submit" class="button" value="Submit Comment &#187;" /></div><div class="clearer">&nbsp;</div></div></fieldset></form>}
+
+

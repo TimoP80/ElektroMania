@@ -1,0 +1,57 @@
+<TextDB version="1.0" creator="Dj Unique">
+	<StaticTextDB><StaticText id="MSG_READY_TO_CONTINUE">You have now completed the first phase of character creation.
+
+Details for your character:
+Name: %FIRSTNAME% %LASTNAME%
+Handle: %HANDLE%
+Age: %AGE%
+Location: %CITY%, %COUNTRY%
+Band genre: %GENRE%
+
+The next phase before entering the game is choosing your starting gear. You
+are given a specific amount of money to start with. Not all hardware is
+available as of %STARTYEAR% but as the game progresses, new
+hardware such as synths, computers, etc. will be released. Follow the
+world news closely to catch these new releases.</StaticText><StaticText id="MSG_WELCOME">Welcome to Elektromania Beta!
+
+The game has been in development since 30.8.2007 when I got the idea to do an
+artist simulation game that focuses on electronic music genres. I do know that
+such games already exist but I don't think any of them has gone into such a deep
+detail with everything. I mean, in this game you have to actually buy an entire set 
+of studio equipment ranging from synthesizers to speakers and computers and
+such.
+
+This game comes with an editor that can be used to modify just about everything appearing
+in the game. It is the exact same editor that I used to create the basic data.
+Currently no modding architecture is programmed into the engine but that may change soon
+enough.
+
+Since you're reading this message, I suppose you got this beta version directly from me,
+and you are one of my trusted beta testers. Well, what are you waiting for? Get testing!
+
+- T. Pitkänen, the developer</StaticText><StaticText id="MSG_CREDITS">ElektroMania
+
+An Electronic Music Artist RPG Simulation Game
+
+All programming, graphics &amp;&amp; sound:by T. Pitkänen
+Thanks to Teppo "Tebic" Herttuainen for help with 
+some of the art contained in the game.
+
+Programmed with Delphi 7 SE
+
+(c) 2007-2008 T. Pitkänen</StaticText><StaticText id="MSG_GAME_START">You have now completed the character creation and gear selection steps.
+It's time for you to enter the world of ElektroMania.
+
+Next we're going to populate the world with existing releases, artists and
+record labels so that you may have some music to buy, for example as a DJ.
+
+This process will take a while so it is recommended you go grab a coffee
+or a beer or whatever floats your boat. When you come back, the main screen
+should already be presented to you. If not, wait some more!</StaticText><StaticText id="MSG_MAIL_WELCOMETOGAME">Hello and welcome to Elektromania Beta - an electronic music artist and dj simulation game.
+
+The game is still in a very rough state so not everything works as it should but hey, it hasn't been that long in development. So far you are able to create new songs, buy music to your record collection (for performing as a DJ), simulate the game world one day at a time (better screen for this coming up later) etc. Not much you can do really but it'll change soon enough. Even this message is not final, just something i whipped up in the interim.
+
+Hope you like this shit,
+Timo P. - developer</StaticText></StaticTextDB>
+	<RandomTextDB/>
+</TextDB>

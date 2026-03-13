@@ -1,0 +1,9 @@
+<LiveSetDB>
+	<LiveSetTypes>
+		<LSType>radio_show</LSType>
+		<LSType>studio_mix</LSType>
+		<LSType>live_in_event</LSType>
+		<LSType>djset_in_event</LSType>
+	</LiveSetTypes>
+	
+</LiveSetDB>

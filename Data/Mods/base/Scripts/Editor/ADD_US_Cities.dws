@@ -1,0 +1,18 @@
+var r: boolean;
+
+r := 
+SelectCountry('United States (US)');
+if r = true then
+begin
+
+AddCity('mobile','Mobile',192830,'Alabama');
+AddCity('huntsville','Huntsville',168132,'Alabama');
+AddCity('dothan','Dothan',64053,'Alabama');
+AddCity('auburn','Auburn',51906,'Alabama');
+AddCity('gadsden','Gadsden',37291,'Alabama');
+AddCity('madison','Madison',36824,'Alabama');
+AddCity('florence','Florence',36721,'Alabama');
+AddCity('prattville','Prattville',31119,'Alabama');
+Editor_RefreshCities;
+end else
+showmessage('Error: Could not find United States!');

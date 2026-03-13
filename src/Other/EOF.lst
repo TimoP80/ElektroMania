@@ -1,0 +1,127 @@
+
+================================================================================
+Options:
+  -- None --
+
+
+================================================================================
+Listing
+
+    1  COMPILER CueFile
+    2  (*
+    3    Template for creating new parsers
+    4    
+    5    *)
+    6  
+    7  DELPHI
+    8    PRIVATE
+    9      fOutputStream : TMemoryStream;
+   10      fSubSelectDepth : integer;
+   11      fInNaturalJoin : boolean;
+   12              
+   13      procedure Init;
+   14      procedure Final;
+   15                  
+   16      property OutputStream : TMemoryStream read fOutputStream write fOutputStream;
+   17      CREATE 
+   18      fOutputStream := TMemoryStream.Create;
+   19    DESTROY                     
+   20      fOutputStream.Free;
+   21    ERRORS
+   22   
+   23  END_DELPHI
+   24  
+   25  (* Arbitrary Code *)
+   26  
+   27  const
+   28    PadLen = 20;
+   29                          
+   30  function PadR(S : string; Ch : char; L : integer) : string;
+   31  var
+   32    i : integer;
+   33  begin
+   34    for i := 1 to L - (Length(s)) do
+   35      s := s + Ch;
+   36    Result := s;
+   37  end;
+   38  
+   39  procedure T-->Grammar<--.Init;
+   40  begin
+   41    OutputStream.Clear;
+   42  
+   43   end;
+   44  
+   45  procedure T-->Grammar<--.Final;
+   46  begin
+   47     OutputStream.Position := 0;
+   48    OutputStream.SaveToStream(ListStream);
+   49    OutputStream.Clear;
+   50  end;
+   51                                   
+   52  
+   53  
+   54  
+   55  (* End of Arbitrary Code *)
+   56  
+   57  IGNORE CASE
+   58  
+   59  CHARACTERS
+   60    letter   = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz" .
+   61    digit    = "0123456789" .
+   62    hexdigit = digit + "ABCDEFabcdef" .
+   63    tab      = CHR(9) .
+   64    lf       = CHR(10) .
+   65    eol      = CHR(13) .
+   66    files    = letter + digit + ":\." .
+   67    chars    = CHR(32) .. CHR(255) - "'" .
+   68    strings  = CHR(32) .. CHR(255) - '"'.
+   69    macros   = ANY - eol .
+   70  
+   71  COMMENTS FROM "/*" TO "*/"
+   72  
+   73  IGNORE
+   74    tab + eol + lf
+   75  
+   76  TOKENS
+   77    identifier = ( "_" | letter) { "_" | letter | digit } .
+   78    number     = digit { digit } [ "." { digit }] [ "U" | "u" | "L" | "l" ] .
+   79    hexnumber  = "0" ( "x" | "X" ) hexdigit { hexdigit } [ "U" | "u" | "L" | "l" ] .
+   80    _string     = '"' { strings } '"' .
+   81    char       = "'" [ "\" ] chars "'" .
+   82    library    = "<" files { files } ">" .
+   83  
+   84  IGNORE CHR(1)..CHR(32)
+   85  
+   86  PRODUCTIONS
+   87  
+   88  
+   89  
+   90  
+   91  Index = 
+   92  "INDEX" number number ":" number ":" number.
+   93  
+   94  TrackEntry = 
+   95  
+   96  "TRACK" number identifier
+   97  "TITLE" _string
+   98  "PERFORMER" _string
+   99  Index {Index}.
+  100  
+  101  CueData = 
+  102  "PERFORMER" _string  
+  103  "TITLE" _string
+  104  "FILE" _string identifier
+  105  TrackEntry {TrackEntry}.
+  106         
+  107  
+  108  CUEFile  = 
+  109  
+  110  CueData
+  111  
+  112  .
+  113                                                                 
+  114  END CUEFile.
+*****      ^ missing production for grammar name
+
+    1 symantic error
+

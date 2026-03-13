@@ -1,0 +1,20 @@
+// 
+// New editor script from ElektroMania Editor
+// Code starts from the line below these comments
+// 
+var d, cnt: integer;
+var RLInfo: TRecordLabelInfo;
+var str: string;
+cnt := Editor_GetRecordLabelCount;
+for d:=0 to cnt-1 do
+begin
+    rlinfo := Editor_GetRecordLabelInfo(d);
+	if rlinfo.LabelURL='' then
+	begin
+	DebugMessage('Prompting url for '+rlinfo.name);
+	   str := InputBox('Enter url for '+rlinfo.name,'Script Prompt','');
+	   rlinfo.LabelURL := str;
+	   Editor_SetRecordLabelInfo(rlinfo, d);
+	end;
+
+end;

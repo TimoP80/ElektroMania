@@ -1,0 +1,103 @@
+{
+  "ArtistRoleList": {
+    "Role": [
+      {
+        "name": "DJ",
+        "description": "HELP_ROLE_DESCRIPTION_DJ",
+        "SkillBonuses": {
+          "Bonus": [
+            {
+              "@operation": "add",
+              "@skill": "Mixing",
+              "#text": "45"
+            },
+            {
+              "@operation": "add",
+              "@skill": "Turntables",
+              "#text": "35"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Producer",
+        "description": "HELP_ROLE_DESCRIPTION_PRODUCER",
+        "SkillBonuses": {
+          "Bonus": [
+            {
+              "@operation": "add",
+              "@skill": "Composing",
+              "#text": "20"
+            },
+            {
+              "@operation": "add",
+              "@skill": "Hardware",
+              "#text": "25"
+            },
+            {
+              "@operation": "add",
+              "@skill": "Software",
+              "#text": "15"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Vocalist",
+        "description": "HELP_ROLE_DESCRIPTION_VOCALIST",
+        "SkillBonuses": {
+          "Bonus": {
+            "@operation": "add",
+            "@skill": "Vocals",
+            "#text": "50"
+          }
+        }
+      },
+      {
+        "name": "Keyboardist",
+        "description": "HELP_ROLE_DESCRIPTION_KEYBOARDIST"
+      },
+      {
+        "name": "MC/Rapper",
+        "description": "HELP_ROLE_DESCRIPTION_MCRAPPER"
+      },
+      {
+        "name": "Backing vocals",
+        "description": "HELP_ROLE_DESCRIPTION_BACKINGVOCALS"
+      },
+      {
+        "name": "Dancer",
+        "description": "HELP_ROLE_DESCRIPTION_DANCER"
+      },
+      {
+        "name": "Studio Engineer",
+        "description": "HELP_ROLE_DESCRIPTION_STUDIOENGINEER",
+        "SkillBonuses": {
+          "Bonus": [
+            {
+              "@operation": "add",
+              "@skill": "Software",
+              "#text": "40"
+            },
+            {
+              "@operation": "add",
+              "@skill": "Hardware",
+              "#text": "40"
+            }
+          ]
+        }
+      },
+      {
+        "name": "PR Manager",
+        "description": "HELP_ROLE_DESCRIPTION_PRMANAGER",
+        "SkillBonuses": {
+          "Bonus": {
+            "@operation": "add",
+            "@skill": "Business",
+            "#text": "50"
+          }
+        }
+      }
+    ]
+  }
+}

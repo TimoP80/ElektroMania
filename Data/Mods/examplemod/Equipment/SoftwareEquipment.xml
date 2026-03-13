@@ -1,0 +1,74 @@
+<SoftwareDB>
+	<SoftwareItem>
+		<Name>Cubase SX3</Name>
+		<Manufacturer>Steinberg</Manufacturer>
+		<DiskSpaceRequired>121000</DiskSpaceRequired>
+		<MultiThreadingSupport>True</MultiThreadingSupport>
+		<Price>399</Price>
+		<ReleaseYear>2005</ReleaseYear>
+		<Platform>win32</Platform>
+		<Categorization>
+			<MainCategory>Software</MainCategory>
+			<SubCategory>DAW Sequencers</SubCategory>
+		</Categorization>
+		<SoftwareFlags>
+			<Sequencer>True</Sequencer>
+			<OperatingSystem>False</OperatingSystem>
+			<WaveEditor>False</WaveEditor>
+			<Tracker>False</Tracker>
+			<ModularTracker>False</ModularTracker>
+			<VSTEffect>False</VSTEffect>
+			<VSTInstrument>False</VSTInstrument>
+		</SoftwareFlags>
+		<PurchaseDiaryAction>DIARYACTION_BOUGHT_SOFTWARE_SEQUENCER</PurchaseDiaryAction>
+		<ProductDescription></ProductDescription>
+	</SoftwareItem>
+	<SoftwareItem>
+		<Name>Buzz</Name>
+		<DiskSpaceRequired>32000</DiskSpaceRequired>
+		<MultiThreadingSupport>False</MultiThreadingSupport>
+		<Price>0</Price>
+		<ReleaseYear>1997</ReleaseYear>
+		<SoftwareFlags>
+			<Sequencer>True</Sequencer>
+			<OperatingSystem>False</OperatingSystem>
+			<WaveEditor>False</WaveEditor>
+			<Tracker>True</Tracker>
+			<ModularTracker>True</ModularTracker>
+			<VSTEffect>False</VSTEffect>
+			<VSTInstrument>False</VSTInstrument>
+		</SoftwareFlags>
+		<Manufacturer>Jeskola</Manufacturer>
+		<PurchaseDiaryAction>DIARYACTION_BOUGHT_SOFTWARE_SEQUENCER</PurchaseDiaryAction>
+		<Categorization>
+			<MainCategory>Software</MainCategory>
+			<SubCategory>Modular Sequencers</SubCategory>
+		</Categorization>
+		<Platform>win32</Platform>
+		<ProductDescription>Jeskola Buzz is a proprietary modular software music studio environment centered around a modular plugin-based machine view and a multiple pattern sequencer tracker (as opposed to a single pattern sequencer tracker). The long term future of the program is uncertain because the original sources have been lost. Nevertheless, it remains interesting historically since many applications have been derived from or inspired by the concepts, interfaces, and formats of Buzz, the "Buzz clones".</ProductDescription>
+	</SoftwareItem>
+	<SoftwareItem>
+		<Name>Nuendo</Name>
+		<DiskSpaceRequired>175000</DiskSpaceRequired>
+		<MultiThreadingSupport>True</MultiThreadingSupport>
+		<Price>399</Price>
+		<ReleaseYear>2003</ReleaseYear>
+		<SoftwareFlags>
+			<Sequencer>True</Sequencer>
+			<OperatingSystem>False</OperatingSystem>
+			<WaveEditor>False</WaveEditor>
+			<Tracker>False</Tracker>
+			<ModularTracker>False</ModularTracker>
+			<VSTEffect>False</VSTEffect>
+			<VSTInstrument>False</VSTInstrument>
+		</SoftwareFlags>
+		<Manufacturer>Steinberg</Manufacturer>
+		<PurchaseDiaryAction>DIARYACTION_BOUGHT_SOFTWARE_SEQUENCER</PurchaseDiaryAction>
+		<Categorization>
+			<MainCategory>Software</MainCategory>
+			<SubCategory>DAW Sequencers</SubCategory>
+		</Categorization>
+		<Platform>win32</Platform>
+		<ProductDescription></ProductDescription>
+	</SoftwareItem>
+	<SoftwareItem><Name>Fast Tracker II</Name><DiskSpaceRequired>2721</DiskSpaceRequired><MultiThreadingSupport>False</MultiThreadingSupport><Price>0</Price><ReleaseYear>1994</ReleaseYear><SoftwareFlags><Sequencer>True</Sequencer><OperatingSystem>False</OperatingSystem><WaveEditor>False</WaveEditor><Tracker>True</Tracker><ModularTracker>False</ModularTracker><VSTEffect>False</VSTEffect><VSTInstrument>False</VSTInstrument></SoftwareFlags><Manufacturer>Triton</Manufacturer><PurchaseDiaryAction>DIARYACTION_BOUGHT_FT2</PurchaseDiaryAction><Categorization><MainCategory>Software</MainCategory><SubCategory>Tracker Software</SubCategory></Categorization><Platform>win32</Platform><ProductDescription>FastTracker 2 used to be one of the most widely used trackers in the world. It was created by Fredrik "Mr. H" Huss and Magnus "Vogue" Högdahl, two members of a PC demo group called Triton (now commonly known as Starbreeze Studios) which set about releasing their own tracker after breaking into the scene in 1992 and winning several demo competitions. The source code of FastTracker 2 is written for BP7 and TASM.</ProductDescription></SoftwareItem><SoftwareItem><Name>Cubase VST 3.5</Name><DiskSpaceRequired>64261</DiskSpaceRequired><MultiThreadingSupport>False</MultiThreadingSupport><Price>159</Price><ReleaseYear>1997</ReleaseYear><SoftwareFlags><Sequencer>True</Sequencer><OperatingSystem>False</OperatingSystem><WaveEditor>False</WaveEditor><Tracker>False</Tracker><ModularTracker>False</ModularTracker><VSTEffect>False</VSTEffect><VSTInstrument>False</VSTInstrument></SoftwareFlags><Manufacturer>Steinberg</Manufacturer><PurchaseDiaryAction>DIARYACTION_BOUGHT_SOFTWARE_SEQUENCER</PurchaseDiaryAction><Categorization><MainCategory>Software</MainCategory><SubCategory>DAW Sequencers</SubCategory></Categorization><Platform>win32</Platform><ProductDescription></ProductDescription></SoftwareItem><SoftwareItem><Name>Reason 1.0</Name><DiskSpaceRequired>845727</DiskSpaceRequired><MultiThreadingSupport>False</MultiThreadingSupport><Price>299</Price><ReleaseYear>2000</ReleaseYear><SoftwareFlags><Sequencer>True</Sequencer><OperatingSystem>False</OperatingSystem><WaveEditor>False</WaveEditor><Tracker>False</Tracker><ModularTracker>False</ModularTracker><VSTEffect>False</VSTEffect><VSTInstrument>False</VSTInstrument></SoftwareFlags><Manufacturer>Propellerheads</Manufacturer><PurchaseDiaryAction>DIARYACTION_BOUGHT_SOFTWARE_SEQUENCER</PurchaseDiaryAction><Categorization><MainCategory>Software</MainCategory><SubCategory>DAW Sequencers</SubCategory></Categorization><Platform>win32</Platform><ProductDescription></ProductDescription></SoftwareItem><SoftwareItem><Name>Reason 2.0</Name><DiskSpaceRequired>14225612</DiskSpaceRequired><MultiThreadingSupport>False</MultiThreadingSupport><Price>299</Price><ReleaseYear>2002</ReleaseYear><SoftwareFlags><Sequencer>False</Sequencer><OperatingSystem>False</OperatingSystem><WaveEditor>False</WaveEditor><Tracker>False</Tracker><ModularTracker>False</ModularTracker><VSTEffect>False</VSTEffect><VSTInstrument>False</VSTInstrument></SoftwareFlags><Manufacturer>Propellerheads</Manufacturer><PurchaseDiaryAction></PurchaseDiaryAction><Categorization><MainCategory>Software</MainCategory><SubCategory>DAW Sequencers</SubCategory></Categorization><Platform></Platform><ProductDescription></ProductDescription></SoftwareItem></SoftwareDB>

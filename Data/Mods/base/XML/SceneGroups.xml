@@ -1,0 +1,2283 @@
+﻿<ReleaseGroupDB><SceneGroup><ReleaseCommentMessages/><ReleaseNoteMessages><MsgData id="PROPER_NOTES_INVALIDBITRATE_SELFGRP"><RandomMsg>Oops, we totally fucked up the previous release so let&apos;s try again with a proper bitrate.</RandomMsg><RandomMsg>Fucked up the last release, with the incorrect bitrate %BITRATE%, let&apos;s try again.</RandomMsg><RandomMsg>Wrong bitrate in the last release, here&apos;s the proper. Apologies for this amateurish fuckup.</RandomMsg><RandomMsg>Sht happens, we used the bitrate %BITRATE% in our previous release, trying again.</RandomMsg></MsgData><MsgData id="PROPER_NOTES_INVALIDBITRATE_NOTSELFGRP"><RandomMsg>The previous release, %SRCREL%, by %SRCGROUP% was fucked up because they used the wrong bitrate (%BITRATE%), here&apos;s the proper with the correct bitrate and other shit.</RandomMsg><RandomMsg>Lame faggots %SRCGROUP% can&apos;t get theit bitrates right, so here&apos;s our proper of %SRCREL%.  Stop being such faggots, %SRCGROUP%. Watch out for more stuff from us, over&apos;n&apos;out.</RandomMsg><RandomMsg>%SRCGROUP% messed up %SRCREL% by using the wrong bitrate, here&apos;s our release, done correctly and BY THE FUCKING BOOK!</RandomMsg><RandomMsg>%SRCREL% had an invalid bitrate, so we come to the rescue with this proper one.</RandomMsg><RandomMsg>My god, %SRCGROUP% are such lame ass fags. We are propering their shitty crap %BITRATE%kbps release which was %SRCREL%.</RandomMsg><RandomMsg>Fuck you %SRCGROUP% and your shitty encoding, this is our proper of %SRCREL%. Enjoy the proper scene quality from SQ!</RandomMsg></MsgData><MsgData id="PROPER_NOTES_TRACKSKIPS_SELFGRP"><RandomMsg>Our release had some skips so here is the rerip from a different source.</RandomMsg><RandomMsg>Oops, %SRCREL% was a skip-fest, we bring you the proper. Apologies for the mistake.</RandomMsg><RandomMsg>This is a proper of our release %SRCREL%, some tracks were skipping. Happens quite a lot when using cd or vinyl. Apologies and enjoy the proper!</RandomMsg><RandomMsg>There were some skips in the previous release so here&apos;s the proper one, enjoy!</RandomMsg></MsgData><MsgData id="PROPER_NOTES_TRACKSKIPS_NOTSELFGRP"><RandomMsg>The release %SRCREL% by %SRCGROUP% contained skips in some tracks so here&apos;s the proper one without skips!</RandomMsg><RandomMsg>%SRCREL% had skips in some tracks so here&apos;s the proper.</RandomMsg><RandomMsg>There were skips in %SRCREL% so we are propering it with this one. Happens to the best of us. But we have a non-skipping source so there.</RandomMsg><RandomMsg>This is a proper of %SRCREL%. %SRCGROUP% didnt seem to notice the skips in their release so we decided to do this proper.</RandomMsg><RandomMsg>%SRCGROUP% messed up their release, tracks are skipping like mad, so we bring the proper.</RandomMsg><RandomMsg>%SRCREL% had skips, this is the proper, enjoy!</RandomMsg><RandomMsg>%SRCREL% is a mad skipping mess, so this is our proper. Hope you guys get it right next time!</RandomMsg><RandomMsg>The previous release by %SRCGROUP% had skips on the following tracks: %SKIPPINGTRACKS%, so here&apos;s our proper.</RandomMsg></MsgData><MsgData id="PROPER_NOTES_MIXED_NO_CUE_SELFGRP"><RandomMsg>We forgot to rip the disc as image + cue, so here&apos;s the proper, apologies.</RandomMsg><RandomMsg>Fucked up our own release, how the hell did that happen? Anyway, here&apos;s the proper with cue and mp3 and shit.</RandomMsg><RandomMsg>We made a mistake in the previous release of %SRCNAME% so here&apos;s a proper with cue and the image.</RandomMsg></MsgData><MsgData id="PROPER_NOTES_MIXED_NO_CUE_NOTSELFGRP"><RandomMsg>Previous release %SRCREL% was released as separate tracks even though the tracks on the CD are mixed together, shame on you, lamers from %SRCGRP%! Here&apos;s the proper with the cue and the audio image.</RandomMsg><RandomMsg>%SRCGRP% can&apos;t seem to comprehend scene rules which clearly state that digitally mixed sources must be released as .cue and .mp3! (or FLAC if you&apos;re in to that lossless shit)</RandomMsg><RandomMsg>Previous release of %SRCNAME% by %SRCGRP% was released as separate tracks, which is clearly not allowed so we are propering that one right now.</RandomMsg><RandomMsg>%SRCGRP% fucked up and released %SRCNAME% as separate tracks, so here&apos;s the proper with cue and shit.</RandomMsg><RandomMsg>Lamers from %SRCGRP% cannot comprehend scene rules, they released %SRCNAME% as separate tracks, here&apos;s the proper with the appropriate audio image and the .cue file.</RandomMsg><RandomMsg>%SRCGROUP%, get your shit together! Mixed CDs are supposed to be released as .mp3 and .cue! Faggots. Here&apos;s the proper of %SRCREL%.</RandomMsg></MsgData><MsgData id="PROPER_NOTES_INCORRECT_DATE_SELFGRP"/><MsgData id="PROPER_NOTES_INCORRECT_DATE_NOTSELFGRP"/><MsgData id="PROPER_NOTES_FAKE_SELFGRP"/><MsgData id="PROPER_NOTES_FAKE_NOTSELFGRP"/><MsgData id="PROPER_NOTES_128KBPS_SELFGRP"/><MsgData id="PROPER_NOTES_128KBPS_NOTSELFGRP"><RandomMsg>The lamer faggots of the group %SRCGROUP% released a 128kbps mp3, shame on you! This is not allowed by the scene, so here&apos;s our proper according to scene rules.</RandomMsg><RandomMsg>%SRCREL% was encoded at 128kbps so fuck you, %SRCGROUP%, this is the proper. Don&apos;t do that shit again, motherfuckers or we&apos;ll nuke your ass.</RandomMsg></MsgData><MsgData id="PROPER_NOTES_VINYL_320_SELFGRP"/><MsgData id="PROPER_NOTES_VINYL_320_NOTSELFGRP"><RandomMsg>Lamer group %SRCGROUP% released a vinyl at 320kbps, that shit is not welcome to the scene, so here&apos;s the VBR version.</RandomMsg><RandomMsg>%SRCREL% is not valid scene because it was encoded at 320kbps! Here&apos;s our VBR proper.</RandomMsg><RandomMsg>%SRCGROUP%, fuck off you lamers! Vinyl is not allowed at 320kbps, maybe in some lame shit p2p crap it is allowed.</RandomMsg></MsgData><MsgData id="PROPER_NOTES_VINYL_FLAC_SELFGRP"/><MsgData id="PROPER_NOTES_VINYL_FLAC_NOTSELFGRP"/><MsgData id="PROPER_NOTES_LOWQUALITYSOURCE_SELFGRP"/><MsgData id="PROPER_NOTES_LOWQUALITYSOURCE_NOTSELFGRP"/><MsgData id="PROPER_NOTES_CRCERRORS_SELFGRP"><RandomMsg>Somehow the files in our previous release got corrupted, so here&apos;s a proper that should not contain errors.</RandomMsg></MsgData><MsgData id="PROPER_NOTES_CRCERRORS_NOTSELFGRP"><RandomMsg>The release by %SRCGROUP% had crc errors, so here&apos;s a proper.</RandomMsg></MsgData><MsgData id="PROPER_NOTES_WEBASVBR_SELFGRP"/><MsgData id="PROPER_NOTES_WEBASVBR_NOTSELFGRP"><RandomMsg>Web as VBR? Really, %SRCGROUP%? Nope. 320kbps is the way to go, so here&apos;s our proper.</RandomMsg><RandomMsg>%SRCREL% was a WEB release encoded as VBR, nope we don&apos;t do that shit, here&apos;s the proper.</RandomMsg></MsgData></ReleaseNoteMessages><NFOSettings><WordWrapWidth>80</WordWrapWidth><MaxTitleLength>90</MaxTitleLength><TrackListFormatLine/><TrackListTotalsOneCD/><TrackListTotalsMultiCD/><CenteringLength>50</CenteringLength></NFOSettings><Name>Swiss Quality</Name><Abbreviation>SQ</Abbreviation><ReleaseGenres><RelGenreData>Hardcore / Gabber</RelGenreData><RelGenreData>Hardcore / Speedcore</RelGenreData><RelGenreData>Hardcore / Terrorcore</RelGenreData><RelGenreData>Hardcore / Noisecore</RelGenreData><RelGenreData>Hardcore / Nustyle Hardcore</RelGenreData><RelGenreData>Hard Dance / Hard House</RelGenreData><RelGenreData>Hard Dance / Hardstyle</RelGenreData><RelGenreData>Hard Dance / Hard Trance</RelGenreData><RelGenreData>Hardcore / Metalcore</RelGenreData><RelGenreData>Hardcore / Rave</RelGenreData><RelGenreData>Hardcore / Frenchcore</RelGenreData><RelGenreData>Hardcore / Industrial</RelGenreData></ReleaseGenres><ReleaseFormats><RelFMT>CD</RelFMT><RelFMT>Vinyl</RelFMT><RelFMT>Digital</RelFMT></ReleaseFormats><OutputFormats><OutFMT>MP3 VBR</OutFMT><OutFMT>MP3 320</OutFMT><OutFMT>MP3 192</OutFMT></OutputFormats><GroupComment>Swiss Quality Rules da Scene!</GroupComment><NFOTemplate>Ripdate ...... : %RIPDATE%
+Artist ....... : %ARTIST%
+Title ........ : %TITLE%
+Label ........ : %LABEL%
+Catalog ...... : %CATALOG%
+Genre ........ : %GENRE%
+Type ......... : %TYPE%
+Source ....... : %SRC%
+Encoder ...... : %ENCODER%
+Quality ...... : %QUALITY%
+Tracks ....... : %TRACKS%
+Length ....... : %TOTALLENGTH%
+Filesize ..... : %SIZE%
+   
+     S w i s s                               S w i s s
+QUALiTY                                         QUALiTY
+
+              Only The Best in Gabba Noize
+
+R e l e a s e  n o t e s
+
+   %RELEASENOTES%
+
+T r a c k  l i s t
+
+   %TRACKLIST%
+
+G r e e t z 
+
+   %GREETS%</NFOTemplate><IncludeCatalogNo>true</IncludeCatalogNo><GroupSkill>9</GroupSkill></SceneGroup><SceneGroup><Name>Psychedelic Cyber Zone</Name><Abbreviation>PsyCZ</Abbreviation><ReleaseGenres><RelGenreData>Psychedelic / Dark psy</RelGenreData><RelGenreData>Psychedelic / Progressive Psytrance</RelGenreData><RelGenreData>Psychedelic / Full On</RelGenreData><RelGenreData>Psychedelic / Goa Trance</RelGenreData><RelGenreData>Finnish Psytrance / Suomisaundi</RelGenreData><RelGenreData>Ambient / Downtempo</RelGenreData></ReleaseGenres><GroupComment>\\ PsyCZ %YEAR% //</GroupComment><ReleaseFormats><RelFMT>CD</RelFMT><RelFMT>Vinyl</RelFMT><RelFMT>Digital</RelFMT></ReleaseFormats><OutputFormats><OutFMT>MP3 VBR</OutFMT></OutputFormats><NFOTemplate>Psychedelic Cyber Zone
+
+Artist.....: %ARTIST%
+Album......: %TITLE%
+Type.......: %TYPE%
+Genre......: %GENRE%
+Label......: %LABEL%
+CatalogNr..: %CATALOG%
+Url........: %LABELURL%
+Rel.date...: %RIPDATE%
+Str.date...: %RELDATE%
+Source.....: %SRC%
+Encoder....: %ENCODER%
+Quality....: %QUALITY%
+Tracks.....: %TRACKS%
+Size.......: %SIZE%
+Length.....: %TOTALLENGTH%
+
+Tracklist
+
+%TRACKLIST%
+
+Total Time: %TOTALTIME%
+
+Release Notes
+
+%RELEASENOTES%
+
+Psychedelic Cyber Zone
+est. 2001</NFOTemplate><IncludeCatalogNo>false</IncludeCatalogNo><NFOSettings><WordWrapWidth>50</WordWrapWidth><MaxTitleLength>90</MaxTitleLength><CenteringLength>50</CenteringLength></NFOSettings><GroupSkill>10</GroupSkill><ReleaseNoteMessages><MsgData id="PROPER_NOTES_INVALIDBITRATE_SELFGRP"/><MsgData id="PROPER_NOTES_INVALIDBITRATE_NOTSELFGRP"><RandomMsg>The lamers of the group %SRCGROUP% used a wrong bitrate (%BITRATE%) so this is our proper. We are so sick of propering your half assed shit!</RandomMsg><RandomMsg>%SRCREL% was encoded at a really low bitrate so we are propering it with this release.</RandomMsg><RandomMsg>%SRCGROUP% ruined the great release of %SRCNAME% by using a wrong bitrate so here&apos;s our proper.</RandomMsg></MsgData><MsgData id="PROPER_NOTES_TRACKSKIPS_SELFGRP"><RandomMsg>Our previous release of %SRCNAME% had skipping tracks, so we ripped it again, should be good now!</RandomMsg><RandomMsg>Fuck! Had skips in the previous release, had to find another source because the original one was damaged beyond repair.</RandomMsg><RandomMsg>Goddamnit! Fucked up our own release, skips in some tracks, here&apos;s a proper.</RandomMsg></MsgData><MsgData id="PROPER_NOTES_TRACKSKIPS_NOTSELFGRP"><RandomMsg>The release by %SRCGROUP% was messed up with skipping racks, propering it right here. We know how to do shit right!</RandomMsg><RandomMsg>%SRCREL% contained skips in some tracks, happens with CD and vinyl occasionally, so here&apos;s the proper from a different non-skipping source.</RandomMsg><RandomMsg>%SRCREL% had skipping tracks so we come to the rescue and release a proper.</RandomMsg><RandomMsg>For some %SRCGROUP% had skips in their release so here&apos;s a proper.</RandomMsg></MsgData><MsgData id="PROPER_NOTES_MIXED_NO_CUE_SELFGRP"/><MsgData id="PROPER_NOTES_MIXED_NO_CUE_NOTSELFGRP"><RandomMsg>%SRCREL% was released as separate tracks while the CD is clearly digitally mixed so fuck you lamers, this is the proper.</RandomMsg><RandomMsg>This is a proper release of %SRCNAME%, %SRCGROUP% forgot about scene rules and didn&apos;t use the .mp3 + cue method, instead they released the CD as separate tracks which is fucking not allowed according to scene rules.</RandomMsg></MsgData><MsgData id="PROPER_NOTES_INCORRECT_DATE_SELFGRP"/><MsgData id="PROPER_NOTES_INCORRECT_DATE_NOTSELFGRP"/><MsgData id="PROPER_NOTES_FAKE_SELFGRP"/><MsgData id="PROPER_NOTES_FAKE_NOTSELFGRP"/><MsgData id="PROPER_NOTES_128KBPS_SELFGRP"><RandomMsg>For some reason, the encoder went nuts and put our previous one out as 128kbps, here&apos;s the proper.</RandomMsg><RandomMsg>Fuck, let&apos;s try this again, this time with the proper bitrate.</RandomMsg></MsgData><MsgData id="PROPER_NOTES_128KBPS_NOTSELFGRP"><RandomMsg>Lamers at %SRCGROUP% encoded their release at 128kbps which is just fucking ridiculous, here&apos;s our proper of %SRCNAME%.</RandomMsg><RandomMsg>Silly %SRCGROUP%, you don&apos;t encode mp3s at 128kbps and expect not to be nuked, fuck off the scene, lamers! This is our proper.</RandomMsg><RandomMsg>Some faggots just can&apos;t get their shit right. 128kbps is ancient history, here&apos;s our proper. %SRCGROUP%, we spit at your incompetence!</RandomMsg><RandomMsg>Why can&apos;t %SRCGROUP% use the proper bitrates? Fucking 128bkps my ass. Here&apos;s the proper of %SRCREL%</RandomMsg></MsgData><MsgData id="PROPER_NOTES_VINYL_320_SELFGRP"/><MsgData id="PROPER_NOTES_VINYL_320_NOTSELFGRP"/><MsgData id="PROPER_NOTES_VINYL_FLAC_SELFGRP"/><MsgData id="PROPER_NOTES_VINYL_FLAC_NOTSELFGRP"/><MsgData id="PROPER_NOTES_LOWQUALITYSOURCE_SELFGRP"/><MsgData id="PROPER_NOTES_LOWQUALITYSOURCE_NOTSELFGRP"/><MsgData id="PROPER_NOTES_CRCERRORS_SELFGRP"/><MsgData id="PROPER_NOTES_CRCERRORS_NOTSELFGRP"/><MsgData id="PROPER_NOTES_WEBASVBR_SELFGRP"/><MsgData id="PROPER_NOTES_WEBASVBR_NOTSELFGRP"/></ReleaseNoteMessages><ReleaseCommentMessages/></SceneGroup><SceneGroup><Name>Underground Psychedelic Energy</Name><Abbreviation>UPE</Abbreviation><ReleaseGenres><RelGenreData>Psychedelic / Full On</RelGenreData><RelGenreData>Psychedelic / Goa Trance</RelGenreData><RelGenreData>Psychedelic / Dark psy</RelGenreData><RelGenreData>Psychedelic / Progressive Psytrance</RelGenreData><RelGenreData>Finnish Psytrance / Suomisaundi</RelGenreData></ReleaseGenres><GroupComment/><ReleaseFormats><RelFMT>CD</RelFMT><RelFMT>Vinyl</RelFMT><RelFMT>Digital</RelFMT></ReleaseFormats><OutputFormats><OutFMT>MP3 VBR</OutFMT><OutFMT>MP3 320</OutFMT></OutputFormats><NFOTemplate>Ripdate ...... : %RIPDATE%
+Artist ....... : %ARTIST%
+Title ........ : %TITLE%
+Label ........ : %LABEL%
+Catalog ...... : %CATALOG%
+Genre ........ : %GENRE%
+Type ......... : %TYPE%
+Source ....... : %SRC%
+Encoder ...... : %ENCODER%
+Quality ...... : %QUALITY%
+Tracks ....... : %TRACKS%
+Length ....... : %TOTALLENGTH%
+Filesize ..... : %SIZE%
+
+Tracklist
+
+%TRACKLIST%
+
+Total Time: %TOTALTIME%
+
+Release Notes
+
+%RELEASENOTES%
+
+-- Underground Psychedelic Energy --
+
+Greetz to: %GREETS%</NFOTemplate><IncludeCatalogNo>False</IncludeCatalogNo><NFOSettings><WordWrapWidth>50</WordWrapWidth><MaxTitleLength>90</MaxTitleLength><CenteringLength>50</CenteringLength></NFOSettings><GroupSkill>10</GroupSkill><ReleaseNoteMessages><MsgData id="PROPER_NOTES_INVALIDBITRATE_SELFGRP"/><MsgData id="PROPER_NOTES_INVALIDBITRATE_NOTSELFGRP"><RandomMsg>%SRCREL% was fucked up, way to go %SRCGROUP%! Here&apos;s the proper.</RandomMsg><RandomMsg>%SRCGROUP%, is %BITRATE%kbps a proper bit rate for the scene? No! So fuck you. This is the proper one.</RandomMsg><RandomMsg>Fucking lamers at %SRCGROUP% releasing low quality shit. Here&apos;s the proper one of %SRCNAME%.</RandomMsg></MsgData><MsgData id="PROPER_NOTES_TRACKSKIPS_SELFGRP"/><MsgData id="PROPER_NOTES_TRACKSKIPS_NOTSELFGRP"><RandomMsg>%SRCREL% had skips, so we decided to release a proper and nuke the old one. Fucking lamers from %SRCGROUP%, can&apos;t do anything right.</RandomMsg><RandomMsg>There were some skipping tracks in %SRCREL% so here comes our proper.</RandomMsg><RandomMsg>%SRCREL% had some really bad skipping in a few tracks so here&apos;s a clean proper.</RandomMsg><RandomMsg>%SRCGROUP% needs to get their shit together, as they released %SRCNAME% with a fucking nasty amount of skips in some tracks. Here&apos;s our proper without skipping.</RandomMsg><RandomMsg>%SRCREL% skipped like a kangaroo, so here&apos;s our non-bouncing proper.</RandomMsg></MsgData><MsgData id="PROPER_NOTES_MIXED_NO_CUE_SELFGRP"/><MsgData id="PROPER_NOTES_MIXED_NO_CUE_NOTSELFGRP"><RandomMsg>Silly lamers, %SRCGROUP%, you are not supposed to rip a mixed CD as separate tracks! Read the fucking rules you clowns!</RandomMsg><RandomMsg>Propering %SRCREL% due to lame shit crap mistakes. CUE and the audio disc image, true proper scene style.</RandomMsg><RandomMsg>Lamers at %SRCGROUP% can&apos;t get their shit right, they released %SRCNAME% as separate tracks, so we nuke that shit and release a proper rip. Enjoy!</RandomMsg><RandomMsg>%SRCREL% was released as separate tracks, so this is a proper of that. Learn from your mistakes, %SRCGROUP%!</RandomMsg></MsgData><MsgData id="PROPER_NOTES_INCORRECT_DATE_SELFGRP"/><MsgData id="PROPER_NOTES_INCORRECT_DATE_NOTSELFGRP"/><MsgData id="PROPER_NOTES_FAKE_SELFGRP"/><MsgData id="PROPER_NOTES_FAKE_NOTSELFGRP"/><MsgData id="PROPER_NOTES_128KBPS_SELFGRP"/><MsgData id="PROPER_NOTES_128KBPS_NOTSELFGRP"/><MsgData id="PROPER_NOTES_VINYL_320_SELFGRP"/><MsgData id="PROPER_NOTES_VINYL_320_NOTSELFGRP"/><MsgData id="PROPER_NOTES_VINYL_FLAC_SELFGRP"/><MsgData id="PROPER_NOTES_VINYL_FLAC_NOTSELFGRP"/><MsgData id="PROPER_NOTES_LOWQUALITYSOURCE_SELFGRP"/><MsgData id="PROPER_NOTES_LOWQUALITYSOURCE_NOTSELFGRP"/><MsgData id="PROPER_NOTES_CRCERRORS_SELFGRP"/><MsgData id="PROPER_NOTES_CRCERRORS_NOTSELFGRP"/><MsgData id="PROPER_NOTES_WEBASVBR_SELFGRP"/><MsgData id="PROPER_NOTES_WEBASVBR_NOTSELFGRP"/></ReleaseNoteMessages><ReleaseCommentMessages/></SceneGroup><SceneGroup><Name>MYCEL</Name><Abbreviation>MYCEL</Abbreviation><ReleaseGenres><RelGenreData>Psychedelic / Full On</RelGenreData><RelGenreData>Psychedelic / Progressive Psytrance</RelGenreData><RelGenreData>Finnish Psytrance / Suomisaundi</RelGenreData></ReleaseGenres><GroupComment/><ReleaseFormats><RelFMT>CD</RelFMT><RelFMT>Vinyl</RelFMT><RelFMT>Digital</RelFMT></ReleaseFormats><OutputFormats><OutFMT>MP3 VBR</OutFMT><OutFMT>MP3 320</OutFMT></OutputFormats><NFOTemplate>Ripdate ...... : %RIPDATE%
+Artist ....... : %ARTIST%
+Title ........ : %TITLE%
+Label ........ : %LABEL%
+Catalog ...... : %CATALOG%
+Genre ........ : %GENRE%
+Type ......... : %TYPE%
+Source ....... : %SRC%
+Encoder ...... : %ENCODER%
+Quality ...... : %QUALITY%
+Tracks ....... : %TRACKS%
+Length ....... : %TOTALLENGTH%
+Filesize ..... : %SIZE%
+
+Tracklist
+
+%TRACKLIST%
+
+Total Time: %TOTALTIME%
+
+Release Notes
+
+%RELEASENOTES%
+
+-- MYCEL %YEAR% --</NFOTemplate><IncludeCatalogNo>true</IncludeCatalogNo><NFOSettings><WordWrapWidth>50</WordWrapWidth><MaxTitleLength>90</MaxTitleLength><CenteringLength>50</CenteringLength></NFOSettings><GroupSkill>9</GroupSkill><ReleaseNoteMessages><MsgData id="PROPER_NOTES_INVALIDBITRATE_SELFGRP"/><MsgData id="PROPER_NOTES_INVALIDBITRATE_NOTSELFGRP"><RandomMsg>%SRCREL% had a strangely low bitrate, so here&apos;s a proper with no crap like that.</RandomMsg><RandomMsg>Previous release of %SRCNAME% had a weird non-standard bitrate, so this is our proper.</RandomMsg><RandomMsg>%SRCGROUP% has some weird shit going on encoding stuff at %BITRATE%kbps, so this is the proper with the standard VBR bitrate.</RandomMsg></MsgData><MsgData id="PROPER_NOTES_TRACKSKIPS_SELFGRP"><RandomMsg>Our release of previous release of %SRCNAME% had skips in some tracks so here it is again without skips. Truly sorry about such shit but it does happen with physical media.</RandomMsg><RandomMsg>Previous release skipped like mad, so here it is again. Can&apos;t believe shit like this happens to us, we are fucking elites!</RandomMsg></MsgData><MsgData id="PROPER_NOTES_TRACKSKIPS_NOTSELFGRP"><RandomMsg>%SRCREL% had skips in some tracks so here&apos;s a propah.</RandomMsg></MsgData><MsgData id="PROPER_NOTES_MIXED_NO_CUE_SELFGRP"/><MsgData id="PROPER_NOTES_MIXED_NO_CUE_NOTSELFGRP"/><MsgData id="PROPER_NOTES_INCORRECT_DATE_SELFGRP"/><MsgData id="PROPER_NOTES_INCORRECT_DATE_NOTSELFGRP"/><MsgData id="PROPER_NOTES_FAKE_SELFGRP"/><MsgData id="PROPER_NOTES_FAKE_NOTSELFGRP"/><MsgData id="PROPER_NOTES_128KBPS_SELFGRP"/><MsgData id="PROPER_NOTES_128KBPS_NOTSELFGRP"/><MsgData id="PROPER_NOTES_VINYL_320_SELFGRP"/><MsgData id="PROPER_NOTES_VINYL_320_NOTSELFGRP"/><MsgData id="PROPER_NOTES_VINYL_FLAC_SELFGRP"/><MsgData id="PROPER_NOTES_VINYL_FLAC_NOTSELFGRP"/><MsgData id="PROPER_NOTES_LOWQUALITYSOURCE_SELFGRP"/><MsgData id="PROPER_NOTES_LOWQUALITYSOURCE_NOTSELFGRP"/><MsgData id="PROPER_NOTES_CRCERRORS_SELFGRP"/><MsgData id="PROPER_NOTES_CRCERRORS_NOTSELFGRP"/><MsgData id="PROPER_NOTES_WEBASVBR_SELFGRP"/><MsgData id="PROPER_NOTES_WEBASVBR_NOTSELFGRP"/></ReleaseNoteMessages><ReleaseCommentMessages/></SceneGroup><SceneGroup><Name>groov[e]mission</Name><Abbreviation>gEm</Abbreviation><ReleaseGenres><RelGenreData>Psychedelic / Dark psy</RelGenreData><RelGenreData>Psychedelic / Goa Trance</RelGenreData><RelGenreData>Psychedelic / Progressive Psytrance</RelGenreData><RelGenreData>Psychedelic / Full On</RelGenreData><RelGenreData>Finnish Psytrance / Suomisaundi</RelGenreData></ReleaseGenres><GroupComment>Another fine gEm Release</GroupComment><ReleaseFormats><RelFMT>CD</RelFMT><RelFMT>Vinyl</RelFMT><RelFMT>Digital</RelFMT></ReleaseFormats><OutputFormats><OutFMT>MP3 VBR</OutFMT><OutFMT>MP3 320</OutFMT></OutputFormats><NFOTemplate>Ü
+                                            ß          Ü²Ü      Ü
+            ß     Ü    ÜÜÛÜÜ  ßÜÜÜÜ°°    ° ÜÜÜß  ÜÜÛÜÜ  ß Ü°
+             ÜÜÛßß ÜÜÛÛÛÛÛÛÛÛÛÜÜÜ ßßÛÜÜÜÜÛßß ÜÜÛÛÛÛÛÛÛÛÛÜÜ ßßÛÜÜ    ß
+    Ü    ÜÜÛßß ÜÜÛÛÛÛ²²²ÛÛ²²²²²ÛÛÛÛÜÜ ßß ÜÜÛÛÛ²²²²²ÛÛ²²²²ÛÛÛÜÜ ßßÛÜÜ
+      ÜÛßß ÜÜÛÛÛÛ²²°°²²ÛÛ²²°°° °°°²²²Û  ÛÛ²°°°°°°°²²ÛÛ²²°°²²ÛÛÛÛÜÜ ßßÛÜ
+     ß ÜÜÛÛÛÛ²²°°°°°°°°ÛÛ²²°°     °²ÛÝ  ÞÛ°°   °°°²²ÛÛ²°°°°°°°²²ÛÛÛÛÜÜ ß
+    ÜÛÛÛÛ²²°°°  °° °°°ÞÛÛ²²°     °°²ß    ß°°°   °°²²ÛÛÝ°°  ° °°°°²²²ÛÛÛÛÜ
+   ÛÛÛ²°°°°   °°°°°°° ÛÛ²²°°    ÜÜÜÜÛÛÛ²²²ÜÜÜ°   °°²²ÛÛ°°°°°°°  °° °°²²ÛÛÛ
+  ÞÛÛ²° ° ÜÜÛÛÜ °°°° ÞÛÛ²²°  ÜÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛ²²Ü  °²²ÛÛÝ °°°° ÜÛÛÜÜ   °²ÛÛÝ
+  ÛÛ²° ° ÛÛ²°ÜÛÛ °°° ÛÛ²²°° ÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛ² °°²²ÛÛ °°  ÛÛÜ°²ÛÛ  °°²ÛÛ
+ ÞÛÛ²°°° ßÛÛÛÛß °°° ÞÛÛ²²° ÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛ °²²ÛÛÝ °°  ßÛÛÛÛß °° °²ÛÝ
+ ÛÛ²²°° °  ÜÜÜÜ  °° ÛÛÛ²²°ÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛ°²²ÛÛÛ °°° ÜÜÜÜ   °°°°²ÛÛ
+ÞÛÛ²° ÜÜÛÛÛÛÛÛÛÛÛ ° ÛÛ²²° ÛÛÛÛßÛ²ÛÛÛÛÛÛÛÛÛÛÛ²ÛßÛÛÛÛ °²²ÛÛ ° ÛÛÛÛÛÛÛÛÛÜÜ °°²ÛÝ
+ÛÛ²° ÛÛÛ²²²²²²ÛÛÛÛ ÞÛÛ²²° ÛÛÛ  ßÛ²ÛÛÛÛÛÛÛÛÛ²Ûß  ÛÛÛ °²²ÛÛÝ ÛÛÛÛ²²²²²²ÛÛÛ  ²ÛÛ
+ÛÛ° ÛÛ²²°° °°°²ÛÛÛÝÞÛÛ²²°  ÛÛ    ß²²ÛÛÛÛÛ²²ß    ÛÛ  °²²ÛÛÝÞÛÛÛ²°°° °°²²ÛÛ  ²Û
+Û° ÛÛ²²°    °°²²ÛÛÝÛÛ²²°°   ²Ý     Û²ÛÛÛ²Û     ÞÛ   °°²²ÛÛÞÛÛ²²°°    °²²ÛÛ °ÛÝ
+² ÛÛ²²°      °²²ÛÛ ÛÛ²²°°°   ÛÜ     ÛÛÛÛÛ     ÜÛ   °°°²²ÛÛ ÛÛ²²°      °²²ÛÛ ÛÝ
+° ÛÛ²²°     °°²ÛÛÝ Û²²°°°°°   ßÜ   °ÛÛÛÛÛ°   Üß   °°°°°²²Û ÞÛÛ²°°     °²²ÛÛ ÛÛ
+°  ÛÛ²²°   °°²ÛÛÛ ÛÛ²²°° ÜÜ²²ÛÜ ßÜÜÛÛÛÛÛÛÛÜÜß ÜÛ²²ÜÜ °°²²ÛÛ ÛÛÛ²°°   °²²ÛÛ  ÛÛ
+°°  ÛÛ²²°°°²ÛÛÛß ²Û²²° ÜÛÛÛÛÛÛÛÛÜ°ßÛÛÛÛÛÛÛß ÜÛÛÛÛÛÛÛÛÜ °²²Û  ßÛÛÛ²°°°²²ÛÛ  °ÛÛÝ
+° °° ßßÛÛÛÛßß °°°° ÜÜÛÛÛÛÛÛß²ÛÛÛÛÛÜ ßÛÛÛß ÜÛÛÛÛÛ²ßÛÛÛÛÛÛÜÜ °°°  ßßÛÛÛÛßß  °°ÛÛÝ
+ ° °°°      °° ÜÜÛÛÛÛÛÛßß  °°²²ÛÛÛÛÛÜ ß ÜÛÛÛÛÛÛ²°   ßßÛÛÛÛÛÛÜÜ°°°       °°°°²ÛÛ
+°°° ° °°°°°° ÜÛÛ²ÜÛÜÜÜ   Ü   Þ²ÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÝ  Ü   ÜÜÜÜÛ²²ÛÛÜ °°°°°°°°°°°²ÛÛ
+ °°°     ÜÜÛÛÛÛÛÛÛÛßßÛÛÛÛß   °ÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛ°  ßÛÛÛßßßßÛÛÛÛÛÛÛÛÜÜ  °°°  °²ÛÛ
+  °  ÜÜ²²ÛÛÛÛÛßß          Ü²Ü °ßß ÜÜÜÜÜÜÜÜÜ ßß²°             ßßÛÛÛÛÛÛÛÜÜ   °²²Û
+    ²ÛÛÛÛßßß   ÜÜÜÜÜÜÜÜÜÜÜ ß  ÜÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÜ   ÜÜÜÜÜÜÜÜÜÜÜ   ßßßÛÛÛÛÛ °²²²²
+°   ÜÜÜÜÜÛÛÛÛÛÛÛÛßßßßß°°²ÛÛÛ °ÛÛÛ²²°°°    °²²ÛÛÛ °ÛÛÛ²²ßßßßßßÛÛÛÛÛÛÛÛÜÜÛÜÜ  °°²
+   ÛÛÛ²²°°           °°²²²ÛÛ °ÛÛ²²°°        °²²Û °ÛÛ²²°°            °°²²ÛÛÛ  °°
+   ÛÛ²²°°          °°°²²²ÛÛÛ ÜÛÛ²ÜÜÜÜÜÜÜÜÜÜÜÜÜ²ÛÜ ÛÛÛ²²°°            °°²²ÛÛ
+°  ÛÛÛ²ÜÜÜÜÜÜÜÜÛÛÛÛÛßßßßßßÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛßßßßßß²²ÛÛÛÛÛÜÜÜÜÜÜÜÜ²ÛÛÛ  °
+ÛÛÛÛÛÛÛÛÛÛÛÛÛÛ²ß ÜÜÜÜßßßßÜÜ ßÛÛÛÛÛÛÛÛÛ²ÛÛÛÛÛÛß ÜÜÜÜßßßßÜÜ ß²ÛÛÛÛÛÛÛßÛÛÛÛÛÛÛÛÛ²°
+²ÛÛÛÛÛÛÛÛÛÛÛÛ²² ÛÛÛ²°      Û ²ÛÛÛÛÛÛÛÛ² ÜÜ ßÛ ÛÛÛ²° °    Û ²²ÛÛÛÛÛÜ°ÜÛÛÛÛÛÛÛÛ²
+²ÛÛÛÛß°ßÛÛÛÛÛÛÝÞÛÛ²°  ÜÜÜ ß Ü²²ÛÛÛÛÛÛ²²  ÛÛ ÝÞÛÛ²°  ÜÜÜ ß°Ü²ÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛ²²
+²²ßßßß ßßßßßßßß ÛÛÛÛÜÜÜ ßßßßßßß²ßßßß ÜÜÜÛÛß ß ÛÛÛÛÜÜÜ ßßßßßßß²ßßßßßß²ßßßßßßßÛ²
+² ÜÛÛÛÛÛÛÛÛÛÛÛÛÜ ÛÛÜÛÛÛÛÛÛÛÛÛÛÜ ÜÛÛÛÛÛÛÛÛÛÛÛÛÜ ÛÛÛÛÛÛÛÛÛÛÛÛÛÜ ÜÛÛÛ²°Û °²ÛÛÛÜ Û
+° ÛÜÛÛß °  ßÛÛÛÛ ÛÛÛÛß    ßÛÛÛÛ ÛÛÛÛß    ßÛÛÛÛ ÛÛ²²°°   ßÛÛÜÛ ÛÛ²²ß    ßÛÛÛÛ ²
+  ÛÛÛÛ  °   ßßßß ÛÛÛÛ     °ÛÛÛÛ ÛÜÛÛ   Ü  ÛÛÛÛ ÛÛÛ²°     ÛÛÛÛ ÛÛÛ²°Ü²ÛÜ ÛÛÛÛ °
+  ÛÛÛÛ  ²ÛÛÛÛÛÛÛ ÛÛÛÛ ÛÛÜÜÜ²ÛÛ  ÛÛÛÛ  Û   ÛÛÛÛ ÛÛÛÛ°  Ü²ÜÛÛÛÛ ÛÜÛÛ  ßß  ÛÛÛÛ
+° ÛÛÛÛ  ßßß°²²ÛÛ ÛÛÛÛ ßßßßÛÛÛÛÝ ÛÛÛÛ°  þÜ ÛÛÛÛ ÛÛÛÛ    ß ÛÛÛÛ ÛÛÛÛ      ÛÛÛÛ °
+² ÛÛÛ²°     ²ÛßÛ ÛÛÛÛ °    ÛÛÛÛ ÛÛÛÛ     Û²ÛÛÛ ÛÛÛÛ     °²ÛÛÛ ÛÛÛÛÛÜ  ÜÛÛÛÛÛ ²
+Û ÛÛ²²°°   ÜÛÜ Ü ÛÛÛÛ ²    ÛÛÛÛ ²ÛÛ²°°Üþß ²²ÛÛ ÛÛÛßÜ   °°²²ÛÛ  ßÛÛÛÛÛÛÛÛ²Ûß ÜÛ
+Û ßÛÛÛÛÛÛÛÛÛÛÛÛ² ßÛÛÛ Û  Û ²ÛÛÛ ß²²ÛÛÛÛÛÛÛÛÛÛß ßÛÛÛÛÛÛÛÛÛÛÛÛÛ ßÜ ßÛÛÛÛ²Ûß ÜÛß
+ßÛÜÜÜÜÜ   ßßßÛÛÛÛ  Û ÜÛßßÛÜÜÜÜÜ  Ü°ßß         ßÜÜÜÜ    ßßß²ÛÛÛ ÛÛÜÜÜÜÜÜÜÜÛßÛ
+   Ûß Ü        ÛÛÝ ² Û     Ûß Üþ Ü²ÛÛÛÛÛÛÛÛÛÛÛÜ Ûß Üß ßßÛÜ°²ÛÛÝÞÛ   Û      Û
+   Û Û        ÛÛÛ  °      ÜÛ Û   ÛÛÛÛß    ßÛÛÛÛ ß ÛÛÜ   °ÜÜÛÛÛ Û    ²      Û
+   ²  ßßÜÜÜÜßßßß   °     Ûß°Ü ßÜ ÛÛÛÛ   Ü  ÛÛÛ²°°  ÛßÛÛÛÛßßßß Üß    °      ²
+   °                    Û Ü²ÛÛÜ ßÛÛÛÛ²ÛÛÛ     °  ÜÛÛ²Ü  ÜÜÛßßß   ß  °      °
+   °   Ü         ÜÜÜÜÛßßß  ßÛß Ü ÛÛÛÛ°  ß  °  ßßÜ ßÛß  ßßßßßÛÜÜ       ß    °
+                Ûß ÜÜÜÜßßßßÜÜ ßÛ ÛÛÛ²°ßÜÜ  ²²ÛÛ Ûß ÜÜÜÜßßßßÜÜ ßÛ       ÜÜÛßßß
+ ÜÛßßÜ   Ü²Ü   ÜÛ ÛÛÛ²°     °Û Û ÛÛÛ²Ü   ßÛÛÛÛÛ Û ÛÛÛ²°     °Û Û Ü²Ü  Ûß ÜÜßßÜ
+ÛÛß °     ß   ÜÛÝÞÛÛ²° ÜÜÜÜ ß ÜÛ ß²ÛÛÛÛÛÛÛÛÛÛÛß ÝÞÛÛ²° ÜÜÜÜ ß ÜÛÜ ß  ÜÛ ÛÛ
+ÞÛÜ °ÛÜ ÛßßßßßÛßß ÛÛÛÛÜÜÜ ßßßßßßÛ °           Üß  ÛÛÛÛÜÜÜ ßßßßßßÛßßßßßÛ ²ÛÜ
+ ÛÛÛ²°ÛÜÛ ÛÛÛÜ Ü²Ü ÛÛÜÛÛÛÛÛÛÛÛÛÜ ÜÛÛÛÛÛÛÛÛÛÛÛÜ Ü²Ü ÛÛÛÛÛÛÛÛÛÛÛÛÜ ÜÛÛ² Û °ÛÛÛÛÝ
+ ÛÛÛÛÜ ß ÜÛÛÛ²°ÜÛÜÜÛÛÛ²ß   ßÛÛÛÛ ÛÛÛ²ß   ßÛÛÛÛÜÜÛÜ ÛÛÛ²    ß²ÛÛÛ°²ÛÛÛ    °²ÛÛÛ
+ ÛÛÛÛÛÛÜÛÛÛÛÛÛ ÛÛÛ ÛÛÛÛÜÜÜÜÜÜÜÜ  ÛÛÛÛÜÜÜÜÜÜÜÜ  ÛÛÛ ÛÛÛÛÜ²Ü  ÛÛÛÛ ÛÛÛÛÛÜ   ÛÛÛÜ
+ ÛÛÛÛ ßÛß ²ÛÛÛ ÛÛÛ ßÛÛÛÛÛÛÛÛÛÛÛÛ ßÛÛÛÛÛÛÛÛÛÛÛÛ ÛÛÛ ÛÛÛÛ ß   ÛßÛÛ ÛÛÛÛßÛÛÜ ÛÛÛÛ
+ ÛÛÛÛ     ÛÛÛÛ ÛÛÛ °      °°²²ÛÛ    °   °²²ÛÛÛ ÛÛÛ Ûß ß     ÛÛÛÛ ÛÛÛÛ  ßÛÛÛÛÛÛ
+ ÛÛÛ²     ÛÛÛÛ ÛÛÛ ²ÜÜÛ     ²ÛÛÛ ÜÜÜ²     ²ÛÛÛ ÛÛÛ ÛÛÜÛ°    ²ÛÛÛ ÛÛÛÛ    ß²ÛÛÛ
+ Ûß²²°°   ÛÛÛÛ ÛÛÜ ÛÛÛÛÜ    ÜÛÛÛ ²ÛÛÛÜ   °ÜÛÛÛ ÛÛÛ ÛÛÛ²²°  °²²ÛÛ ÛÛÜ²   °°²²ÛÛ
+ ÛÛÛ²Üßß  ÛÛÛß ²ÛÛ ßÛÛÛÛÛÛÛÛÛÛÛÛ ßÛÛÛÛÛÛÛÛÛÛÛÛ ÛÛ² ßÛÛÛÛÛÛÛÛÛÛÛÛ ßÛ²²  ßßÜÛÛÛÛ
+ÞÛÛß°ÜÜÜÜ°Û ÜÜÜ°ÜÜÜÜÜÜÜÜÜ ßßßÛÛÛÛ ÜÜÜÜÜÜ ßßßÛÛÜ  °ÜÜÜÜÜ°Ü ßßßÛÛÛÛ ÜÜÜÜÛÜÜÜ ßÛÛÝ
+ÛÛ  ßß    ²       ßß  Ü ßßßß °²ÛÛÝÞÛß  ßßßÛÜÜ ßÛ °    Ü°ßßßß °²ÛÛÝÞÛ     ßß  ÛÛ
+ßÛÛÜÜß    °      ÜÜÜ Û°     °²ÛÛÛ ß           ß      Û °    °²ÛÛÛ Ûß     ßÜÜÛ²ß
+           ÜÜÜÛÛÛÛÛÛÛÛÛÛÜÜÜÜÛßßß                      ßßÜÜÜÜÛßßß ÜÛÜ         °
+ ÜÜÜÜÜÜÛÛÛÛÛÛÛÛßß                                            ßßÛÛÛÛÛÛÛÛÜÜÜÜÜÜ
+ ²ÛÜÛßßßßßßßßÛÛ                                                 ÛÛßßßßßßßßÛÛÛ²
+ ÛÛÛ ÜÜÜÜÜÜ °ÛÛ                  groov[e]mission                ÛÛ° ÜÜÜÜÜÜ Û²²
+ ÛÛÛ Û ß  Û ²ÛÛ                     presents                    ÛÛ² Û    Û ÛÛ²
+ ÛÛÛ ÛÜÜÜÜÛ ÛÛÛ                                                 ÛÛÛ ÛÜÜ²ÜÛ ÛÛÛ
+ ßÛ²°       ÛÛ²°                                                ²ÛÛ       ÜÛÛÛ
+ ²²ÛÛÛÛÛÛÛÛÛÛÛÛßßßÛÛßßß ß                              ß ßßÛÛßßß²²ßÛÛÛÛÛÛÛÛÛÛÛ
+  °   °           Û                                         Û   °       °
+       Artist ....... %ARTIST%
+       Title .......  %TITLE%
+       Genre ........ %GENRE%
+       Source ....... %SRC%
+       Label ........ %LABEL%
+       Catalog Nr. .. %CATALOG%
+       Release Date . %RELDATE%
+       Tracks ....... %TRACKS%
+       Length ....... %TOTALLENGTH%
+       Quality ...... %QUALITY%
+       Encoder ...... %ENCODER%
+       Size ......... %SIZE%
+                                                 
+ R e le a s e    n o t e s     
+
+       %RELEASENOTES%
+
+ T r a c k l i s t :
+
+       %TRACKLIST%
+
+ Ü ²ÛÛÛÛÛÛÛÛÛÜÜÜÜÜÜÜÜÜÜÜÜÜÜÛ                                   ÜÜÜÛÛÛÛÛÛÛÛÛ²
+   ÛÛ     ²ÛÛ                                                     ÛÛ²     ÛÛ
+   ÜÛ ß   ²²Û  Currently groov[e]mission is looking for talented  Û²²°  ß ÛÜ
+   ²ÛÛÛÛÛÛÛ²Û  rippers  who can  supply quality electronic music  Û²ÛÛÛÛÛÛÛ² Ü
+   °   Û   °Û  (CD&apos;s / vinyl / promos or livesets,  at least you  Û°   Û   °ß²ß
+ÛÛÛ²ÛÛÛÛÛ  ß²  should  be  able  to  order  from  online  stores  Û   ÛÛÛÛÛ²ÛÛÛ
+ÛÛ Ü   ÛÛÜÜÜÛ  *frequently*!) mainly  psychedelic &amp; ambient  but  ÛÜÜÜÛÛ   Ü ÛÛ
+ÛÛß²ß  ²Û   Û  all  other  good   electronic  music  is  welcome ÞÛ   Û²  ß²ßÛÛ
+²ÛÛÛÛÜÛÛÛ ÛßÛ  aswell! If  you think  you can  contribute to the °ÛßÛ ÛÛÛÜÛÛÛÛ²
+°  ßßÛÛÛÛÜÛ Û  legend  don&apos;t  hesitate  to  send  an  email  to:  Û ÛÜÛÛÛÛßß  °
+       ßÛÛÛÛÛ                groovemission@hush.com               ÛÛÛÛÛß
+ ÜÜ     °²ÛÛÝ              °                                   Ü °ÞÛÛ²°     ÜÜ
+ÛÛ     °²ÛÛÛ   Group Notes ²°°                                  þ  ÛÛÛ²°     ÛÛ
+ ßÛÛÜÜÛÛÛßÛÜÛÜÜÜÜÜÜÜÜÜÜÜÜÜÜÛ                                   ÜÜÜÛÜÛßÛÛÛÜÜÛÛß
+    ßß     ßÛß                                                   °Ûß     ßß
+            Û  After more than a half decade we think it is time  Û
+            Û  to change this message. The scene changed so much  Û
+            Û  in the past few years. Many lamers hangin&apos; around  Û
+            ²  sharing scene  releases on  public places such as  ²
+            °  FXP-Pubs, DC++ hubs,  P2P  networks  and  so  on.  °
+            °                                                     °
+            °       WE  DON&apos;T  WANT  OUR  RELEASES  GETTiNG       °
+            °          SPREAD  TO  SUCH  LAME  PLACES!!!          °
+            °                                                     °
+            °  The psytrance scene is kinda small and needs YOUR  °
+            °  SUPPORT. If  you LOVE  this  music  (like we do),  °
+            °  please BUY the music  (like we do)!  Artists work  °
+            °  long &amp; hard on their music.  Please be honest and  °
+            °  support the  artists &amp; labels  to make more great  °
+            °  music in the future too.  Every sold  CD  counts!  °
+            °  Our  releases are  meant  for promotion only - to  °
+            °  give  you  a  sample  of  the   retail   product.  °
+            °                                                     °
+            °  NEVER FORGET - THiS iS NOT A COPY, iT&apos;S JUST MP3!  °
+            °                                                     °
+            °  Furthermore we wanna say thanks to all the people  °
+            ²  who made this  whole thing  happen,  in the past,  °
+            Û  present and future.  And finally, we want to send  Û
+           °²Ý  greetings  to  all our  fellow  friends  within  Þ²°
+           ÞÛÛ  the    scene!   You   know    who    you   are!  ÛÛÝ
+      ÛÛÛÛÛÛÛÛ²                                                 ²ÛÛÛÛÛÛÛÛ
+      ÛÛ  ß  ²Û  MUSiC WORTH LiSTENiNG iS MUSiC WORTH BUYiNG!!  Û²  ß  ÛÛ
+     ÜÛ² ß   ÛÛ                                                 ÛÛ   ß ²ÛÜ
+  ÜÛÛÛÛÛÛÛÛÛÛÛÛ  groov[e]mission - quality &amp; pride since 2ooo   ÛÛÛÛÛÛÛÛÛÛÛÛÜ
+ ÛÛÛÛßßß    Û                                                 ß   Û    ßßßÛÛÛÛ
+ÞÛÛ²      ÜÛÛÛ²ÛÛÛÛÛ   Ü²Ü ALL YOUR PSY ARE BELONG TO US!  ÛÛÛÛÛ²ÛÛÛ       ²ÛÛÝ
+ ÛÛÛ²ÜÜ    ÛÛ Ü   ²ÛÜÜ  ß                                ÜÜÛ²     ÛÛß   ÜÜ²ÛÛÛ
+  ßßÛÛÛÛÛÜÜÛÛß²ß  ²²ßßÛÛÛÜÜÜ                       ÜÜÜÛÛÛßß²²  ß  ÛÛÜÜÛÛÛÛÛßß °
+²ÛÛÛÛÛÛÛÛßß²ÛÛÛÛÜÛÛ²     ßß nfo update : 06/05/2oo7 ßß     ²ÛÛÜÛÛÛÛ²ßß²ÛÛÛÛÛÛÛ²
+ÛÛ     ²Û      ßßßÛÛÛ                                     ÛÛÛßßß      Ûß     ²²
+ÜÛ ß   ²²  ß        ÛÛ  * artwork by cpN of cRo in o4 *  ÛÛ         Ü ÛÛ   °°²Û
+²ÛÛÛÛÛÛÛ²          ßß                                     ßß       ß²ß²ÛÛÛÛÛÛÛÛ</NFOTemplate><IncludeCatalogNo>True</IncludeCatalogNo><NFOSettings><WordWrapWidth>50</WordWrapWidth><MaxTitleLength>90</MaxTitleLength><CenteringLength>50</CenteringLength></NFOSettings><GroupSkill>9</GroupSkill><ReleaseNoteMessages><MsgData id="PROPER_NOTES_INVALIDBITRATE_SELFGRP"/><MsgData id="PROPER_NOTES_INVALIDBITRATE_NOTSELFGRP"/><MsgData id="PROPER_NOTES_TRACKSKIPS_SELFGRP"/><MsgData id="PROPER_NOTES_TRACKSKIPS_NOTSELFGRP"/><MsgData id="PROPER_NOTES_MIXED_NO_CUE_SELFGRP"/><MsgData id="PROPER_NOTES_MIXED_NO_CUE_NOTSELFGRP"/><MsgData id="PROPER_NOTES_INCORRECT_DATE_SELFGRP"/><MsgData id="PROPER_NOTES_INCORRECT_DATE_NOTSELFGRP"/><MsgData id="PROPER_NOTES_FAKE_SELFGRP"/><MsgData id="PROPER_NOTES_FAKE_NOTSELFGRP"/><MsgData id="PROPER_NOTES_128KBPS_SELFGRP"/><MsgData id="PROPER_NOTES_128KBPS_NOTSELFGRP"/><MsgData id="PROPER_NOTES_VINYL_320_SELFGRP"/><MsgData id="PROPER_NOTES_VINYL_320_NOTSELFGRP"/><MsgData id="PROPER_NOTES_VINYL_FLAC_SELFGRP"/><MsgData id="PROPER_NOTES_VINYL_FLAC_NOTSELFGRP"/><MsgData id="PROPER_NOTES_LOWQUALITYSOURCE_SELFGRP"/><MsgData id="PROPER_NOTES_LOWQUALITYSOURCE_NOTSELFGRP"/><MsgData id="PROPER_NOTES_CRCERRORS_SELFGRP"/><MsgData id="PROPER_NOTES_CRCERRORS_NOTSELFGRP"/><MsgData id="PROPER_NOTES_WEBASVBR_SELFGRP"/><MsgData id="PROPER_NOTES_WEBASVBR_NOTSELFGRP"/></ReleaseNoteMessages><ReleaseCommentMessages/></SceneGroup><SceneGroup><Name>Musical Overdose</Name><Abbreviation>MOD</Abbreviation><ReleaseGenres><RelGenreData>Trance / Progressive Trance</RelGenreData><RelGenreData>Trance / Melodic Trance</RelGenreData><RelGenreData>Hard Dance / Hard House</RelGenreData><RelGenreData>Hard Dance / Hard Trance</RelGenreData><RelGenreData>Acid / Acid House</RelGenreData><RelGenreData>Acid / Acid Trance</RelGenreData><RelGenreData>Hard Dance / Hardstyle</RelGenreData><RelGenreData>Breakbeat / Nu skool breaks</RelGenreData><RelGenreData>Breakbeat / Chemical breaks</RelGenreData></ReleaseGenres><GroupComment/><ReleaseFormats><RelFMT>CD</RelFMT><RelFMT>Vinyl</RelFMT><RelFMT>Digital</RelFMT></ReleaseFormats><OutputFormats><OutFMT>MP3 VBR</OutFMT></OutputFormats><NFOTemplate>Musical Over Dose
+              is proud to present
+
+
+     Rls Name   : %RELNAME%
+  
+     Artist     : %ARTIST%
+     Title      : %TITLE%
+
+     Rls Date   : %RELDATE%
+     Street Date: %RIPDATE%
+     Rls Type   : %TYPE%
+     Company    : %LABEL%
+     Genre      : %GENRE%
+     Source     : %SRC%
+
+     Quality    : %QUALITY%
+
+     %TRACKLIST%
+
+     Release Notes
+
+     %RELEASENOTES%
+
+     Enjoy it!
+
+     MOD is currently looking for new people
+     feel free to msg us
+
+     mod@burp.afraid.org</NFOTemplate><IncludeCatalogNo>true</IncludeCatalogNo><NFOSettings><WordWrapWidth>50</WordWrapWidth><MaxTitleLength>90</MaxTitleLength><CenteringLength>50</CenteringLength></NFOSettings><GroupSkill>9</GroupSkill><ReleaseNoteMessages/><ReleaseCommentMessages/></SceneGroup><SceneGroup><Name>We Rock The Web</Name><Abbreviation>WTW</Abbreviation><ReleaseGenres><RelGenreData>Trance / Progressive Trance</RelGenreData><RelGenreData>Trance / Melodic Trance</RelGenreData><RelGenreData>Trance / Tech Trance</RelGenreData><RelGenreData>Trance / Uplifting Trance</RelGenreData><RelGenreData>Finnish Psytrance / Suomisaundi</RelGenreData></ReleaseGenres><GroupComment/><ReleaseFormats><RelFMT>Digital</RelFMT></ReleaseFormats><OutputFormats><OutFMT>MP3 320</OutFMT></OutputFormats><NFOTemplate>Artist(s) .........:: %ARTIST%
+Title .............:: %TITLE%
+
+Genre .............:: %GENRE%
+Record Label ......:: %LABEL%
+Catalogue Number ..:: %CATALOG%
+
+Source ............:: %SRC%
+Quality ...........:: %QUALITY%
+Duration ..........:: %TOTALHMS%
+Size...............:: %SIZE%
+Release Date ......:: %RELDATE%
+
+Tracklist
+
+%TRACKLIST%
+
+Release Notes
+
+%RELEASENOTES%</NFOTemplate><IncludeCatalogNo>false</IncludeCatalogNo><NFOSettings><WordWrapWidth>50</WordWrapWidth><MaxTitleLength>90</MaxTitleLength><CenteringLength>50</CenteringLength></NFOSettings><GroupSkill>9</GroupSkill><ReleaseNoteMessages/><ReleaseCommentMessages/></SceneGroup><SceneGroup><Name>BitHack</Name><Abbreviation>BiTHACK</Abbreviation><ReleaseGenres><RelGenreData>Trance / Progressive Trance</RelGenreData><RelGenreData>Trance / Melodic Trance</RelGenreData><RelGenreData>Trance / Tech Trance</RelGenreData><RelGenreData>Hard Dance / Hard House</RelGenreData><RelGenreData>Hard Dance / Hardstyle</RelGenreData><RelGenreData>Hardcore / Gabber</RelGenreData><RelGenreData>Hardcore / Speedcore</RelGenreData><RelGenreData>Psychedelic / Dark psy</RelGenreData><RelGenreData>Breakbeat / Nu skool breaks</RelGenreData></ReleaseGenres><GroupComment/><ReleaseFormats><RelFMT>CD</RelFMT><RelFMT>Digital</RelFMT></ReleaseFormats><OutputFormats><OutFMT>FLAC HIGH</OutFMT><OutFMT>FLAC LOW</OutFMT></OutputFormats><NFOTemplate>Artist..................... %ARTIST%
+Title...................... %TITLE%
+
+Genre ..................... %GENRE%
+Label ..................... %LABEL%
+Catalogue Number .......... %CATALOG%
+
+Source .................... %SRC%
+Encoder / Quality ......... %ENCODER% / %QUALITY%
+Duration .................. %TOTALHMS%  (%SIZE%)
+Release Date .............. %RELDATE%
+
+Tracklist
+
+%TRACKLIST%
+
+Release Notes
+
+%RELEASENOTES%
+
+Greets
+
+%GREETS%</NFOTemplate><IncludeCatalogNo>False</IncludeCatalogNo><NFOSettings><WordWrapWidth>50</WordWrapWidth><MaxTitleLength>90</MaxTitleLength><CenteringLength>50</CenteringLength></NFOSettings><GroupSkill>9</GroupSkill><ReleaseNoteMessages/><ReleaseCommentMessages/></SceneGroup><SceneGroup><Name>Give A Fuck</Name><Abbreviation>GAF</Abbreviation><ReleaseGenres><RelGenreData>Trance / Melodic Trance</RelGenreData><RelGenreData>Trance / Progressive Trance</RelGenreData><RelGenreData>Hard Dance / Hard House</RelGenreData><RelGenreData>Hard Dance / Hard Trance</RelGenreData></ReleaseGenres><GroupComment/><ReleaseFormats><RelFMT>Digital</RelFMT></ReleaseFormats><OutputFormats><OutFMT>FLAC HIGH</OutFMT><OutFMT>FLAC LOW</OutFMT></OutputFormats><NFOTemplate>Give A Fuck Proudly   P r e s e n t s
+
+iNFO
+
+RELEASE..:: %RELNAME%
+ARTiST ..:: %ARTIST%
+TiTLE ...:: %TITLE%
+
+LABEL ...:: %LABEL%
+CAT.NO ..:: %CATALOG%
+GENRE ...:: %GENRE%
+
+ENCODER..:: %ENCODER%
+SOURCE ..:: %SRC%
+
+QUALiTY .:: %QUALITY%
+TRACKs...:: %TRACKS%
+
+RLS.DATE.:: %RIPDATE%
+STR.DATE.:: %RELDATE%
+SiZE ....:: %SIZE%
+
+YEAR.....:: %YEAR%
+RiPPER...:: GAF
+
+NOTES ...:: GAF = The New BLING BLING
+
+NOTES
+
+Like = Buy What We Did
+Don&apos;t steal Our Releases PS
+
+EnJOY
+
+TRACKS
+
+%TRACKLIST%
+
+%SIZE%
+%TOTALLENGTH% min
+
+GREETS
+
+%GREETS%</NFOTemplate><IncludeCatalogNo>False</IncludeCatalogNo><NFOSettings><WordWrapWidth>50</WordWrapWidth><MaxTitleLength>90</MaxTitleLength><CenteringLength>50</CenteringLength></NFOSettings><GroupSkill>9</GroupSkill><ReleaseCommentMessages/><ReleaseNoteMessages/></SceneGroup><SceneGroup><Name>UKHx</Name><Abbreviation>UKHx</Abbreviation><ReleaseGenres><RelGenreData>Trance / Progressive Trance</RelGenreData><RelGenreData>Trance / Melodic Trance</RelGenreData><RelGenreData>Hard Dance / Hard House</RelGenreData><RelGenreData>Trance / Tech Trance</RelGenreData><RelGenreData>Breakbeat / Big Beat</RelGenreData><RelGenreData>Breakbeat / Nu skool breaks</RelGenreData></ReleaseGenres><GroupComment/><ReleaseFormats><RelFMT>CD</RelFMT><RelFMT>Digital</RelFMT></ReleaseFormats><OutputFormats><OutFMT>MP3 320</OutFMT></OutputFormats><NFOTemplate>Artist(s) .........:: %ARTIST%
+Title .............:: %TITLE%
+
+Genre .............:: %GENRE%
+Record Label ......:: %LABEL%
+Catalogue Number ..:: %CATALOG%
+
+Source ............:: %SRC%
+Quality ...........:: %QUALITY%
+Duration ..........:: %TOTALHMS% (%SIZE%)
+Release Date ......:: %RELDATE%
+
+Tracklist
+
+%TRACKLIST%
+
+Release Notes
+
+%RELEASENOTES%
+
+Greetingz to these grps:
+
+%GREETS%</NFOTemplate><IncludeCatalogNo>False</IncludeCatalogNo><NFOSettings><WordWrapWidth>50</WordWrapWidth><MaxTitleLength>90</MaxTitleLength><CenteringLength>50</CenteringLength></NFOSettings><GroupSkill>10</GroupSkill><ReleaseNoteMessages/><ReleaseCommentMessages/></SceneGroup><SceneGroup><Name>Spugedelik Euphoria</Name><Abbreviation>SPG</Abbreviation><ReleaseGenres><RelGenreData>Finnish Psytrance / Suomisaundi</RelGenreData></ReleaseGenres><GroupComment>Spugedelik Euphoria - Mega Spugedelik!</GroupComment><ReleaseFormats><RelFMT>CD</RelFMT><RelFMT>Vinyl</RelFMT><RelFMT>Digital</RelFMT></ReleaseFormats><OutputFormats><OutFMT>MP3 VBR</OutFMT><OutFMT>MP3 320</OutFMT><OutFMT>MP3 192</OutFMT></OutputFormats><NFOTemplate>-- Spugedelik Euphoria presents -- 
+
+Artist.....: %ARTIST%
+Album......: %TITLE%
+Type.......: %TYPE%
+Genre......: %GENRE%
+Label......: %LABEL%
+CatalogNr..: %CATALOG%
+Url........: %LABELURL%
+Rel.date...: %RIPDATE%
+Str.date...: %RELDATE%
+Source.....: %SRC%
+Encoder....: %ENCODER%
+Quality....: %QUALITY%
+Tracks.....: %TRACKS%
+Size.......: %SIZE%
+Length.....: %TOTALLENGTH%
+
+Tracklist
+
+%TRACKLIST%
+
+Total Time: %TOTALTIME%
+
+Release Notes
+
+%RELEASENOTES%
+ _________________________
+//                       \\
+\\  Spugedelik Euphoria  //
+// Bringing you the best \\
+\\ in Finnish psytrance  //
+ \_______________________/</NFOTemplate><IncludeCatalogNo>False</IncludeCatalogNo><NFOSettings><WordWrapWidth>50</WordWrapWidth><MaxTitleLength>90</MaxTitleLength><CenteringLength>50</CenteringLength></NFOSettings><GroupSkill>4</GroupSkill><ReleaseNoteMessages><MsgData id="PROPER_NOTES_INVALIDBITRATE_SELFGRP"/><MsgData id="PROPER_NOTES_INVALIDBITRATE_NOTSELFGRP"/><MsgData id="PROPER_NOTES_TRACKSKIPS_SELFGRP"/><MsgData id="PROPER_NOTES_TRACKSKIPS_NOTSELFGRP"><RandomMsg>Ugh, skipping tracks from the release by %SRCGROUP% release so here is the proper.</RandomMsg><RandomMsg>Vittu perkele! %SRCGROUP% had some skipping tracks in their release of %SRCREL% so here is the shit again with no skips! Jumalauta!</RandomMsg><RandomMsg>Haistakaa %SRCGROUP% mursut paska! Skippi shittia! Tassa on vittu properia, ja paskat siita että puhutaanko enklantia vai ei, me ollaan suamest ja suamee puhutaa sattana!</RandomMsg><RandomMsg>Nyt jumankauta %SRCGROUP% get your act together. You keep releasing this skippy dippy shit and we wil find you and explode your brain with sausages. Here is the propah.</RandomMsg></MsgData><MsgData id="PROPER_NOTES_MIXED_NO_CUE_SELFGRP"/><MsgData id="PROPER_NOTES_MIXED_NO_CUE_NOTSELFGRP"/><MsgData id="PROPER_NOTES_INCORRECT_DATE_SELFGRP"/><MsgData id="PROPER_NOTES_INCORRECT_DATE_NOTSELFGRP"/><MsgData id="PROPER_NOTES_FAKE_SELFGRP"/><MsgData id="PROPER_NOTES_FAKE_NOTSELFGRP"/><MsgData id="PROPER_NOTES_128KBPS_SELFGRP"/><MsgData id="PROPER_NOTES_128KBPS_NOTSELFGRP"/><MsgData id="PROPER_NOTES_VINYL_320_SELFGRP"/><MsgData id="PROPER_NOTES_VINYL_320_NOTSELFGRP"/><MsgData id="PROPER_NOTES_VINYL_FLAC_SELFGRP"/><MsgData id="PROPER_NOTES_VINYL_FLAC_NOTSELFGRP"/><MsgData id="PROPER_NOTES_LOWQUALITYSOURCE_SELFGRP"/><MsgData id="PROPER_NOTES_LOWQUALITYSOURCE_NOTSELFGRP"/><MsgData id="PROPER_NOTES_CRCERRORS_SELFGRP"/><MsgData id="PROPER_NOTES_CRCERRORS_NOTSELFGRP"/><MsgData id="PROPER_NOTES_WEBASVBR_SELFGRP"/><MsgData id="PROPER_NOTES_WEBASVBR_NOTSELFGRP"/></ReleaseNoteMessages><ReleaseCommentMessages/></SceneGroup><SceneGroup><Name>WAV</Name><Abbreviation>WAV</Abbreviation><ReleaseGenres><RelGenreData>Trance / Melodic Trance</RelGenreData><RelGenreData>Trance / Progressive Trance</RelGenreData><RelGenreData>Trance / Tech Trance</RelGenreData></ReleaseGenres><GroupComment/><ReleaseFormats><RelFMT>Digital</RelFMT></ReleaseFormats><OutputFormats><OutFMT>MP3 320</OutFMT></OutputFormats><NFOTemplate>Artist(s) .........:: %ARTIST%
+Title .............:: %TITLE%
+
+Genre .............:: %GENRE%
+Record Label ......:: %LABEL%
+Catalogue Number ..:: %CATALOG%
+
+Source ............:: %SRC%
+Quality ...........:: %QUALITY%
+Duration ..........:: %TOTALHMS% (%SIZE%)
+Release Date ......:: %RELDATE%
+
+Tracklist
+
+%TRACKLIST%
+
+Release Notes
+
+%RELEASENOTES%</NFOTemplate><IncludeCatalogNo>False</IncludeCatalogNo><NFOSettings><WordWrapWidth>50</WordWrapWidth><MaxTitleLength>90</MaxTitleLength><CenteringLength>50</CenteringLength></NFOSettings><GroupSkill>9</GroupSkill><ReleaseCommentMessages/><ReleaseNoteMessages/></SceneGroup><SceneGroup><Name>ASOT</Name><Abbreviation>ASOT</Abbreviation><ReleaseGenres><RelGenreData>Trance / Melodic Trance</RelGenreData><RelGenreData>Trance / Progressive Trance</RelGenreData></ReleaseGenres><GroupComment/><ReleaseFormats><RelFMT>CD</RelFMT><RelFMT>Digital</RelFMT></ReleaseFormats><OutputFormats><OutFMT>MP3 320</OutFMT></OutputFormats><NFOTemplate>Artist(s) .........:: %ARTIST%
+Title .............:: %TITLE%
+
+Genre .............:: %GENRE%
+Record Label ......:: %LABEL%
+Catalogue Number ..:: %CATALOG%
+
+Source ............:: %SRC%
+Quality ...........:: %QUALITY%
+Duration ..........:: %TOTALHMS% (%SIZE%)
+Release Date ......:: %RELDATE%
+
+Tracklist
+
+%TRACKLIST%
+
+Release Notes
+
+%RELEASENOTES%</NFOTemplate><IncludeCatalogNo>False</IncludeCatalogNo><NFOSettings><WordWrapWidth>50</WordWrapWidth><MaxTitleLength>90</MaxTitleLength><CenteringLength>50</CenteringLength></NFOSettings><GroupSkill>6</GroupSkill><ReleaseCommentMessages/><ReleaseNoteMessages/></SceneGroup><SceneGroup><Name>MiNiMAL</Name><Abbreviation>MiNiMAL</Abbreviation><ReleaseGenres><RelGenreData>Trance / Progressive Trance</RelGenreData><RelGenreData>Trance / Melodic Trance</RelGenreData><RelGenreData>Trance / Tech Trance</RelGenreData></ReleaseGenres><GroupComment/><ReleaseFormats><RelFMT>CD</RelFMT><RelFMT>Digital</RelFMT></ReleaseFormats><OutputFormats><OutFMT>FLAC HIGH</OutFMT></OutputFormats><NFOTemplate>iNFO
+
+ARTiST..: %ARTIST%
+TiTLE...: %TITLE%
+
+LABEL...: %LABEL%
+CAT#....: %CATALOG%
+GENRE...: %GENRE%
+
+RLS DATE: %RELDATE%
+PRE DATE: %RIPDATE%
+
+SOURCE..: %SRC%
+ENCODER.: %ENCODER%
+QUALiTY.: %QUALITY%
+
+SiZE....: %SIZE%
+TRACKS..: %TRACKS%
+
+TRACKS
+
+%TRACKLIST%
+
+Total time: %TOTALTIME%
+
+NOTES
+
+%RELEASENOTES%
+
+
+ROUP
+
+MiNiMAL release in lossless format. We believe
+quality music should be heard in a quality format,
+and with that in mind we bring you this great release
+
+&quot;Live for Lossless</NFOTemplate><IncludeCatalogNo>False</IncludeCatalogNo><NFOSettings><WordWrapWidth>50</WordWrapWidth><MaxTitleLength>90</MaxTitleLength><CenteringLength>50</CenteringLength></NFOSettings><GroupSkill>8</GroupSkill><ReleaseCommentMessages/><ReleaseNoteMessages/></SceneGroup><SceneGroup><Name>FLACFTW</Name><Abbreviation>FLACFTW</Abbreviation><ReleaseGenres><RelGenreData>Trance / Progressive Trance</RelGenreData><RelGenreData>Trance / Melodic Trance</RelGenreData><RelGenreData>Trance / Tech Trance</RelGenreData></ReleaseGenres><GroupComment/><ReleaseFormats><RelFMT>CD</RelFMT><RelFMT>Digital</RelFMT></ReleaseFormats><OutputFormats><OutFMT>FLAC HIGH</OutFMT><OutFMT>WAVPACK</OutFMT><OutFMT>WAV</OutFMT></OutputFormats><NFOTemplate>Artist....: %ARTIST%
+Title.....: %TITLE%
+Label.....: %LABEL%
+Cat. No...: %CATALOG%
+Quality...: %QUALITY%
+Codec.....: %ENCODER%
+Date......: %RIPDATE%
+Source....: %SRC%
+Genre.....: %GENRE%
+Size......: %SIZE%
+
+
+Tracklist:
+
+%TRACKLIST%
+
+Notes:
+
+%RELEASENOTES%
+
+FLAC For The Win!
+
+Greets to %GREETS%</NFOTemplate><IncludeCatalogNo>False</IncludeCatalogNo><NFOSettings><WordWrapWidth>50</WordWrapWidth><MaxTitleLength>90</MaxTitleLength><CenteringLength>50</CenteringLength></NFOSettings><GroupSkill>8</GroupSkill><ReleaseCommentMessages/><ReleaseNoteMessages/></SceneGroup><SceneGroup><Name>Finski DigiTrax</Name><Abbreviation>FDT</Abbreviation><ReleaseGenres><RelGenreData>Finnish Psytrance / Suomisaundi</RelGenreData></ReleaseGenres><GroupComment/><ReleaseFormats><RelFMT>Vinyl</RelFMT><RelFMT>Digital</RelFMT></ReleaseFormats><OutputFormats><OutFMT>MP3 320</OutFMT><OutFMT>FLAC HIGH</OutFMT></OutputFormats><NFOTemplate>°±²ÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛ²±°
+ °±±²ÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛ²±°
+°±²Û                                                                      Û²±°  
+°±²Û                     ú Finski Digi Trax ú                              Û²°
+°±²Û                     þþþþþþþþþþþþþþþþþþþþ                              Û²°
+°±²Û                                                                       Û²°
+°±²Û   °±²ÛÛÛ²±°°                                        °±²ÛÛÛ²±°°        Û²°  
+°±²Û  °±²ÛÛÛÛÛ²±°  ÛÛÛÛÛÛÛÛÛÛ ÛÛÛÛÛÛÛÛÛ   ÛÛÛÛÛÛÛÛÛ     °±²ÛÛÛÛÛ²±°        Û²°  
+°±²Û   °±²ÛÛÛ²±°   ÛÛÛÛÛÛÛÛÛÛ ÛÛÛÛ  ±ÛÛÛ  ÛÛÛÛÛÛÛÛÛ      °±²ÛÛÛ²±°         Û²° 
+°±²Û    °±²Û²±°    ÛÛÛÛ       ÛÛÛÛ   ÛÛÛ     ÛÛÛ          °±²Û²±°          Û²
+°±²Û     °±²±°     ÛÛÛÛÛÛÛÛ   ÛÛÛÛ   ÛÛÛ     ÛÛÛ           °±²±°           Û²° 
+°±²Û      °±°      ÛÛÛÛÛÛÛ    ÛÛÛÛ   ÛÛÛ     ÛÛÛ            °±°            Û²°
+°±²Û       °       ÛÛÛÛ       ÛÛÛÛ  ²ÛÛÛ     ÛÛÛ             °             Û²°  
+°±²Û               ÛÛÛÛ       ÛÛÛÛÛÛÛÛÛ      ÛÛ                            Û²°
+°±²Û                                                                       Û²°  
+°±²Û                                                                       Û²°  
+°±²Û                          P r e s e n t s                              Û²°  
+°±²Û                                                                       Û²°  
+°±²Û  ARTiST....: %ARTIST%                                                 Û²°  
+°±²Û  TiTLE.....: %TITLE%                                                  Û²°  
+°±²Û  LABEL.....: %LABEL%                                                  Û²°  
+°±²Û  CAT.NO....: %CATALOG%                                                Û²°  
+°±²Û  TYPE......: %TYPE%                                                   Û²°  
+°±²Û  QUALiTY...: %QUALITY%                                                Û²°  
+°±²Û  SiZE......: %SIZE%                                                   Û²°  
+°±²Û  SOURCE....: %SRC%                                                    Û²°  
+°±²Û  GENRE.....: %MAINGENRE%                                              Û²°  
+°±²Û  URL.......: %LABELURL%                                               Û²° 
+°±²Û  ENCODER...: %ENCODER%                                                Û²°  
+°±²Û  TRACKS....: %TRACKS%                                                 Û²°  
+°±²Û  LENGTH....: %TOTALLENGTH%                                            Û²°  
+°±²Û                                                                       Û²°  
+°±²Û                                                                       Û²°  
+°±²ÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛþú TRACKLiST úþÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛ²° 
+°±²Û                                                                       Û²°  
+°±²Û  %TRACKLIST%                                                          Û²°  
+°±²Û                                                                       Û²°  
+°±²ÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛþú Release Notes úþÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛ²°
+°±²Û                                                                       Û²° 
+°±²Û  %RELEASENOTES%                                                       Û²°  
+°±²Û                                                                       Û²°  
+°±²ÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛþúGROUP iNFO úþÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛ²°  
+°±²Û                                                                       Û²° 
+°±²Û  FiNSKi DiGiTrax is a scene group releasing Finnish psytrance         Û²°  
+°±²Û  We do not release any other genres so please fuck off if you are     Û²°  
+°±²Û  a fag. KTHXBYE!                                                      Û²°  
+°±²Û                                                                       Û²°
+°±²ÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛþúGReeTZ úþÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛ²°
+°±²Û                                                                       Û²°
+°±²Û  Greets fly out to: %GREETS%                                          Û²°
+°±²Û                                                                       Û²°  
+ °±±²ÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛ²±°
+   °±²ÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛ²±°</NFOTemplate><IncludeCatalogNo>False</IncludeCatalogNo><NFOSettings><WordWrapWidth>67</WordWrapWidth><MaxTitleLength>90</MaxTitleLength><CenteringLength>50</CenteringLength></NFOSettings><GroupSkill>4</GroupSkill><ReleaseCommentMessages/><ReleaseNoteMessages/></SceneGroup><SceneGroup><Name>USF</Name><Abbreviation>USF</Abbreviation><ReleaseGenres><RelGenreData>Trance / Progressive Trance</RelGenreData><RelGenreData>Trance / Melodic Trance</RelGenreData><RelGenreData>Trance / Tech Trance</RelGenreData><RelGenreData>House / Disco House</RelGenreData><RelGenreData>House / French House</RelGenreData><RelGenreData>House / Electro House</RelGenreData><RelGenreData>Breakbeat / Big Beat</RelGenreData><RelGenreData>Breakbeat / Chemical breaks</RelGenreData><RelGenreData>Breakbeat / Nu skool breaks</RelGenreData></ReleaseGenres><GroupComment/><ReleaseFormats><RelFMT>CD</RelFMT><RelFMT>Digital</RelFMT></ReleaseFormats><OutputFormats><OutFMT>MP3 VBR</OutFMT><OutFMT>MP3 320</OutFMT></OutputFormats><NFOTemplate>Artist.....: %ARTIST%
+Title......: %TITLE%
+Label......: %LABEL%
+Catalogue :: %CATALOG%
+Genre......: %GENRE%
+Ripped on..: %RIPDATE%
+Quality....: %QUALITY%
+Size.......: %SIZE%
+Playtime...: %TOTALLENGTH%
+Encoder....: %ENCODER%
+
+%TRACKLIST%
+
+Release Notes:
+
+%RELEASENOTES%
+
+Greets:
+
+%GREETS%</NFOTemplate><IncludeCatalogNo>False</IncludeCatalogNo><NFOSettings><WordWrapWidth>50</WordWrapWidth><MaxTitleLength>90</MaxTitleLength><CenteringLength>50</CenteringLength></NFOSettings><GroupSkill>9</GroupSkill><ReleaseCommentMessages/><ReleaseNoteMessages/></SceneGroup><SceneGroup><Name>QMI</Name><Abbreviation>QMI</Abbreviation><ReleaseGenres><RelGenreData>Trance / Melodic Trance</RelGenreData><RelGenreData>Hardcore / Gabber</RelGenreData><RelGenreData>Hardcore / Speedcore</RelGenreData><RelGenreData>Trance / Tech Trance</RelGenreData><RelGenreData>Acid / Acid House</RelGenreData></ReleaseGenres><GroupComment/><ReleaseFormats><RelFMT>CD</RelFMT><RelFMT>Vinyl</RelFMT><RelFMT>Digital</RelFMT></ReleaseFormats><OutputFormats><OutFMT>MP3 VBR</OutFMT></OutputFormats><NFOTemplate>Artist...: %ARTIST%
+Title....: %TITLE%
+Label....: %LABEL% / %CATALOG%
+Genre....: %GENRE%
+Quality..: %QUALITY%
+Source...: %SRC%
+Ripdate..: %RIPDATE%
+Encoder..: %ENCODER%
+Tracks...: %TRACKS%
+Size.....: %SIZE%
+
+Tracklist
+
+%TRACKLIST%
+
+Notes:
+
+%RELEASENOTES%</NFOTemplate><IncludeCatalogNo>False</IncludeCatalogNo><NFOSettings><WordWrapWidth>50</WordWrapWidth><MaxTitleLength>90</MaxTitleLength><CenteringLength>50</CenteringLength></NFOSettings><GroupSkill>9</GroupSkill><ReleaseCommentMessages/><ReleaseNoteMessages/></SceneGroup><SceneGroup><Name>Electronic Sound Transformers</Name><Abbreviation>eST</Abbreviation><ReleaseGenres><RelGenreData>Trance / Melodic Trance</RelGenreData><RelGenreData>Trance / Progressive Trance</RelGenreData><RelGenreData>Trance / Tech Trance</RelGenreData><RelGenreData>Hard Dance / Hard House</RelGenreData><RelGenreData>House / Disco House</RelGenreData><RelGenreData>Hardcore / Nustyle Hardcore</RelGenreData><RelGenreData>Hardcore / Gabber</RelGenreData></ReleaseGenres><GroupComment/><ReleaseFormats><RelFMT>CD</RelFMT><RelFMT>Vinyl</RelFMT><RelFMT>Digital</RelFMT></ReleaseFormats><OutputFormats><OutFMT>MP3 VBR</OutFMT><OutFMT>MP3 320</OutFMT></OutputFormats><NFOTemplate>electronic Sound Transformers
+
+Presents
+
+Artist  :   %ARTIST%
+Album   :   %TITLE%
+Year    :   %YEAR%
+Date    :   %RIPDATE%
+Source  :   %SRC%
+Ripper  :   Team eST
+Genre   :   %GENRE%
+Label   :   %LABEL%
+Cat.Nr  :   %CATALOG%
+Url     :   %LABELURL%
+Encoder :   %ENCODER%
+Bitrate :   %QUALITY%
+Size    :   %SIZE%
+Runtime :   %TOTALTIME%
+
+Release Notes
+
+%RELEASENOTES%
+
+Tracklist
+
+%TRACKLIST%
+
+Total: %TOTALTIME%
+
+Group Notes
+
+We are only about to give you the best in electronic dance music  If you
+like this release,please go and buy it like we did  Support the artists
+Currently we are searching legit affilsites, .se .nl not needed 100Mbit
+Contact us: est78mail.ru
+
+Greetz fly out to %GREETS%
+
+team  eST</NFOTemplate><IncludeCatalogNo>False</IncludeCatalogNo><NFOSettings><WordWrapWidth>50</WordWrapWidth><MaxTitleLength>90</MaxTitleLength><CenteringLength>50</CenteringLength></NFOSettings><GroupSkill>9</GroupSkill><ReleaseCommentMessages/><ReleaseNoteMessages/></SceneGroup><SceneGroup><Name>WAVE</Name><Abbreviation>WAVE</Abbreviation><ReleaseGenres><RelGenreData>Trance / Progressive Trance</RelGenreData><RelGenreData>Trance / Melodic Trance</RelGenreData><RelGenreData>Trance / Tech Trance</RelGenreData><RelGenreData>Trance / Uplifting Trance</RelGenreData><RelGenreData>Trance / Epic Trance</RelGenreData><RelGenreData>Hard Dance / Hard House</RelGenreData><RelGenreData>Breakbeat / Big Beat</RelGenreData><RelGenreData>Acid / Acid House</RelGenreData></ReleaseGenres><GroupComment/><ReleaseFormats><RelFMT>CD</RelFMT><RelFMT>Digital</RelFMT></ReleaseFormats><OutputFormats><OutFMT>MP3 320</OutFMT><OutFMT>FLAC HIGH</OutFMT></OutputFormats><IncludeCatalogNo>False</IncludeCatalogNo><NFOTemplate>°°°
+                             °°°°°°°°°    °°±±±°°             °°
+ °°°°°°°                  °°°±±±±±±±±±°° °±±²²²±±°          °°±±°
+°±±±±±±±°               °°±±±²²²²²²²²²±±°±²²±±±²²±°        °±±²²±°°
+±²²²²²²²±°            °°±±²²²±±±±±±±±±²²±²±±°°°±±²±°      °±²²±±²±±°°°°°°
+²±±±±±±±²±°    °°°°° °±±²²±±±°°°°°°°°°±±²±°°   °°±²±°    °±²±±°°±²²±±±±±±°°
+±°°°°°°°±²±° °°±±±±±°±²²±±°°°  ÜÜÜÜÜ  °°±° ÜÛÛÛÜ °±²±°  °±²±°°  °±±²²²²²²±±°°
+°  ÜÜÜÜ °±²±°±±²²²²²±²±±°° ÜÜÛÛÛÛÛÛÛÛÛÜ ° ÜÛÛÛÛÛÜ °±²±°°±²±° ÜÛÛ °°±±±±±±²²±±°
+ÜÛÛÛÛÛÛÛ °±²±²²±±±±±²±°° ÜÛÛÛßß     ßÛÛÛ ° ÛÛÛ ÛÛÛ °±²±±²±° ÜÛÛÛÛÜ °°°°°°±±²²±°
+ßÛÛÛß ßÛÛ °±²±±°°°°°±° ÜÛÛßß °°°°°°°° ßÛÛÜ  Û  ßÛÛÜ °±²±²±° ÛÛ ÛÛÛ °     °°±±²±
+° ßß ° ÛÛ °±±°° ÜÜÜ °° ÛÛÛÜ  °°±±±±±±°° ÛÛÜ  °° ÛÛÛ °±²²±° ÛÛÛ  ß  ÜÛÛÛÛÛÜ °°±²
+±°°°° ÛÛ °±±° ÜÛÛÛßÛÜ ° ßÛÛÛÛÜ °±²²²²±±° ÛÛÜ °° ÛÛÛ °±²±° ÛÛÛ °  ÜÛÛßzfrßÛÛÜ °±
+²±±° ÛÛ °±²±° ßÛÛ  ßÛÛ °° ßßÛ °°°°°±±²²±° ÛÛ °° ÛÛÛÛ °±±° ÛÛÛ ° ÛÛß °°°°° ßÛÛ °
+²±° ÛÛ °±²±²±°°  °° ÛÛ °±°°° °     °°±²²±°ßÛÛ °  ÛÛÛ °±° ÛÛÛÛ  ÛÛß  Ü °±±°° ÛÛ
+±° ÛÛß °±±°±±±±°°° ÜÛÛ °±° ÜÜÜÛÛÛÛÛÜ °±²±° ÛÛÛ ° ÛÛÛ °±° ÛÛÛ  ÛÛß  ÜÛÜ °±±° ßÛÛ
+° ÛÛÛ °±±° °°±²±° ÜÛÛ °° ÜÛÛÛÛÛÛßßÛÛÛ °±±° ÛÛÛ °° ÛÛÛ °° ÛÛÛ  ÛÛ  ÛÛÛÛß °°° ÜÛÛ
+ ÜÛÛß °±° ÛÜ °±° ÜÛÛß  ÜÛÛÛß    ° ÜÛÛÛ °±° ÛÛÛ °° ÛÛÛ °° ÛÛ  ÛÛß ° ÛÛÛÜ    ÜÛÛ
+ ÛÛÛ °±° ÜÛß °° ÜÛÛß  ÜÛÛß °°°°°±° ßÛÛß ° ÛÛÛ °±°  ÛÛÛ  ÛÛÛ  ÛÛ °±° ßßÛÛÛÛÛÛß °
+° ÛÛÜ °° ÛÛ °° ÜÛÛß ° ÛÛÛ °°°±±±±±°°  °° ÛÛÛ °±²±° ÛÛÛ  ÛÛ ° ÛÛÜ °±°°°      °°±
+±° ÛÛÜ  ÜÛÛ   ÛÛÛß °±° ÛÛÛÜ  °°°°°°°°°  ÛÛÛ °±²±²±° ÛÛ ÛÛ °° ßÛÛ °°°±± ÜÛÛÜÜ °±
+²±° ßÛÛÛÛÛÛÛÛÛÛÛß °±²±° ßÛÛÛÛÜ       ÜÛÛÛÛ °±²±±²±° ßÛÛÛ °±±°° ÛÛÜ  °° ß ÛÛÛÛ °
+±²±°°   ßßßßß   °°±²±²±°°  ßÛÛÛÛÛÛÛÛÛÛÛÛ  °±²±°°±²±° Ûß °±²²±±° ßÛÛÛÜÜÜÜÛÛÛß °±
+°±²±±°°°°°°°°°°°±±²±°±²±±°°°   ßßßßßßß  °°±²±°  °±²±° °°±²±±²²±°°  ßßßßßß  °°±²
+ °±²²±±±±±±±±±±±²²±° °±²²±±±°°°°°°°°°°°°±±²±°    °±²±°±±²±°°±±²±±°°°°°°°°°°±±²±
+  °±±²²²²²²²²²²²±±°   °±±²²²±±±±±±±±±±±±²²±°      °±²±²²±°  °°±²²±±±±±±±±±±²²±°
+   °°±±±±±±±±±±±°°     °°±±±²²²²²²²²²²²²±±°        °±²±±°     °±±²²²²²²²²²²±±°
+   ° °°°°°°°°°°°         °°°±±±±±±±±±±±±°°          °±°°       °°±±±±±±±±±±°°
+   °                        °°°°°°°°°°°°             °           °°°°°°°°°°°
+   ±                                                                       ±
+   ±    WAVE PRESENTS                                                      ±
+   ²                                                                       ²
+   ²                                                                       ²
+     °°°°°                                                           °°°°°
+    °°±±±±°                 ÛÜ                                      °±±±±°°
+   °°±±±²  ÜÜÜÜ     ÜÜÜ    ÛÛ      ÜÜÜ      ÜÜÜÜ      ÜÜÜÜÜ     ÜÜÜ   ²±±±°°
+  °°±±²² ÛÛÛßßÛÛ  ÜÛÛßßÛÛÜ ÛÛ    ÜÛÛßßÛÛÜ  ßÛßßßÛÛ  ÜÛÛßßßÛß  ÜÛÛßßÛÛÜ ²²±±°°
+ °°±±²² ÛÛß      ÛÛß    ÛÛ ßÛÛ  ÛÛß    ÛÛ  ÜÜÜÜ  ÛÛ ÛÛ       ÛÛß    ÛÛ ²²±±°°
+°°±±²²² ÛÛ       ÛÛ ÜÛÜÜÛÛ  ÛÛ  ÛÛ ÜÛÜÜÛÛ ÛÛßßÛß ÛÛ  ßÛÛÛÜÜ  ÛÛ ÜÛÜÜÛÛ ²²²±±°°
+ °°±±²²² ÛÛ      ÛÛ  ßßßß   ßÛÛ ÛÛ  ßßßß  ÛÛ    ÜÛÛ       ÛÛ ÛÛ  ßßßß ²²²²±±°°
+  °°±±±²² ÛÛ      ÛÛÜÜÜÛÜ    ÛÛ  ÛÛÜÜÜÛÜ  ßÛÛÜÜÛÛß  ÜÛÜÜÜÜÛß  ßÛÜÜÜÛÜ ²²±±±°°
+   °°°±±±² ß        ßßßß      ßß   ßßßß      ßßß     ßßßß       ßßßß ²±±±°°°
+     °°±±±±°                                                       °±±±±°°
+      °°°°°                                                         °°°°°
+   °                                                                       °
+   °     °                                                           °     °
+   °    °±                                                           ±°    °
+   ±   °±²±                                                         ±²±°   ±
+   ±    °±² ARTiST.........: %ARTIST%                               ²±°    ±
+   ²    °±² TiTLE..........: %TITLE%                                ²±°    ²
+   ²    °±²                                                         ²±°    ²
+   ²    °±² LABEL..........: %LABEL%                                ²±°    ²
+   Û    °±² CATALOGUE......: %CATALOG%                              ²±°    Û
+   Û    °±² GENRE..........: %GENRE%                                ²±°    Û
+   ²    °±²                                                         ²±°    ²
+   ²    °±² SOURCE.........: %SRC%                                  ²±°    ²
+   ±    °±² QUALiTY........: %QUALITY%                              ²±°    ±
+   ±    °±² SiZE...........: %SIZE%                                 ²±°    ±
+   °    °±²                                                         ²±°    °
+   °    °±² RELEASE DATE...: %RELDATE%                              ²±°    °
+   °    °±² RiP DATE.......: %RIPDATE%                              ²±°    °
+       °±²±                                                         ±²±°
+        °±                                                           ±°
+         °                                                           °
+
+  °°°°                                                                     °°°
+  °±±±°                                                                   °±±±°
+°°°±² ÜÛÜ                              ÜÜ          ÛÜ  ÛÜ           ÜÛÜ     ²±±
+°±±±²² ÛÛ  ÜÜÛ  ÜÜÜÜ   ÜÜÜÜ       ÜÜÜÜ  ÛÛÜ    Ü  ÛÛ  ßÛ     ÜÜÜÜÜ   ÛÛ  ÜÜÛ ²²
+±±²² ÜÛÛÛÛÛßß ÛÛÛßßÛÛ ßÛßßßÛÛ   ÛÛßßßÛÛÜ ÛÛ   ÜÛß ÛÛ       ÜÛÛßßßÛßÜÛÛÛÛÛßß ±²±
+²²² Ûß  ÛÛ   ÛÛß      ÜÜÜÜ  ÛÛ ÛÛ     ß  ÛÛ  ÜÛß  ßÛÛ ßÛÜ  ÛÛ     Ûß  ÛÛ °°±²²±
+±²²²    ÛÛ   ÛÛ      ÛÛßßÛß ÛÛ ÛÛ        ÛÛÜÛÛÜ    ÛÛ  ÛÛ   ßÛÛÛÜÜ    ÛÛ °±²²±°
+±±±²²²² ßÛÛ   ÛÛ     ÛÛ    ÜÛÛ ÛÛ        ÛÛß ßßÛÜ  ßÛÛ ßÛÛ       ÛÛ   ßÛÛ ±²²±°
+°°±±±±²² ÛÛ    ÛÛ    ßÛÛÜÜÛÛß   ÛÛÜÜÜÛÜ   ÛÛ    ÛÛ  ÛÛ  ÛÛ ÜÛÜÜÜÜÛß    ÛÛ ±²±°
+ °°°°±±±² ßß    ß       ßßß       ßßßß     ßß    ßß  ßß  ßß ßßßß        ßß ²±°
+  °°°°±±±±°                                                              °±±±°
+     °°°°°                                                                °°°
+  
+               %TRACKLIST%
+
+
+   ²                                                                       ²
+   ²             °°°°°°                                   °°°°°            ²
+   ²            °°±±±±±°                    ÜÛÜ          °±±±±°°           ²
+   Û           °°±±±±² ÜÜÜÜ      ÜÜÜÜ       ÛÛ  ÜÜ   ÜÜÜ   ²±±±°°          Û
+   Û          °°±±²² ÜÛÛßßÛÛÜ   ÛÛßßßÛÛ   ÜÛÛÛÛÛßß ÜÛÛßßÛÛÜ ²²±±°°         Û
+   ²         °°±±²² ÜÛß    ßÛÜ ÛÛ     ÛÛ Ûß  ÛÛ   ÛÛß    ÛÛ ²²±±°°         ²
+   ²        °°±±²²² ÛÛ      ÛÛ ÛÛ     ÛÛ     ÛÛ   ÛÛ ÜÛÜÜÛÛ ²²²±±°°        ²
+   ²        °°±±²²² ÛÛ      ÛÛ ÛÛ     ÛÛ     ßÛÛ  ÛÛ  ßßßß ²²²²±±°°        ²
+   ±         °°±±²² ßÛÜ    ÛÛ  ßÛÛÜÜÜÛß       ÛÛ   ßÛÜÜÜÛÜ ²²±±±°°         ±
+   ±          °°±±±² ß     ß      ßßß          ßß    ßßßß ²±±±°°°          ±
+   °           °°±±±±°                                  °±±±±°°            °
+   °            °°°°°                                    °°°°°             °
+   °                                                                       °
+
+               %RELEASENOTES_C%                                   
+
+   °   °±²±                                                         ±²±°   °
+   ±    °±                                                           ±°    ±
+   ±     °                                                           °     ±
+   ²                                                                       ²
+   ²         °°°°°                                              °°°°°      ²
+   ²        °°±±±±°                                            °±±±±°°     ²
+   Û       °°±±±²  ÜÜ       ÜÜÜÜ    ÜÜÜÜ      Ü    Ü       ÜÜÜÜÜ ²±±±°°    Û
+   Û      °°±±² ÜÛÛÛßÛÜ   ÛÛÛßßÛÛ  ÛÛßßßÛÛ   ÛÛ    ÛÛ   ÜÛÛßßßßßÛÜ ²±±°°   Û
+   ²     °°±±² ÛÛß   ßÛÜ ÛÛß      ÛÛ     ÛÛ ÛÛ      ÛÛ ÛÛÛ       ÛÛ ²±±°°  ²
+   ²    °°±±² ÛÛ      ÛÛ ÛÛ       ÛÛ     ÛÛ ÛÛ      ÛÛ  ÛÛ       ÛÛ ²±±°°  ²
+   ²    °°±±² ÛÛÜ    ÜÛÛ  ÛÛ      ÛÛ     ÛÛ ßÛÜ    ÜÛß  ßÛÛ   ÜÜÛÛß ²±±°°  ²
+   ±     °°±±² ßÛÛÛÛÛßÛÛ   ÛÛ     ßÛÛÜÜÜÛß   ßÛÛÜÜÛÛß    ÛÛÛÛÛßßß ²±±±°°   ±
+   ±     °°±±²        ÛÛ    ß        ßßß       ßßßß      ÛÛ   ²±±±±±°°°    ±
+   °    °°±±² Ü      ÛÛ                                  ßÛÜ ²±±°°°°°      °
+   °   °°±±² ßÛÛÜÜÜÜÛÛ                                    ÛÛ ²±±°°°        °
+   °    °°±±²  ßßßßßß                                      ß ²±±°°         °
+         °°±±±°                                            °±±±°°
+          °°°°                                              °°°°
+
+   °                                                                       °
+   °     °                                                           °     °
+   °    °±                                                           ±°    °
+   ±   °±²±                                                         ±²±°   ±
+   ±    °±² Established                                             ²±°    ±
+   ²    °±² 2009-02-28                                              ²±°    ²
+   ²    °±²                                                         ²±°    ²
+   ²    °±² Contact Us                                              ²±°    ²
+   Û    °±² wav@lavabit.com                                         ²±°    Û
+   Û    °±²                                                         ²±°    Û
+   ²    °±² Greetings to the lossless scene                         ²±°    ²
+   ²    °±²                                                         ²±°    ²
+   ²    °±²                                                         ²±°    ²
+   ±    °±²                                                         ²±°    ±
+   ±    °±²                                                         ²±°    ±
+   °    °±²                                                         ²±°    °
+   °   °±²±                                                         ±²±°   °
+   °    °±                                                           ±°    °
+         °                                                           °
+   °                                                                       °
+   ±                                                                       ±
+   ²°                                                                     °²
+    ±                                                                     ±
+    ²°                                                                   °²
+     ±°                                                                 °±
+     ²±°                                                               °±²
+      ²±°                                                             °±²
+       ²±°°                                                         °°±²
+        ²±±°°                                                     °°±±²
+         ²²±±°°°                                               °°°±±²²
+           ²²±±±°°                                           °°±±±²²
+             ²²²±±°°°°            3LT NO1 L4L            °°°°±±²²²
+                ²²±±±±°°°°°  CALI CHEEMO GAF GSTAR  °°°°°±±±±²²
+                  ²²²²±±±±±°°°°°    MiNiMAL    °°°°°±±±±±²²²²
+                      ²²²²²±±±±±°°°°  WAG  °°°°±±±±±²²²²²
+                           ²²²²²±±±±°°   °°±±±±²²²²²
+                                ²²²²±±° °±±²²²²
+                                    ²²±°±²²
+                                      ²±²
+                                       ²</NFOTemplate><NFOSettings><WordWrapWidth>50</WordWrapWidth><MaxTitleLength>90</MaxTitleLength><CenteringLength>50</CenteringLength></NFOSettings><GroupSkill>9</GroupSkill><ReleaseCommentMessages/><ReleaseNoteMessages/></SceneGroup><SceneGroup><Name>WEB</Name><IncludeCatalogNo>False</IncludeCatalogNo><Abbreviation>WEB</Abbreviation><ReleaseGenres><RelGenreData>Trance / Tech Trance</RelGenreData><RelGenreData>Trance / Melodic Trance</RelGenreData><RelGenreData>Trance / Progressive Trance</RelGenreData><RelGenreData>House / Disco House</RelGenreData><RelGenreData>House / Electro House</RelGenreData><RelGenreData>House / French House</RelGenreData><RelGenreData>Techno / Minimal Techno</RelGenreData><RelGenreData>Hard Dance / Hard House</RelGenreData></ReleaseGenres><GroupComment>The Web Has Caught Ya!</GroupComment><ReleaseFormats><RelFMT>CD</RelFMT><RelFMT>Vinyl</RelFMT><RelFMT>Digital</RelFMT></ReleaseFormats><OutputFormats><OutFMT>MP3 VBR</OutFMT></OutputFormats><NFOTemplate>+-------------------[A New Pre(y) Was Trapped In The WEB...]-----------------+
+|                                                                  \   )_.-&apos;/|
+| Artist : %ARTIST%                                                /_.-&apos;.  / |
+| Album  : %TITLE%                                                :-. |  :/.-|
+| Label  : %LABEL%                                                   &apos;|  /&apos;  |
+| Cat.#  : %CATALOG%                                                  |&quot;/.--.|
+| Url    : %LABELURL%                                                 |`     |
+|                                                                     #      |
++-------------------------------[Release Info]-------------------------------+
+                                                                                    
+  Rip Date : %RIPDATE%          Quality  : %QUALITY%
+  Rls Date : %RELDATE%          Source   : %SRC%
+  Genre    : %GENRE%            Size     : %TOTALHMS% (%SIZE%)
+                                                                                       
++--------------------------------[Track List]--------------------------------+
+
+   %TRACKLIST%
+
++-------------------------------[Release Notes]------------------------------+
+
+   %RELEASENOTES%
+
++----------------------------------[Greets]----------------------------------+
+
+   %GREETS%
+
++----------------------------------------------------------------------------+</NFOTemplate><NFOSettings><WordWrapWidth>50</WordWrapWidth><MaxTitleLength>90</MaxTitleLength><CenteringLength>50</CenteringLength></NFOSettings><GroupSkill>9</GroupSkill><ReleaseCommentMessages/><ReleaseNoteMessages/></SceneGroup><SceneGroup><Name>DPS</Name><IncludeCatalogNo>True</IncludeCatalogNo><Abbreviation>DPS</Abbreviation><ReleaseGenres><RelGenreData>Trance / Progressive Trance</RelGenreData><RelGenreData>Trance / Melodic Trance</RelGenreData><RelGenreData>Techno / Detroit Techno</RelGenreData><RelGenreData>Techno / Minimal Techno</RelGenreData><RelGenreData>Techno / Schranz</RelGenreData><RelGenreData>Hard Dance / Hard House</RelGenreData><RelGenreData>Hard Dance / UK Hardcore</RelGenreData><RelGenreData>Hardcore / Gabber</RelGenreData><RelGenreData>Hardcore / Nustyle Hardcore</RelGenreData><RelGenreData>Hardcore / Terrorcore</RelGenreData><RelGenreData>Psychedelic / Full On</RelGenreData><RelGenreData>Psychedelic / Dark psy</RelGenreData></ReleaseGenres><GroupComment/><ReleaseFormats><RelFMT>CD</RelFMT><RelFMT>Vinyl</RelFMT></ReleaseFormats><OutputFormats><OutFMT>MP3 VBR</OutFMT></OutputFormats><NFOTemplate>ß
+          ß
+         ÜÜ
+        ÛÛÛ ÛÛÛ
+        ÛÛÛ ßßß
+    ÜÜÜÜÛÛÛ  ÜÜ  ÜÜÜÜÜÜÜÜ ÜÜÜÜÜÜÜÜÜÜÜ ÜÜ Ü
+   ÛÛÛÛ ÛÛÛ ÛÛÛ ÛÛÛÛ ÛÛÛÛ ÛÛÛ ÛÛÛÛ        Ü ÜÜ Ü Ü
+   ÛÛ²Û ÛÛ² ÛÛÛ ÛÛÛÛ ÛÛ²Û Û²Û ÛÛ²ÛÜ ÜÜÜ Ü
+   Û²±Û Û²² ÛÛ± ÛÛ²Û ÛÛ±Û Û²Û Û²±Û
+   Û±°Û Û±± Û°± Û°±Û Û±°Û °±Û Û±±Û
+   Û° Û Û°  Û ° Û°°Û Û±°Û  °Û Û±°Û  ÜÜÜ               ÜÜÜ      ÜÜÜ
+   Û  Û Û   Û   Û  Û Û° Û   Û Û° Û ÛÛÛÛ              ÛÛÛÛ     ÛÛÛÛ
+    ßßßßßßß ßßß ßßßßßÛ  Û ÜÜÜÜÜÜÜÜ ÛÛÛÛÜÜÜ   ÜÜÜÜÜÜÜ ÛÛÛÛÜÜÜÜ  ÜÜÜ ÜÜÜÜÜÜÜÜÜ
+                     Û °Û ÛÛÛÛ ÛÛÛ ÛÛÛÛ ÛÛÛ ÛÛÛÛ ÛÛÛ ÛÛÛÛ ÛÛÛ ÛÛÛÛ ÛÛÛ ÛÛÛÛ
+                ÛÛÛ  Û  Û ÛÛÛÛ ÛÛ² Û²ÛÛ ÛÛÛ ÛÛÛÛ ÛÛÛ ÛÛÛÛ ÛÛ² ÛÛÛÛ Û²Û ÛÛ²Û
+                Û  Û Û  Û ÛÛ²Û ÛÛ² Û²±Û ÛÛ² ÛÛ²Û ÛÛ² ÛÛ²Û ÛÛ² ÛÛ±Û Û²Û Û²±Û
+                Û ²Û Û  Û Û²±Û Û²± Û±°Û Û°± Û±°Û Û²± Û²±Û Û²± Û°±Û °±Û Û±±Û
+                 ßßßßßßß  Û±°Û Û±° Û°°Û Û°  Û° Û Û°° Û±°Û Û±° Û °Û  °Û Û±°Û
+                          Û° Û Û   Û  Û Û   Û  Û Û   Û° Û Û   Û  Û   Û Û° Û
+             ß    ßß  ßßß Û  Ûßßßß ßßßßßßßß  ßßßßßßß ßßßßßßßß ßßßß ßßßßßßßßß
+                          Û° Û
+                          Û  Û   P U B L I C . S O U N D
+                          Û  Û
+                          Û  Û   presenting our latest release
+                          ßßßß
+
+  
+
+     r e l e a s e  .  i n f o
+
+
+
+     Artist.....: %ARTIST%
+     Title......: %TITLE%
+
+     Rip Date...: %RIPDATE%          Style......: %GENRE%
+     Cat.No.....: %CATALOG%          Source.....: %SRC%
+     Url........: %LABELURL%         Size.......: %SIZE%
+     Label......: %LABEL%
+     Quality....: %QUALITY%
+
+     r e l e a s e  .  n o t e s
+
+     %RELEASENOTES%
+
+     p l a y l i s t
+
+     %TRACKLIST%
+
+     g r e e t i n g s
+
+     %GREETS%
+
+     respect to music lovers worldwide
+
+
+     never forget  :  go to the show. buy the t-shirt. order the vinyl</NFOTemplate><NFOSettings><WordWrapWidth>50</WordWrapWidth><MaxTitleLength>90</MaxTitleLength><CenteringLength>50</CenteringLength></NFOSettings><GroupSkill>9</GroupSkill><ReleaseCommentMessages/><ReleaseNoteMessages/></SceneGroup><SceneGroup><Name>SiBERIA</Name><IncludeCatalogNo>True</IncludeCatalogNo><Abbreviation>SiBERIA</Abbreviation><ReleaseGenres><RelGenreData>Trance / Progressive Trance</RelGenreData><RelGenreData>Trance / Melodic Trance</RelGenreData><RelGenreData>Hard Dance / Hard House</RelGenreData><RelGenreData>Techno / Detroit Techno</RelGenreData><RelGenreData>Techno / Minimal Techno</RelGenreData><RelGenreData>House / Disco House</RelGenreData><RelGenreData>House / Electro House</RelGenreData><RelGenreData>House / Tech House</RelGenreData><RelGenreData>House / Progressive House</RelGenreData><RelGenreData>Finnish Psytrance / Suomisaundi</RelGenreData><RelGenreData>Hardcore / Gabber</RelGenreData></ReleaseGenres><GroupComment/><ReleaseFormats><RelFMT>CD</RelFMT><RelFMT>Vinyl</RelFMT><RelFMT>Digital</RelFMT></ReleaseFormats><OutputFormats><OutFMT>MP3 VBR</OutFMT><OutFMT>MP3 320</OutFMT></OutputFormats><NFOTemplate>Ü  .    .  Ü°   þ.   Ü  Ü  .ß   .  ßÛß    Ü   þ . Ü  þ . Ü   Ü°    ß  .   Ü .
+    Ü ß    ßÛß .    Ü   ßÛß    Ü°ß .    . ßÛß   Ü        Ü   ßÛß .   .    ßÛß
+ . ßÛß  þ .      Ü ßÛß .    þ ßÛß  Ü  Ü      . ß±ßÜ  ß  ßÛß    Ü    Ü   þ .  þ
+       .   ÜÜÜÜ     .    ß   ±    ßÛß    Ü .     ßÛß .      .      ßÛß .
+ÛÜ  ß   Üß±ÛÛÛÜß°Ü   .  Ü   ßÛß  .  .   ßÛß   þ       . þ      Ü          Ü°ß
+ß      ÞßÜÛÛßßÛÛÛÛÝß   ßÛß            þ         .  .       .  ßÛß .   .  ßÛß
+ .  .  ÛÛÛÛ²±° Ûß ß  .       ß   Ü°ß     .    .   .  . .  þ        .    ß    Ü
+   Ü   ÞßÛÛÛ²±°ÛÛÜÝ     Ü       ßÛß   .     .    Ü      .    .    .   .
+  ßÛß   ß°ÛÛÜÜÛÛÜß  .  ßÛß .   ß     .         ÜÛÞÛÜ     .       .þ.      þ .
+ þ         ß Üß       Ü        .             ÜÛÛÛÞÛÛÛÜ       .    .  .   .
+    þ  ß    ßÛß  . þ     .   .     .       ÜÛÛÛÛÛÞÛÛÛÛÛÜ       .  .          .
+ .    .   .            .  .            ÜÜ²ÛÛÛÛÛÛÛÝÛÛÛÛÛ²²ÜÜ           .    .
+    .    þ  .   .    .   .        ÜÜÜÛÛÛÛÛÛÛ²²ÛÛÛ²²²Û²ÛÛÛÛÛÛÛÜÜÜ
+   .     .           .       ÜÜÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÝÛÛÛÛÛÛÛÛÛÛÛÛÛßßß    Ü  ÜßÜ
+       .     .                    ßßßßßÛÛÛÛÛÛÛÛÛÛÛÝÛÛÛÛÛÛÛÛßß  Ü  ÜßÜ ß Û °Üß°
+                                    °      ßßßßÛÛÛÛÞÛÛßß  Ü ° ß Û°°Üß°Ü²ÜÜÜÛÛ²
+                                    ± ÜßßÜ ÜßßÜ  °ßß    Û   ± ÜßÜÜÛÛ²ÛÛÛÛÛÛÛÛÛ
+                            ÜßßÜ Üß ²  Ü Û  Ü Û  ±ÞÝ   ßÜÜÛ ² ÛÛÜßÛÛÛÛÛÛÛÛÛÛÛÛ
+   Ý               ÜßßÜ ÜßßÜ Ü Û  Ü ²  °ß°°ÜÜ°°ßß ÞÝßßÜÜ ßß ² ÛÛÛÜ±ÛÛÛÛÛÛÛÛÛÛÛ
+   ²      ÜßßÜ ÜßßÜ Ü Û  Ü Û °ß°°°  ² ÜÜßßß       ÞÝ    ßßÜÜ² ÛÛÛÛ²ÛÛÛÛÛÛÛÛÛÜß
+Ü  Û ÜßßÜ  Ü Û  Ü Û °ß°°°°ß  ÜÜÜÜ²² ²±Ü           ÞÝ       kÛ ÛÛÛÛÛ²ÛÛÛÛÛÛÛÛÛ°
+ Û Û  Ü Û   ß°°°°ß°°°ÜÜÜÜÛÛÛÛÛÛ²²²± ²ÛÛÛÛÛÜÜÜ     ÞÝ     ÜÜÛÛ ÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛ²
+Üß Û°°°ß°°°°ÜÜÜÜÜÛÛÛÛÛÛÛÛÛÛ²²²±±±°  Û±ÛÛÛÛÛÛÛÛÛÛÜÜÞÝÜÜÛÛÛÛÛÛÛ ßÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛ
+°°°ÜÜÜÜÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛ²²²²²±±°° ÜÜ² Û±²ÛÛÛÛÛÛÛÛÛÛÛ²ÛÛÛÛÛÛÛÛÛÛ°ÜÜ ßßÛÛÛÛÛÛÛßß
+ÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛ²²²²±°° ÜÜ²²±±± Û±²²ÛÛÛÛÛÛÛÛÛÛ²ÛÛÛÛÛÛÛÛÛÛ°±±±±ÜÜ ßß
+ÛÛÛÛÛÛÛÛÛ²ÛÛÛÛÛÛÛÛÛÛ²²±° Üßß±±±±±²² Û²²²²ÛÛÛÛÛÛÛÛÛ²ÛÛÛÛÛÛÛÛÛÛ ßßß±±±±±ßÜÜ
+ÛÛÛÛÛÛÛÛ°ÛÛÛÛÛÛÛÛÛÛÛÛ²±° ÛÛÛÜÜ ßß   Û²²±²²²ÛÛÛÛÛÛÛ²ÛÛÛÛÛÛÛÛÛÛ       ÜÜÛ°Û
+ÛÛÛßÜÜßßÜÛÛÛ²±ßÛÛÛÛÛÛ²±° Û±ÛÛÛÛÛÛÜÜ  ßß²²²²²²ÛÛÛÛÛ²ÛÛÛÛÛÛÛÛÛÛ   ÜÜÛÛÛÛÛ°Û
+ÛÛÛ°ÛÛÛÛÛÛÛÛÛÜÛÛÛÛÛÛÛ²²± Û±ÛÛÛÛÛÛÛÛÛÛÜÜÜ  ßßßÛÛÛÛÛ²ÛÛÛÛÛÛßß ÜÜÛÛÛÛÛÛÛÛÛ°Û
+ÛÛ±ÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛ²± Û±²ÛÛÛÛÛÛÛÛÛÛÛÛÛÛÜÜÜ   ßß²Ûßß  ÜÜÛÛÛÛÛÛÛÛÛÛÛÛÛ°Û
+ÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛßßÛÛ²± Û±²ÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÜÜÜ  ÜÜÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛ°Û
+ÛÛÛÛÛÛÛÛß°ßÛÛÛÛÛÛÛ ÝÞÛ²² Û±²²ÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛ²ÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛ°Û
+ÛÛÛÛÛÛÛÛÛÜÛÛÛÛÛÛÛÛ Û ÛÛ² Û±²²²ÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛ²ÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛ°Û
+ÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛß Ü°Ü Ûß Û±±²²²ÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛ²ÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛ°Û
+ÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛ ßÛÛÛÝ   Û±±²²²²ÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛ ÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛ°Û
+ÛÛÛÛÛÛÛÛÛÛÛÛßßß þ²ÛÛ²    Û±±²²²²²²ÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛ ÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛ°Û
+ÛÛÛÛßßßß         ßß°     Û±±±²²²²²²²ÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛ ÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛ°Û
+ß                 °Û     Û±±±²²²²²²²²²ÛÛÛÛÛÛÛÛÛÛÛÛÛ ÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛ°Û
+                   Û     Û±±±²²²²²²²²²²²ÛÛÛÛÛÛÛÛÛÛÛ ÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛ°Û
+                   Û     ÛÛ²±±±²²²²²²²²²²²ÛÛÛÛÛÛÛÛÛ ÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛ°Û
+Üß                 Û      ßßÛÛÛ²±²²²²²²²²²²²ÛÛÛÛÛÛÛ ÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛßß   ßÜ
+ß                  ²          ßßÛÛÛ²²²²²²²²²²²ÛÛÛÛÛ ÛÛÛÛÛÛÛÛÛÛÛÛÛÛßß        ß
+ ßÛÜÜ        ÜÜ²²ÛÛ²ÛÜÜÜ          ßßÛÛ²²²²²²²²²²ÛÛÛ ÛÛÛÛÛÛÛÛÛÛßß        ÜÜÛß
+  ÛÛÛ°Ü    °±²²ÛÛÛÛÛÛÛÛÛÛÜ            ßßßÛÛ²²²²²²ÛÛ ÛÛÛÛÛÛßß          Ü°ÛÛÛ
+  ÛÛÛ  ßßÛÜÜ°±²ÛÛÛÛÛÛÛÛÛÛÛÝ±ÛÜÜ             ßßßÛ²²Û ÛÛßß         ÜÜÛßß  ÛÛÛ
+  ÛÛÛ     ÛÛ²°²²ÛÛÛÛÛÛÛÛÛÛß°²ÛÛÝßÜ Ü                            ²ÛÛ     ÛÛÛ
+  ÛÛÛ     ÞÛÛÝ°²²Ûßßßßßß  °±²²ÛÛ Û  Û               ÜßßßßßÜ    ÞÛÛÝ     ÛÛÛ
+  ÛÛÛ      ÛÛÛ ±± Ü²ÛÛÛ²Ü± °°ßß Üß Üß ßßßßÜ       ÜßÜ²ÛÛÛ²ÜßÜ  ÛÛÛ      ÛÛÛ
+  ÛÛÛ      ÞÛÛÝ° ²ÛÛ²ß±ÛÛÛ°   ßß  ÜÜ²²ÛÛ²²ÜßßßßÜ ² ±ßÛÛÛ²ÛÛ² ²ÞÛÛÝ      ÛÛÛ
+  ÛÛÛ       ßÛÛÜ°ÛÛ± ²Û²ß²ÛÜ  ÜÛÛÛ²ßÜÛ±±ÛÜß²ÛÛÛÜß ÜÛ² ²Û²±ÛÛ°ÜÛÛß       ÛÛÛ
+  ÛÛ²         ßß²ÛÛÝ ±ÛÝ ²ÛÝßßß²ÛÛ° ÞÛ  ÛÝ °ÛÛ²ßßßÞÛ± ÞÛ±ÞÛÛ²ßß         ²ÛÛ
+  Ûß              ßßÜ ß²Ü ßßÜ   ßÛÜ  ßÝÞß  ÜÛß   Üßß Ü²ßÜßß              ßÛ
+              ÜÜ   °     ß         ß      ß         ß    °
+         ÜÜ±ßÛÛÛ  Ü²Ü     ÜÜÛÛ²²   ÜÜÛÛÛÛÜÜ  ²²ÛÛÛ²ÜÜ   Ü²Ü   ÜÜÛÛÛ²Ü
+       ÛÛÛ   Ûß   ßÛß ÜÜÛÛßß ÛÛÝ  ²ÛÛßßß²ÛÛ  ÛÛÛ  ßÛÛ²  ßÛß  ²ÛÜßß²ÛÛ²
+       ÛÛÛÜÜ          ÞÛÛÛ  °ÛÛ   ÛÛÛ   ßßß  ÛÛÛ   ÛÛÝ       ÛÛÛ   ÛÛÛ
+        ßß²ÛÛÛÜ   ÛÜÛ  ÛÛÛÛÛÛß    ÛÛÛÛ±°     ÛÛÛÛÛÛ²ß   ÛÜÛ  ÛÛÛÛ²±ÛÛÛ
+         Ü  ßÛÛÝ  ÛÛÛ  ÛÛÝ  ßÛÛÜ  ÛÛÛ   ÜÜÜ  ÛÛÛ  ßÛÛÜ  ÛÛÛ  ÛÛÛ   ÛÛÛ
+       ÜÛÛ  ÜÛÛ²  ÛÛ²  ²²ÛÜÜ±ÛÛÛ  ÛÛÛ  ÜÛÛÛ  ÛÛÛ   ÛÛÛ  ÛÛ²  ÛÛÛ   ÛÛÛ
+       ÛÛÛÛ²ßß °   ± Ü  ßßßÛÛÛ²²  ²ÛÛÛÛÛßß   ²²Û   ßß  Ü ±         ²²Û
+       ßß         ÜÜß  Üß    Ü    ßßß          Ü    ßÜ  ßÜÜ
+              ÜÜ²ÛÛÝ  ²ÛÝ  ÜÛÛÝ   ÜÝ    ÞÜ    ÞÛÛÜ  ÞÛ²  ÞÛÛ²ÜÜ
+            ÜÛÛß°ÛÛ± ÞÛÛ²ÜÛßÜßÛÜ ÞÛ²Ü  Ü²ÛÝ ÜÛßÜÜßÛÜ²ÛÛÝ ±ÛÛ°ßÛÛÜ
+           ÞÛÛÝ² ²ÛÛ²Ü±ÛÛÛ ² ßÜÜßßß²ÛÛÛÛ²ßßßÜÜß  ² ÛÛÛ±Ü²ÛÛ² ²ÞÛÛÝ
+           ÛÛÛ  ßÜß²ÛÛÛ²ßÜß     ßßÜÜÜÜÜÜÜÜßß      ßÜß²ÛÛÛ²ßÜß  ÛÛÛ
+          ÞÛÛÝ    ßßÜÜÜÜß                           ßÜÜÜÜßß    ÞÛÛÝ
+          ÛÛ²                                                   ²ÛÛ
+   ÜÛ  ÜÜÛßß                                                     ßßÛÜÜ  ÛÜ
+  ²ÛÛ°ß                                                               ß°ÛÛ²
+  ÛÛÛ          Artist ...... %ARTIST%                                   ÛÛÛ
+  ÛÛÛ          Title ....... %TITLE%                                    ÛÛÛ
+  ÛÛÛ          Type ........ %TYPE%                                     ÛÛÛ
+  ÛÛÛ          Label ....... %LABEL%                                    ÛÛÛ
+  ÛÛÛ          Cat.Number .. %CATALOG%                                  ÛÛÛ
+  ÛÛÛ          Genre ....... %MAINGENRE%                                ÛÛÛ
+  ÛÛÛ          Style ....... %SUBGENRE%                                 ÛÛÛ
+  ÛÛÛ          Street date . %RELDATE%                                  ÛÛÛ
+  ÛÛÛ          Rip date .... %RIPDATE%                                  ÛÛÛ
+  ÛÛÛ          Source ...... %SRC%                                      ÛÛÛ
+  ÛÛÛ          Url ......... %LABELURL%                                 ÛÛÛ
+  ÛÛÛ          Encoder ..... %ENCODER%                                  ÛÛÛ
+  ÛÛÛ          Quality ..... %QUALITY%                                  ÛÛÛ
+  ÛÛÛ          Tracks ...... %TRACKS%                                   ÛÛÛ
+  ÛÛÛ          Size ........ %SIZE%                                     ÛÛÛ
+  ÛÛÛ°Ü                                                               Ü°ÛÛÛ
+  ÛÛÛ  ßßÛÜÜ                                                     ÜÜÛßß  ÛÛÛ
+  ÛÛÛ     ÛÛ²                                                   ²ÛÛ     ÛÛÛ
+  ÛÛÛ     ÞÛÛÝ                                                 ÞÛÛÝ     ÛÛÛ
+  ²ÛÛÝ     ÛÛÛ    Ü²ÛÛÛ²Ü                           Ü²ÛÛÛ²Ü    ÛÛÛ     ÞÛÛ²
+  ±ÛÛÛ     ÞÛÛÝ  ²ÛÛ²ßßßÛÛ                         ÛÛßßß²ÛÛ²  ÞÛÛÝ     ÛÛÛ±
+  °±²ÛÛÜÜ   ßÛÛÜ°ÛÛ±     ßÝ                       Þß     ±ÛÛ°ÜÛÛß   ÜÜÛÛ²±°
+  °  ß²²ÛÛÛÛÜÜßß²ÛÛÝ                                     ÞÛÛ²ßßÜÜÛÛÛÛ²²ß  °
+  °    °ÜÜ ß°±ÛÛÜ ßßÜ                                   Üßß ÜÛÛ±°ß ÜÜ°    °
+  ° Ü²ÛÛÛÝ Ü²ßßßßßÜ  ß                                 ß  Üßßßßß²Ü ÞÛÛÛ²Ü °
+  °ÛÛÛß ß ß                                                       ß ß ßÛÛÛ°
+  ²ÛÛÝ                                                                 ÞÛÛ²
+  ÛÛ²                                                                   ²ÛÛ
+ ²ßß                                                                     ßß²
+               %TRACKLIST%
+
+ ²ÜÜ°                                                                   °ÜÜ²
+  ²Û±                                                                   ±Û²
+  ÞÛÛÝ                                                                 ÞÛÛÝ
+   ²ÛÛÜ Ü Ü        Ü                                     Ü        Ü Ü ÜÛÛ²
+    ßß²ÛÛÝ  ß°ÜÜÜ±ß  Ü                                 Ü  ß±ÜÜÜ°ß  ÞÛÛ²ßß
+        ßß±ÜÜ²ÛÛß°ÜÜß                                   ßÜÜ°ßÛÛ²ÜÜ±ßß
+     ÜÜÛÛÛÛ²ßßÜÜ²ÛÛÝ                                     ÞÛÛ²ÜÜßß²ÛÛÛÛÜÜ
+   ÜÛÛ²ßß  °ÜÛÛßÜÛÛ      ÜÝ                       ÞÜ      ÛÛÜßÛÛÜ°  ßß²ÛÛÜ
+  ÞÛÛ²     ÛÛÛÝ ßÛÛÛÛÜÜÜÛÛ                         ÛÛÜÜÜÛÛÛÛß ÞÛÛÛ     ²ÛÛÝ
+  ÛÛÛ°    ÞÛÛ±    ßß²ÛÛ²ß                           ß²ÛÛ²ßß    ±ÛÛÝ    °ÛÛÛ
+  ÛÛÛ     ÛÛÛ    °°ß                                     ß°°    ÛÛÛ     ÛÛÛ
+  ²ÛÛ     ÞÛÛÝ °° Ü²ÛÛÛ²Ü                           Ü²ÛÛÛ²Ü °° ÞÛÛÝ     ÛÛ²
+  ±²ÛÛ     ²ÛÛ°  ²ÛÛ²ßßßÛÛ                         ÛÛßßß²ÛÛ²  °ÛÛ²     ÛÛ²±
+  °±²ÛÛÜÜ   ß²ÛÜ°ÛÛ±     ßÝ                       Þß     ±ÛÛ°ÜÛ²ß   ÜÜÛÛ²±°
+  °  ß²²ÛÛÛÛÜÜ±ß²ÛÛÝ                                     ÞÛÛ²ß±ÜÜÛÛÛÛ²²ß  °
+  °    °ÜÜßß°±ÛÛÜ ßßÜ                                   Üßß ÜÛÛ±°ßßÜÜ°    °
+  ° Ü²ÛÛÛÝ Ü²ßßßßßÜ  ß                                 ß  Üßßßßß²Ü ÞÛÛÛ²Ü °
+  °ÛÛÛß ß ß                                                       ß ß ßÛÛÛ°
+  ²ÛÛÝ                                                                 ÞÛÛ²
+  ÛÛ²                                                                   ²ÛÛ
+ ²ßß                                                                     ßß²
+
+            %RELEASENOTES%                                              
+                        
+ ²ÜÜ                                                                    ÜÜ²
+  ÛÛ²      °                                                     °      ²ÛÛ
+  ²ÛÛ  Üß      Provide your feedback to us: siberia(a)hush.com      ßÜ  ÛÛ²
+  ÞÛÛÝ Û          Ü                                       Ü          Û ÞÛÛÝ
+   ²ÛÛÜ°²     ÜÜßß                                         ßßÜÜ     ²°ÜÛÛ²
+    ±ßÛÛÛÛÜÜÛßß ÜÜß  Ü                                 Ü  ßÜÜ ßßÛÜÜÛÛÛÛß±
+    °  °ßßßÜÜÜÛÛß ÜÜß                                   ßÜÜ ßÛÛÜÜÜßßß°  °
+    °ÜÜ²ÛÛÛ²ßßÜÜÛßÜÝ                                     ÞÜßÛÜÜßß²ÛÛÛ²ÜÜ°
+   ÜÛÛÛßß  °ÜÛÛßÜÛÛ      ÜÝ                       ÞÜ      ÛÛÜßÛÛÜ°  ßßÛÛÛÜ
+  ÞÛÛÛ     ÞÛÛÝ ßÛÛÛÛÜÜÜÛÛ                         ÛÛÜÜÜÛÛÛÛß ÞÛÛÝ     ÛÛÛÝ
+  ÛÛÛÝ     ÛÛÛ    ßß²ÛÛ²ß          °     °          ß²ÛÛ²ßß    ÛÛÛ     ÞÛÛÛ
+  ²ÛÛ      ÞÛÛÛÜÜ    ± °           ±     ±           ° ±    ÜÜÛÛÛÝ      ÛÛ²
+  ÞÛÛÝ      ßÛÛÛ²ßß  °          ÜÜÛ²     ²ÛÜÜ        ° °  ßß²ÛÛÛß      ÞÛÛÝ
+   ²ÛÛÜ       ß°ÜÜÛß °     ÜÜÛÛÛÛÛ²Û     Û²ÛÛÛÛÛÜÜ     ° ßÛÜÜ°ß       ÜÛÛ²
+   °ßÛÛÛÜÜ    ßß ÛÛ  ° ÜÜÛÛÛ²ß²ß  ÛÛ     ÛÛ  ß²ßÛ²ÛÛÜÜ °  ÛÛ ßß    ÜÜÛÛÛß°
+      ßß²ÛÛÛÜÜÜ  ÛÛ  ²ÛÛÛßß ßß±ÜÜ ÛÛ     ÛÛ ÜÜ±ßß ßßÛÛÛ²  ÛÛ  ÜÜÜÛÛÛ²ßß
+          ßß²ÛÛÛÛÛ² ±ÛÛß         ßß²Ü   Ü²ßß         ßÛÛ± ²ÛÛÛÛÛ²ßß
+               ß²Û²°ÛÛ   o5 / 2009   ß±ß   korma[67]   ÛÛ°²Û²ß
+                 ß                                         ß</NFOTemplate><NFOSettings><WordWrapWidth>63</WordWrapWidth><MaxTitleLength>90</MaxTitleLength><CenteringLength>50</CenteringLength></NFOSettings><GroupSkill>9</GroupSkill><ReleaseCommentMessages/><ReleaseNoteMessages/></SceneGroup><SceneGroup><Name>DJ</Name><IncludeCatalogNo>False</IncludeCatalogNo><Abbreviation>DJ</Abbreviation><ReleaseGenres><RelGenreData>Trance / Melodic Trance</RelGenreData><RelGenreData>Trance / Progressive Trance</RelGenreData><RelGenreData>Trance / Tech Trance</RelGenreData><RelGenreData>Hard Dance / Hard House</RelGenreData><RelGenreData>Hard Dance / Hardstyle</RelGenreData><RelGenreData>Hardcore / Gabber</RelGenreData><RelGenreData>House / Disco House</RelGenreData><RelGenreData>House / Electro House</RelGenreData><RelGenreData>House / Tech House</RelGenreData><RelGenreData>Psychedelic / Dark psy</RelGenreData><RelGenreData>Acid / Acid House</RelGenreData><RelGenreData>Hardcore / Industrial</RelGenreData></ReleaseGenres><GroupComment/><ReleaseFormats><RelFMT>CD</RelFMT><RelFMT>Vinyl</RelFMT><RelFMT>Digital</RelFMT></ReleaseFormats><OutputFormats><OutFMT>MP3 VBR</OutFMT><OutFMT>MP3 320</OutFMT></OutputFormats><NFOTemplate>ÛÛÛÛÛÛÛÛ
+         ÛÛ ÛÛÛÛÛÛ        ÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛ
+     ÛÛÛÛÛÛÛ  ÛÛÛÛ     ÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛ
+   ÛÛÛÛÛÛÛÛÛ ÛÛÛÛ     ÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛ
+   ÛÛÛÛ ÛÛÛ ÛÛÛÛ    ÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛ  ÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛ
+    ÛÛÛÛÛÛÛÛÛÛ    ÛÛÛÛÛÛÛÛÛÛÛÛ              ÛÛÛÛÛÛÛÛÛÛÛÛÛ
+     Û   ÛÛÛÛ    ÛÛÛÛÛÛÛÛÛ                      ÛÛÛÛÛÛÛÛÛ
+     Ý   Û      ÛÛÛÛÛÛÛÛÛ                        ÛÛÛÛÛÛÛÛÛÛ
+     Ý        ÛÛÛÛÛÛÛÛÛ     ÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛ      ÛÛÛÛÛÛÛÛ
+     Ý   Þ   ÛÛÛÛÛÛÛÛ      ÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛ      ÛÛÛÛÛÛÛÛ
+     Û   Þ  ÛÛÛÛÛÛÛÛ    ÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛ     ÛÛÛÛÛÛÛ
+         Û ÛÛÛÛÛÛÛ    ÛÛÛÛÛÛÛÛÛ±±±±±±±±±±±±ÛÛÛÛÛÛÛÛÛ    ÛÛÛÛÛÛÛ
+           ÛÛÛÛÛÛ     ÛÛÛÛÛÛ±±±±±±±±±±±±±±±±±±±ÛÛÛÛÛÛ     ÛÛÛÛÛÛ
+          ÛÛÛÛÛÛÛ   ÛÛÛÛÛÛ±±±±±±±±±±±±±±±±±±±±±ÛÛÛÛÛÛÛ    ÛÛÛÛÛÛÛ
+         ÛÛÛÛÛÛ    ÛÛÛÛÛ±±±±±±±±±±±±±±±±±±±±±±±±±±ÛÛÛÛÛÛ   ÛÛÛÛÛÛ
+        ÛÛÛÛÛÛ   ÛÛÛÛÛÛ±±±±±±±±±±±±±±±±±±±±±±±±±±±±±ÛÛÛÛ       ÛÛÛÛÛÛ
+        ÛÛÛÛÛÛ   ÛÛÛÛÛ±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±ÛÛÛÛÛ    ÛÛÛÛÛÛÛÛÛÛ
+       ÛÛÛÛÛÛ   ÛÛÛÛÛ±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±ÛÛÛÛÛ   ÛÛÛÛÛÛÛÛÛÛ
+       ÛÛÛÛÛ   ÛÛÛÛÛ±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±ÛÛÛÛÛ  ÛÛÛÛÛÛÛÛÛÛÛ
+       ÛÛÛÛÛ  ÛÛÛÛÛ±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±ÛÛÛÛÛ ÛÛÛÛÛÛÛÛÛÛÛ
+      ÛÛÛÛÛ   ÛÛÛÛ±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±ÛÛÛÛ  ÛÛÛÛÛÛÛÛÛÛ
+     ÛÛÛÛÛÛ  ÛÛÛÛÛ±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±ÛÛÛÛÛ ÛÛÛÛÛÛÛÛÛÛ
+     ÛÛÛÛÛÛ  ÛÛÛÛ                                         ÛÛÛÛ ÛÛÛÛÛÛÛÛÛ
+     ÛÛÛÛÛ   ÛÛÛ                                          ÛÛÛÛ  ÛÛÛÛÛÛÛÛÛ
+    ÛÛÛÛÛ   ÛÛÛÛ                                          ÛÛÛÛ  ÛÛÛÛÛÛÛÛÛ
+    ÛÛÛÛÛ  ÛÛÛÛ     ÛÛ                               ÛÛ    ÛÛÛÛ ÛÛÛÛÛÛÛÛÛÛ
+    ÛÛÛÛÛ  ÛÛÛÛ     ÛÛÛ                             ÛÛÛ    ÛÛÛÛ  ÛÛÛÛÛÛÛÛÛ
+    ÛÛÛÛ   ÛÛÛÛ      ÛÛÛ                           ÛÛÛÛ     ÛÛÛ  ÛÛÛÛÛÛÛÛÛ
+    ÛÛÛÛ   ÛÛÛ        ÛÛ                           ÛÛÛÛ     ÛÛÛ  ÛÛÛÛÛÛÛÛÛ
+    ÛÛ     ÛÛÛ         ÛÛÛ                        ÛÛÛÛÛ      ÛÛ  ÛÛÛÛÛÛÛÛÛ
+   ÛÛÛÛÛÛ  ÛÛÛ         ÛÛÛÛ                      ÛÛÛÛÛÛ      ÛÛ  ÛÛÛÛÛÛÛÛÛÛ
+ ÛÛÛÛÛÛÛÛ ÛÛÛÛ         ÛÛÛÛÛÛÛ                 ÛÛÛÛÛÛÛ       ÛÛÛ  ÛÛÛÛÛÛÛÛÛ
+ ÛÛÛÛÛÛÛÛ ÛÛÛÛ         ÛÛÛÛÛÛÛ               ÛÛÛÛÛÛÛÛ        ÛÛÛ  ÛÛÛÛÛÛÛÛÛ
+ÛÛÛÛÛÛÛÛÛ ÛÛÛ          ÛÛÛÛÛÛÛÛÛÛÛÛ        ÛÛÛÛÛÛÛÛÛÛ        ÛÛÛ  ÛÛÛÛÛÛÛÛÛ
+ÛÛÛÛÛÛÛÛÛ ÛÛÛ                                                ÛÛÛ  ÛÛÛÛÛÛÛÛÛ
+ÛÛÛÛÛÛÛÛÛ ÛÛÛ                                                ÛÛÛ  ÛÛÛÛÛÛÛÛÛ
+ÛÛÛÛÛÛÛÛÛ ÛÛÛÛ                                               ÛÛÛ  ÛÛÛÛÛÛÛÛÛ
+ÛÛÛÛÛÛÛÛÛ ÛÛÛÛ                                               ÛÛÛ  ÛÛÛÛÛÛÛÛÛ
+ ÛÛÛÛÛÛÛÛ  ÛÛÛ                                               ÛÛ   ÛÛÛÛÛÛÛÛ
+ ÛÛÛÛÛÛÛÛ  ÛÛÛ                                               ÛÛ   ÛÛÛÛÛÛÛÛ
+ ÛÛÛÛÛÛÛÛ  ÛÛÛ                                              ÛÛÛ   ÛÛÛÛÛ
+ ÛÛÛÛÛÛÛÛÛ ÛÛÛ                                              ÛÛÛ
+ ÛÛÛÛÛÛÛÛÛ ÛÛÛÛ                                            ÛÛÛÛ
+  ÛÛÛÛÛÛÛÛÛÛÛÛÛ                                            ÛÛÛÛ
+  ÛÛÛÛÛÛÛÛÛ ÛÛÛÛ                                           ÛÛÛ
+  ÛÛÛÛÛÛÛÛÛ  ÛÛÛÛ                                         ÛÛÛÛ
+  ÛÛÛÛÛÛÛÛÛ  ÛÛÛÛ                              ÛÛÛÛ       ÛÛÛ
+  ÛÛÛÛÛÛÛÛÛÛ ÛÛÛÛ                              ÛÛÛ       ÛÛÛÛ
+  ÛÛÛÛÛÛÛÛÛÛ  ÛÛÛÛ                             ÛÛÛ      ÛÛÛÛ
+   ÛÛÛÛÛÛÛÛÛÛ ÛÛÛÛÛ                           ÛÛÛ       ÛÛÛÛ
+   ÛÛÛÛÛÛÛÛÛÛ  ÛÛÛÛÛ                          ÛÛ       ÛÛÛÛ
+    ÛÛÛÛÛÛÛÛÛÛ  ÛÛÛÛÛ                         ÛÛ      ÛÛÛÛÛ
+    ÛÛÛÛÛÛÛÛÛÛ   ÛÛÛÛ                        ÛÛ      ÛÛÛÛ
+    ÛÛÛÛÛÛÛÛÛÛÛ  ÛÛÛÛÛÛ                     ÛÛ      ÛÛÛÛÛ
+     ÛÛÛÛÛÛÛÛÛÛ    ÛÛÛÛÛÛ                 ÛÛÛ     ÛÛÛÛÛÛ
+       ÛÛÛÛ         ÛÛÛÛÛÛ              ÛÛÛÛ     ÛÛÛÛÛ
+                    ÛÛÛÛÛÛÛÛ            ÛÛ     ÛÛÛÛÛÛÛ      ÜÛÛÛÛÛÛÜ
+                      ÛÛÛÛÛÛÛÛÛÛ           ÛÛÛÛÛÛÛÛÛ      ÛÛÛ²²²²²ÛÛÛÛÛ²ÜÛÛÛ
+                         ÛÛÛÛÛÛÛÛÛÛ    ÛÛÛÛÛÛÛÛÛÛÛ       Û²±²²±±±±²²²ÛÛÛÛ  ±ÛÛ²
+     Ý °                  ÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛ        Û² ²±±±±ÛÛÛÛÛÛÛÛÛ²   ²Û
+    ÞÝ° °                    ÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛ          ÛÛ²°²°±°Û²±°   °ÛÛÛ²   Û
+    Þ                                                  Û± ±°°°°Û±±±°°  °ÛÛÛ²° Û
+   ÞÛ  °                                               Û± ±° °°Û°ÛÛ±°°°ÜÛ²Û²²²Û
+   ÛÝ °                                        ßÛ±     ÛÛ  ± ° Û±±ÛÛÛÛÛ±Û±ÛÛÛÛ²
+   Û²±Ü°Ü                                       ßÛ² °  ±Û² ±°  °Û±°°±±±±Û±ÛÛ±
+    ß°ß±²Û                                        ² ±   ÛÛ  ²    ÛÛÛÜÛÛÛ±±Û±
+      ° ÞÛ                                               ÛÛ  ±±    ±ß±°°±²Û
+     °  ÛÝ   TiTLE.: %TITLE%                              ÛÛ  °±±°    ±±°Û±
+        Ý                                            ² ±   ÛÛ²    °°°  °ÛÛ
+    ° °ÞÝ    ARTiST: %ARTIST%                      ÜÛ² °    °ÛÛÛÛ²²²²ÛÛÛ
+             SRC...: %SRC%                        ÜÛ±           ßÛÛÛÛß
+    ° °ÞÝ    TYPE..: %TYPE%
+        Ý    Rdate.: %RELDATE%                                 Þ
+     °  ÛÝ   Label.: %LABEL%                                   ÞÛ  °
+      ° ÞÛ   Genre.: %MAINGENRE%                                ÛÝ °
+    Ü°Ü±²Û   Quali.: %QUALITY%                                  Û²±Ü°Ü
+   Û²±ß°ß    						         ß°ß±²Û
+   ÛÝ °                                                            ° ÞÛ
+   ÞÛ  °                                                          °  ÛÝ
+    Þ       ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ      Ý
+    ÞÝ° °             Ä T R A C K L i S T Ä                      ° °ÞÝ
+     Ý°                                                         °  °Þ
+     Ý°                                                         °  °Þ
+     Ý°   %TRACKLIST%                                           °  °Þ
+     Ý°                                                         °  °Þ
+     Ý°                                                         °  °Þ
+      °  ÛÝ ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ  ÞÛ  °
+      ° ÞÛ           Ä G R O U P i N F O Ä                       ÛÝ °
+    Ü°Ü±²Û                                                       Û²±Ü°Ü
+   Û²±ß°ß   Born on 9th january 2005!                             ß°ß±²Û
+   ÛÝ °                                                              ° ÞÛ
+   ÞÛ  °                                                            °  ÛÝ
+    Þ       We will bring you all the hot promos from the              Ý
+       ³    european dj scene. Our goal is to have more quality   ³
+       ³    than quantity! We do not support any way of making    ³
+       ³    profit with scene stuff. Remember and respect the     ³
+       ³    artists. We don&apos;t want our releases to be spreaded    ³
+       ³    to public!                                            ³
+       ³                                                          ³
+       ÀÄÄÄÄÂÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÂÄÄÄÄÄÙ
+            ³                                               ³
+            ³                                               ³
+ ÚÄÄÄÄÄÄÄÄÄÄÁÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÁÄÄÄÄÄÄÄÄÄÄÄÄ¿
+ ³                        Ä N O T E S Ä                                  ³
+ ³                                                                       ³
+ ³   %RELEASENOTES%                                                      ³
+ ³                                                                       ³
+ ÀÄÄÄÄÄÄÄÄÄÄÂÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÂÄÄÄÄÄÄÄÄÄÄÄÄÙ
+            ³                                               ³
+            ³                                               ³
+ÚÄÄÄÄÄÄÄÄÄÄÄÁÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÁÄÄÄÄÄÄÄÄÄÄÄÄÄÄ¿
+³          .. Our Respect goes to all the following groups ..              ³
+³                                                                          ³
+³     %GREETS_C%                                                           ³
+³                                                                          ³
+³         ...and to all the leet pimps which are supportin us...           ³
+³                                                                          ³
+³ /artwork by r!sc                                                         ³
+ÀÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÙ</NFOTemplate><NFOSettings><WordWrapWidth>75</WordWrapWidth><MaxTitleLength>90</MaxTitleLength><CenteringLength>65</CenteringLength></NFOSettings><GroupSkill>5</GroupSkill><ReleaseNoteMessages/><ReleaseCommentMessages/></SceneGroup><SceneGroup><Name>Doom Generation Noises</Name><IncludeCatalogNo>True</IncludeCatalogNo><Abbreviation>DGN</Abbreviation><ReleaseGenres><RelGenreData>Trance / Melodic Trance</RelGenreData><RelGenreData>Trance / Progressive Trance</RelGenreData><RelGenreData>Hard Dance / Hard House</RelGenreData><RelGenreData>Hard Dance / Hard Trance</RelGenreData><RelGenreData>Hard Dance / Hardstyle</RelGenreData><RelGenreData>Trance / Tech Trance</RelGenreData><RelGenreData>Hard Dance / UK Hardcore</RelGenreData><RelGenreData>Hardcore / Nustyle Hardcore</RelGenreData><RelGenreData>Hardcore / Gabber</RelGenreData><RelGenreData>Hardcore / Speedcore</RelGenreData><RelGenreData>Techno / Detroit Techno</RelGenreData><RelGenreData>Techno / Minimal Techno</RelGenreData></ReleaseGenres><GroupComment>- DGN CREW %YEAR% -</GroupComment><ReleaseFormats><RelFMT>CD</RelFMT><RelFMT>Vinyl</RelFMT><RelFMT>Digital</RelFMT></ReleaseFormats><OutputFormats><OutFMT>MP3 VBR</OutFMT><OutFMT>MP3 320</OutFMT></OutputFormats><NFOTemplate>ÜÜÜÜ
+                                                                 ÜÛ²²ÛÜÜÿ
+                                                                 Û²±±²²ÛÜÜ
+                                                          ÜÜÜÜÜÜÜÛÛ²±±²²²ÛÜÜ
+                 ÜÜÜÜÜÜÜÜÜ          ÜÜÜÜÜÜÜÜ   ÜÜÜÜ      ÜÛ²²²²²²²²±° Ü ±²²ÛÜÜ
+           ÿÿÿÜÜÜÛ²²²²²²²ÛÜÜ      ÜÜÛ²²²²²²ÛÜÜÜÛ²²ÛÜÜ   ÜÛ²±±±±±±±±°  ÞÛÜ ±²²ÛÜ
+           ÜÜÜÛ²²²±°±±°±±²²ÛÜ   ÜÜÛ²²±±±°±±²²²Û²±±²²ÛÜÜÜÛ²±°°   ÜÜ ÜÜÿÜÛÛÛÜ ±²ÛÜ
+        ÜÜÜÛ²²²±°±°°°°°°°±±²ÛÜÜÜÛ²²±±° °° °±±°²±°°°±±²²Û²±°  ÜÛÛÛÛÝÞÛÝÞÛÛÛÛÛÿ±²Û
+       ÜÛ²²²±±°°°ÿÜÜÜÜÜÜÜ °±²ÛÛ²²±° ÜÜÜÜÜÜÜÜ  °± ÜÜÜ °±²²±° ÛÛÛÛÛÛÛ ÛÛ ÛÛÛÛÝ ²Ûß
+     ÿÜÛ²±±°°ÿÜÜÛÛÛÛÛÛÛÛÛÛÜ°±²²±° ÜÛÛÛÛÛÛÛÛÛÛ ±°ÞÛÛÛÛ °±²± ÞÛÛÛÛÛÛÛÝÞÛÝÞÛÛÛ ±²Û
+     ÿÛ²±°ÿÜÛÛÛÛÛÛÛÛÛßßÛÛÛÛÝ°±° ÜÛÛÛßßßßßßßÛÝÿ°° ÛÛÝÞÛ °±²± ÛÛÛÛÛßßß ßß°ßÛÝ ²Ûß
+    ÜÜÛ²±°ÞÛÛÛÛÛßßÿ°°°°ÿ ÛÛÛ °ÜÛÛÛßÿ°°°ÿÜÜÜÜÜÜÜÿÿÛÛÝÿÞÛ  ±° ÞÛÛÛ  °±±±°°ÿÞ ±²Û
+   ÜÛ²²±±°ÿÛÛÛ  °°°   °°ÿÞÛÛÝÞÛÛßÿ°°ÿÿÿÞÛÛÛÛÛÛÛÛÝÞÛÛ  ÞÛ  ° ÞÛÛÝ °±²²²²±°°°²Ûß
+  ÜÛ²±±°°  ÿÛÛÝ°° ÿ    ÿ° ÛÛÝÛÛÝ °°ÿÿÿÿÿßÛÛÛßßÛÛÛÞÛÛÝ  ÞÛÝ ° ÛÛ °±²ÛßßÛ²²±²Ûß
+ ÜÛ²±°° ÜÛÛÜÞÛÛÝ °     ° ÿÛÛÞÛÛÝ°ÿ ÿÿÿÿÿÿÿß °ÿÞÛÛÝÛÛÛ ° ÞÛÿÿ ÞÛ °±²Û  ßßÛ²Ûß
+ÜÛ²°° ÜÛÛÛÛÛÝÞÛÛÛ°ÿÿ °°ÿÜÛÛÝÿÛÛÝÿ°° ÿÿÿÿÿÿ°°ÿÿÜÛÛÝÛÛÛÝ °ÿÞÛÿÿ ÛÝ°±²Û    ßÛß
+Û²° ÞÛÛÛÛÛÛÛÛ Ûß °°   ÜÛÛÛß °ÞÛÛÜ  °°°°°°°ÿÿÜÛÛÛß°ÞÛÛÛ ±° ÞÛÿÿÛÝ ±²Û
+Û²° ÛÛÛÛÛÛÛßß °°  ÜÜÛÛÛÛß °±± ßÛÛÛÜÿÿÿÿÿÿÿÜÛÛÛß°± ÞÛÛÛÝ ±° ÞÛÿÿÛ ±²Û
+Û²± ÞÛÛÛÛÛÜÜÜÜÜÜÛÛÛÛÛßß°±±²²²±° ßÛÛÛÛÛÛÛÛÛÛÛß°°±²±ÞÛÛÛÝ±²±  ÞÛÛÝ ±²Û
+ßÛ²±°° ßßÛÛÛÛÛÛÛÛßß °±±²²²ÛßÛ²±±°ÿßßßßßßßßß°±°±²Û² ßßß °±²±° ßß °±²Û
+ ßßÛ²±±°°°  °°   °°±²²²Ûßßß ßÛ²²±±±°°±±°±±±±±²²ÛÛ²±°±±±±²Û²±±°°±±²Ûß
+   ßßÛ²²²²²²²²²²²²²Ûßßßß     ßßÛ²²²²²²²²²²²²²ÛßßßÛ²²²²²²ÛßÛ²²²²²²²Û
+     ßßßßßßßßßßßßßßß           ßßßßßßßßßßßßßßßÿ  ßßßßßßßß ßßßßßßßßß
+                                                            [dmc]
+
+
+
+
+   ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ  Doom    Generation    Noises   ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ
+
+ÄÄÄÄ[rlsnfo]ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+
+     Artist   : %ARTIST%
+     Title    : %TITLE%
+     Year     : %YEAR%
+     Label    : %LABEL%
+     Catalog  : %CATALOG%
+     Genre    : %MAINGENRE%
+     Type     : %TYPE%
+
+ÄÄÄÄ[ripnfo]ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+
+     Ripped on: %RIPDATE%
+     Ripper   : DGN
+     Quality  : %QUALITY%
+     Size     : %SIZE%
+     Playtime : %TOTALTIME%
+     Encoder  : %ENCODER%
+
+ÄÄÄÄ[trax]ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+ 
+     %TRACKLIST%
+   
+ÄÄÄÄ[Release Note]ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+
+     %RELEASENOTES%                                                           
+
+ÄÄÄÄ[Group Notes]ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+
+     Dgn is around since 1998...
+
+     After a few years, a few rippers who left, a few who joined, people
+     greeting,people yelling, people threatening, people helping, people
+     watching, we&apos;re still enjoying our aime: Let ppl listen to what they
+     are gonna buy b4 they pay a single penny.
+
+
+     There have been also some people and groups that helped out during the
+     last few years, maybe it&apos;s because of them that (against all odds) we
+     are still releasing and doing well, those know who they are, and we&apos;ll
+     thank forever.
+
+
+     We remind our beloved public, we&apos;re against all kind of distrubution,
+     don&apos;t search our rips neither in your preferred XDcc channel, nor in
+     your local 127.0.0.1 p2p program, We do not distribute ! But it&apos;s not
+     nice to buy when you do not know what you&apos;re buying.
+     As a matter of fact, DGN is a private group, and do not need rippers,
+     fast or slow shells, traders, t1+ sites, couriers, prewhores, and hw
+     suppliers, we need only a nice chalet in Switzerland/Canada or a Villa
+     in the Caribbean sea where to listen to some chillout music.
+     If you can supply any of those, for free, feel free to contact us for
+     an application form.
+
+
+     Remember to support the artists.
+
+                                                                  DGN Crew, 2003
+
+ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ
+ÛßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßÛÛÛÛÛÛÛßßßßßßßßßßßßßßßßßßßßßÛ
+Ûÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ ÛÛÛÿÛÛÛßÛÛÛÿÛÛÛßÛÛÛÿÛÛÛÜÜÜÜÜÜÜÜÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÛ
+ÛÿÿÿÿÿÛ²²²²²²±±±±°°°ÿÿÿÜÜÜÜÛÛÛÿÛÛÛÿÛÛÛÿÛÛÛÿÛÛÛÿÛÛÛÿÛÛÛÿÛÛÛÿÿÿÿ°°°±±±±²²²²²²ÛÿÿÿÛ
+ÛÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÛÛÛÿÛÛÛÿÛÛÛ ÛÛÛÿÛÛÛ ÛÛÛÿÛÛÛÿÛÛÛÿÛÛÛÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÛ
+ÛÿÿÿÛ²²²²²²±±±±°°°ÿÿÿÿÿÛÛÛ ÛÛÛÿÛÛÛ ÛÛÛÿÛÛÛ ÛÛÛÿÛÛÛÿÛÛÛÿÛÛÛÿÿ°°°±±±±²²²²²²ÛÿÿÿÿÿÛ
+ÛÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÛÛÛ ÛÛÛÿÛÛÛ ÛÛÛÿÛÛÛ ÛÛÛÿÛÛÛÿÛÛÛÿÛÛÛÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÛ
+ÛÿÿÿÿÿÿÛ²²²²²²±±±±°°°ÿÿÛÛÛ ÛÛÛÿÛÛÛ ÛÛÛÿÛÛÛ ÛÛÛÿÛÛÛÿÛÛÛÿÛÛÛÿÿÿÿÿ°°°±±±±²²²²²²ÛÿÿÛ
+ÛÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÛÛÛ ÛÛÛÿÛÛÛ ÛÛÛÿÛÛÛ ÛÛÛÿÛÛÛÿÛÛÛÿÛÛÛÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÛ
+ÛÿÿÿÿÛ²²²²²²±±±±°°°ÿÿÿÿÛÛÛÜÛÛÛÿÛÛÛÜÛÛÛÿÛÛÛÜÛÛÛÿÛÛÛÿÛÛÛÿÜÜÜÿÿÿ°°°±±±±²²²²²²ÛÿÿÿÿÛ
+ÛÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÛ
+ÛÿÛÛÛßÛÛÛÿÿÛÛÛßÛÛÛÿÛÛÛÜÜÜÜÿÛÛÛßÛÛÛÿÛÛÛÜÜÜÜÿÛÛÛßÛÛÛÿÜÜÛÛÛÜÜÿßßßÿÛÛÛßÛÛÛÿÛÛÛÜÜÜÜÿÛ
+ÛÿÛÛÛÿÛÛÛÿÿÛÛÛ ÛÛÛÿÛÛÛÿÛÛÛÿÛÛÛ ÛÛÛÿÛÛÛÿÛÛÛÿÛÛÛ ÛÛÛÿÛÝÛÛÛÞÛÿÛÛÛÿÛÛÛ ÛÛÛÿÛÛÛÿÛÛÛÿÛ
+ÛÿÛÛÛÿÜÜÜÜÿÛÛÛÜÜÜÜÿÛÛÛÿÛÛÛÿÛÛÛÜÜÜÜÿÛÛÛÿÛÛÛÿÛÛÛ ÛÛÛÿÛÝÛÛÛÞÛÿÛÛÛÿÛÛÛ ÛÛÛÿÛÛÛÿÛÛÛÿÛ
+ÛÿÛÛÛÿÛÛÛ ÿÛÛÛ ÜÜÜÿÛÛÛÿÛÛÛÿÛÛÛ ÜÜÜÿÛÛÛÿÜÜÜÿÛÛÛßÛÛÛÿÜÿÛÛÛÿÜÿÛÛÛÿÛÛÛ ÛÛÛÿÛÛÛÿÛÛÛÿÛ
+ÛÿÛÛÛÿÛÛÛ ÿÛÛÛ ÛÛÛÿÛÛÛÿÛÛÛÿÛÛÛ ÛÛÛÿÛÛÛÿÿÿÿÿÛÛÛÿÛÛÛÿÿÿÛÛÛÿÿÿÛÛÛÿÛÛÛ ÛÛÛÿÛÛÛÿÛÛÛÿÛ
+ÛÿÛÛÛÿÛÛÛÿÿÛÛÛ ÛÛÛÿÛÛÛÿÛÛÛÿÛÛÛ ÛÛÛÿÛÛÛÿÿÿÿÿÛÛÛÿÛÛÛÿÿÿÛÛÛÿÿÿÛÛÛÿÛÛÛ ÛÛÛÿÛÛÛÿÛÛÛÿÛ
+ÛÿÛÛÛÿÛÛÛÿÿÛÛÛ ÛÛÛÿÛÛÛÿÛÛÛÿÛÛÛ ÛÛÛÿÛÛÛÿÿÿÿÿÛÛÛÿÛÛÛÿÿÿÛÛÛÿÿÿÛÛÛÿÛÛÛ ÛÛÛÿÛÛÛÿÛÛÛÿÛ
+ÛÿÛÛÛÜÛÛÛÿÿÛÛÛÜÛÛÛÿÛÛÛÿÜÜÜÿÛÛÛÜÛÛÛÿÛÛÛÿÿÿÿÿÜÜÜÿÛÛÛÿÿÿÛÛÛÿÿÿÛÛÛÿÛÛÛÜÛÛÛÿÛÛÛÿÜÜÜÿÛ
+ÛÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÛ
+ÛÿÿÛ²²²²²²±±±±°°°ÿÿÛÛÛÜÜÜÜÿÛÛÛßÛÛÛÿßßßÿÛÛÛßÛÛÛÿÛÛÛßÛÛÛÿÛÛÛßÛÛÛÿÿ°°°±±±±²²²²²²ÛÿÛ
+ÛÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÛÛÛ ÛÛÛÿÛÛÛ ÛÛÛÿÛÛÛÿÛÛÛÜÜÜÜÿÛÛÛ ÛÛÛÿÛÛÛÜÜÜÜÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÛ
+ÛÿÛ²²²²²²±±±±°°°ÿÿÿÛÛÛ ÛÛÛÿÛÛÛ ÛÛÛÿÛÛÛÿÜÜÜ ÛÛÛÿÛÛÛÜÜÜÜÿÜÜÜ ÛÛÛÿÿÿ°°°±±±²²²²ÛÿÿÿÛ
+ÛÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÛÛÛ ÛÛÛÿÛÛÛ ÛÛÛÿÛÛÛÿÛÛÛ ÛÛÛÿÛÛÛ ÜÜÜÿÛÛÛ ÛÛÛÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÛ
+ÛÿÿÿÛ²²²²²²±±±±°°°ÿÛÛÛ ÛÛÛÿÛÛÛ ÛÛÛÿÛÛÛÿÛÛÛ ÛÛÛÿÛÛÛ ÛÛÛÿÛÛÛ ÛÛÛÿ°°°±±±±²²²²²²ÛÿÿÛ
+ÛÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÛÛÛ ÛÛÛÿÛÛÛ ÛÛÛÿÛÛÛÿÛÛÛ ÛÛÛÿÛÛÛ ÛÛÛÿÛÛÛ ÛÛÛÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÛ
+ÛÿÿÛ²²²²²²±±±±°°°ÿÿÛÛÛ ÛÛÛÿÛÛÛ ÛÛÛÿÛÛÛÿÛÛÛ ÛÛÛÿÛÛÛ ÛÛÛÿÛÛÛ ÛÛÛÿÿ°°°±±±±²²²²²²ÛÿÛ
+ÛÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÛÛÛ ÜÜÜÿÛÛÛÜÛÛÛÿÛÛÛÿÛÛÛÜÛÛÛÿÛÛÛÜÛÛÛÿÛÛÛÜÛÛÛÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÛ
+ÛÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÛ</NFOTemplate><NFOSettings><WordWrapWidth>75</WordWrapWidth><MaxTitleLength>90</MaxTitleLength><CenteringLength>50</CenteringLength></NFOSettings><GroupSkill>9</GroupSkill><ReleaseNoteMessages/><ReleaseCommentMessages/></SceneGroup><SceneGroup><Name>Mind Scare</Name><IncludeCatalogNo>False</IncludeCatalogNo><Abbreviation>MS</Abbreviation><ReleaseGenres><RelGenreData>Trance / Progressive Trance</RelGenreData><RelGenreData>Trance / Melodic Trance</RelGenreData><RelGenreData>Hard Dance / Hard House</RelGenreData><RelGenreData>Hardcore / Nustyle Hardcore</RelGenreData><RelGenreData>Psychedelic / Progressive Psytrance</RelGenreData><RelGenreData>Acid / Acid House</RelGenreData></ReleaseGenres><GroupComment>MiND SCARE - DiGiTALLY UNiTED</GroupComment><ReleaseFormats><RelFMT>CD</RelFMT><RelFMT>Vinyl</RelFMT><RelFMT>Digital</RelFMT></ReleaseFormats><OutputFormats><OutFMT>MP3 VBR</OutFMT><OutFMT>MP3 320</OutFMT></OutputFormats><NFOTemplate>þÜÜÜÜÜÜÜÛÛÜ
+                                                               ßÛÛÛÛÛÛÛßß
+ &gt;Quality Since 1997&lt;   þ                           ß ßß ßßßßßßÝÛÛÛÛÛ²ÛÝßÛ
+            ÜÜÜÜÜ     ÜÜÛÜÜ                     þ               ÛÛÛÛÛ²Û ÝÛ
+ ÜÜÜÛßßßßÛÜÛß Ü ßßßÛÜÛß Ü ßßßßÛÜÜÜÛßßßßßÛÜÜÜ    Ü      ÛßßßßßßßÝÛÛÛÛÛÛÛ ÞÛ
+ ÛÝ ÜÜÛÛÜÜÜÜÜÛÛÛÛÛÜÜÜ ÜÛÛÛÛÛÛÜÜÜ ß ÜÛÛÛÜ Ü ÛÜßßßßßßßÛÜß ÜÛÛÛÛÛÛÜÛÛÛÛÛ²Û ÞÛ
+ ÛÞ ÝÛ²ÛÛÛÛÛÝ ÛÛÛÛÛ²ÛÛÜßÛÛÛÛÛ²ÛÛÛÜÞÛÛÛÜÛ ÛÜÜÜÜÛÛÛÛÛÜÜÜÞÛÛÛ²ÛÛÛÝÝÛÛÛÛÛ²Û ÞÛ
+ ÛßÛ ÛÛÛÛÛÛÛ ²ÝÛÛÛÛ²ÛÛÛ ÝÛÛÛÛÛ²ÛÛÛ ßÛÛÛßÞÛÛÛÛÝ ÛÛÛ²²ÛÛÜÝÛ²²ÛÛÝ² ÛÛÛÛÛ²Û Ûß
+ þ Û Û²ÛÛÛÛÛ ² ÛÛÛÛ²²ÛÛ² ÛÛÛÛÛ²²ÛÛÞÜÜÜÜÜþ²ÛÛÛ ²ÝÛÛÛ²ÛÛÛÞÛÛÛÛÛ ² ÛÛÛÛÛ²Û Û
+  ÜÛ Û²ÛÛÛÛÛ ²ÞÛÛÛÛÛ²ÛÛ ÞÛÛÛÛÛÛ²ÛÛ ÛÛÛß ÜÛÛÛÛ ² ÛÛÛ²²ÛÛ ÛÛÛÛÛ ² ÛÛÛÛÛÛÛ Û   þ
+  ÛÝ ÛÛÛÛÛÛÛ ÞÛÛÛÛÛÛÛÛÛ ÛÛÛÛÛÛÛÛÛÛ ÛÛÛÝÛÛ²ÛÛÛ ²ÞÛÛÛÛ²ÛÛ ÛÛÛÛÛÞ² ÛÛÛÛÛ²Û Û Üß
+  ÛÜÜÜÜÜÜÜÜÜÝßßßßßßÛÛßÞßßßßßßßÛÛßÞÜÛÛÛ ÛÛÛÛÛÛ  ÛÛÛÛÛÛÛÛÞÛÛÛÛÛÛÜÞÛÛÛÛÛÛÛÞßßÛ
+   ÜÜÜÜÜÜÜÜßßßßßßßÛÜÜÜÛßßßßßß  ÝÜÛÛÛ²Û Ý Þ   ÝßßßßßÛÛÛÞÜÜÜÞßßß þßÝßßßßßßß ÛÜÜÜ
+ Ûßß ÜÜÜÜÜÜÜÛÛÛÛÛÜÜÜÝÜÜÜÜÜÜÛÛÛÛ ÛÛ²²ÛÛ ßÛÛÛÛÜÜ ßß þÜÜÜÜÜÜÜÜÛÛÛÛÜÜÜ ÞÜÛÛÛÛÜÜÜ ßÛ
+ ßÞÛÛÛÛÛÛß ßßÛÛÛÛÛ²²Ü ÛÛÛÛÛÝßÛÛÞßÛÛÛÛÛÛÜ ÛßÝßÛÛÛÛÜÜÝÛÛÛÛÛßÝßÛÛÛ²²²Û ÝßÛÛÛ²ÛÛÛÜ
+  ÛÛÛ²ÛÛÛÞ ² ÝÛÛÛÛÛÛÛ ÛÛÛÛÝ  ÛÛÛÜÜÜ ÝÜÜÜÜÛÞ² ÛÛÛÛÛÛ ßÛÛ²Û ² ÝÛÛÛÛ²ÛÛ  ÞÛÛÛ²²ÛÛ
+ ÜÞÛÛÛÛÛÛÛÞ þßßßßßßÝÜÛÛ²ÛÛ ² ÛÛÛÛ²ÛÛ ÛÛÛÛßß ÞÛÛÛÛ²ÛÛÝÛÛ²Û ²  ÛÛÛÛÛÛÛ ÜÛÛÛÛÛÛß Ü
+ ÛÜ ßßßÛÛÛÛÜÜÜÜÜÜÜÜ ßÛÛÛÛÛ ² ßÛÛÛÛÛßÞ ÜÜÜÜÜÛßÛÛÛÛ²ÛÛ ÛÛ²Û þÜÛÛÛßßßß ÝÞ      ÝßÛ
+ ÜÛßßßÝ     ßÛÛÛÛÛÛÛÜ Û²ÛÛ ²ÝÜÜÜÜÜÜÝÛÛÛÛÛß Ý ÛÛÛÛ²ÛÛ ÛÛ²ÛÜ ² ÜÜÜÛÛÛÛ ²ÜÛÛÛÛÛÛÜ
+ ßÝÜÛÛÛÛÛßþ² ÝÛÛÛ²²ÛÛ Û²ÛÛÞ  ÛÛÛÛÛÛÜ ²ÛÛÛ ²  ÛÛÛÛÛÛÛ ÛÛÛÛÛÞ  Û²ÛÛÛÛÛÞ ÝÛÛÛÛ²ÛÛ
+  ÛÛ²ÛÛÛÛÞ ²ÞÛÛÛ²ÛÛÛÞÜÛÛÛÛÛÞÜÛÛÛÛ²ÛÛ ÛÛÛÛÞ²²ÞÛÛÛÛ²ÛÛÞÛÛÛÛÛÛÛÜ  ßßÛÛÛÛÜÜÛÛÛÛÛÛß
+ ÜÞßßÛÛÛÛÛÜÜÛÛÛÛßßß ÜÜÜ ßßßßßßßßßßßÝÜÛÛÛÛÛÜÜÛÛÛÛÛßßß Ü ß ÜÜÜÜÜÛßÜÜÜÜÜÜÜÜÜÜÜÜÜÜÛ
+ ßßÛÜÜÜÜÜÜÜÜÜÜÜÜÜÛßßß ßßßßßßßßßßßßÛÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÛßß ßÛßß          nmls^BAFH
+     ß                                                 þ
+     þ                 D-i-G-i-T-A-L-L-Y  U-N-i-T-E-D
+      ÚÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ¿
+      ³ %ARTIST_TITLE_CENTER%                                          ³
+      ÀÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ³ÄÄ¿
+       ÚÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ³ÄÄÙ
+       ³                                                              ³³
+       ³ Artist........ %ARTIST%                                      ³³
+       ³ Title......... %TITLE%                                       ³³
+       ³ Label......... %LABEL%                                       ³³
+       ³ Cat. Nr....... %CATALOG%                                     ³³
+       ³ Year.......... %YEAR%                                        ³³
+       ³ Genre......... %MAINGENRE%                                   ³³
+       ³ Street Date... %RELDATE%                                     ³³
+       ³ Size.......... %SIZE%                                        ³³
+       ³ Tracks........ %TRACKS%                                      ³³
+       ³ Length........ %TOTALLENGTH%                                 ³³
+       ³ Source........ %SRC%                                         ³³
+       ³ Encoder....... %ENCODER%                                     ³³
+       ³ Quality....... %QUALITY%                                     ³³
+       ³                                                              ³³
+       ÀÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ³ÄÄÄÄÄÄ-ú
+                                                                      ³³
+      ÚÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ¿                             ³³
+      ³ R E L E A S E   C O M M E N T S ³¿                            ³³
+      ÀÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÙÀÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ³ÄÄ¿
+       ÚÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ³ÄÄÄÙ
+       ³                                                              ³³
+       ³ %RELEASENOTES%                                               ³³
+       ³                                                              ³³
+       ÀÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ³ÄÄÄÄÄÄ-ú
+                                                                      ³³
+      ÚÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ¿                                         ³³
+      ³ T R A C K   L i S T ³¿                                        ³³
+      ÀÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÙÀÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ³ÄÄ¿
+       ÚÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ³ÄÄÄÙ
+       ³                                                              ³³
+       ³  %TRACKLIST%                                                 ³³
+       ³                                                              ³³
+       ÀÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ³ÄÄÄÄÄ-ú
+                                                                      ³³ÄÄ¿
+       ÚÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ³ÄÄÄÙ
+       ³                                                              ³³
+       ³ Greeting to all the groups that continue to truly support    ³³
+       ³ the scene. Our releases are meant for the scene only and     ³³
+       ³ not for the public.                                          ³³
+       ³ If you want to contact us you know how.                      ³³
+       ³                                                              ³³
+       ÀÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ³ÄÄÄÄÄ-ú</NFOTemplate><NFOSettings><WordWrapWidth>45</WordWrapWidth><MaxTitleLength>90</MaxTitleLength><CenteringLength>50</CenteringLength></NFOSettings><GroupSkill>5</GroupSkill><ReleaseCommentMessages/><ReleaseNoteMessages/></SceneGroup><SceneGroup><Name>Nervous Breakdown</Name><IncludeCatalogNo>False</IncludeCatalogNo><Abbreviation>NBD</Abbreviation><ReleaseGenres><RelGenreData>Trance / Progressive Trance</RelGenreData><RelGenreData>Trance / Melodic Trance</RelGenreData><RelGenreData>Hard Dance / Hard House</RelGenreData><RelGenreData>Hard Dance / Hard Trance</RelGenreData><RelGenreData>Hard Dance / Hardstyle</RelGenreData><RelGenreData>Hard Dance / UK Hardcore</RelGenreData><RelGenreData>Hardcore / Nustyle Hardcore</RelGenreData><RelGenreData>Hardcore / Gabber</RelGenreData><RelGenreData>Trance / Tech Trance</RelGenreData><RelGenreData>Psychedelic / Full On</RelGenreData><RelGenreData>Finnish Psytrance / Suomisaundi</RelGenreData></ReleaseGenres><GroupComment/><ReleaseFormats><RelFMT>CD</RelFMT><RelFMT>Vinyl</RelFMT></ReleaseFormats><OutputFormats><OutFMT>MP3 VBR</OutFMT></OutputFormats><NFOTemplate>ÜÜ
+    °ÛÛÜÜ                             ß        Ü°       Ü              °ÛÛÛÛ²
+ °Ü°Û°ßÛÛÛÜ    ÜÜÜ ß     Ü     ÜÜÜÜÛÛÛÛÛÛÛÛÛÜÜÜÜ  ßßßÛÜÜÜ° ßßÛÜ        ÛÛß°Û°
+ °ÛÛ°  °ÛÛß   ßß°ÜÜÛßßß ÜÜÜÛÛÛÛÛÛ²²²²°°°°°²²²²ÛÛÛÛÛÛÜÜÜ ßßßÛÜÜ°ß       °Û° ßÛ
+      °Û²    °²Ûßß°ÜÜÛÛÛÛÛÛÛ²²²°°°°°°°   °°°°°°°²²²ÛÛÛÛÛÛÛÜÜ°ßßÛ²       Û²
+  °ÛÛ°Û°    °Ûß ÜÛÛÛÛßÛÛÛ²°°°°°°               °°°°°°²ÛÛÛßÛÛÛÛÜ ß°      ²Û
+   ßÛÛ°    °ß ÜÛÛßß °ÛÛ²°°°°                       °°°°²ÛÛ° ßßÛÛÜ ß     °Û°
+       Ü  ß ÜÛÛß°  °Û²°°°        °°°       °°°        °°°²Û°  °ÛÛÛÜ    ÜÛÛ° °
+      ß²ß °ÛÛß²   °ÛÛ°°    ÜÜÛÛÛÜ   °°   °°   ÜÛÛÛÜÜ    °°ÛÛ°  Û°ßÛÛ°  ÛÛß
+    ß    °ÛÛ° °   ²Û²°   ÜÛÛÛÛÛÛÛÛ²   ° °   ²ÛÛÛÛÛÛÛÛÜ   °²Û²  ²  °ÛÛ°
+     °  °ÛÛ²     °ÛÛ°° °ÛÛß  ßßßÛÛÛ²       ²ÛÛÛßßß °ßÛÛ° °°ÛÛ° °   ²ÛÛ°     °
+        ²ÛÛ°  °  °Û²° Üßß   ÜÜÜ   ß²²     ²²ß   ÜÜÜ   ßßÜ °²Û°     °ÛÛ²
+     ° °ÛÛ²° ÜÛÛÜ²Û²°    ÜÛßß°ßßÛÜ  ²²   ²²  ÜÛßß ßßÛÜ    °²Û²ÜÛÛÜ °²ÛÛ° °
+     ² °ÛÛ²°Û²²°²ÛÛ²°  °Û° °   ° °Û°   °   °Û°  °° ° °Û°   ²ÛÛ²°²²Û°²ÛÛ° ² °
+     Û °ÛÛÛÜÛ²° °²Û°  °Û° ÛÛÜ° °  °Û°     °Û° °°  ²   °Û°  °Û²° °²ÛÜÛÛÛ° Û Û
+   ° Û °²ÛÛ²Û²° °²Û°  °Û °Û²Û° ²°  °Û°²° °Û°    °  ÜÜ° Û°  °Û²   ²Û²ÛÛ²° Û Û°
+  °° °Û °ÛÛ°Û°   °Û°  °Û°  ß° °  ° °Û°Û° °Û° °°² °Û²Û °Û°  °Û²°  °Û°ÛÛ° Û° Û°
+  °   ÛÛ °Û Û°  °²Û°°  °Û° ° ° ²  °Ûß Û°  ßÛ°  °  ÛÛß°Û°  °°Û²°  °Û Û° Û² Û²
+      Û²Û °ßÛ² °²ÛÛ²°   ßÛÜÜ°  °ÜÜß °Û°  ß  ß Ü°   ÜÜÛß   °²ÛÛ²°°²Ûß° Û² °
+      Û °ÛÜ ßÛÛÛÛßÛ²°°     ßßßßß  ß  ÜÜÜÜÛÛÛÛÜÜ ßßßß     °°²ÛßÛÛÛÛß ÜÛ°
+  °   ²   °ß °Ûß  ß  ß ß°°    °Ûß ÜÛÛÛÛÛÛ²²²ÛÛÛÛ° Û²°°ÜÛßß  ÜÜÜ    ß°  ascii by
+      °    Ü   ÜÜÛÛÛÛÛÛÜ ßÛ° °Û °ÛÛÛ²²°°°   °°²ÛÛ° ÛÛß ÜÜÛÛÛÛÛÛÛÛÛÜÜ   olli^cro
+       °Ü  ÜÜÛÛÛÛÛ²°°²ÛÛÛ° Û²Û °ÛÛ²°°    ²    °²ÛÛ°ß °ÛÛÛ²²²°°°°²²ÛÛÛÛÜ  Ü
+     °Ûß ÜÛÛÛ²ÛÛ²°   °°²ÛÛ° ÛÛ ÛÛ²°    °°Û°    °²Û² ²ÛÛ²°²²°     °°°²ÛÛÛ° Û°
+    ²Û °ÛÛÛ²°°Û°       °²ÛÛ° Û ßß°°  °ÜÜÛÛÛÜÜ   °ÛÛ°ÛÛ²°° °²°       °°²ÛÛ° Û²
+   ²Û °ÛÛ²°°  °         °²Û²° ÜÛÛÛÜ   °ßÛÛÛß°   °²Û°Û²°°    °°        °²ÛÛ° Û°
+  °Û °ÛÛ²°   °           °ÛÛ²ÛÛÛ²²ÛÛ° °Ûß°ßÛ°   °²Û°ÛÛ°°     °         °²ÛÛ° Û
+ °Û °ÛÛ²°    °           °²ÛÛÛ²°°°²Û²  °°      °²ÛÛ°²Û²°     °  °       °ÛÛ² Û°
+ ²Û ²Û²°           °      °Û²°    °ÛÛ°       °²ÛÛÛ° °ÛÛ°        Û       °²ÛÛ° ²
+ Û °ÛÛ°             °°     Û°      ²Û² °  °°²ÛÛ²²ÛÛÛ°ßÛ²°  °  °ÜÛÜ°      ²ÛÛ°
+ ² °Û²°             °²     °       °ÛÛ°°     °°°°°²ÛÛ°ß²°   ßÛÛÛÛÛÛÛß°   °ÛÛ°
+ ° °ÛÛ°              Û°    °       °²Û°     °    °°²ÛÛ°²°°    ²ÛÛÛ²      °ÛÛ° °
+   °²Û²°             ÛÛ°           °²Û°   °°Û°     °²Û²°²°   °ÛÛßÛÛ°     ²ÛÛ° ²
+    °ÛÛ²°            ²Û²°          °ÛÛ°  ÜÜÛÛÛÜÜ    °ÛÛ°²°   Ûß   ßÛ    °²Û² Û
+ Ü²Ü °ÛÛ²°          °ÛÛÛ²°        °²Û²  °°ßÛÛÛß °   °²Û°Û²°            °²ÛÛ° Û
+  ß  °ÛÛÛ²°°       °²Û²ÛÛ²°°    °°²ÛÛ°   °Ûß°ßÛ°    °ÛÛ°Û²°°         °°²ÛÛ° Û°
+Þ  ß  Û°ÛÛÛ²²°°  °²²ÛÛ°°ÛÛÛ²°°°°²ÛÛÛ° °   °°  °    °²Û²°ÛÛ²°°°    °°°²²ÛÛ° Û²  Ý
+ÞÜ    Û  ßÛÛÛÛ²²²²ÛÛÛ° Ü ßÛÛÛ²²ÛÛÛß Ü²°°°        °°²ÛÛ° ÛÛ²²²°°°°²²²ÛÛÛß ÜÛ²  ÜÝ
+Þ²    ²  Ü  ßßÛÛÛÛÛß ÜÛ²ÛÜ ßÛÛÛßß ÜÛÛÛÛÛ²²°°°°°°²²ÛÛÛ° °²ÛÛÛÛÛÛÛÛÛßßß  Üß°Û°  ²Ý
+Þ²Ü   ° ß²ß  Ü  Ü Ü°ß°   °ÛÜÜ Ü     ßßßÛÛÛÛÛÛÛÛÛÛÛßß ÜÛÜÜ Ü °Û°      ß    Û  Ü²Ý
+Þ²²   °                                                      ß            ²  ²²Ý
+ ²²ÛÜ  Ü²²Ü                                                                ÜÛ²²
+ ß²²ÛÜ  ßß   NERVOUS BREAKDOWN - YOUR FAVOURiTE MP3-DEALER! - 1997-2007   ÜÛ²²ß
+  ß²²ÛÜ      Ü                                                           ÜÛ²²ß
+   ßÛ²²Û    ßÛß                                            Ü²²Ü         Û²²Ûß
+    ßÛÛ²²ÜÜ      ÜÛ²Ü    T.E.A.M  N.B.D  P.R.E.S.E.N.T.S    ßß       ÜÜ²²Ûß
+      ßÛÛ²²ÛÜÜ    ßß                                              ÜÜÛ²²Ûß
+        ßßÛ²²ÛÛÛÜ                                              ÜÛÛÛ²²Ûß
+           ÜÜ²²ÛÛÝ    Artist: %ARTIST%                        ÞÛÛ²²ÜÜ
+         ÜÛ²²ÛÛÛß   Title...: %TITLE%                          ßÛÛÛ²²ÛÜÜ
+       ÜÛ²²Ûßß                                                    ßßÛ²²ÛÛÜ
+     ÜÛ²²ßß                                                           Û²²ÛÛÜ
+   ÜÛ²²Û     Label: %LABEL%                       Rel.Date.:%RELDATE%   Û²²ÛÜ
+  Ü²²Ûß    Cat. no: %CATALOG%                      Rip.Date.:%RIPDATE%   ßÛ²²Ü
+ Ü²²Ûß   Format...: %QUALITY%                                             ßÛ²²Ü
+Þ²ÛÛÛÝ     Tracks.: %TRACKS%                                              ÞÛÛÛ²Ý
+Þ²²ÛÛÝ        Time: %TOTALTIME%                                           ÞÛÛ²²Ý
+ ß²²ÛÛÜÜ                                                                ÜÜÛÛ²²ß
+  ß²²²ÛÛÛÛÜÜÜÜ                                                    ÜÜÜÜÛÛÛÛ²²²ß
+    ± ßßÛÛÛÛÛÛÛÛÛÛÜÜÜ                                      ÜÜÜÛÛÛÛÛÛÛÛÛÛßß ±
+    °      ßßßßßÛÛÛÛÛÛÛÛÜ                              ÜÛÛÛÛÛÛÛÛßßßßß      °
+    °             ßßßÛÛÛÛ²²Ü                        Ü²²ÛÛÛÛßßß             °
+                     ßß²ÛÛÛ²ÛÜ                    ÜÛ²ÛÛÛ²ßß
+                           ßÛÛÜ       ÜÜÜ       ÜÛÛÛß
+                             ßÛÜ    Ü²²²²²Ü    ÜÛß
+                              ßÛ   Þ²²²ÛÛ²²Ý   Ûß
+                                ß  Þ²²ÛÛÛÛÛÝ  ß
+                                    ß²²ÛÛÛß
+                                      ßßß
+
+                              ÚÄÄÂÄÂÄÂÄÂÂÂ¿ÚÂÄÂ¿
+                              À¿Ú´³³³³Ú´³³Ã´³À³À¿
+                               ³³³ ´ ³À´ ´³³³¿³Ú´
+ ÜßßÛÜ         þ ÜÜ þßßß       ÀÙÀÁÁÁÁÄÁÁÁÄÁÁÄÁÄÙ       ßßßþ ÜÜ þß        ÜÛßßÜ
+Ü    ²ÛÜ                                                                ÜÛ²    Ü
+ßÜ    ß²ÛÜ   ÜÜÜß                                              ßÜÜÜ   ÜÛ²ß    Üß
+  ß ÜÜ ßßß ß²²Ûß                                                ßÛ²²ß ßßß ÜÜ ß
+      ßÛ²ÛÜ ßÛß                                                  ßÛß ÜÛ²Ûß
+       ÜÛ²Û                                                          Û²ÛÜ
+      ÜÛ²ß                                                            ß²ÛÜ
+     Ü²ß                                                                ß²Ü
+    ß                                                                      ß
+                 
+            %TRACKLIST%
+                       
+
+                   ÜÜÜ                                    ÜÜÜ
+                 Ü²²²²²Ü    ÚÄÂÄÂ¿ÚÄÂÄÂÄÂÄ¿ ÚÂÄÂÄÂÄ¿    Ü²²²²²Ü
+                Þ²²ÛÛ²²²Ý   ³³³³³Ã´³³³³À´³³ Ã´³³À´³³   Þ²²²ÛÛ²²Ý
+                ÞÛÛÛÛÛ²²Ý   ³ ´Ú´³³Ú´ Ã¿³Ú´ ³³³³Ú´³³   Þ²²ÛÛÛÛÛÝ
+                 ßÛÛÛ²²ß    ÀÁÁÄÁÄÁÄÁÁÁÄÁÄÙ ÀÁÁÁÙÀÄÙ    ß²²ÛÛÛß
+                   ßßß                                    ßßß
+
+
+            %RELEASENOTES_C%                                         
+    Ü                                                                      Ü
+     ß²Ü                                                                Ü²ß
+      ßÛ²Ü                                                            Ü²Ûß
+        Û²Û                                                          Û²Ûß
+      Ü²²Ûß ÜÛÜ                                                  ÜÛÜ ßÛ²ÛÜ
+  Ü ßß ÜÜÜ Ü²²ÛÜ                                                ÜÛ²²Ü ÜÜÜ ßß Ü
+Üß    Ü²Ûß   ßßßÜ                                              Üßßß   ßÛ²Ü    ßÜ
+ß    ²Ûß      Üþ ßß þÜÜÜ                                ÜÜÜþ ßß þÜ      ßÛ²    ß
+ ßÜÜÛß     þß        ß²²ÛÛÜ     ÚÄÂÄÂÄÂ¿ÚÄÂÄÂ¿       ÜÛÛ²²ß        ßþ     ßÛÜÜß
+                 ÜÜÜÜ²²ÛÛ²Ûß    ³Ú´³³³³À´³³Ú´À¿     ßÛ²ÛÛ²²ÜÜÜ
+                 ÜÜÜÜ²²ÛÛÛ      ³À´³³³³Ú´ ³À´Ú´       ÛÛÛ²²ÜÜÜ
+           ÜÜÜÜÜÛÛÛ²²ÛÛÛß       ÀÄÁÄÁÁÁÄÁÁÁÄÁÄÙ        ßÛÛÛ²²ÛÛÛÜÜÜÜÜ
+       ÜÛ²ÛÛÛÛ²ÛÛÛßßß                                      ßßßÛÛÛÛÛ²ÛÛÛÛÜ
+     ÜÛ²ÛÛßßßß                                                    ßßßßÛÛ²ÛÜ
+   ÜÛ²ßß                                                                ßß²ÛÜ
+  ÜÛ²ß                                                                    ß²ÛÜ
+ÜÛ²ß       IRC   : If you don&apos;t know. you surly don&apos;t need it!             ß²ÛÜ
+ÞÛ²ß       EMAiL : Removed for Security Reasons.                            ß²ÛÝ
+Þ²ß        WWW   : www.soon.com                                              ß²Ý
+ ß                                                                            ß
+   ÜÜÜ     We are always looking for:                                     ÜÜÜ
+ ÜÛ²²²ÛÜ                                                                ÜÛ²²²²Ü
+ÞÛÛÛ²²²²Ý   PRE/PROMO Rippers/Suppliers from Europe or USA             ÞÛÛÛ²²²²Ý
+ÞÛÛÛÛ²²²Ý   Experienced/Talented (!!!) DJ&apos;s, Vinyl/CD Rippers          ÞÛÛÛÛ²²²Ý
+ ßÛÛ²²²ß    T1/100GB+ Siteops (linux/unix/bsd ONLY !)                   ßÛÛ²²²ß
+   ßßß      LEGAL Hardware Suppliers                                      ßßß
+ Ü          Designer (Web, Graphic, Multimedia, Ascii, Ansi)                  Ü
+Þ²Ü         Supplier (LEGAL Unix Shells for eggdrops, bnc, mail)             Ü²Ý
+ÞÛ²Ü        Coder (Shell, TCL And/Or C/C++)                                 Ü²ÛÝ
+ ßÛ²Ü                                                                      Ü²Ûß
+  ßÛ²Ý                                                                    Þ²Ûß
+   ßÛ²ÜÜ              If you&apos;re interested then contact us !            ÜÜ²Ûß
+     ßÛÛÛÛÜÜÜÜ                                                    ÜÜÜÜÛÛÛÛß
+       ßßÛÛÛ²ÛÛÛÛÛÜÜÜ                                      ÜÜÜÛÛÛÛ²ÛÛÛÛßß
+           ßßßßßÛ²ÛÛÛÛÛÛÜ                              ÜÛÛÛÛ²ÛÛÛßßßßß
+                  ßßßÛÛÛÛ²²Ü                        Ü²²ÛÛÛÛßßß
+            þÜ        ÛÛ²²ßß                        ßß²²ÛÛ        Üþ
+              ßþ ÜÜ þßßß    Ascii header by olli^cro    ßßßþ ÜÜ þß
+                            Ascii layout by ut3X!BAFH</NFOTemplate><NFOSettings><WordWrapWidth>58</WordWrapWidth><MaxTitleLength>90</MaxTitleLength><CenteringLength>58</CenteringLength></NFOSettings><GroupSkill>8</GroupSkill><ReleaseCommentMessages/><ReleaseNoteMessages/></SceneGroup><SceneGroup><Name>Xtreme Delicious Sound</Name><IncludeCatalogNo>False</IncludeCatalogNo><Abbreviation>XDS</Abbreviation><ReleaseGenres><RelGenreData>Trance / Melodic Trance</RelGenreData><RelGenreData>Trance / Progressive Trance</RelGenreData><RelGenreData>Hard Dance / Hard House</RelGenreData><RelGenreData>Hardcore / Gabber</RelGenreData></ReleaseGenres><GroupComment/><ReleaseFormats><RelFMT>CD</RelFMT><RelFMT>Vinyl</RelFMT></ReleaseFormats><OutputFormats><OutFMT>MP3 VBR</OutFMT><OutFMT>MP3 320</OutFMT></OutputFormats><NFOTemplate>°  ß
+                           Ü²Ü     ²
+                            ß   ÜÜÜÛ²±°° °
+                           ÜÜ      ± Ü
+                        Ü²ß        °
+                        ßÛÜ þ
+                           ßßßß±ÜÜÜÜÜÜ        ß
+                                     ßßßßßß±²ÛÜÜÜÜÜ
+                                               ßßß±²ÛÛÜÜÜ
+                                                    ß²²ÛÛÛ²Ü
+                         ÜÜÜÛÛÛÛÛÛÛÛÛÛÛÛÛÜÜÜÜ         ÛßÛÛÛ²²
+                     Ü²²²ÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛ²²Ü     ÞÝÞÛÛ²²
+                    °²²ÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛ²² þ ÜßÜÛÛ²²
+                    °²ÛÛÛÛ²±²²ÛÛÛÛÛÛÛÛÛ²²²²ÛÛÛÛÛÛ²Ý°±²²ßßß
+                     ß²±°±²ÛÛÛÛ²ß²ßßÛÛßÛÛÛ²±±²ÛÛ²ß       ß
+          Ü²Ü   ß  þ   °°²ÛÛÛÛÛÛ ÞÝ ²Ý ²ÛÛÛ²²±²ß      Ü
+           ß ÜÜÜÛßß²²°  ±ÛÛÛÛÛÛ² ÞÝ ²Ý ²ÛÛÛÛ²±°
+          ÜÛÛÛßÜ²ßß     ²Û²²ÛÛÛÝ ²Ý ²² ÞÛÛÛ²Û²°  Xtreme Delicious Sounds!
+         ²ÛÛÛÝÞ²       °ßßÜÛÛÛÛÝ ²² Þ² ÞÛÛÛ±²²±°
+         ²ÛÛÛÝÞÝ  ß    ²±ÜÛÛÛÛ² ÞÛ² Þ²Ý ²Ûß°ßÛÛ± °°²²ÛÛÜÜÜ   Ü²Ü
+          ²²ÛÛÜßÜ     ²²²ÛÛÛÛÛ±²ÛÛÛÜÜ²²ÛÛÛÛÜÛ²²²²  þ   ßÜßÛÛÜ ß
+            ßßß²²ÛÛÜÜÜÜÜ ßßßßßßßÛÛÛ²²±±²ÛÛÛÛÛÛ²²²²     °²ÝÞÛ²²
+           °       ßßßßßÛÛÛÛÛÛÛÜÜÜÜÜÜÜÜ ßßßßßßßßßß ÜÜÜÛÛÛÜÛßß
+           ²Ü Ü²Ü  ±²²ÛÜÜÜÜÜÜÜ ßßßßßßßßÛÛÛÛÛÛÛÛÛ²²²ßßßßß    ß
+           ÛÝ  ß  ²²ÛÛÛÛÛÛ²±²ÛÛÜÛÛÛÛ²° ÜÜÜÜÜÜÜÜÜÜÜÜÜ²   ß   °
+          ßÛÛÜ   ²ÛÛÛÛ²ÛÛÛ²ÛÛÛÛÛÛÛÛ²ÛÛ±²²ÛÛÛÝ±Û²ÛÛÛ²Û²      °
+        Ü ÝÛÛ²ß ²ÛÛÛ²²ÛÛÛ²ÛÛÛÛÛÛÛÛ²²²ÛÛ²ÛÛÛÛÛ ²±²²Û²ÛÛ²    °±Üß
+  Ü²Ü   Þ²ÛÛ²ß ²ÛÛÛÛ²ÛÛÛ±±²ÛÛÛÛÛÛÛ² ÛÛÛÛÛÛÛÛÛÝ ²°±²ÛÛÛÛÛ  °±²Ý
+   ß Ü ÜßÛß   ²ÝßÛÛÛÛÛÛ±  ²²ÛÛÛ²ÛÛ²ÝÞ²ÛÛÛÛÛÛÛ²  ²²ÛÛßÛÛÛÛ ßÛÛ²
+²Ü  ÛÝ  Ûß ± ²²°ÛÛÛÛÛÛ± ° °²ÛÛ²°±ÛÛ² ±²ÛÛÛÛÛÛ²Ý  ²Û²±²ÛÛÛÛ ßÛÝ    ß °
+ß  Ü²ÛÜÛß ² ²²±ÞÛÛ²²ßß °±  ²²ÛÛ²²²Û²Ý °±²ÛÛÛÛÛ²   ²Û²ÛÛÛÛÛÛ ²ßÜ     ²
+Ü  Þ²²Ûß ²±° ß ßß ÜÜÜ²²±±° °²ÛÛÛÛ²ÛÛ² Þ²ÛÛÛÛÛÛÛ²   ²²ÛÛÛÛÛÛÝÞ² Û  °²Û²° °
+  ÜÞ²²ß ²²²²²²ÛÛÛÛÛÛÛÛ²²²±° ²²ÛÛß°ßÛ²Ý Þ²ÛÛÛÛÛÛßÝ Ü ±²ÛÛÛßÛ ÛÛÝÞÝ   ÛÝ
+  ÞÝ²ß ²²²ÛÛÛ²²²ÛÛÛßßßß ÜÜÜ °²²ÛÛÜÛÛÛ²  ²ÛÛÛÛÛÛÛ² ÜÜ ß²²²ß ÜÛßÜß ß ÜÛ   Ü
+  Û²ß ²²ÛÛÛÛ²²ßß ÜÜÜÛÛÛÛßßßß °²²ÛÛÛÛÛ²Ý  ÛÛÛÛÛÛÛÛÝ ßßÜÜ ÜÜÛÛßÛÝ Ü²ÜÞÛÜß
+Ü²Üß ²ÛÛÛÛßß ÜÜÛÛßßß          °²²²ÛÛ²²²   ²ÛÛÛÛÛÛ± °Ü  ßßÛÛÝÞÛÛÜ ÛÜ²ÛÝÜß   ß  °
+ÜÛß ²ÛÛÛß ÜÛÛßß                °²²²²²²ß    ²ÛÛÛ²²ß °±°²²ÜÜ ßÛÜÛÛÛ²²²Û²Ý Ü²Ü  Ü²
+Ûß ²ÛÛß±ÜÛÛßÜß             Ü²ÛÜ  ßßß   °°°  ßßßß ÜÜ °±±²²ÛÛÛÜÜ ßß²²ßßÜ²Ü ß   ÞÛ
+ß ²ÛÛ°²ÛÛß ß          Ü  ÜÜÜÛß  ß °°  °°         ßÛÛ ß²²²²²±°ßÛÛÜÜ ßß²²ÛÛÛÜÜÜÛÛ
+ ²ÛÛ°²ÛÛ ß         ß Ü ßß           °°          Ü  ÛÛ ßÛ²±±°    ßßÛÛÜÜ ßß²ÛßÛÛ²
+²ÛÛ±²ÛÛ ß      Üß Üß             ß   °°Ü²Ü       Û  ÛÛ Û±±° Ü²²ÛÜÜ  ²²ÛÛÜÜ ßß²²
+ÛÛ°²ÛÛÝ       Û Üß       ÜÜÜÜÜÜÜÜ       ß        ÞÝ ÞÛÝÞÛ²ÝÞ²²ÛÛÛÝßÜ Ûßß²²ÛÛÜÜ
+Û² ±ÛÛ       Û Û°     ÜÛÛßÜÜÜÜÜÜßß²Ü        ÜÜ    Û  ÛÛ ²ÛÛ ßßÛÛß Ü²  ÜÜ ±²ÛÛÛÛ
+²°°²ÛÛ      ÞÝÞÝ     ÛÛ ßßßßßßßßßßß²²   Ü° Þ²ÛÛÜ  ²  ÛÛ± ÛÛ²Ü   ßßß  ²²ÛÛ°²²ÛÛ°
+°±°²ÛÝ      ÞÝÞÝ    Û² ÛÝÞÛÞ²²Ü ÜÛßßÞ²   ° Þ²ÛÛ²Ý °  ÞÛ² ²ß           ßß °²ÛÛ ²
+° °²ÛÝÞÝ      Þ     Û² ÜÝÛÜÞÛ ßÛßßÞÛÞ²   ° Þ²²ÛÛ² °  ÞÛ² ±       °±     °²Ûß°²°
+° °²ÛÝÞÝ            ²² ÛÝÞ²ÞÛÞÜÝ²ÜÜÛÞÛ    ° ²ÛÛÛ²    ÞÛ² °      ²²     °±ÛÜ Ü±°
+   ±ÛÝÞ²       ß     ²² ÜÜÜÜÜÜÜÜÜÜÜÜÛ      ° ²ÛÛ     ÛÛ± °   Ü Û²   ° °±ÛÛ ²²±°
+   °ÛÛ Û              ß²ÜÜßßßßßßÜÜÜß       ° ²ÛÛ     ÛÛ       Û²ßß ° °²ÛÛ ²²²²±
+    ÞÛÝÞÝ                ßßßßßßßß      ß   ° ²ÛÛ    ÞÛÝ    Ü Û²   ° °²ÛÛ ²²Û²Û²
+ °°  ÛÛ Û        ß                   ß     ° ÞÛÛÝ   ÛÛ      ÛÜÜ  ° °²ÛÛ ²²ÛÛ°ÛÛ
+  °°  ÛÛ ß         ßÜÜ                 ÜÛÜ  °Þ²ÛÝ  ÛÛ      Û²   ° °²ÛÛ ²Û²ÛÛÜÛÛ
+       ÛÛÜ            ßß ÜÜ   Ü   Ü ß   ß   °Þ²ÛÝ ÛÛ      Û²     °²ÛÛ ²²ÛÛÛßÛÛ²
+ß  Ü    ßÛÛÜ               Ü²Ü              °Þ²²ÝÞß      Û²     °²ÛÛ ²Û²ÛÛÜ°ÜÛ±
+Üß        ßÛÛÜÜ             ß               ° ²ÛÛ       ²±     °²ÛÛ ²²Û±ÛßÛÛÛ°Û
+ÝÜß   ß  °   ßßÛÛÜÜÜ      cpN^cRo      ÜÜÜÛÛ± ²²Û      °±     °²ÛÛ°²Û²Û°ÛÛÛÛ°Û
+²Ý Ü²Ü  Ü²       ßßßÛÛÛÛÜÜÜÜÜÜÜÜÜÜÜÛÛÛÛßßß  ° ±²Û    Ü       °²ÛÛ±²²Û±ÛÜÛÛÛ±Û
+Ü²Ü ß  ÜÛÛÜÜ            ßßßßßßßßßßß         ° ±²Û    Þ²Ü    °²ÛÛ²ÛÛ²Û°ÛÛÛÛ²Û
+²²ÛÛÛßßß  ß Ü ßßßÛÜÜÜÜ Ü ÜÜÛßßßßßßßßßßßÛÜ²²ÜÜ²±²ÛÜ²ÜÜÛßßß ÜÜÜÜÜÜÜ ß±ß°ÛÛÛ²Û
+ ²²Û  Ý²Û²Ü ÛÛÛß  Û  ÜÜ   ÜÜÜÛÛÛÛÛÛÛÛÛÜÜÜÜ ßß °°ÛÜÛß ÜÜÛÛÛÛÛ²²²ßßßÛ²Ü ß²²Û
+  ²Ý  Þ²ÛÛÛÛÛÛÝ      Þ²²ÛÛÛÛÛÛß     ßßß²²ÛÛÛÛÜÜ ßßÛ ÛÛÛÛÛÛ²²ß      ²²Û °²
+  °ß  ²²²ÛÛÛÛÛÝ      Þ²ÛÛÛÛÛÛÝÜ²Ü      ° ßÛÛÛÛÛÛÛÜ ÞÛÛÛÛÛ²²ÝÞÝ  ß ßßßß ±
+  °   ²²²ÛÛÛÛ² ÞÝ    ²²ÛÛÛÛÛÛ  ß  Ü²Ü      ²ÛÛÛÛÛÛÛÛÛÛÛÛÛ²² ÛÜÜÜÜ Ü Ü
+     Þ²²²ÛÛÛÛ² ÛÜ Ü  ²²ÛÛÛÛÛÝ Þ²²ÜßÛÛÝ      ²²ÛÛÛÛÛÛÛÛÛÛÛÛÛ²Ü ß
+     Þ²²ÛÛÛÛÛÝ ß    Þ²²ÛÛÛÛÛÝ Þ²²ÛÛÛÛÝ       ²²ÛÛÛÛÛ  ßßßßÛÛÛÛÛÛÜÜÜÜÜ
+     ßß   ßßßÛÛÛÛÜÜ²ÛÛÛÛßßßßß Û²²ÛÛÛÛ ²      Þ²²ÛÛÛÛÝ          ßß²²ÛÛÛÛÛÛÜÜ
+        ÜÜÜÜÜÛ²²ßßßÛÛÛÜÜÜÜ    ²²ÛÛÛÛÛ ÛÜ Ü  ÜÜ²²ÛÛÛÛÝpresents ÞÜÜ ²²²ÛÛÛÛ²
+    ²²ÛÛÛÛÛÛß      Þ²²ÛÛÛÛÛÛÛÞ²²ÛÛÛÛÝÞÝ      Þ²²ÛÛÛÛÝ         ÛÜ Ü²²²ÛÛÛÛÝ
+    ²²ÛÛÛÛÛÛ ÛÜ     ²ÛÛÛÛÛÛÛ Þ²Û²ÛÛÛÝÞÝ Ü²Ü  ²²ÛÛÛÛ²ÜÜÜÜÜÜÜ²ÝÞÝ  Þ²²ÛÛÛÛÛÝ
+   Þ²²ÛÛÛÛÛÝÞÛÜÜÜÜ  ÜßÛÛÛÛÛÝ ²²²ÛÛÛ² ÛÛÜÜÛ ÜÞ²²ÛÛÛÛÞ²²²ÛÛÛÛ² Ûß ß²²²ÛÛÛÛÛ °
+   Þ²²²ÛÛÛÛÝÞÝ ÛÜ ÜÞ²²ÛÛÛÛÛÝ ²²²ÛÛÛ² ÛÜÜ   Ü²²ÛÛÛß ²²²ÛÛÛÛÛÝÜÜ Ü²²²ÛÛÛÛÛÛ Û
+  Ü²²²Û²ÛÛÛ²Ü ÞÝ  Ü²²²ÛÛÛÛÛ²ÞÛ²²²ÛÛÝ ÜÜÜÜÛÛÛÛÛßß Ü²ÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛßß Ü²²ÜÜ
+ ß²ÛÜÜÜÜÜ Ü ÜÜÛÛÜÜÜÜÜÜ ÜÜÜÜÜÜÜÜÜ ÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÛÛÛÛÛ²ßß
+  ÞÛß  Û    ²Û Û²ßß          ßß²ÛÛÛÛßßßß      Ûß           ßßÛÛß Ü²Ü ²ß   ßÛÝ
+  ßÛ °    i ÞÛ ²           Ü²ÛÜ ²ß            Ü               ß   ß      ° Ûß
+   Û ² °  N ÞÛ              ßß                                         ° ² Û
+   Û ² ²  F Þ²                                                         ² ² Û
+   Û Û ²  o Þ²    Artist : %ARTIST%                                    Û Û Û
+   Û Û Û   Ü²²     Title : %TITLE%                                     Û Û Û
+   Û Û Û Ü²ßß   Rls.Date : %RELDATE%                                   Û Û Û
+   Û Û ÛÛß       Encoder : %ENCODER%                                   Û Û Û
+   Û Û ÛÝ         Ripper : Team XDS                                    Û Û Û
+   Û Û Û           Genre : %MAINGENRE%                                 Û Û Û
+   Û Û Û          Source : %SRC%                                   Ü   Û Û Û
+   Û°Û Û          Tracks : %TRACKS%              ß                   ßÜÛ Û°Û
+   Û²Û Û            Time : %TOTALTIME%                  Ü²Ü  °  ß   ßÜÞÛ Û²Û
+   ßßÛ°ÛÜ           Size : %SIZE%           Üß   ß       ß  Ü²Ü  Ü²Ü Þ²Û°Ûßß
+     Û²ÛÝ                                  ÞÝ Ü²Ü      ß    ÞÛÝ   ß Ü²ÜÛ²Û
+     ßßÛÛÜÜ ÜÜ                             Þ²Ü ß   ß      ÜÜÛÛ²ÜÜÜÛÛÛßßßß  °
+       Û     ßßÛÛ                           ß²²ÛÜÜÜ   ÜÜÛßßß²ÛÛßßÛÜÜ     ° °
+       ² Track  Û                               ßßßÛÛ²ß Ü   ÞÛ      ßÛ ° ° ²
+       ²   List ²                                  Þ²Ý ß²ß  ß²        Û² ² Û
+   °   ° ÜÜ  ÜÜÜ²                                  ÞÝßÜ   Ü  °        ÞÛ Û Û
+   ° °   ÞÛ²ßßß                                     ßÜ                 Û Û Û
+   ² ° ÛÛß                                             ß               Û Û Û
+   Û ² Û                                                               Û Û Û
+   Û Û Û  %TRACKLIST%                                                  Û Û Û
+   Û Û Û                                                           Ü   Û Û Û
+   Û°Û Û                                                             ßÜÛ Û°Û
+   Û²Û Û                                                        ß   ßÜÞÛ Û²Û
+   ßßÛ°ÛÜ                                                   Ü²Ü  Ü²Ü Þ²Û°Ûßß
+     Û²ÛÝ                                                   ÞÛÝ   ß Ü²ÛÛ²Û
+     ßßÛÛÜÜ ÜÜ                                            ÜÜÛÛ²ÜÜÜ²ÛÛßßßß  °
+       Û     ßßÛÛ                                     ÜÜÛßßß²ÛÛßßÛÜÜ     ° °
+       ²  Rls   Û                                   Þ²ß Ü   ÞÛ      ß² ° ° ²
+       ²  Info  ²                                  Þ²Ý ß²ß  ß²        ²² ² Û
+   °   ° ÜÜ  ÜÜÜ²                                  ÞÝßÜ   Ü  °        Þ² Û Û
+   ° °   ÞÛ²ßßß                                     ßÜ                 ² Û Û
+   ² ° ÛÛß                                             ß               Û Û Û
+   Û ² Û                                                               Û Û Û
+   Û Û Û  %RELEASENOTES%                                               Û Û Û
+   Û Û Û                                                           Ü   Û Û Û
+   Û°Û Û                                                             ßÜÛ Û°Û
+   Û²Û Û                                                     °  ß   ßÜÞÛ Û²Û
+   ßßÛ°ÛÜ                                                    ²Ü  Ü²Ü Þ²Û°Ûßß
+     Û²ÛÝ                                                    ÛÝ   ß Ü²ÜÛ²Û
+     ßßÛÛÜÜ ÜÜ                                            ÜÜÛÛÛÜÜÜÛÛÛ²²ÛÛß
+       Û     ßßÛÛ                                     ÜÜÛ²ßß ²   ÞÝÞÛÛß
+       ² Group  Û                                ß ÜÛßÛ²²    ÛÜ ß ßÜßÝ
+       ²   Info ²                               Ü²ÜÞÝÞ²²Ý  ßÜÛÝÜ²Ü ÞÛ²Ü
+   °   ° ÜÜ  ÜÜÜ²                                ÛÜ²ÛÜß²²Ü  ÞÛ²ÜÛ ÜÛÛ²Ûß
+   ° °   ÞÛ²ßßß                             Ü ÜÜÛ²²²ßßÛÛÜÜßßßÛ²²²ÛÛÛÜÛÝ
+   ² ° ÛÛß                                                       ßßß²ÜÛÜ
+   Û ² Û                                                              ß²²
+   Û Û Û  We are currently looking for:                                Þ²²
+   Û Û Û                                                               ²ßÜ
+   Û Û Û      . 100mbit affil sites                                   ÞÝ ÞÝ
+   Û Û Û      . Promo/Vinyl/CD suppliers                               ßÜß
+   Û Û Û                                                                Þ² °
+   Û Û Û  IF you really want to help us you will find us!               ßÛ ²
+   Û°Û Û                                                              Ü  Û Û
+   Û²Û Û                                                              ÞÝÞÛ Û
+   ßßÛ°Û                                                           ÜÜÛßÜÛÛ Û
+     Û²ÛÛÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÛÛÛÛÛÜÛÛßß ÜÛ
+     ßßß Ü                           Ü                            Ü ÜÜÜÜÜ²ß²
+        ß²ß ascii by cpN of cRo 2oo5 Ûß                                    ß
+       ß ß²ÜÜÜÜ Ü                ÜÜÜÛß</NFOTemplate><NFOSettings><WordWrapWidth>58</WordWrapWidth><MaxTitleLength>90</MaxTitleLength><CenteringLength>50</CenteringLength></NFOSettings><GroupSkill>7</GroupSkill><ReleaseCommentMessages/><ReleaseNoteMessages/></SceneGroup><SceneGroup><Name>International Music Club</Name><IncludeCatalogNo>True</IncludeCatalogNo><Abbreviation>iMC</Abbreviation><ReleaseGenres><RelGenreData>Trance / Melodic Trance</RelGenreData><RelGenreData>Trance / Progressive Trance</RelGenreData><RelGenreData>Trance / Tech Trance</RelGenreData><RelGenreData>Hard Dance / Hard Trance</RelGenreData></ReleaseGenres><GroupComment/><ReleaseFormats><RelFMT>CD</RelFMT><RelFMT>Vinyl</RelFMT><RelFMT>Digital</RelFMT></ReleaseFormats><OutputFormats><OutFMT>MP3 VBR</OutFMT><OutFMT>MP3 320</OutFMT></OutputFormats><NFOTemplate>ÜÜÜ²²²²Û²²Û²²²²ÜÜÜ
+                          ÜÜ±²²ÛÛÛÛÛÛ²²²±±²²²ÛÛÛÛ²²±ÜÜ
+                       Ü±²Û²²Û²²²ßßßß      ßßßß²²²Û²²Û²±Ü
+                     Ü²²Û²²ßßß ÜÜÜ²ßßßßßßßßßß²ÜÜÜ ßßß²²Û²²Ü
+                   Ü²Û²²ßÜÜ²ßßßß     °  °       ßßßß²ÜÜß²²Û²Ü
+                  ±²²²²±ßß  °cpN!cRo °° ±° ° °        ßß±²²²²±    °
+             °   ±²²±ß  °   ±°  °  ² °±²²±²± ± °  °±   °  ß±²²±
+                Þ²±ß   °±° Ü²±° ²  ß ßßßßßßß ß ² °±²Ü °±°   ß±²Ý  °
+             °  ²±   °±²²²ßßß ÜÜÜÜ²²²ÛÛÛ²±²ÛÛ²ÜÜÜÜ ßßß²²²±°   ±²  °
+             ° Þ±  °±²ßß ÜÜ²ßß²Þ²²Üß²Üßßßßß²²ßßÜ  ßß²ÜÜ ßß²±°  ²Ý °
+            °± ²Ý ±²ß Üßß²Ü ßßÜ ß  ß   °°°   ß    Ü²²ßß²²Ü ß²± Þ² ±°
+          ° ±ÝÞ± ±ß Ü² ÛÛÜÜ ßÜ     °°°°°° Üß   ° ²²ÛÝ ÞÛÛ²²Ü ß± ±ÝÞ± °
+          °±² ²Ý ß ²² ßß ÛÝ ß   ÜÜ  °°±°°  ß  ²Ü  ²ÛßÜÛÛÛÛÛ²² ß Þ² ²±°
+        °±²ß ÜÛ²  ²²ÛÛ²²ÛÛÛÜ   ÜÜÛß  °°±°°°   Üßß ÜÜÛÛÛÛ²ÛÛÛÛ²  ÛÛÜ ß²±°
+         ß °±²ÛÛ°²²Û²ÛÛÛÛÛÛÛÛÛÛÛÛ²ß  °°±±°°°   Þ²²ÛÛÛÛÛÛÝ ßßÛÛ²°±Û²±° ß
+       Ü²ÝÞ±²ÛÛ²²²Û²ÛÛÛÛÛÛÛÛÛÛÛ²ß   °°°±±°  ÜÜÜ²ßß²Ü ßÛß²Ü ÜÛÛ²²²ÛÛ²±ÝÞ²Ü
+      Þ²± ±²ÛÛÛÛ²²²²²ÛÛÛÛÛÛÛÛÛ²Ý   °°°±²±°  Þ²ÛÝ þ ßÜþ Ü²ÛÛÛÛÛÛ²ÛÛÛÛ²± ±²Ý
+      Û±° ±²ÛÛÛÛ²±°ßß²ÛÛÛÛÛÛÛ²²   °°°±²±°°°  ßßß ÜÜ  ß  ÞÛÛÛÛÛ±²ÛÛÛÛ²± °±Û
+    ÞÞ²±ÝÞ²ÛÛÛÛ²²  ° Þ²ÛÛÛßßß²Ý  °°°±²²±°°   Ü²ÛÛÛÛÛÛÛÜÜ²ßß²ÛÛ ²²ÛÛÛÛ²ÝÞ±²ÝÝ
+    ²Þ²²ÝÞ²ÛÛÛÛ²Ý °±  ²²Ý     ß  °°±±²±°°   Þ²ÛÛÛÛÛÛÛÛÛÛÛ²Ü ß² Þ²ÛÛÛÛ²ÝÞ²²Ý²
+    ²Þ²²ÝÞ²ÛÛÛÛ²Ý °±°  ßßÜ ß ß²Ü  °°°±²±°   Þ²²ÛÛÛÛÛÛÛÛÛÛÛ²²   Þ²ÛÛÛÛ²ÝÞ²²Ý²
+    ÞÞ²±ÝÞ²ÛÛÛÛ²² °±²°   Þ²²²ÜÜ     °°°±°°   ß²²ÛÛÛÛÛÛÛÛÛÛ² °° ²²ÛÛÛÛ²ÝÞ±²ÝÝ
+      Û±° ±²ÛÛÛÛ²  °²²°  ²²ÛÛÛÛÛ²ÜÜ   °°±°°°     ßß²ÛÛÛÛÛ²   ° ²ÛÛÛÛ²± °±Û
+      Þ²± ±²ÛÛÛÛÛÝ °°±²   ß²²ÛÛÛÛÛÛ²   °°±²°°°     ÞÛÛÛÛÛ² ÞÝ ÞÛÛÛÛÛ²± ±²Ý
+       ß²ÝÞ±²ÛÛ²²Û  °°   Ü  ß²ÛÛÛÛÛ²        ß°°°   ²ÛÛÛÛÛÝ ÛÝ Û²ÛÛÛ²±ÝÞ²ß
+         Ü °±²²± ß   ÜÜÛÛÝ    ßßßßß  Þ²²²²Ý         ßÛÛÛÛÝ ß Ûß°±²²±° Ü
+         ±   ßß   ÜÛßß  ÞÛ   ²Û²²²   ²Û²²²   ²²²²±   ÞÛÛ²   Û Ü ßßß   ²
+         ° °     ²²Ý     ÛÝ Þ²ÛÛ²Ý  Þ²ÛÛ²Ý  Þ²ÛÛ²Ý   Ûßß  Üß  ²±°°±°  °
+         ° °°   Ü ßß    ßß  ²ÛÛÛ²   ß°ßÛ²   ²ÛÛß²    ÜÜÜÜ   ° °°  °   °
+         ±°² Ü²²ÛÝÞ²Û²²Ý   Þ²ÛÛ²Ý  Þ²ÜÛ²Ý  Þ²ÛÛ°Ý   ²²ÛÛÛÛ² ±°°   °        °
+        °±²ÝÞ²ÛÛÛ ²ÛÛß²  Ü  ßÛÛ²ÝÞÝ²ÛÛÛ² ÞÝ²ÛÛÛ²Ý  ²²ßÛÛß  Ü²±°   ²        °
+    ° °±±²²ß ßÛÛÝÞ²ÛÛ°Ý ²ÝÞÜÛÛÛ²ÝÞÞ²ßÛÛ² ²Þ²ÛÜÛ²Ý²Þ²Û°ÛÝ °²²²ß Ü  ²±°     °±°
+    ß ß²ß ÜÜ²²ÛÛ ²ÛÛÛ± Þ² ²ÛÛÛÛÛ² ²Û°²Û²Ý ²ÛÛÛß°ß ²ÛÛ²Û Ü ß ÜÜÝÞÛÜÜ ß    °±²±
+  Ü²ÛÛÜ Ü²ÛÛÛÛÛ ²²ÛÛÛ² ß ²²ÛÛß°ßÛÛÛ²²ÛÛÛ²²ÛÛÛÛÛÜÛÛ²²ÛÛÛÝß²ÜÛÛ²ÝÞÛÛÛ²² ÛÛÜÜ ßß
+ ²²²ÛÛÛ²²ÛÛÛÛÛÜ²²²²Û²²²Ü²²²²Ûß ²ÛÛÛÛ²ÛßÛÛÛÛÛÛÛÛßÛÛÛÛÛÛÛÛÜÜ ß ÜÜÛÛÛ²²ß ÛÛÛ²²Ü²ÛÜ
+  ß²²²±±²²ÛÛÛÛÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜß  ßßßß ²ÜÜßßßßß ÜÜÜÜßßßßßÛßßßßßßßß ÜÜÜÛÛÛ²²²ßßß
+     Ü  ß²²²ÛÛÛÛÛ²ß ßß²ÛÛßßß ÜÜ²ßßßß²Ü ßß²²ÛÛÛÛÛÛßßßß  ß²ß Ü²Ü  ßßß²²Û²²ßß
+ Ü²ÛÜ ÜÜÜ ßß²²²ßß Ü²ß                                       ß  ßß²ÜÜÜ  ÜÜÜ ÜÛ²Ü
+  ßß ²²ÛÛÛ ÜÜ               iNTERNATiONAL MUSiC CLUB               ß² ÛÛÛ²² ßß
+   ÜÜÜÛßß Ü²                       presents                          Ü ßßÛÜÜÜ
+  ²²ÛÛÛÛ ²ß                                                          ß² ÛÛÛÛ²²
+  ß²²²Ûß                                                                ßÛÛ²²ß
+    ²²     %ARTIST_C%                                                     ²²
+    Û²     %TITLE_C%                                                      ²Û
+    Û²                                                                    ²Û
+    Û²     Release Date .: %RELDATE%        Encoder .: %ENCODER%          ²Û
+    Û²     Release Type .: %TYPE%           Quality .: %QUALITY%          ²Û
+    Û²     Catalogue ....: %CATALOG%        Source ..: %SRC%              ²Û
+    Û²     Label ........: %LABEL%          Time ....: %TOTALTIME%        ²Û
+    Û²     Genre ........: %MAINGENRE%      Size ....: %SIZE%             ²Û
+    Û²     Year .........: %YEAR%           URL .....: %LABELURL%         ²Û
+    Û²                                                                    ²Û
+    Û²                                  Ü²Ü ÜÜß ß Ü                ÜÜ Ü²Ü ²Û
+    Û²       ÜÜÜÜ  ÜÜÜ  ÜÜ  ÜÜÜÜ  ÜÜÜ    ß ßß Ü²²Ü ²Ü          Ü²²Ü ßß ß Ü²Û
+    Û² Ü²²Ü ²Ûß²Û ²Ûß²Ûß²Ûß²Û ²Û ²ÛÜÜÜ  ÜÛÛÛÛÜÛÛÛßÜÜÜ        Ü ßÛÛÛÜÛÛÛÛÜ ²Û
+   ÛÛ²²²²ÛÛ²²Û ²Û°²ÛÜ²Û ²Û ²ÛÜÜÜÜÜÜÜ²ÛÜ²²ÛÛß°ßÛÛß²ÛÛ²²    Ü²Ü Ü²Ü Ûß°ßÛÛ²²²ÛÛ
+    Û²  ßß                              ß²ÛÛÜß    ßßß      ß Ü ß Ü ßÜÛÛ²ß ²Û
+    Û²                                                          ßßÛÜÜ   ÜÛ²Û
+    Û²                                                                    ²Û
+    Û²  %RELEASENOTES%                                                    ²Û
+    Û²                                                                    ²Û
+    Û² Ü²Ü ÜÜ                            Ü ß ßÜÜ Ü²Ü                      ²Û
+    Û²Ü ß ßß Ü²²Ü                      Ü² Ü²²Ü ßß ß  ÜÜ ÜÜ  ÜÜÜ  ÜÜ       ²Û
+    Û² ÜÛÛÛÛÜÛÛÛß Ü                    ÜÜÜßÛÛÛÜÛÛÛÛÜ Û² ÜÜ ²ÛÜÜÜßÛ²ß Ü²²Ü ²Û
+   ÛÛ²²²ÛÛß°ßÛ Ü²Ü Ü²Ü                ²²ÛÛ²ßÛÛß°ßÛÛ²²Û² Û²ÜÜÜÜÛ² Û² ²ÛÛ²²²²ÛÛ
+    Û² ß²ÛÛÜß Ü ß Ü ß                  ßßß    ßÜÛÛ²ß                 ßßßß ²Û
+    Û²ÛÜ   ÜÜÛßß                                                          ²Û
+    Û²                                                                    ²Û
+    Û²  %TRACKLIST%                                                       ²Û
+    Û²                                                                    ²Û
+    Û²                                Ü²Ü ÜÜß ß Ü                  ÜÜ Ü²Ü ²Û
+    Û²       ÜÜÜÜ  ÜÜÜÜ  Ü   Ü   ÜÜÜ   ß ßß Ü²²Ü ²Ü            Ü²²Ü ßß ß Ü²Û
+    Û² Ü²²Ü ²Ûß²Û ²Û ²Û ²Û   ²Û ²ÛÜÜÜ ÜÛÛÛÛÜÛÛÛßÜÜÜ          Ü ßÛÛÛÜÛÛÛÛÜ ²Û
+   ÛÛ²²²²ÛÛ²²Û ²Û ²ÛÜÜÜÜ²ÛÜÛÜ²ÛÜÜÜÜ²Û²²ÛÛß°ßÛÛß²ÛÛ²² Ü    Ü²Ü Ü²Ü Ûß°ßÛÛ²²²ÛÛ
+    Û² ßßßß                           ß²ÛÛÜß    ßßß        ß Ü ß Ü ßÜÛÛ²ß ²Û
+    Û²                                                          ßßÛÜÜ   ÜÛ²Û
+    Û²                                                                    ²Û
+    Û²  iMC was founded on 4th january 2004  to  release  quality  fresh  ²Û
+    Û²  music of almost all kind of modern music, especially  electronic  ²Û
+    Û²  genres like Dance, House, Trance and Techno. From now on we only  ²Û
+    Û²  release music of the current year  under the  -iMC tag,  classic  ²Û
+    Û²  rips own our new subgroup : iMC_CLASSiX.                          ²Û
+    Û²                                                                    ²Û
+    Û²  We&apos;re currently looking for                                       ²Û
+    Û²                                                                    ²Û
+    Û²     - 100+ Mbit/s sites to affil on (no rented crap!)              ²Û
+    Û²                                                                    ²Û
+    Û²  Note: iMC is a closed group! We don&apos;t need any new members, so    ²Û
+    Û²        don&apos;t ask for any job!                                      ²Û
+    Û²                                                                    ²Û
+    Û²  See below for contact information.                                ²Û
+    Û²                                                                    ²Û
+    Û² Ü²Ü ÜÜ                                                             ²Û
+    Û²Ü ß ßß Ü²²Ü                ÜÜÜÜ  ÜÜÜ   ÜÜÜÜ ÜÜ  ÜÜÜ   ÜÜÜÜ ÜÜ       ²Û
+    Û² ÜÛÛÛÛÜÛÛÛß Ü         ÜÜÜ ²Û ßß ²Ûß²Û ²Ûß²Û ²ÛßÜÜÜ²Û ²Û ßßß²Ûß Ü²²Ü ²Û
+   ÛÛ²²²ÛÛß°ßÛ Ü²Ü Ü²Ü   Ü ²²ÛÛ²²ÛÜ²Û ²ÛÜ²Û ²Û ²Û ²Û ²Û ²Û ²ÛÜ²Û ²ÛÜ²ÛÛ²²²²ÛÛ
+    Û² ß²ÛÛÜß Ü ß Ü ß       ßßß                                      ßßßß ²Û
+    Û²ÛÜ   ÜÜÛßß                                                          ²Û
+    Û²                       IRC ...: N/A                                 ²Û
+    Û²                       WWW ...: N/A                                 ²Û
+    Û²                       EMAIL .: N/A                                 ²Û
+    Û²                                                                    ²Û
+    Û²                                    Ü²Ü ÜÜß ß Ü              ÜÜ Ü²Ü ²Û
+    Û²       ÜÜÜÜ ÜÜ  ÜÜÜÜ  ÜÜÜÜ ÜÜ  ÜÜÜ   ß ßß Ü²²Ü ²Ü        Ü²²Ü ßß ß Ü²Û
+    Û² Ü²²Ü ²Ûß²Û ²ÛÛ²Û ²Û ²Û ²Û ²Ûß²ÛÜÜÜ ÜÛÛÛÛÜÛÛÛßÜÜÜ      Ü ßÛÛÛÜÛÛÛÛÜ ²Û
+   ÛÛ²²²²ÛÛ²ßß ²Û ²Û ²ÛÜÜÜÜ²ÛÜÜÜÜ²ÛÜÜÜÜ²Û²²ÛÛß°ßÛÛß²ÛÛ²² ÜÜ²Ü Ü²Ü Ûß°ßÛÛ²²²ÛÛ
+    Û² ßßßß ßßßßß                         ß²ÛÛÜß    ßßß    ß Ü ß Ü ßÜÛÛ²ß ²Û
+    Û²                                                          ßßÛÜÜ   ÜÛ²Û
+    Û²                                                                    ²Û
+    Û²   Greetings fly out to all the guys who helped us in the past and  ²Û
+    Û²  to all the hard-working and respected groups who release quality! ²Û
+    Û²                                                                    ²Û
+    Û² ²Ü               IMT . NRG . MTC . USF . HB . QMI               Ü² ²Û
+  Ü²ÛÜ ÜÜÜ                                                            ÜÜÜ ÜÛ²Ü
+ Ü ßß ²²ÛÛÛ ÛÜÜÜÜ               FMC . TSP . ZzZz               ÜÜÜÜÛ ÛÛÛ²² ßß Ü
+ Ûß ÜÜÜÛßß ÜÜ ß ÜÜ²²²ÜÜ                                  ÜÜ²²²ÜÜ ß ÜÜ ßßÛÜÜÜ ßÛ
+   ²²ÛÛÛÛ ²²ÛÛÜ²ÛÛÛÛÛ²²²Ü      Ü²Ü 20.01.2006 Ü²Ü      Ü²²²ÛÛÛÛÛ²ÜÛÛ²² ÛÛÛÛ²²
+   ß²²ÛÛß  ßß°ÛÛÛÛÛÛÛÛÛ²²ÜÛÛ²²Ü ß              ß Ü²²ÛÛÜ²²ÛÛÛÛÛÛÛÛÛ ßß  ßÛÛ²²ß
+      ÜÜÜ 2 o ß²ÛÛÛÛÛ²²²ß²ÛÛÛÛ²²  ascii by    ß ²²ÛÛÛÛ²ß²²²ÛÛÛÛÛ²ß o 6 ÜÜÜ
+       ß²ß      ßß²²²ßß Ü ßÛÛÛß  cpN of cRo Ü²Ü  ßÛÛÛß Ü ßß²²²ßß      ß²ß
+        °             ß²²ß                   ß        ß²²ß             °
+                        ±                              ±</NFOTemplate><NFOSettings><WordWrapWidth>64</WordWrapWidth><MaxTitleLength>90</MaxTitleLength><CenteringLength>58</CenteringLength></NFOSettings><GroupSkill>6</GroupSkill><ReleaseCommentMessages/><ReleaseNoteMessages/></SceneGroup><SceneGroup><Name>UNiT</Name><IncludeCatalogNo>False</IncludeCatalogNo><Abbreviation>UNiT</Abbreviation><ReleaseGenres><RelGenreData>Trance / Progressive Trance</RelGenreData><RelGenreData>Trance / Melodic Trance</RelGenreData><RelGenreData>Trance / Tech Trance</RelGenreData><RelGenreData>Drum&apos;n&apos;Bass / Techstep</RelGenreData><RelGenreData>Drum&apos;n&apos;Bass / Hardstep</RelGenreData><RelGenreData>Hard Dance / Hard House</RelGenreData><RelGenreData>Acid / Acid House</RelGenreData><RelGenreData>Acid / Acid Trance</RelGenreData><RelGenreData>Hard Dance / Hard Trance</RelGenreData><RelGenreData>Hard Dance / Hardstyle</RelGenreData><RelGenreData>Breakbeat / Big Beat</RelGenreData><RelGenreData>Breakbeat / Nu skool breaks</RelGenreData><RelGenreData>Breakbeat / Chemical breaks</RelGenreData><RelGenreData>Breakbeat / Progressive breaks</RelGenreData></ReleaseGenres><GroupComment>TeAM UNiT</GroupComment><ReleaseFormats><RelFMT>CD</RelFMT><RelFMT>Vinyl</RelFMT><RelFMT>Digital</RelFMT></ReleaseFormats><OutputFormats><OutFMT>MP3 VBR</OutFMT><OutFMT>MP3 320</OutFMT></OutputFormats><NFOTemplate>ß
+    ß               °                       Û
+     ÛÜ           °           °             Ü
+     ßÛÛÛÜÜÜÜÜ   ° °°  °   ° °°°° °  AyL.  ÜÛ                        ÜÜÜÜÜÛÛÛß
+    ° Û²²±°±²ÛÛß °°° ÜÜÜÜÜ     ß±± °.cRoÜÜÛÛÛß  ÜÜÜÜÜ ßÛÜÜÜÜÛÛÛÛÛÛÛÛÛÛ²±°²²²Û
+    ± ßÛ±°°°±ÛÛ °°°°  Û²±ÛÛÛÛÛß ß²²± ÛÛÛÛ²±±Û ÜÛÛ±°²ÛÛÜ Û²²±±°°°°°°°°°°°°±²ÛÛ
+    °ß Û°°°°°Û  ±°°±° Û°°°±²ÛÛ ÛÜ Û±Ü Û°°°°±Û ²²±°°±²²ÛÜ °°°°°°°±°°°°°°°±±²Û
+    ° ÛÛ°±°°°Û ±±°±±  Û°°°°±Û Ü°Û ßÛ² Û±°±°°Û ß²°°°±±±²Û °°°±°°°°°°°°°±°±²²Û
+  ° ± Û²°°°°°Û ²±°°± ÛÛ°°°°°Û °°ÛÛ ßÛ Û²°°°±ÛÛ ²²°±°±²²Û °±°°±²²°°±°°ÛÛÛÛÛ²Û
+   °² Û±°±°°±Û ²²±°± Û²°°°°±Û °°°ÛÛ ß ßÛ°±±°°Û Û²²²²²²Ûß ÛÛÛÛßßÛ±°°°±Û Ü ßÛß
+  °°² Û°±°°±²Û Û²±±² Û±°°°±²Û °°°°ÛÛ ß Û±±°±±Û ÛÛÛ²ÛÛÛß ß ÜÜÜÜ Û±°±°±Û Û² ²
+   °² Û²±°°°Ûß Û²²²Û Û°°±°°ÛÛ °±±°°ÛÛ  Û²±±±²Û Ü ßßß ÜÜ °²°±²Û Û²°°±°Û Û² ±
+  °±ß Û°°±°±Û ÛÛ²²Ûß Û°±±°°Û Ü±°°°°±ÛÛ Û±±²±±Û  ÜÜÛÛÛÛ Ü±±²²°Û ÛÛ±±°±Û ßÛ °
+   ± ÛÛ±°°±±Û Û²Û²Û ÛÛ±°°±±Û ±°°±°°±²ÛÛÛ²±±²²Û  Û²°°°Û ß²²²±²²Ü Û°°±±ÛÛ Û
+° °± Û²°±±±²Û ÛÛÛÛÛ Û²±±°±²Û °°°²°°°±±²Û²²²±²Û  Û±°°±ÛÛ Û²±²±²² Û²±±²±Û Û±
+  °² Û²±±°±²ÛÜ ÛÛÛ ÜÛ±²±±±²Û °±±Û²±°°±±²±²²²²Û ßÛ±°±°±Û ²²²±±°± Û²°±±²Û Û±°
+ °±² Û²²±²±²±ÛÜÜ  ÜÛÛ²±°±²ÛÛ ±±²ÛÛÛ²²±²±²²±±²ÛÛ ±°°°±²Û Û±±°±±° Û°°²±²Û ßÛ°
+  ²² ÛÛ²²±²²²²²ÛÛÛÛ²±²±±±²Û Ü²±±Û ßÛÛ²²±±²²²²²Û ²°±±°²Û ß²±±°°  Û±²±²²ÛÛ Û
+ °²Û Û²²±²±±²±²²±²²²²±±±²ÛÛ ²±±²ÛÛ  ÛÛ²²²±±²²²Û ß²±²±²ÛÛ °°±°±  Û²±²²²²Û Ü
+  Ûß Û²²²²²±±²±²²²²±²²±²²Û Ü²²²²²Û Ü ÛÛ²²²²²²²ÛÛ ß²±²±²Û  °°°  ÜÛ²²²±²²Û
+  Ü ÛÛ²Û²²²²²²²²±²²²²²²ÛÛß Û²±²±²Û ßÜ ÛÛ²²ÛÛÛÛÛßß ²²²²²Û  ° °° Û²²²²²²²ÛÛ °
+   ÜÛÛÛÛÛÛÛ²²±²²²²²²ÛÛÛÛß ßÛ²²²²²ÛÛ ÛÜ Ûßßß ÜÜÜ ßßßÛÛÛ²ÛÜ  °° ÜÛÛßßÛÛÛÛ²ÛÜ
+   ß ÜÜÜÜ ßßÛÛÛÛÛÛÛÛßßß ÜÛ Û²±²ÛÛÛÛ Û²ÜÜÜÛÛÛ²²²ÛÛÛÜÜ ßßÛÛ   °  ÜÜÜÜÜÜ ßßßÛ
+    ßÛß°ÛßÛÜÜ ßß ÜÜÜÜ²ÛÛ²Û ÛÛÛßßß ÜÜ²²²²²²Û²²²±²²²Û²ÛÛÜ ßß  ° °±²²²²ÛÛÛÛÜ ß
+     ²  ²  °²²²ßÛßßßß²²²²² Ûß ÜÛ²±°°°°²°°°²°°ß²ß°°²°°±ÛÛßßß   °±²±²°²°±²²²  ß
+     ±  °   °±  Ü±±° °°±²² ß ²²±°°    ° ° ±   °   ±°  °° °±±Ü  ±°° °± °± °±
+     °      Ü ÜÛÛ²²ÛÜÜÜ °²²±²±°       °   °       °   ÜÜÜÛ²²ÛÛÜ Ü   °  °  °
+        °  ÜÛÛÛ²ÛÛßßÛ    ±                °             ÛßßÛÛ²ÛÛÛÜ  °
+   ßÜÜ ÜÜÜÛÛ²±ÛÛß    ß   °                             ß    ßÛÛ±²ÛÛÜÜÜ ÜÜß
+     ßÛÛ²°°°±ÛÛßß                                           ßßÛÛ±°°°²ÛÛß
+       ßÛ±°±ÛÛ    ARTiST..[ %ARTIST%                           ÛÛ±°±Ûß
+         Û±°Û     TiTLE...[ %TITLE%                             Û°±Û
+          Û°Û ÜÜß GENRE...[ %MAINGENRE%                      ßÜÜ Û°Û
+          Û±ÛÛÛ   LABEL...[ %LABEL%                            ÛÛÛ±Û
+          Û²²Û                                                 Û²²Û
+           Û±Û                                                 Û±Û
+          Û²°ÛÛ   CATNO...[ %CATALOG%                         ÛÛ°²Û
+         Û²±±²Û   MODE....[ %QUALITY%                        Û²±±²Û
+        ÛÛßÛ²±Û Ü ENCODER.[ %ENCODER%                       Ü Û±²ÛßÛÛ
+       ß    Û°ÛÛ                                             ÛÛ°Û    ß
+         Ü² Û±²Û  REL.DATE[ %RELDATE%                        Û²±Û ²Ü
+       ÜßßÛ Û²±ÛÛ                                           ÛÛ±²Û ÛßßÜ
+          Û Û²°°ÛÜ ÜÜ                                   ÜÜ ÜÛ°°²Û Û
+         ²ß Û±±±°ÛÛß                                     ßÛÛ°±±±Û ß²
+        ÜÛ Û²²±Û²²ß                                       ß²²Û±²²Û ÛÜ
+      Üßßß Û²ÛÛßÛ²Û                                       Û²ÛßÛÛ²Û ßßßÜ
+    Ü    Ü²ÛÛß   ßßÛ             [TRACKLiST]             Ûßß   ßÛÛ²Ü    Ü
+  °Ü ÛÜÜÛÛÛß        ß            úúúúúúúúúúú            ß        ßÛÛÛÜÜÛ Ü°
+   ±Ü ÛÛ²Û°                                                       °Û²ÛÛ Ü±
+    ²Ü Û±Û° ÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍ °Û±Û Ü²
+       Û°Û° %TRACKLIST%                                           °Û°Û
+       Û°Û°                                                       °Û°Û
+       Û°Û°                                                       °Û°Û
+       Û°Û°                                                       °Û°Û
+       Û°Û°                                                       °Û°Û
+       Û°ÛÜ                                                       ÜÛ°Û
+       Û±ÛÛÜ                                                     ÜÛÛ±Û
+      ÛÛ²Û ßÜ                                                   Üß Û²ÛÛ
+     ÛßßÛÛÛ          Ü                                 Ü          ÛÛÛßßÛ
+    ß    ßÛÛÜ   ÜÜÜÛß                                   ßÛÜÜÜ   ÜÛÛß    ß
+         Ü ÛÛÛÛÛÛÛß            [RELEASENOTES]             ßÛÛÛÛÛÛÛ Ü
+          ÛÛÛ²²Ûß              úúúúúúúúúúúúúú               ßÛ²²ÛÛÛ
+           ÛÛÛ²±                                             ±²ÛÛÛ
+            Û²ÛÛ                                             ÛÛ²Û
+            Û°Û  %RELEASENOTES%                               Û°Û       
+        ±   Û°Û                                               Û°Û   ±
+       Ü²  ÛÛ±Û                                               Û±ÛÛ  ²Ü
+      Ü°  ÛÛ²±Û                                               Û±²ÛÛ  °Ü
+  Ü  Ü±  ÛÛ²²Ûß                                               ßÛ²²ÛÛ  ±Ü  Ü
+   ÛÜ²  ÛßßÛÛÛ                                                 ÛÛÛßßÛ  ²ÜÛ
+    ÛÛ ß    ßÛÛÜ ÜÜß                                     ßÜÜ ÜÛÛß    ß ÛÛ
+     ²ÛÛ Ûß   Û²ÛÛ             [GROUP  NOTES]              ÛÛ²Û   ßÛ ÛÛ²
+      ²Û ÛÜ ÜÛ²Ûß              úúúúúúúúúúúúúú               ßÛ²ÛÜ ÜÛ Û²
+  ß    Û ßÛÛ²²Ûß  We are currently looking for:  MP3         ßÛ²²ÛÛß Û    ß
+   Û  Ü ß Û²ÛÛ  Rippers, Crakers, HW  or SW suppliers &amp; sites  ÛÛ²Û ß Ü  Û
+   ßÛ  ÛÜ Û°Û   to affil. If u think that u could contribute    Û°Û ÜÛ  Ûß
+    ²Û  ÛÛÛ°Û ±    with something about, contact us asap.     ± Û°ÛÛÛ  Û²
+     ²Û  ÛÛ°Û ²ÜÜ                                           ÜÜ² Û°ÛÛ  Û²
+     ß²ÛÜ Û°Û Ü Û               GREETiNGS TO                Û Ü Û°Û ÜÛ²ß
+ Ü    ²ÛÛ Û°ÛÛ ÜÛ                                           ÛÜ ÛÛ°Û ÛÛ²    Ü
+  ²Ü   ²ß Û±Û ÜÛ   %GREETS%                                  ÛÜ Û±Û ß²   Ü²
+   ²ÛÜÜ  ÛÛ²Û ßÛ  ÜÜÜÜÜ                               ÜÜÜÜÜ  Ûß Û²ÛÛ  ÜÜÛ²
+    ²Ûß ÛßßÛÛÛ ßÛßß Ü Û  E-MAiL.:  unit@blazemail.com Û Ü ßßÛß ÛÛÛßßÛ ßÛ²
+     ² ß    ßÛÛÜ ÜÜÛ ÜÛÜÜ                           ÜÜÛÜ ÛÜÜ ÜÛÛß    ß ²
+     ßßÛ Ûß   ²ÛÛ²ß   Ü Û                           Û Ü   ß²ÛÛ²   ßÛ Ûßß
+       Ü ÛÜ ÜÛÛÛß   Ü² ÜßßßÛ ÜÜÜÜÜ         ÜÜÜÜÛßÛßßßÜ ²Ü   ßÛÛÛÜ ÜÛ Ü
+          ²ÛÛÛ²ÛÛ²ÜÛÛ  ß Û ßß  Ü ßÛßßßßßßßßß Ü ß ß Û ß  ÛÛÜ²ÛÛ²ÛÛÛ²
+         ÛÛß  Ûß  ßßßÛÜÜÛßÛÜÛÜÛßÛÜÜÜ[2oo5]ÜÜÛßÛÜÛÜÛßÛÜÜÛßßß  ßÛ  ßÛÛ
+        ß     ßÛÛßßÛÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÛßßÛÛß     ß
+              ²Ûßß[ASCii BY  AyLiEN  of CHEMiCAL  REACTION]ßßÛ²
+              Û     Ü                                   Ü     Û
+             Û                                                 Û
+            Ü                                                   Ü</NFOTemplate><NFOSettings><WordWrapWidth>41</WordWrapWidth><MaxTitleLength>90</MaxTitleLength><CenteringLength>50</CenteringLength></NFOSettings><GroupSkill>7</GroupSkill><ReleaseCommentMessages/><ReleaseNoteMessages/></SceneGroup><SceneGroup><Name>XTreme Track Collectorz</Name><IncludeCatalogNo>False</IncludeCatalogNo><Abbreviation>XTC</Abbreviation><ReleaseGenres><RelGenreData>Trance / Melodic Trance</RelGenreData><RelGenreData>Hardcore / Gabber</RelGenreData><RelGenreData>Hardcore / Speedcore</RelGenreData><RelGenreData>Hardcore / Metalcore</RelGenreData><RelGenreData>Hardcore / Nustyle Hardcore</RelGenreData><RelGenreData>Trance / Tech Trance</RelGenreData><RelGenreData>Hard Dance / Hard House</RelGenreData></ReleaseGenres><GroupComment/><ReleaseFormats><RelFMT>CD</RelFMT><RelFMT>Digital</RelFMT></ReleaseFormats><OutputFormats><OutFMT>MP3 VBR</OutFMT></OutputFormats><NFOTemplate>$$FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF?$.
+  $h&quot;&apos;            ,-&quot;&apos;`:::&quot;&apos; &quot;:::&apos;:::::::::::&apos;::::::::&quot;&apos;                 `&quot;]$[
+  $h            ,&apos;     :+:.  ,:+:   `&quot;:+:&quot;&apos; &quot;:+:&quot;&apos; &quot;:+:         |     ,/   ]$[
+  $h         ,-&apos;       `+:+.,+:+&apos;     +:+    +:+              |.|    ,/&apos;   ]$[
+  $h       ,;.          `+#++:+&apos;      +#+    +#+         -.  ,++;. ,/\&apos;    ]$[
+  $h      ,-+-+++.     ,+#+&quot;`+#+.     +#+    +#+           `--++&apos;+++&quot;`:    ]$[
+  $h     /  `&quot;+++-     #+#&apos;  `#+#     #+#    #+#.  ,#+#      &quot;++++++.,;    ]$[
+  $h          :&quot;&apos;      ###    ###     ###    `########&apos;      ,++++++-+&apos;    ]$[
+  $h           `-.                                          ,/&quot;&apos;   `&quot;:.    ]$[
+  $h              `---      xtreme trax collectorz          /&apos;       `\    ]$[
+  $h         ___  _____ _____ _____   __ _____ __  __ _____   __          ,]$[
+  $_,ccccc$__,c.  ||_// ||_// ||==  ,((. ||==  ||\\||  ||   ,((.   ccc.___cc.&apos;
+  d&quot;c_____,ccccc  ||    || \\ ||___ \_)) ||___ ||&apos;\||  ||   \_))    &apos;_,cc,.F&apos;
+  d$&apos;&quot;&quot;&quot;&quot;&quot;&quot;&apos;&apos;&apos;&apos;&apos;                                                    _cd_oO&apos;d$
+  d$                                                                       d$
+  d$    %RELNAME%                                         ___              d$
+  d$                                                     ___bb____ _____   d$
+  d$                                                    d88bbPbbbbb_dd88b  d$
+  d$    ARTiST.....: %ARTIST%                           Y88PPPPPPPPbYY88P  d$
+  d$    TiTLE......: %TITLE%                                ___Y88PPb88PP  d$
+  d$    LABEL......: %LABEL%                              ___8bbPY88PY88P  d$
+  d$    CAT.NO.....: %CATALOG%                          ___8bbPP__YYYY88P  d$
+  d$    RLS.DATE...: %RELDATE%                         ___bbPPdd8____P     d$
+  d$    RIP.DATE...: %RIPDATE%                        ___bbPYYYYddd___     d$
+  d$    ENCODER....: %ENCODER%                       d__bbPP___YYYdd___  . d$
+  d$    SOURCE.....: %SRC%                           d______d88bY8Ydd__b O.d$
+  d$    QUALITY....: %QUALITY%                       dddd_ddY88P88PYd___`&apos;YO$
+  d$    SiZE.......: %SIZE%                          Y__ddYY88PY88P8___8b`PYO
+  d$    TOTAL TIME.: %TOTALTIME%                     dddYY88P________8bbP `d&apos;
+  d$                                                 YYY88Pbbbbbbb8bbbPP   d$
+  d$                                                 Y88PPPPPPPPPPbPPPP    d$
+  d$                                                           Y88P        d$
+  d$.                                                                     ,d$
+  ccccc[ rELEASE nOTES: ]ccccccccccccccccccccccccccccccccccccccccccccccccccc.
+  $h[                                                                     ]$[
+  $h[  %RELEASENOTES%                                                     ]$[
+  $h[                                                                     ]$[
+  `FFFF[ tRACKLiST ]FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF[
+  $h[                                                                     ]$[
+  $h[  %TRACKLIST%                                                        ]$[
+  $h[                                                                     ]$[
+  $cccc[ GREETS ]ccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc[
+  ]$[&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;,cp7$[
+  ]$[                                                               ,c$F&apos; ]$[
+  ]$[   bIG sHOUT oUT tO aLL y&apos;ALL rAVERS iN dA sCENE            _c$F&apos; d$$c$[
+  ]$[                                                          ,dF_c$$dF,c$h[
+  ]$[     KEEP IT HARDCORE!                                  ,$F,d$$$$$$$&apos;?$.
+  ]$[                                                     cc$F&apos;,$$$$$$$dFFd$[
+  ]$[   Yo WhAt Up to %GREETS%                          ,$F&apos; ,dF&apos;&apos;d$$F,$[ $$[
+  ]$[                                                _c$F&apos; ,dF&apos;_,c$$F,$F `$$&apos;
+  ]$[                               _cccccccccc.__,c$F&apos; ,cc?F$$$$$$$hd$)  `$[
+  ]$[                           _cc$___      &apos;`&quot;&quot;&quot;&quot;&apos;_,c$F&apos;_c$$$$$$F$$$$[  ]$[
+  ]$[                       ,_,cccdFF&quot;?$ccccccc  _cdF&quot;&apos; ,c$$$F$$$$$FFF$$h ]$[
+  ]$[     __________,cdFFFFFFF&quot;&apos;&apos;&apos;&quot;&quot;&quot;?_[[&apos;&apos;cccc,cccccc.d$$$hdF$F?[c._c$$$[]$[
+  ]$[ ,c$FF&quot;&quot;&quot;&quot;_cc$$$$ccccccc$FFFFFFFFF$$$ccc$$$$$F&quot;&quot;&quot;F$$$$hccc$FFF$$$$?F ]$[
+  ]$,c$&apos;     c$$F?$$$$$$$$c$$cccccc$$$$$$$$$[&apos;&apos;     _,ccc$$$$FFFFFFF&quot;&apos;    ]$[
+  `$`&apos;ccccccc&apos;ccc?FFFFFFFFFFFFF&quot;&apos;&apos;cccc&apos;&apos;&apos;&apos;`&quot;?FFFFFFFF&quot;&apos;&apos;&apos;&apos;&apos;cccccccccccccccd$&apos;</NFOTemplate><NFOSettings><WordWrapWidth>66</WordWrapWidth><MaxTitleLength>90</MaxTitleLength><CenteringLength>50</CenteringLength></NFOSettings><GroupSkill>8</GroupSkill><ReleaseCommentMessages/><ReleaseNoteMessages/></SceneGroup><SceneGroup><Name>Bros Before Hoes</Name><IncludeCatalogNo>False</IncludeCatalogNo><Abbreviation>BBH</Abbreviation><ReleaseGenres><RelGenreData>Trance / Melodic Trance</RelGenreData><RelGenreData>Trance / Progressive Trance</RelGenreData><RelGenreData>Trance / Tech Trance</RelGenreData><RelGenreData>Hard Dance / Hard House</RelGenreData><RelGenreData>Hard Dance / Hardstyle</RelGenreData><RelGenreData>Psychedelic / Dark psy</RelGenreData><RelGenreData>Psychedelic / Full On</RelGenreData><RelGenreData>Psychedelic / Goa Trance</RelGenreData></ReleaseGenres><GroupComment>BBH %YEAR%</GroupComment><ReleaseFormats><RelFMT>CD</RelFMT><RelFMT>Vinyl</RelFMT><RelFMT>Digital</RelFMT></ReleaseFormats><OutputFormats><OutFMT>MP3 VBR</OutFMT><OutFMT>MP3 320</OutFMT></OutputFormats><NFOTemplate>ÜÜß                  ÜÜß                  ÜÜß
+        ÜÜÛÛÛ²               ÜÜÛÛÛ²               ÜÜÛÛÛ²
+         ÛÛÛÛ²                ÛÛÛÛ²                ÛÛÛÛ²
+         ÛÛÛÛ²           Ü    ÛÛÛÛ²           Ü    ÛÛÛÛ²           Ü
+         ÛÛÛÛ²           Þ²Ü  ÛÛÛÛ²           Þ²Ü  ÛÛÛÛ²           Þ²Ü
+         ÛÛÛÛ²          ÜÛÛ²ß ÛÛÛÛ²          ÜÛÛ²ß ÛÛÛÛ²          ÜÛÛ²ß
+         ÛÛÛÛ²      ÜÜÛÛÛÛÛ²  ÛÛÛÛ²      ÜÜÛÛÛÛÛ²  ÛÛÛÛ²      ÜÜÛÛÛÛÛ²
+         ÛÛÛÛ²  ÜÜÛÛ²²ßÛÛÛÛ²  ÛÛÛÛ²  ÜÜÛÛ²²ßÛÛÛÛ²  ÛÛÛÛ²  ÜÜÛÛ²²ßÛÛÛÛ²
+         ÛÛÛÛÜÛÛ²²ßß   ÛÛÛÛ²  ÛÛÛÛÜÛÛ²²ßß   ÛÛÛÛ²  ÛÛÛÛÜÛÛ²²ßß   ÛÛÛÛ²
+         ÛÛÛÛ²²ß       ÛÛÛÛ²  ÛÛÛÛ²²ß       ÛÛÛÛ²  ÛÛÛÛ²²ß       ÛÛÛÛ²
+         ÛÛÛ²²Ý        ÛÛÛÛ²  ÛÛÛ²²Ý        ÛÛÛÛ²  ÛÛÛ²²Ý        ÛÛÛÛ²
+         ÛÛÛÛ²ß        ÛÛÛÛ²  ÛÛÛÛ²ß        ÛÛÛÛ²  ÛÛÛÛ²ß        ÛÛÛÛ²
+         ÛÛÛÛ²         ÛÛÛÛ²  ÛÛÛÛ²         ÛÛÛÛ²  ÛÛÛÛ²         ÛÛÛÛ²
+         ÛÛÛÛ²         ÛÛÛÛ²  ÛÛÛÛ²         ÛÛÛÛ²  ÛÛÛÛ²         ÛÛÛÛ²
+         ÛÛÛÛ²         ßÛÛ²²  ÛÛÛÛ²         ßÛÛ²²  ÛÛÛÛ²         ÛÛÛÛ²
+   ÜÛ²²Ü ÛÛÛÛ²      ÜÜÛÛ²²ßß  ÛÛÛÛ²      ÜÜÛÛ²²ßß  ÛÛÛÛ²         ÛÛÛÛ² ÜÛ²²Ü
+ Ü²ÜÛßß  ÛÛÛÛ²  ÜÜÛÛ²²ßß  ÜÜ  ÛÛÛÛ²  ÜÜÛÛ²²ßß  Ü²Ü ÛÛÛÛ²         ÛÛÛÛ²  ßßÛÜ²Ü
+  ßÜ²ß   ÛÛÛ²ÜÛÛ²²ßß     ßÛ²ß ÛÛÛ²ÜÛÛ²²ÛÛÛ²²²ÜÜ ß  ÛÛÛÛ²Ü   Ü²Ü  ÛÛÛÛ²   ß²Üß
+    ßÜßÜßÛÛÛÛÛ²ß     ÜÜÜÜÜÜ   ÛÛÛÛÛ²ß     ßÛÛ²²²²ß ßÛ²²ÜÜÜ   ß  ÜÛÛÛ²²ßÜßÜß
+    ßÜ²Ý   ßß²Ý   Ü²ß      ß²Ü  ßß²Ý ÜÛ²²Ü Þ²ßß  Ü²ß      ß²Ü   Þ²ßß   Þ²Üß
+   ÜÛÛÛ²Ü     ß  Þ²Ý asc/X! Þ²Ý    ß  ßßß  ß    Þ²Ý  BbH!  Þ²Ý  ß     ÜÛÛ²²Ü
+  ÜÞÛÛÛÛÛ²²ÜÜ     ß²Ü      Ü²ßÜÜÜÜÛÛÛÛ²²²²²²²ÜÜÜÜß²Ü      Ü²ß     ÜÜÛÛÛÛ²²²ÝÜ
+ ÜÞ²²ßÛÛÛßßÛÛ²²ÜÜ     ÜÜÜÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛ²²²²ÜÜÜ     ÜÜÛÛ²²ßßÛÛÛß²²ÝÜ
+ Þ²ßÜÛÛÛÛ²Ü  ßÛÛÛ²²ÜÛÛÛÛÛÛÛ²²²²²²ßßßßßßßßßßßßßÛÛÛÛÛÛÛÛÛÛÛ²²ÜÛÛÛ²²ß  ÜÛÛÛÛ²Üß²Ý
+ ß ÜÞÛÛÛÛ²    ÞÛÛÛ²²²²ßßßßß                         ßßßßßÛÛÛÛÛ²²Ý    ÛÛÛÛ²ÝÜ ß
+   Þ²ßÛÛÛ²   Ü²ßßß ...:BROS.BEFORE.HOES.PROUDLY.PRESENTS:..  ßßß²Ü   ÛÛÛÛß²Ý
+   ß ÛÛÛÛ²  ß                                                     ß  ÛÛÛÛ² ß
+     ÛÛÛÛ²                                                           ÛÛÛÛ²
+     ÛÛÛÛ²   Artist       : %ARTIST%                                 ÛÛÛÛ²
+     ÛÛÛÛ²   Album        : %TITLE%                                  ÛÛÛÛ²
+     ÛÛÛÛ²   Genre        : %GENRE%                                  ÛÛÛÛ²
+     ÛÛÛÛ²   Label        : %LABEL%                                  ÛÛÛÛ²
+     ÛÛÛÛ²   Catalog      : %CATALOG%                                ÛÛÛÛ²
+     ÛÛÛÛ²   Rip Date     : %RIPDATE%                                ÛÛÛÛ²
+     ÛÛÛÛ²   Street Rls   : %RELDATE%                                ÛÛÛÛ²
+     ÛÛÛÛ²   Size         : %SIZE%                                   ÛÛÛÛ²
+     ÛÛÛÛ²   Encoder      : %ENCODER%                                ÛÛÛÛ²
+     ÛÛÛÛ²   Grabber      : N/A                                      ÛÛÛÛ²
+     ÛÛÛÛ²   Source       : %SRC%                                    ÛÛÛÛ²
+     ÛÛÛÛ²   Bitrate      : %QUALITY%                                ÛÛÛÛ²
+     ÛÛÛÛ²   Playing Time : %TOTALTIME%                              ÛÛÛÛ²
+     ÛÛÛÛ²   Website      : %LABELURL%                               ÛÛÛÛ²
+     ÛÛÛÛ²   Tracks Total : %TRACKS%                                 ÛÛÛÛ²
+     ÛÛÛÛ²                                                           ÛÛÛÛ²
+     ÛÛÛ²ßÜ                                                          ÛÛÛÛ²
+    ÜßÛ²²²Ý                                                          ÛÛÛÛ²
+   ÜÞÛÛÛ²²²Ü                                                         ÛÛÛÛ²
+   Þ²²ßßß                                                            ÛÛÛÛ²
+   ßÜÜÜßßßßßßßÜÜÜ                                                    ÛÛÛÛ²
+ Ü²²ß  Ü²²ß     ß²²Ü                                                 ÛÛÛÛ²
+Þ²²Ý  Þ²²Ý ÜÛ²²Ü Þ²²Ý                                                ÛÛÛÛ²
+ ß²²Ü  ß²²Ü ßßß Ü²²ß                                                 ÛÛÛÛ²
+  ÜÜ Ü²Ü  ßßßßßÛÛÜÜÜÜÜÜÜÜÜÜÜÜÜ                                       ÛÛÛÛ²
+ ßÛ²ß ßÜÜÜÛ²²²²ßßß         ßßßÛ²²²²ÜÜÜ                               ÛÛÛÛ² Ü²Ü
+    ÜÛÛÛ²²²²ß                   ßÛÛ²²²²²Ü Ü Ü²ÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜßÛÛÛ²Ü ß
+   ÞÛÛÛ²²²²Ý  T.R.A.C.K.L.i.S.T  ÞÛÛ²²²²²ÝÞÝ ß                       ßßßßß
+    ßÛÛÛ²²²²Ü                   ÜÛÛ²²²²²ß ß                         ÜÛÛÛÛ²Ü
+     ÜÜÜÜÜ                                                           ÛÛÛÛ²
+    ßÛÛÛÛ²ß                                                          ÛÛÛÛ²
+     ÛÛÛÛ²   %TRACKLIST%                                             ÛÛÛÛ²
+     ÛÛÛÛ²                                                           ÛÛÛÛ²
+     ÛÛÛÛ²                                                           ÛÛÛÛ²
+     ÛÛÛÛ²                                                          ÜßÛÛÛ²
+     ÛÛÛÛ²                                                          ÞÛÛ²²ßÜ
+     ÛÛÛÛ²                                                         ÜÛÛÛÛ²²ÝÜ
+     ÛÛÛÛ²                                                            ßßß²²Ý
+     ÛÛÛÛ²                                                    ÜÜÜßßßßßßßÜÜÜß
+     ÛÛÛÛ²                                                 Ü²²ß     ß²²Ü  ß²²Ü
+     ÛÛÛÛ²                                                Þ²²Ý ÜÛ²²Ü Þ²²Ý  Þ²²Ý
+     ÛÛÛÛ²                                                 ß²²Ü ßßß Ü²²ß  Ü²²ß
+     ÛÛÛÛ²                                       ÜÜÜÜÜÜÜÜÜÜÜÜÜÛÛßßßßß  Ü²Ü ÜÜ
+ Ü²Ü ÛÛÛÛ²                               ÜÜÜÛ²²²²ßßß         ßßßÛ²²²²ÜÜÜß ßÛ²ß
+  ß ÜÛÛÛÛßÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜ²Ü Ü ÜÛÛÛ²²²²ß                   ßÛÛ²²²²²Ü
+     ßßßßß                       ß ÞÝÞÛÛÛ²²²²Ý   R.L.S.N.O.T.E.S   ÞÛÛ²²²²²Ý
+    ÜÛÛÛÛ²Ü                         ß ßÛÛÛ²²²²Ü                   ÜÛÛ²²²²²ß
+     ÛÛÛÛ²                                                           ÜÜÜÜÜ
+     ÛÛÛÛ²                                                          ßÛÛÛÛ²ß
+     ÛÛÛÛ²                                                           ÛÛÛÛ²
+     ÛÛÛÛ²  %RELEASENOTES%                                           ÛÛÛÛ²
+     ÛÛÛÛ²                                                           ÛÛÛÛ²
+     ÛÛÛÛ²                                                           ÛÛÛÛ²
+     ÛÛÛÛ²                                                           ÛÛÛÛ²
+     ÛÛÛ²ßÜ                                                          ÛÛÛÛ²
+    ÜßÛ²²²Ý                                                          ÛÛÛÛ²
+   ÜÞÛÛÛ²²²Ü                                                         ÛÛÛÛ²
+   Þ²²ßßß                                                            ÛÛÛÛ²
+   ßÜÜÜßßßßßßßÜÜÜ                                                    ÛÛÛÛ²
+ Ü²²ß  Ü²²ß     ß²²Ü                                                 ÛÛÛÛ²
+Þ²²Ý  Þ²²Ý ÜÛ²²Ü Þ²²Ý                                                ÛÛÛÛ²
+ ß²²Ü  ß²²Ü ßßß Ü²²ß                                                 ÛÛÛÛ²
+  ÜÜ Ü²Ü  ßßßßßÛÛÜÜÜÜÜÜÜÜÜÜÜÜÜ                                       ÛÛÛÛ²
+ ßÛ²ß ßÜÜÜÛ²²²²ßßß         ßßßÛ²²²²ÜÜÜ                               ÛÛÛÛ² Ü²Ü
+    ÜÛÛÛ²²²²ß                   ßÛÛ²²²²²Ü Ü Ü²ÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜßÛÛÛ²Ü ß
+   ÞÛÛÛ²²²²Ý G.R.O.U.P.N.O.T.E.S ÞÛÛ²²²²²ÝÞÝ ß                       ßßßßß
+    ßÛÛÛ²²²²Ü                   ÜÛÛ²²²²²ß ß                         ÜÛÛÛÛ²Ü
+     ÜÜÜÜÜ                                                           ÛÛÛÛ²
+    ßÛÛÛÛ²ß                                                          ÛÛÛÛ²
+     ÛÛÛÛ²  Were Looking for people who are:                         ÛÛÛÛ²
+     ÛÛÛÛ²                                                           ÛÛÛÛ²
+     ÛÛÛÛ²  affil sites 100mbit+ .eu .us .nl .kr .jp etc             ÛÛÛÛ²
+     ÛÛÛÛ²  10mbit+ .us or other sites for INT dump grp usage only   ÛÛÛÛ²
+     ÛÛÛÛ²  Exp. MP3 rippers (LIVE/FM/WEB/SAT/DAB/CABLE/CD/VINYL)    ÛÛÛÛ²
+     ÛÛÛÛ²  skilled coders,hackers,crackers,scripters,couriers       ÛÛÛÛ²
+     ÛÛÛÛ²  and anyone that can supply XXX of any kind! If you       ÛÛÛÛ²
+     ÛÛÛÛ²  can do anything mentioned above,dont hesitate to email   ÛÛÛÛ²
+     ÛÛÛÛ²  us! We do this to compete but not to destroy other grps  ÛÛÛÛ²
+     ÛÛÛÛ²  or exploit sites. And remember the cardinal rule of any  ÛÛÛÛ²
+     ÛÛÛÛ²  good man... bros before hoes! Always :)                  ÛÛÛÛ²
+     ÛÛÛÛ²                                                           ÛÛÛÛ²
+     ÛÛÛÛ²       Contact:wannajointhenemailus@Safe-mail.net          ÛÛÛÛ²
+     ÛÛÛÛ²                                                           ÛÛÛÛ²
+     ÛÛÛÛ²                                                          ÜßÛÛÛ²
+     ÛÛÛÛ²                                                          ÞÛÛ²²ßÜ
+     ÛÛÛÛ²                                                         ÜÛÛÛÛ²²ÝÜ
+     ÛÛÛÛ²                                                            ßßß²²Ý
+     ÛÛÛÛ²                                                    ÜÜÜßßßßßßßÜÜÜß
+     ÛÛÛÛ²                                                 Ü²²ß     ß²²Ü  ß²²Ü
+     ÛÛÛÛ²                                                Þ²²Ý ÜÛ²²Ü Þ²²Ý  Þ²²Ý
+     ÛÛÛÛ²                                                 ß²²Ü ßßß Ü²²ß  Ü²²ß
+     ÛÛÛÛ²                                       ÜÜÜÜÜÜÜÜÜÜÜÜÜÛÛßßßßß  Ü²Ü ÜÜ
+ Ü²Ü ÛÛÛÛ²                               ÜÜÜÛ²²²²ßßß         ßßßÛ²²²²ÜÜÜß ßÛ²ß
+  ß ÜÛÛÛÛßÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜ²Ü Ü ÜÛÛÛ²²²²ß                   ßÛÛ²²²²²Ü
+     ßßßßß .:.::ASCII:XERO::.:.  ß ÞÝÞÛÛÛ²²²²Ý .:.::BbH..2007::.:. ÞÛÛ²²²²²Ý
+                                    ß ßÛÛÛ²²²²Ü                   ÜÛÛ²²²²²ß</NFOTemplate><NFOSettings><WordWrapWidth>50</WordWrapWidth><MaxTitleLength>90</MaxTitleLength><CenteringLength>50</CenteringLength></NFOSettings><GroupSkill>8</GroupSkill><ReleaseCommentMessages/><ReleaseNoteMessages/></SceneGroup><SceneGroup><Name>International Club Addicts</Name><IncludeCatalogNo>False</IncludeCatalogNo><Abbreviation>iCA</Abbreviation><ReleaseGenres><RelGenreData>Trance / Melodic Trance</RelGenreData><RelGenreData>Hard Dance / Hard House</RelGenreData><RelGenreData>Dance / Hands Up</RelGenreData><RelGenreData>Dance / Club Trance</RelGenreData><RelGenreData>Trance / Tech Trance</RelGenreData><RelGenreData>Trance / Uplifting Trance</RelGenreData></ReleaseGenres><GroupComment>iCA iN dA hOUSE!</GroupComment><ReleaseFormats><RelFMT>CD</RelFMT><RelFMT>Vinyl</RelFMT><RelFMT>Digital</RelFMT></ReleaseFormats><OutputFormats><OutFMT>MP3 VBR</OutFMT><OutFMT>MP3 320</OutFMT></OutputFormats><NFOTemplate>iNTERNATiONAL
+             888          888
+      e88~~\ 888 888  888 888-~88e
+     d888    888 888  888 888  888b
+     8888    888 888  888 888  8888
+     Y888    888 888  888 888  888P .___  .___.__        __
+      &quot;88__/ 888 &quot;88_-88_____-_88&quot;__| _/__| _/|__| _____/  |_  ______
+                        \__  \   / __ |/ __ | |  |/ ___\   __\/  ___/
+                         / __ \_/ /_/ / /_/ | |  \  \___|  |  \___ \
+                        (____  /\____ \____ | |__|\___  &gt;__| /____  &gt;
+                             \/      \/    \/         \/          \/
+                                                            .JQ0MMJ
+                                    p r e s e n t s       .d099@MNMMr
+   $&apos;                                                     dP    ,3N0Mk    &apos;d$
+   $                                                     JN&gt;;:  JnQ00Mb    d$
+   $    %RELNAME%                                       JWML&quot;~  . ,M@MNL   d$
+  d$                                                   ,NM@b   ,,  JW@ML   d$
+  d$                                                   JMMMM, ^~^: JM@MP:  d$
+  d$    ARTiST.....: %ARTIST%                           JMM@Mt,  .jW@@MKj, d$
+  d$    TiTLE......: %TITLE%                       ,dMdQ@MM@@MI  JN@MMMMME d$
+  d$    LABEL......: %LABEL%                     ,d@@@M@MMMM@@M, JMM@M@MMs d$
+  d$    CAT.NO.....: %CATALOG%                  .QN@@@MM@M@MMt?+ JMWM@@MM@bd$
+  d$    RLS.DATE...: %RELDATE%                  dN@@@@@@M@M@MMc   J@@MM@@@@d$
+  d$    RIP.DATE...: %RIPDATE%                 J@N@MM@@@M@M@@ML  ,MMMM@@@@@d$
+  d$    ENCODER....: %ENCODER%                 d@@@MM@@@MM@M@M6z,dMMM@@M@MMd$
+  d$    SOURCE.....: %SRC%                    JN@@MM@N@@@M@@@@WYMM@M@M@@M@.d$
+  d$    QUALITY....: %QUALITY%               .W@@@MB@@@@M@MMM@MM@@M@M@M@MM@O$
+  d$    SiZE.......: %SIZE%                  J@@@M$JM@@M@@M@@MMMMMM@MMAXMMMY
+  d$    TOTAL TIME.: %TOTALTIME%            JNN@MM J@@MM@MM@@@M@MM@@M5ll3M`d
+  d$    GENRE:.....: %SUBGENRE%             JN@@MF d@@@@@@@@MCN@M@MMMzlltMMd
+  d$                                        JNNNNMkJMMM@MM@MC JMM@MMMMY1lW@d$
+  d$                                        JNNNN@MMMM@M@@M+   NMM@@@MMdM@@d$
+  d$.                                       JMM@@0@MM@@@@M&gt; .  JM@MMMMM@@@,d
+  ccccc[ rELEASE nOTES: ]ccccccccccccccccccccccccccccccccccccccccccccccccccc.
+  $h[                                                                     ]$[
+  $h[  %RELEASENOTES%                                                     ]$[
+  $h[                                                                     ]$[
+  `FFFF[ tRACKLiST ]FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF[
+  $h[                                                                     ]$[
+  $h[  %TRACKLIST%                                                        ]$[
+  $h[                                                                     ]$[
+  $cccc[ GREETS ]ccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc[
+  ]$[&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;    p7$[
+  ]$[                                                                     ]$[
+  ]$[   Front To The Back Clubbers Causing A Heart Attack Yo!            $c$[
+  ]$[                                                                    c$h[
+  ]$[   Pump Up The Bass My Niggas!                                      &apos;?$.
+  ]$[                                                                    Fd$[
+  ]$[    %GREETS%                                                         $$[
+  ]$,c                                                                    ]$[
+  `$`&apos;ccccccc&apos;ccc?FFFFFFFFFFF        c&apos;&apos;&apos;&apos;`&quot;?FFFFFFFF&quot;&apos;&apos;&apos;&apos;&apos;cccccccccccccccd$&apos;</NFOTemplate><NFOSettings><WordWrapWidth>50</WordWrapWidth><MaxTitleLength>90</MaxTitleLength><CenteringLength>50</CenteringLength></NFOSettings><GroupSkill>3</GroupSkill><ReleaseCommentMessages/><ReleaseNoteMessages/></SceneGroup><SceneGroup><Name>Audio Gangsters</Name><IncludeCatalogNo>False</IncludeCatalogNo><Abbreviation>aG</Abbreviation><ReleaseGenres><RelGenreData>Hard Dance / Hard House</RelGenreData><RelGenreData>Hardcore / Gabber</RelGenreData><RelGenreData>Hardcore / Nustyle Hardcore</RelGenreData><RelGenreData>Hardcore / Speedcore</RelGenreData><RelGenreData>Hardcore / Metalcore</RelGenreData><RelGenreData>Hardcore / Terrorcore</RelGenreData><RelGenreData>Hardcore / Noisecore</RelGenreData><RelGenreData>Acid / Acid House</RelGenreData><RelGenreData>Hardcore / Industrial</RelGenreData><RelGenreData>Hardcore / Frenchcore</RelGenreData></ReleaseGenres><GroupComment/><ReleaseFormats><RelFMT>CD</RelFMT><RelFMT>Vinyl</RelFMT></ReleaseFormats><OutputFormats><OutFMT>MP3 VBR</OutFMT></OutputFormats><NFOTemplate>.~~&apos;.                        &gt;6DNS~ .KWNHKWWNWNNK
+           .       XWJiijci=+&gt;!!;;:::~&apos;&apos;.     .   &gt;QWMW5tDDNMWNNNNWWNNHH
+         .     &gt;KMMXc=iYNWHKS5tc=++&gt;&gt;!!!;;::~~&apos;&apos;..;iDD6XNMMMWWNHHWWNNNNH
+            &apos;SMMWY&gt;&gt;&gt;&gt;++=ij6WMMD555Jjci=+&gt;!;::~....&apos;;KKWMMMWWNNNWWNNNNNH
+       !! :HMQ5+&gt;&gt;&gt;&gt;&gt;&gt;&gt;+++++=MMMMMHK6JS65Yti=+;&apos;...&apos;:DMMMWMMWNNWNNNNNNNH
+     =i+JMMM5SXY&gt;!!&gt;&gt;+==ic6MMMMMMMMMMM+;cYDSSY=~....~jMWNWWWWWNWNNNNNNNH
+  !+jDMMMMMMjXXt&gt;!!&gt;+ijXMMMMMMMMMMMMMMMS;XDMQXc:....~&gt;MNNNNNWNNNNNNNNNNH
+ii5MMMMMMMMM=XSj&gt;!!&gt;cMMMMMMMMMMMMMMWWWMMMMM6XXc;&apos;...~:WWWNNWNNNNNHNNNHHH
+NMMMMMMMMMMMiS6j&gt;!!&gt;tMMMMMMMMMMMMMWMMMMMMMMMMJj!&apos;...~~WWWWWNNNNNNNNHHHKH
+MMMMMMMMMMMNtS5j&gt;!!&gt;6MMMMMMMMMMMMMMMMMMMMMMMMtc&gt;~...~~WMWMWNWNNHNHHHKKK5
+MMMMMMMMMMMSJ5Yc&gt;!!&gt;5MMMMMMMMMMMMMMMMMMMMMMMMji&gt;~..&apos;::WMMMWWNNNNNHHHHKj
+MMMMMMMMMMMYtJj=!!!&gt;YMMMMMMMMMMMMMMMMMMMMMMMMYi&gt;~..~;;MMMMWWNNNNNHHHQ~
+MMMMMMMMMMMJcci+!!;&gt;JMMMMMMMMMMNJMMMMMMMMMMMMWj&gt;~.&apos;;!&gt;WMMWWWNNNNHHHH!
+MMMMMMMMMMMj===&gt;!;;&gt;tMMMNMMMMMXD&apos;jKNMMWMMMMMMMYc~&apos;:&gt;&gt;cWMWWWNNWNNHNHi
+MMMMMMMMMMMY++&gt;&gt;!;;!cMMMM&gt;!+=j5J   .&apos;:&gt;HMMMMMMJ&gt;~~!+&gt;SNWNNNNNNNNNH5    +
+MMMMMMMMMMM6&gt;&gt;&gt;!!;;!cMMMMW=+=ctc::  .&apos;;MMMMMMMc:~:&gt;+&gt;NNWNNNWNNNNHS    &gt;Q
+MMMMMMMMMMMD!&gt;&gt;!;;;&gt;cMMMMMMjicYDJ+&gt;:&apos;:6MMMMMMMX:~;+&gt;jNNNWNNNNNNND    jKK
+MMMMMMMMMMMK;&gt;!;;;!+jQMMMMMMJ5HMM6&gt;::6MMMMMMMK;&gt;~!&gt;&gt;SNNWNWNNNNNQ~   +KKK
+MMMMMMMMMMMM!&gt;!;;!&gt;=jSMMMMMMMJjc+;;=WMMMMMMMMM!.:!&gt;+NNNNNWNNNNNi   cKKQQ
+MMMMMMMMMMMM!+!;;;!+jSNWMMMMMMWHKWH&gt;MMMMMMMMN!i&apos;~;!SNNNNNNNNNNQ  &apos;XKKKKQ
+MMMMMMMMMMMM!+!:::;&gt;i6QSYMMMMMMMH&apos;  MMHjQYMY=&apos;. &apos;:&gt;NNNNNHHHNNK  ;QKKKKQK
+MMMMMMMMMMMMc+!:~~;&gt;+J6Y=+tYKWQc    iDt!=;&gt;j~   .:XNWWNNNHNNK  +HHKKKQQQ
+MMMMMMMMMMMMY=&gt;:~~:!+tYJi!;!c=&gt;:&apos;     ~;::~~&apos;   .tNNWNNHHNHQ :SHHKKKKQQQ
+MMMMMMMMMMMSci&gt;:~&apos;~;&gt;iJJc+;~:&gt;~&apos;.      .&apos;~~~~.   5HNWNNHHNS&apos;5HHHHKKKKQQQ
+MMMMMMMMMMM  t+:&apos;..~:&gt;tjc+;~&apos;&apos;&apos;.       .&apos;~~~~~&apos;  JHWWNNNN6=KHHHHKKKKKKKK
+NN=WMMMSMHt  &gt;i;&apos;..&apos;~~iji+!~&apos;&apos;&apos;.       .&apos;~~~~~:: 5NWWWNNN6NHNNHHKKKKKKQD
+cX!XWS c!&apos;    6+~..~~.:ci+!:&apos;.....     &apos;~~~&apos;&apos;&apos;~~;6WWWWWWWWNNNHHKHHHKKKDY
+J~ SS        YXS&gt;;;!:~&gt;c=+!:&apos;.  .&apos;&apos;&apos;. .;;:~&apos;....~:=KMWWWWNNNNNHHHHKKDi
+        .. =5DNM6==+&gt;&gt;cci+&gt;;~.    &apos;:;&apos;.++!:&apos;    &apos;;=jSNNNNNNNNNHHHHX:
+       . .c5KWMMMJjicJJjcitJc~    &apos;!=+ !i=!~     :tHMDNNHHNNHHHHHQ
+         !6NMMMMDXJt6X5JtYNMS+    ~+tt. itc&gt;~.  .:&gt;YQYHNHHNHHKQK6
+        :YSMYNMQMH55QKX66SMM6=~&apos;&apos;:=JXS&apos; +DS5t=&gt;!!+==cjHNNHNHHKQ=
+       ++6i:DXYXj;D6DWHDXXXSYjcicJSQNX.  5HKDXS55YYY6XWNNNHHHK&gt;
+      &gt;   &gt;J!tj!tN5XDWMWHKKQDXDQHNWMH+.  :JNMWNHKHHWMWHHHNHHQ~
+    .!   ~&apos;!!.&apos;KS  jQKMMMMMMMMMMMMMQi:&apos;&apos;..;tQMMMMMMMHKKHHHHD
+          i. &gt;SJ!   SQKWMMMMMMMMMMS=:~~~&apos;.&apos;&gt;cYXQHMHWHHKHKH5
+         .  c6+      DQKNWWMMWHKDYi!:~~:~&apos;:!+cJ5XKjHHKKKKc
+            j&apos;       .HDNHHKQXS5Jc+!:::;~~;&gt;=ijY65&gt;HHKKQ!
+          &apos;&apos;          !HHKXS65Ytc=&gt;!;!!!::!+=cjY5ciHHHQ.
+                       Y6DXS5Ytji+&gt;&gt;&gt;&gt;&gt;!;!+=ijtt+~5HHX
+                       :.JS5YJtc=++&gt;&gt;&gt;&gt;&gt;&gt;+icjtc&gt;&apos;.5tS~
+                         ~jtttjc==++++&gt;&gt;+=iii+!&apos;  &apos;&gt;
+                         &apos;+=icci==++&gt;&gt;!!&gt;+++&gt;!:
+  _..- _,...&apos;&apos;&apos;&apos;&apos;---. `&apos;`.;&gt;+====.&gt;!!&apos;&apos;&apos;|&apos;!--&apos;&apos;)Y.&apos;.&apos;,&apos;,Y_.&lt;-----&apos;&apos;&apos;&apos;
+ &apos;,,-&apos;&apos;..._...`&apos;`.``___________________!!___________ ,&apos; &apos;_&apos;&apos;..---&apos;
+   _,--____....`   &apos;7  _&apos;.77&apos;:7::77;!!!\!7;;77     7  .._..--------
+ ,&apos;_,,.--..`..  ,   |  _  ||  |  ||  7  ||  ||  7  |  ._ `-&apos;&apos;&apos;&apos;._&apos;&apos;&apos;&apos;&apos;`-
+ &apos;&apos;,,.-,.-&apos;_, ,.-/  |  7  ||  |  ||  |  ||  ||  |  |  . `..   `-.`----..
+ &apos;__ &apos; .,-&apos;,-&apos;  `   |  |  ||  !  ||  !  ||  ||  !  |  .&apos;   `&apos;-...___
+ .-------&apos;&apos;&apos;&apos;,-&apos;-&apos;  !__!__!!_____!!_____!!__!!_____!   ,- _______.....--
+          -&apos;                                            &apos;        `&apos;&apos;
+     dP&quot;&quot;b8    db    88b 88  dP&quot;&quot;b8 .dP&quot;Y8 888888 888888 88&quot;&quot;Yb .dP&quot;Y8
+    dP   `&quot;   dPYb   88Yb88 dP   `&quot; `Ybo.&quot;   88   88__   88__dP `Ybo.&quot;
+    Yb  &quot;88  dP__Yb  88 Y88 Yb  &quot;88 o.`Y8b   88   88&quot;&quot;   88&quot;Yb  o.`Y8b
+     YboodP dP&quot;&quot;&quot;&quot;Yb 88  Y8  YboodP 8bodP&apos;   88   888888 88  Yb 8bodP&apos;
+
+                      presents another fine release
+
+  %RELNAME_CENTERED%                                                    
+
+    |----------------------------------------------------------------.
+    |  ARTiST.....: %ARTIST%                                         |
+    |  TiTLE......: %TITLE%                                          |
+    |  LABEL......: %LABEL%                                          |
+    |  CAT.NO.....: %CATALOG%                                        |
+    |  GENRE......: %GENRE%                                          |
+    |  RLS.DATE...: %RELDATE%                                        |
+    |  RIP.DATE...: %RIPDATE%                                        |
+    |  ENCODER....: %ENCODER%                                        |
+    |  SOURCE.....: %SRC%                                            |
+    |  QUALITY....: %QUALITY%                                        |
+    |  SiZE.......: %SIZE%                                           |
+    |  TOTAL TIME.: %TOTALTIME%                                      |
+    &apos;_______________________________,ooooooooooooooooooooo.__________&apos;
+    |                               8      tracklist      8          |
+    |                               `&quot;&quot;&quot;&quot;&quot;&quot;&quot;&quot;&quot;&quot;&quot;&quot;&quot;&quot;&quot;&quot;&quot;&quot;&quot;&quot;&quot;&apos;          |
+    |  %TRACKLIST%                                                   |
+    ,______________________________,oooooooooooooooooooooo.__________|
+    |                              8    release notes     8          |
+    |                              `&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;          |
+    |  %RELEASENOTES%                                                |
+    |                                                                |
+    `----------------------------------------------------------------&apos;</NFOTemplate><NFOSettings><WordWrapWidth>58</WordWrapWidth><MaxTitleLength>90</MaxTitleLength><CenteringLength>70</CenteringLength></NFOSettings><GroupSkill>9</GroupSkill><ReleaseNoteMessages/><ReleaseCommentMessages/></SceneGroup><SceneGroup><Name>Trance Galaxy</Name><NFOSettings><WordWrapWidth>50</WordWrapWidth><CenteringLength>50</CenteringLength><MaxTitleLength>90</MaxTitleLength></NFOSettings><GroupSkill>7</GroupSkill><IncludeCatalogNo>False</IncludeCatalogNo><Abbreviation>TGX</Abbreviation><ReleaseGenres><RelGenreData>Trance / Progressive Trance</RelGenreData><RelGenreData>Trance / Melodic Trance</RelGenreData></ReleaseGenres><GroupComment>&gt;&gt; TGX &lt;&lt;</GroupComment><ReleaseFormats><RelFMT>CD</RelFMT><RelFMT>Vinyl</RelFMT></ReleaseFormats><OutputFormats><OutFMT>MP3 VBR</OutFMT></OutputFormats><NFOTemplate>°                                           °°°±°°±±±±°°±±°° °± °
+            °                                     °°°°±±±±±°°°°
+         Ü                                 °°°°°°±°±±±±°
+          ßÛÛÛÛÛÜÜÜÜÜÜÜ            °°°°°°°±±±±±±±°         ÜÜÛÜÜ   creepah
+        °°  ßÛÛÛÛÛÛÛÛÛÛÛÛÛßß  °°°°°°°±±±±°°°°°°°±±°°    ÜÛÛÛÛÛÛßÛÜÜ  [BAFH]
+       °°°°  ÞÛÜÛÛÛÛ²ÛÛÛß  °°°°±±±±±±°°°°°   Ü   °±±°°°  ßÛÛÛÛÛÛÛÜßÛ
+      °°±°°   ÛßÛ²Û²²²ÛÝ °°°±±±°°°°°°    ÜÜÛÛÛÛÛÜ  °±°°±°  ßÛÛÛÛÛÛÝÞÝ
+     °°±±°    Û ÛÛÛÛ²ÛÛ °°±±°°°    ÜÜÜÛÜÜÜ ßßßÛÛÛ²Ü  °°°±±°  ÛÛÛÛÛÛ Û
+    °°±±°     Û ÛÛÛÛÛÛÝ °°°   ÜÜÛÛÛ²²²Û²ÛÛÛßÛÜÜ ßÛÛÛÜ  °°±°° ÞÛÛ²ÛÛ Û
+    °°±°     ÞÛ ÛÛÛÛÛÛ °±° ÜÛÛ²²²²²²ÛÛÛßÛÛÛÛÛÜßÛ ßÛ²ÛÛÜ  °  ÜÛÛÛÛÛÝÞÝ
+   °°°°      ÞÝÞÛÛ²ÛÛÝ °° ÞÛÛÛÛÛ²²Ûßß  ° ßÛÛÛÛÛ Û ÛÛ²²ÛÛÜ ÜÛÛÛ²²ÛßÜß
+   ° Ü ÜÜÜÜÜÜÛÝÞÛÛ²²ÛÛÜÜÜÜÜÜÜÜ Û²Û °°±±°° ÞÛÛÛÛÝÞÝ ßÛ²²ÛÛÛÛ²²²ÛÛÜß  °°
+   °°    ßÛÛÛÛ ÛÛ²²²²ÛÛÛÛÛÛÛß ÜÛÛÛÝ °±°°  ÛÛÛÛÛÛ Û ° Û²²²²²²²ÛÛß  °°±±±±°
+   °°°°°°    Û Û²²²²ÛÝ °° ÜÜÜÛÛ²²²ÛÜÜ  ÜÜÛÛÛÛÛÛÛ Û ÜÛÛ²²ÛÛ²²²ÛÛßÜ   °±±±±°°
+    °°±±°°   Û ÛÛ²²ÛÛ °°   ßÛÛÛÛ²²²²ÛÛÛÛÛÛÛÛÛÛÛÛÝÞÛÛ²²Ûß ßÛÛ²²ÛÛÜßÜ   °°°±±°°
+    °°±±±°   ÛÝÞÛ²²²ÛÝ ßÛÛÛÜÜÜ ßßßßÛ²²²ÛÛ²ÛÛÛÛÛÛÝÞÛÛÛß  °  ßÛÛ²²ÛÛÜßÜ    °±±±°
+     °°±±±°  ÞÝÞÛ²²²ÛÛ   ÛÛ²²ÛÛÛÛÛÜÜ ßßßßßÛÛÛÛ²ÛÝÞÛß  °°±°°  ßÛÛ²ÛÛÛÜßÜ   °±±±°
+     °°°±±°  ÞÛ Û²²²ÛÛÝ°°ÞÛ²²²²²²ÛÛßß ÜÛÛÜÞÛÛÛÛÛ ÛÝ °°°±±±°°°  ÛÛÛÛÛÛÝÞÛ   °±±°
+      °°±±°° ÞÛÜßÛ²²²ÛÛ ÜÛ²²²²²²Ûß ÜÛÛ²ÛÛß ÛÛÛÛÛ Û °°±±±±±±±°° ÞÛ²ÛÛÛÛ ÛÝ  °±°
+       °°±±°  ÛÛÛßÛ²²²ÛÛÛ²²²²²ÛÛß ÛÛ²²Ûß ° ÛÛÛÛÝÞÛ °°±±±±±°°°  ÛÛÛÛÛÛÝÞÛ  °°±
+        °°±°° ÞÛÛÛÛÛ²²²²²²²²ÛÛß ÜÛ²²Ûß  °°ÞÛÛÛÛ ÛÝ °°±±±°°°  ÜÛÛÛÛÛÛÛ ÛÝ °°±°
+         °°°°  ßÛÛÛÛÛ²²²²²ÛÛÛ ÜÛÛ²²ÛÝ °°° ÛÛÛÛßÛÛ °°±±±°°  ÜÛÛÛ²ÛÛÛßÜÛß °°±°
+          °°±°°  ßßÛÛÛÛÛÛÛßß ÞÛ²²²²ÛÛÜ  ÜÛÛÛÛÛÛÛÝ °±±±°  ÜÛÛÛÛÛÛÛÛÜÛß   °±°
+           °°°±°°    ßßß  °±° ßÛ²²²²²ÛÛÛÛÛÛÛßÛÛß °°±±°° ÛÛÛÛÛÛÛÛÛÜß    °±°
+             °°°°°°°±°°°°°±±°°  ßÛÛÛ²²²Û²ÛÛÛÛß  °°±±°°°  ßßÛÛßßß      °±°
+                 °°°°°°±±±°°°°°°   ßßßÛÛßßß   °°°°°°                 °±°
+                      °°°°°    °°°°°°    °°±±°°±°°                  °±°
+                                 °°±±°°°°°°°°°°                    °°
+  ° °°±°°°±±±°°°           °°°±±±°±±°°°±°°°                       °
+          °°±±±±±±°°°   °°±±±°°°°°°°
+                 °±±±±°±±±°°                                    °
+                      ±°
+
+           ÜÜÛÜÜ   ÜÜÛÜÜ    ÜÛÜÜ   ÜÜÛÜÜ   ÜÛÜÜ    ÜÜÛÜ   Ü       ÜÜÛÜÜ
+         ÞÛ²ßßÞÛÛÞÛ²ßßÞÛÛ ÞÛ²ßßÛÛÞÛ²ß ßßßÞÛ²ßßÛÛ ÞÛ²ÛßÛÛÝÞÛ²    ÞÛ²ß ßßß
+       Þ Û²ÛÜÜÛÛÝÛ²Ý ßÛÜ  Û²Ý ßß  ßß²²ÛÜ Û²Ý ßß  Û²Û ÞÛ² Û²Ý     ßß²²ÛÜ
+      ÞÝÞ²Ûßßßß Þ²Û  ÞÛ²ÝÞ²Ûßß   Ü  Þ²²ÝÞ²Ûßß   Þ²ÛÝ Û²ÝÞ²Ûßß ß Ü  Þ²²ÝÞÝ
+     ÜÛ ²ÛÝÞÛÛÛ ²ÛÝ  Û²Û ²ÛÜÜÜÛÛÞÛÛÜ²ÛÛ ²ÛÜÜÜÛÛ ²ÛÛ Þ²Û ²ÛÜÜÜÛÛÞÛÛÜ²ÛÛ ÛÛÜ
+  ÜÛÛ²ÛÜ ß ÛÛÛÝ  ß    ß   ßßßß    ßßß    ßßßß    ß   ß   ßßßßß   ßßß ÜÜÛÛ²ÛÛÜ
+ ÞÛ²Ûßß ßßßßßßß ß .  .. TRANCE GALAXY - PROUDLY PRESENTS .. . ß ßßßßßß  ßßÛ²ÛÝ
+ Û²Û                                                                       Û²Û
+Þ²²Ý                                                                       Þ²²Ý
+Þ²Û                                                                         Û²Ý
+Þ²Û        Artist ............ : %ARTIST%                                   Û²Ý
+Þ²Û        Title ............. : %TITLE%                                    Û²Ý
+Þ²Û        Record label ...... : %LABEL%                                    Û²Ý
+Þ²Û                                                                         Û²Ý
+Þ²Û        Release date ...... : %RELDATE%                                  Û²Ý
+Þ²Û        Release type ...... : %RELTYPE%                                  Û²Ý
+Þ²Û        Catalognumber ..... : %CATALOG%                                  Û²Ý
+Þ²Û        Genre ............. : %GENRE%                                    Û²Ý
+Þ²Û                                                                         Û²Ý
+Þ²Û        Year .............. : %YEAR%                                     Û²Ý
+Þ²²Ý       Source ............ : %SRC%                                     Þ²²Ý
+ Û²Û       Encoder ........... : %ENCODER%                                 Û²Û
+ ÞÛ²ÛÜÜ    Quality ........... : %QUALITY%                              ÜÜÛ²ÛÝ
+° ßÛÛ²ÛÛÛÛÜÜ                                                       ÜÜÛÛÛÛ²ÛÛß °
+°±   ßßßÛÛÛÛÛÛ²²ÛÛÜÜÜÜÜÜ                              ÜÜÜÜÜÜÜÛ²²²ÛÛÛÛ²Ûßßß   ±°
+ °°±°°°     ßßßßÛÛÛÛ²²ÛÛÛÛÛÛÛÜÜÜÜÜÜ         ÜÜÜÜÜÛÛÛÛ²²ÛÛ²ÛÛÛÛÛßßßß      °°±°°
+  °°±±°°°°±°°°°      ßßßßßßß²²ÛÛ²ÛÛÛÛÛÛÜÛÛÛÛÛ²²ÛÛÛÛÛßßßßßß      °°°°°±°°°±±°°
+    °°±±±±±±°°°°°°°°°°°°±°°        ßßßß²ßßßß         °±°°   °°°°°°°±±±±±±°°
+   °°±±°°±±±±±°±°°   Ü  °±±°  ÜÜÛÜÜ    ÜÜÛÜ    ÜÛÜÜ   ÜÜ  ÛÜ   °±°±±±±±±±±°°
+  °°±±°°°°°±°°°°  ÜÝÞÛ² °°± ÞÛ²ßßÞÛÛ ÞÛÛß²ÛÛÝÞÛ²ßßÛÛ ÞÛÛÝÞÛ²ÝÜ  °°°°°±°°°±±°°
+ °°±°        ÜÜÜÜÛÛ Û²Ý     Û²Ý ßÛÜ  ÛÛ²ÜÜÛ² Û²Ý ßß  ÛÛ²ÜÛßß ÞÛÜÜÜ       °°°°°
+°°±  ÜÜÛ²ÛÛÛÛ²Û²²²ÝÞ²Ûßß ß Þ²Û  ÞÛ²ÝÞÛ²  Û²ÝÞ²Û °   ÞÛ²  Û²ÝÞÛ²²²ÛÛÛÛÛ²ÛÜÜ   °°
+° ÜÛÛ²ÛÛÛßßßßßßÛ²Û ²ÛÜÜÜÛÛ ²ÛÝ  Û²Û Û²Ý Þ²Û ²ÛÜÜÜÛÛ Û²Ý Þ²Û Û²²ÛßßßßßßÛÛÛ²ÛÛÜ °
+ ÞÛ²Ûßß         ßßÜ ßßßßß   ß    ß   ß   ß   ßßßß    ß   ß Ü²ß          ßßÛ²ÛÝ
+ Û²Û               ßß ßß ß                           ß ßß ßß               Û²Û
+Þ²²Ý                                                                       Þ²²Ý
+Þ²Û     %TRACKLIST%                                                         Û²Ý
+Þ²²Ý                                                                       Þ²²Ý
+ Û²Û                                                                       Û²Û
+ ÞÛ²ÛÜÜ                   Ü Ü       Ü   ÜÜÛÜÜ  Ü      Þ                 ÜÜÛ²ÛÝ
+° ßÛÛ²ÛÛÛÛÜÜÜÜÜÜ       ÜÜÛÝÞÛ²     ÞÛ²ÞÛ²ß ßßßÞÛ²     ÞÛÜÜ      ÜÜÜÜÜÛÛÛÛ²ÛÛß °
+°±°  ßßßÛÛÛÛ²²ÛÛÛÛÛÛ²²²²²Û Û²Ý     Üß  ßß²²ÛÜ Û²Ý     Û²²ÛÛ²ÛÛÛÛÛ²²Û²ÛÛßßß   ±°
+ °±±°°°         ßßßßßßÛ²ÛÝÞ²Û     Þ²Û Ü  Þ²²ÝÞ²Ûßß ß ÞÛÛßßßßßßß           °°±°
+  °±±±°°°°°°°°°°°°°°   ßÛ ²ÛÜÜÜ²Û ²ÛÝÞÛÛÜ²ÛÛ ²ÛÜÜÜÛÛ Ûß  °°°°±°°°°°°°°°°°°±±°
+   °°±±±±±±±±°±°°°°°±°°    ßßßßß   ß   ßßß    ßßßßß    °±±°°±±±°°°°±°±±±±±±°°
+    °°±±±°°°°°°   °±±±°  °±±° ° °°±°°°°   °° °°°   °±±°°   °°±°   °°°°°±±°°°
+   °°±±°°°    ÜÜÛÜÜ ±  ÜÛÜÜ   Ü  ±±±°  ÜÛÜÜ    ÜÜÛÜ    ÜÜÛÜÜ   ÜÛÜÜ   °±±±°°
+  °°±±°°° ÜÝÞÛ²ßßÞÛÛ ÞÛ²ßßÛÛ ÞÛ² °±°°ÞÛ²ßß²ÛÝÞÛÛß²ÛÛÝÞÛ²ß ßßßÞÛ²ßßÛÛ Ý°°±±±°°
+ °°±±°°° ÞÛ Û²Ý ßÛÜ  Û²Ý ßß  Û²Ý ±°° Û²Û ßß  ÛÛ²ÜÜÛ²  ßß²²ÛÜ Û²Û ßß ÜÝ °°°±±°
+°±±°°°  Þ²ÝÞ²Û  ÞÛ²ÝÞ²Ûßß   Þ²Û °   Þ²Ûßß   ÞÛ²  Û²Ý Ü  Þ²²ÝÞ²Ûßß ßßÛÜ   °°°±°
+±°   ÜÜÛ²Û ²ÛÝ  Û²Û ²ÛÜÜÜÛÛ ²ÛÜÜÜ²Û ²²ÜÜÜÛÛ Û²Ý Þ²Û ÞÛÛÜ²ÛÛ ²ÛÜÜÜÛÛ ÛÛÛ²ÜÜ  °±°
+° ÜÛÛ²ÛÛÛÛÜ ß    ß   ßßßß    ßßßßß   ßßßßß   ß   ß    ßßß    ßßßß ÜÜÛßßÛÛ²ÛÛÜ °
+ ÞÛ²Ûßß   ßßßßß ß .  .. TRANCE GALAXY - PROUDLY PRESENTS .. . ß ßßß     ßßÛ²ÛÝ
+ Û²Û                                                                       Û²Û
+Þ²²Ý                                                                       Þ²²Ý
+Þ²Û     %RELEASENOTES%                                                      Û²Ý
+Þ²²Ý                                                                       Þ²²Ý
+ Û²Û                                                                       Û²Û
+ ÞÛ²ÛÜÜ             Ü  ÜÜÛÜ    ÜÜÛÜ   Ü        ÜÛÜÜ    ÜÜÛÜÜ Þ          ÜÜÛ²ÛÝ
+° ßÛÛ²ÛÛÛÛÜÜ     ÜÜÛÝÞÛ²ÛßÛÛÝÞÛ²ßÛÛÛÝÞÛ²     ÞÛ²ßßÛÛÝÞÛ²ß ßßßÞÛÜÜ  ÜÜÛÛÛÛ²ÛÛß °
+°°   ßßßÛÛÛÛÛÛ²Û²²²Û Û²Û ÞÛ² Û²Ý  Û² Û²Ý     Û²Ý ßß   ßßÛ²²Ü Û²²Û²ÛÛÛÛÛßßß   ±°
+ °°±°°°     ßßßßÛ²ÛÝÞ²ÛÝ Û²ÝÞ²Û  Þ²ÝÞ²Ûßß ß Þ²Ûßß    Ü  Þ²ÛÝÞ²²ßßßß     °°°°±°
+  °°±±°°°°°°°°°  ßÛ ²ÛÛ Þ²Û ²ÛÛÛÜ²Û ²ÛÜÜÜÛÛ ²ÛÜÜÜÛÛ Þ²ÛÜ²ÛÛ Ûß  °°°°°°°°°°±±°
+   °°±±±±±±±°±°°°    ß   ß   ßßßß    ßßßßß   ßßßßß    ßßß     °°°°±°±±°°±±±°
+   °°±±±±±±±±±°±±°±°    ÜÜÛÜ   ÛÜ °±±°  ÜÜÛÜ    Ü   Ü  Ü  ±°  °°°±°±±±±±±±±°
+  °°±±°°°°°°°°°°°°  ÜÝÞÛÛß²ÛÛÝÞÛ² °±° ÞÛ²ßÛÛÛÝ Û²Ý Þ²ÛÞÛ² ° ÞÜ  °°°°°°°°°°±±°
+ °°±°°       ÜÜÜÜÜÜÛÛ ÛÛ²ÜÜÛ² Û²Ý   ° Û²Ý  Û² Þ²Û  ²ÛÝÛ²Ý    ÛÛÜÜÜ        °°±°
+°°°  ÜÜÛ²ÛÛÛÛ²ÛÛÛ²²²ÝÞÛ²  Û²ÝÞ²ÛßÛÛÜ Þ²Û  Þ²ÝÞ²ÛÝ ²ÛÛÞ²Ûßß ß Þ²²²ÛÛÛÛÛ²ÛÛÜ   ±°
+° ÜÛÛ²ÛÛÛßßßß   ßÛ²Û Û²Ý Þ²Û ²ÛÜ Ü²ÛÝ²ÛÛÛÜ²Û ²ÛÛ²ÜÛÛÝ²ÛÜÜÜÛÛ ²²ÛßßßßßßÛÛÛ²ÛÛÜ °
+ ÞÛ²Ûßß           ßßÜ ß   ß   ßßßßß   ßßßß    ßßßßß   ßßßßß Üß          ßßÛ²ÛÝ
+ Û²Û                 ß ßß ß            TGX           ß ßß ßß               Û²Û
+Þ²²Ý                                                                       Þ²²Ý
+Þ²Û     On May the 9th, 2001, p00t (formerly known as ex-p00t) decided      Û²Ý
+Þ²Û     to start a new group with the idea to create a better group.        Û²Ý
+Þ²Û     Since all the groups in the scene want to create the best group     Û²Ý
+Þ²Û     we can conclude it&apos;s hard to get a good crew.                       Û²Ý
+Þ²Û     Although all beginning is hard we stood up and showed not every     Û²Ý
+Þ²Û     big release has found his way through a big group.                  Û²Ý
+Þ²Û     We are the living proof of being able to do great releases with a   Û²Ý
+Þ²Û     small team of hard working members who give all to make Trance      Û²Ý
+Þ²Û     GalaXy what it is now.                                              Û²Ý
+Þ²Û     We also know to make a difference in the scene you have to grow     Û²Ý
+Þ²Û     and we give beginning rippers a good chance to get known with       Û²Ý
+Þ²Û     the scene and for the quality rippers we supply them with good      Û²Ý
+Þ²Û     sites with an appropriate amount of leeches.                        Û²Ý
+Þ²Û                                                                         Û²Ý
+Þ²Û     Do you wanna have a laugh, wanna know what a real team spirit       Û²Ý
+Þ²Û     is and you&apos;re able to supply the newest trance tracks?              Û²Ý
+Þ²Û     We&apos;re always looking for quality vinyl or cd rippers !              Û²Ý
+Þ²Û     It&apos;ll be hard to contact us because we remain underground but the   Û²Ý
+Þ²Û     few that are smart enough to rip are also smart enough to find us   Û²Ý
+Þ²Û                                                                         Û²Ý
+Þ²Û     Signed:                                                             Û²Ý
+Þ²²Ý    ex-p00ts                                                           Þ²²Ý
+ Û²Û    Trance GalaXy 2001                                                 Û²Û
+ ÞÛ²ÛÜÜ                                                                 ÜÜÛ²ÛÝ
+° ßÛÛ²ÛÛÛÛÜÜ                                                       ÜÜÛÛÛÛ²ÛÛß °
+°°   ßßßÛÛÛÛÛÛ²²ÛÛÜÜÜÜÜÜ                              ÜÜÜÜÜÜÜÛ²²²ÛÛÛÛ²Ûßßß  ±°
+ °°±°°°     ßßßßÛÛÛÛ²²ÛÛÛÛÛÛÛÜÜÜÜÜÜ         ÜÜÜÜÜÛÛÛÛ²²ÛÛ²ÛÛÛÛÛßßßß     °°°±°
+  °°±±°°°°°°°±°      ßßßßßßß²²ÛÛ²ÛÛÛÛÛÛÜÛÛÛÛÛ²²ÛÛÛÛÛßßßßßß      °°°°°°°°°±±°
+   °°±±±°°°±±°°°°°°°               ßßßß²ßßßß            °°°°°°°°°°°°°±±±±±°
+    °°±±±±±±±±°±±°±°°°   °°° °    °°±°      °°°±°°±±°±°°   °°°°±°±±±±±±±±°
+   °°±±±±°°±±°°°°°    ÜÛÜÜ    ÜÜÛÜÜ    ÜÜÛÜ    Ü   Ü   ÜÜÛÜÜ   °°°°°°±±±±±°
+  °°±±°°°°°°°±°°  ÜÝÞÛ²ßß²Û ÞÛ²ßßÞÛÛ ÞÛ²ßÛÛÛÝ Û²Ý Þ²ÛÞÛ²ßßÞÛÛÞ  °°°°°°°°°±±°
+ °°±°°       ÜÜÜÜÛÛ Û²Ý     Û²Ý ßÛÜ  Û²Ý  Û² Þ²Û  ²ÛÝÛ²ÛÜÜÛÛÝÞÛÜÜÜ       °°±°
+°°   ÜÜÛ²ÛÛÛÛ²Û²²²ÝÞ²Û ßÛÜ Þ²Û  ÞÛ²ÝÞ²Û  Þ²ÝÞ²ÛÝ ²ÛÛÞ²Ûßßßß ÜÛ²²²ÛÛÛÛÛ²ÛÜÜ  ±°
+° ÜÛÛ²ÛÛÛßßßßßßÛ²Û ²ÛÜÜ²²ÛÝ²ÛÝ  Û²Û ²ÛÛÛÜ²Û ²ÛÛ²ÜÛÛÝ²ÛÝ ÛÛÛÛÛ²²ÛßßßßßßÛÛÛ²ÛÛÜ
+ ÞÛ²Ûßß         ßßÜ ßßßßß   ß    ß   ßßßß    ßßßßß   ß Ûßßßßßß          ßßÛ²ÛÝ
+ Û²Û               ßß ßß  ß                     ß ßß ßß                    Û²Û
+Þ²²Ý      As this release will pass through the scene we take              Þ²²Ý
+Þ²Û       the opportunity to pass out a few greets to the groups            Û²Ý
+Þ²Û       who make this scene so good and long lasting.                     Û²Ý
+Þ²Û                                                                         Û²Ý
+Þ²Û       Since the scene started with groups like RNS and BeatForge        Û²Ý
+Þ²Û       we would like thank them for starting the scene.                  Û²Ý
+Þ²Û                                                                         Û²Ý
+Þ²Û       Nowadays the scene is ruled by quite few more groups...           Û²Ý
+Þ²Û       because they give the scene her face we would like to thank       Û²Ý
+Þ²Û       RNS, ESC, FNT and CMS for the Pop/R&amp;B/Rap/Rock side of the scene  Û²Ý
+Þ²Û       and POW, SND, UTE, MiM, MTC, NBD and MNS for the Dance side.      Û²Ý
+Þ²Û       Ofcourse we omitted some groups nevertheless we like to thank     Û²Ý
+Þ²Û       them too.                                                         Û²Ý
+Þ²Û                                                                         Û²Ý
+Þ²²Ý      The Full Trance GalaXy Crew                                      Þ²²Ý
+ Û²Û                                                                       Û²Û
+ ÞÛ²ÛÜÜ         Ü  ÜÛÜÜ    ÜÜÛÜÜ    ÜÛÜÜ    ÜÛÜÜ   Ü       ÜÜÛÜÜ Þ       ÜÛ²ÛÝ
+  ßÛÛ²ÛÛÜÜÜ  ÜÜÛÝÞÛ²ßß²Û ÞÛ²ßßÞÛÛ ÞÛ²ßßÛÛ ÞÛ²ßßÛÛÝÞÛ²    ÞÛ²ß ßßßÞÛÜÜÜÜÛÛ²ÛÛß
+     ßßßÛÛÛÛ²²²Û Û²Ý     Û²Ý ßÛÜ  Û²Ý ßß  Û²Ý ßß  Û²Ý     ßß²²ÛÜ Û²²ÛÛÛßßß
+layout&amp;   ßßÛ²ÛÝÞ²Û ßÛÜ Þ²Û  ÞÛ²ÝÞ²Ûßß   Þ²Ûßß   Þ²Ûßß ß Ü  Þ²²ÝÞ²²ßß
+header by    ßÛ ²ÛÜÜ²²ÛÝ²ÛÝ  Û²Û ²ÛÜÜÜÛÛ ²ÛÜÜÜÛÛÞ²ÛÜÜÜÛÛÞÛÛÜ²ÛÛ Ûß
+creepah[BAFH]    ßßßßß   ß    ß   ßßßß    ßßßß    ßßßßß   ßßß
+
+                       . .. ECSTACY IS THE ONLY DRUG .. .</NFOTemplate><ReleaseCommentMessages/><ReleaseNoteMessages/></SceneGroup></ReleaseGroupDB>

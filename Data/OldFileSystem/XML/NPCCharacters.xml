@@ -1,0 +1,17 @@
+<CharacterDatabase>
+<NPC>
+<FirstName>Laura</FirstName>
+<LastName>Stevenson</LastName>
+<Gender>female</Gender>
+<BirthYear>1967</BirthYear>
+<email>laurastevenson@djmag.com</email>
+<ProfessionFlags>
+<Journalist skill="34">True</Journalist>
+<RecordLabelManager skill="0">False</RecordLabelManager>
+<StudioEngineer skill="0">False</StudioEngineer>
+<Vocalist skill="0">False</Vocalist>
+<OrdinaryPerson skill="-1">True</OrdinaryPerson>
+<WebMaster skill="0">False</WebMaster>
+</ProfessionFlags>
+</NPC>
+</CharacterDB>

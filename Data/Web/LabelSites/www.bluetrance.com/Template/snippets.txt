@@ -1,0 +1,22 @@
+{NewsEntry}{<li>
+<h3>%DATE%</h3><p><a href="#">%NEWS%</a>
+</p>
+</li>}
+{LatestReleasesList}{<li><a href="Release_%RELCODE%.html">%RELEASENAME%</a></li>}
+
+{ArtistList}{<a href="Artist_%ARTISTNAME%.html">%ARTISTNAME%</a>}
+
+{ArtistIndex}{<a href="Artist_%ARTISTNAME%.html">%ARTISTNAME%</a><br>}
+
+
+{NoBio}{No biography available for this artist.}
+
+{AliasesMarkup}{<div class="post"><div class="title"><h2 class="style1">aliases</h2><p>&nbsp;</p></div><div class="entry"><p>%ALIASES%</p></div></div>}
+
+{OldReleaseListing}{<p><img src="images\singlegeneric.jpg" alt="" width="112" height="112" class="alignleft" /><p><span class="style3"><strong>%RELCODE%</strong></span><strong> //</strong> %RELDATE% <strong>// <a href="Release_%RELCODE%.html">%RELEASENAME%</a></strong></p><p>%TRACKLIST%</p><br /><p>&nbsp;</p>}
+
+{DefaultIMG}{images\singlegeneric.jpg}
+
+{ReleaseListing}{<table width="510" height="165" border="0" cellpadding="0" cellspacing="0"><tr><td width="108" height="161" align="center" valign="middle"><div align="center"><img src="%COVERFILENAME%" alt="" width="112" height="112" class="alignleft" /></div></td><td width="386"><p><span class="style3"><strong>%RELCODE%</strong></span><strong> //</strong> %RELDATE% <strong>// <a href="Release_%RELCODE%.html">%RELEASENAME%</a></strong></p><p>%TRACKLIST%</p></td></tr></table>}
+
+{UpcomingReleaseList}{%RELCODE% // %RELDATE% // %RELEASENAME%<br />}

@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xdb="http://www.borland.com/schemas/delphi/6.0/XMLDataBinding">
+	<xs:element name="Countries" type="CountriesType"/>
+	<xs:complexType name="CountriesType"><xs:annotation>
+			<xs:appinfo xdb:docElement="Countries"/>
+		</xs:annotation>
+		<xs:sequence>
+			<xs:element name="Country" type="CountryType" maxOccurs="unbounded"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="CountryType">
+		<xs:sequence>
+			<xs:element name="City" type="CityType" maxOccurs="unbounded"/>
+		</xs:sequence>
+		<xs:attribute name="total_population" type="xs:integer"><xs:annotation>
+        <xs:appinfo xdb:dataType="Int64"/>
+      </xs:annotation>
+      
+    </xs:attribute>
+		<xs:attribute name="shortcode" type="xs:string"/>
+		<xs:attribute name="name" type="xs:string"/>
+		<xs:attribute name="lastnamesid" type="xs:string"/>
+		<xs:attribute name="countryid" type="xs:string"/>
+		<xs:attribute name="has_states" type="xs:integer"/>
+	</xs:complexType>
+	<xs:complexType name="CityType">
+		<xs:simpleContent>
+			<xs:restriction base="xs:string">
+				<xs:attribute name="state" type="xs:string"/>
+				<xs:attribute name="id" type="xs:string"/>
+				<xs:attribute name="population" type="xs:integer"/>
+			</xs:restriction>
+		</xs:simpleContent>
+	</xs:complexType>
+</xs:schema>

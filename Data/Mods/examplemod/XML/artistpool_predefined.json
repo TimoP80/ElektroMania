@@ -1,0 +1,5797 @@
+{
+  "PreDefinedArtists": {
+    "Band": [
+      {
+        "Name": "Spugedelic Ultrawaves",
+        "Alt_Aliases": {
+          "Alias": [
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Rosvo-Roope"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Sedät Perseestä"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Hoikka Tunkio"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Rujo Kukko"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Lokinpaska"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Hanurin Soittaja"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Happo-Sepi"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Seppo Taalasmaa"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Salkkari-TV"
+            }
+          ]
+        },
+        "SoloProject": "1",
+        "BandStartYear": "2002",
+        "BandFixedSubGenre": "True",
+        "BandMainGenre": "Finnish Psytrance",
+        "Members": {
+          "Artist": {
+            "FirstName": "Sepi",
+            "LastName": "Reinikainen",
+            "BirthYear": "1974",
+            "Handle": "Happo Sepi",
+            "Gender": "male",
+            "Country": "Finland",
+            "City": "Tuusula",
+            "email": "happosepittajae@perkele.fi",
+            "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+            "PrimaryRole": "DJ",
+            "SecondaryRole": "Producer",
+            "Turntables": "87",
+            "Playing": "100",
+            "StagePresence": "100",
+            "Mixing": "100",
+            "Composing": "100",
+            "Hardware": "91",
+            "Software": "98",
+            "Business": "89",
+            "MemberJoinYear": "2002",
+            "MemberWillLeaveBand": "0",
+            "MemberLeaveYear": "-1",
+            "MemberPhoto": "",
+            "ArtistBio": "",
+            "Voice": "0"
+          }
+        },
+        "BandSubGenre": "Suomisaundi",
+        "BandBiographyText": "",
+        "IsPlayerBand": "False",
+        "UseCustomNames": "False",
+        "SongNameGeneratorID": "",
+        "Cash": "23531",
+        "VocalistOnlyFlag": "False",
+        "PreferAliases": "False",
+        "GearList": {
+          "Hardware": "",
+          "Software": "",
+          "SoundLibs": ""
+        },
+        "AIScript": "",
+        "RemixTitleGeneratorID": "REMIXTITLES_GenericSuomisaundi"
+      },
+      {
+        "BandMainGenre": "Finnish Psytrance",
+        "Name": "Blondiorkesteri",
+        "BandStartYear": "1999",
+        "SoloProject": "0",
+        "Members": {
+          "Artist": [
+            {
+              "Gender": "female",
+              "Country": "Finland",
+              "City": "Espoo",
+              "BirthYear": "1978",
+              "FirstName": "Susanna",
+              "LastName": "Niemelä",
+              "Handle": "Suski",
+              "PrimaryRole": "Producer",
+              "MemberJoinYear": "1999",
+              "MemberWillLeaveBand": "0",
+              "SecondaryRole": "Vocalist",
+              "Turntables": "98",
+              "Playing": "99",
+              "StagePresence": "93",
+              "Mixing": "99",
+              "Composing": "100",
+              "Hardware": "100",
+              "Software": "100",
+              "Business": "98",
+              "email": "susanna@hotmail.com",
+              "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+              "MemberLeaveYear": "-1",
+              "ArtistBio": "%ARTIST_FIRSTNAME% was born in %ARTIST_CITY% in the year %BORN_YEAR%. She has always had some musical talent and she likes to sing a lot. Recently she has been taken some singing lessons so her vocal skils are better than ever. There's nothing nicer than some vocals to spice up that already eccentric Suomisaundi track.",
+              "MemberPhoto": "FEMIMG285_256.jpg",
+              "Voice": "95"
+            },
+            {
+              "Gender": "female",
+              "Country": "Finland",
+              "City": "Hyvinkää",
+              "BirthYear": "1982",
+              "FirstName": "Heidi",
+              "LastName": "Immonen",
+              "Handle": "Illuminaatio",
+              "PrimaryRole": "DJ",
+              "MemberJoinYear": "1999",
+              "MemberWillLeaveBand": "0",
+              "SecondaryRole": "Producer",
+              "Turntables": "95",
+              "Playing": "96",
+              "StagePresence": "95",
+              "Mixing": "98",
+              "Composing": "94",
+              "Hardware": "100",
+              "Software": "94",
+              "Business": "96",
+              "email": "chelsey@hotmail.com",
+              "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+              "MemberLeaveYear": "-1",
+              "ArtistBio": "%ARTIST_FIRSTNAME% was born in %ARTIST_CITY% in the year %BORN_YEAR%. %ARTIST_FIRSTNAME% produces music with %MEMBERFIRSTNAME(0)% and she is also a DJ. They met when %ARTIST_FIRSTNAME% was %AGECALC(1999)% years old. She spins at various Suomisaundi parties and she's getting better at mixing all the time.",
+              "MemberPhoto": "FEMIMG284_256.jpg",
+              "Voice": "95"
+            },
+            {
+              "FirstName": "Sarah",
+              "LastName": "Stevens",
+              "BirthYear": "1979",
+              "Handle": "Sarah",
+              "Gender": "female",
+              "Country": "United States",
+              "City": "Washington D.C., Maryland",
+              "email": "tiff@gmail.com",
+              "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+              "PrimaryRole": "PR Manager",
+              "SecondaryRole": "Studio Engineer",
+              "Turntables": "96",
+              "Playing": "100",
+              "StagePresence": "96",
+              "Mixing": "99",
+              "Composing": "100",
+              "Hardware": "100",
+              "Software": "100",
+              "Business": "99",
+              "MemberJoinYear": "2003",
+              "MemberWillLeaveBand": "0",
+              "MemberLeaveYear": "-1",
+              "MemberPhoto": "FEMIMG014_256.jpg",
+              "ArtistBio": "%ARTIST_FIRSTNAME% was born in %BORN_YEAR%  in %ARTIST_CITY%, %ARTIST_COUNTRY%. Her family moved to Finland 5 years after she was born. She grew up in the capital city of Finland: Helsinki. In her late teenage years, at the age of %AGECALC(1999)%, she got heavily into electronic music. She was fascinated by the variety of different noises and sound that the genres offered. She was particularly very fond of something called goa trance, which was a somewhat popular underground music style back then. Some years later, she met %MEMBERFIRSTNAME(0)%  and %MEMBERFIRSTNAME(1)% in the summer of 2003 at the annual Koneisto electronic music event held in Helsinki. %MEMBERFIRSTNAME(0)% played %ARTIST_FIRSTNAME% some of their songs and while she wasn't impressed, she felt they could use some advice on mixing and mastering. %MEMBERFIRSTNAME(1)% suggested that %ARTIST_FIRSTNAME% should join their ranks as a studio engineer to make their tracks even better. %ARTIST_FIRSTNAME% considers the two other girls to be rather weird and that they make her a bit uncomfortable with their occasional antics like heavy drinking in the weekend studio sessions.",
+              "Voice": "98"
+            }
+          ]
+        },
+        "BandFixedSubGenre": "True",
+        "Alt_Aliases": {
+          "Alias": [
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Hypokontrabasso"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Reefer Warriors"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Spugedelic Babes"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Lutkaputka"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "The Pilluminatic Cunts"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Suurperhe"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Tytönrutkut"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Pissikset Kännis"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Enigmatic Whorez"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Ihkudaa Beibet"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Bambilampi"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Silmärilli"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Girls From Lapland"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Helsinki Bitches"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Loop Hole"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Pollen Posetiivi"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Konitohtorisihteerit"
+            }
+          ]
+        },
+        "BandSubGenre": "Suomisaundi",
+        "BandBiographyText": "<center>\n<img src=\"{gfxpath}misc\\spugedelia.gif\">\n</center><p>%BANDNAME% got started in 1999 when %MEMBERFIRSTNAME(0)% and %MEMBERFIRSTNAME(1)% met each other at an electronic music festival in Helsinki, Finland. %MEMBERFIRSTNAME(0)% was %AGECALC(1999,0)% and %MEMBERFIRSTNAME(1)% was %AGECALC(1999,1)%. They were both interested in the Finnish psytrance club culture at that time.</p>  \n\n<p>%MEMBERFIRSTNAME(1)% happened to have already established herself as a producer of some kind and she decided to teach %MEMBERFIRSTNAME(0)% the basics that were needed for producing. Track after track was born and they also invented several different silly sounding aliases.</p><p>These two female producers were quite rare in the Finnish psytrance scene but so far they have been well received among the male producers and Suomisaundi listeners.</p>\n\n<p>In 2003, a third member joined the girls. She was also a female. Her name is %MEMBERFIRSTNAME(2)% and she is the PR Manager and Studio Engineer for the girls.</p><p>These days they have built a complete studio in Espoo where they all often gather to make some new revolutionary tracks and have fun with each other. </p>",
+        "IsPlayerBand": "False",
+        "UseCustomNames": "True",
+        "SongNameGeneratorID": "SONG_NAME_GEN_Blondiorkesteri",
+        "Cash": "57717",
+        "GearList": {
+          "Hardware": {
+            "HWItem": [
+              {
+                "@priceoverride": "-1",
+                "@proto": "Korg Trinity V3",
+                "@title": "Trinity",
+                "Connections": {
+                  "InputOverride": [
+                    {
+                      "@source_port": "Audio Output",
+                      "@connect_device": "Eurorack Mixing Desk",
+                      "@connect_port": "Channel 1"
+                    },
+                    {
+                      "@source_port": "AC Power",
+                      "@connect_device": "Trinity Power Source",
+                      "@connect_port": "Power Connector"
+                    }
+                  ]
+                }
+              },
+              {
+                "@priceoverride": "-1",
+                "@proto": "Roland JP-8000",
+                "@title": "JP-8000",
+                "Connections": {
+                  "InputOverride": {
+                    "@source_port": "Audio Output",
+                    "@connect_device": "Eurorack Mixing Desk",
+                    "@connect_port": "Channel 3"
+                  }
+                }
+              },
+              {
+                "@priceoverride": "-1",
+                "@proto": "Quasimidi Raven",
+                "@title": "Raven",
+                "Connections": {
+                  "InputOverride": {
+                    "@source_port": "Audio Output",
+                    "@connect_device": "Eurorack Mixing Desk",
+                    "@connect_port": "Channel 4"
+                  }
+                }
+              },
+              {
+                "@priceoverride": "-1",
+                "@proto": "Access Virus C",
+                "@title": "Virus C",
+                "Connections": {
+                  "InputOverride": {
+                    "@source_port": "Audio Output",
+                    "@connect_device": "Eurorack Mixing Desk",
+                    "@connect_port": "Channel 2"
+                  }
+                }
+              },
+              {
+                "@priceoverride": "-1",
+                "@proto": "Waldorf MicroQ",
+                "@title": "MicroQ",
+                "Connections": {
+                  "InputOverride": {
+                    "@source_port": "Audio Output",
+                    "@connect_device": "Eurorack Mixing Desk",
+                    "@connect_port": "Channel 5"
+                  }
+                }
+              },
+              {
+                "@priceoverride": "-1",
+                "@proto": "Access Virus TI Keyboard",
+                "@title": "Virus TI",
+                "Connections": {
+                  "InputOverride": {
+                    "@source_port": "Audio Output",
+                    "@connect_device": "Eurorack Mixing Desk",
+                    "@connect_port": "Channel 6"
+                  }
+                }
+              },
+              {
+                "@priceoverride": "-1",
+                "@proto": "Behringer Truth B3030A",
+                "@title": "Studio Speakers",
+                "Connections": ""
+              },
+              {
+                "@priceoverride": "-1",
+                "@proto": "Behringer Eurorack RX1202FX",
+                "@title": "Eurorack Mixing Desk",
+                "Connections": {
+                  "InputOverride": [
+                    {
+                      "@source_port": "Stereo Out Left",
+                      "@connect_device": "Studio Speakers",
+                      "@connect_port": "Audio In Left"
+                    },
+                    {
+                      "@source_port": "Stereo Out Right",
+                      "@connect_device": "Studio Speakers",
+                      "@connect_port": "Audio In Right"
+                    }
+                  ]
+                }
+              },
+              {
+                "@priceoverride": "-1",
+                "@proto": "Korg Power Cable",
+                "@title": "Trinity Power Source",
+                "Connections": {
+                  "InputOverride": {
+                    "@source_port": "AC Power",
+                    "@connect_device": "Trinity",
+                    "@connect_port": "AC Power"
+                  }
+                }
+              },
+              {
+                "@priceoverride": "-1",
+                "@proto": "Roland TB-303",
+                "@title": "TB-303",
+                "Connections": {
+                  "InputOverride": {
+                    "@source_port": "Audio Output",
+                    "@connect_device": "Eurorack Mixing Desk",
+                    "@connect_port": "Channel 7"
+                  }
+                }
+              },
+              {
+                "@priceoverride": "-1",
+                "@proto": "Korg Triton",
+                "@title": "Triton",
+                "Connections": {
+                  "InputOverride": {
+                    "@source_port": "Audio Output",
+                    "@connect_device": "Eurorack Mixing Desk",
+                    "@connect_port": "Channel 8"
+                  }
+                }
+              },
+              {
+                "@priceoverride": "-1",
+                "@proto": "Roland TR-909",
+                "@title": "909",
+                "Connections": {
+                  "InputOverride": {
+                    "@source_port": "Audio Output",
+                    "@connect_device": "Eurorack Mixing Desk",
+                    "@connect_port": "Channel 9"
+                  }
+                }
+              },
+              {
+                "@priceoverride": "-1",
+                "@proto": "Roland Juno-106",
+                "@title": "Juno-106",
+                "Connections": {
+                  "InputOverride": {
+                    "@source_port": "Audio Output",
+                    "@connect_device": "Eurorack Mixing Desk",
+                    "@connect_port": "Channel 10"
+                  }
+                }
+              },
+              {
+                "@priceoverride": "-1",
+                "@proto": "Roland Alpha Juno 2",
+                "@title": "Alpha Juno 2",
+                "Connections": {
+                  "InputOverride": {
+                    "@source_port": "Audio Output",
+                    "@connect_device": "Eurorack Mixing Desk",
+                    "@connect_port": "Channel 11"
+                  }
+                }
+              },
+              {
+                "@priceoverride": "-1",
+                "@proto": "Quasimidi Polymorph",
+                "@title": "Polymorph",
+                "Connections": {
+                  "InputOverride": {
+                    "@source_port": "Audio Output",
+                    "@connect_device": "Eurorack Mixing Desk",
+                    "@connect_port": "Channel 12"
+                  }
+                }
+              }
+            ]
+          },
+          "Software": "",
+          "SoundLibs": ""
+        },
+        "VocalistOnlyFlag": "False",
+        "PreferAliases": "False",
+        "AIScript": "Blondiorkesteri.dws",
+        "RemixTitleGeneratorID": "REMIXTITLES_Blondiorkesteri"
+      },
+      {
+        "BandMainGenre": "Finnish Psytrance",
+        "Name": "Spugedelic Hirviö",
+        "BandStartYear": "2007",
+        "SoloProject": "1",
+        "Members": {
+          "Artist": {
+            "Gender": "male",
+            "Country": "Finland",
+            "City": "Helsinki",
+            "BirthYear": "1982",
+            "FirstName": "Niko",
+            "LastName": "Nurminen",
+            "Handle": "Nicke",
+            "PrimaryRole": "DJ",
+            "MemberJoinYear": "2007",
+            "MemberWillLeaveBand": "0",
+            "SecondaryRole": "Producer",
+            "Turntables": "37",
+            "Playing": "82",
+            "StagePresence": "89",
+            "Mixing": "47",
+            "Composing": "46",
+            "Hardware": "67",
+            "Software": "35",
+            "Business": "58",
+            "email": "nicke@hotmail.com",
+            "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+            "MemberLeaveYear": "-1",
+            "MemberPhoto": "",
+            "ArtistBio": "",
+            "Voice": "0"
+          }
+        },
+        "BandFixedSubGenre": "True",
+        "Alt_Aliases": {
+          "Alias": [
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "#text": "Mörköpiiri"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "#text": "Noita Nokinenä"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "#text": "Lycantrophia Antarcticca"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "#text": "Palle Svanslös"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "#text": "Håkan Andersson"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "#text": "Ruottin Kuningas"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "#text": "Eikka On Kauhee Apina"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "#text": "Smuiger"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "#text": "Plönssi"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "#text": "Jönssi Och Dille"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "#text": "Elmeri Hautamäki"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "#text": "Näkkäri-Nils"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "#text": "Munkkitippa"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "#text": "Piukka Pakara"
+            }
+          ]
+        },
+        "BandSubGenre": "Suomisaundi",
+        "BandBiographyText": "",
+        "IsPlayerBand": "False",
+        "UseCustomNames": "False",
+        "Cash": "53855",
+        "SongNameGeneratorID": "",
+        "GearList": {
+          "Hardware": ""
+        },
+        "VocalistOnlyFlag": "False",
+        "PreferAliases": "False",
+        "AIScript": "",
+        "RemixTitleGeneratorID": "REMIXTITLES_GenericSuomisaundi"
+      },
+      {
+        "BandMainGenre": "Finnish Psytrance",
+        "Name": "DJ Pipo",
+        "BandStartYear": "2005",
+        "SoloProject": "0",
+        "Members": {
+          "Artist": {
+            "Gender": "male",
+            "Country": "Finland",
+            "City": "Vantaa",
+            "BirthYear": "1986",
+            "FirstName": "Sakari",
+            "LastName": "Saarelainen",
+            "Handle": "Diitsei Ekomania",
+            "PrimaryRole": "DJ",
+            "MemberJoinYear": "2005",
+            "MemberWillLeaveBand": "0",
+            "SecondaryRole": "Producer",
+            "Turntables": "63",
+            "Playing": "87",
+            "StagePresence": "69",
+            "Mixing": "96",
+            "Composing": "87",
+            "Hardware": "79",
+            "Software": "76",
+            "Business": "86",
+            "email": "ekomania@hotmail.com",
+            "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+            "MemberLeaveYear": "-1",
+            "MemberPhoto": "MALEIMG_011.jpg",
+            "ArtistBio": "",
+            "Voice": "100"
+          }
+        },
+        "BandFixedSubGenre": "True",
+        "Alt_Aliases": {
+          "Alias": [
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "#text": "Alikersantti Mäkylä"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "#text": "Kersantti Luukkonen"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "#text": "Ekomania"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "#text": "Greenpeacen Mies"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "#text": "Kompostin Composer"
+            }
+          ]
+        },
+        "BandSubGenre": "Suomisaundi",
+        "BandBiographyText": "",
+        "IsPlayerBand": "False",
+        "UseCustomNames": "False",
+        "Cash": "24941",
+        "SongNameGeneratorID": "",
+        "GearList": {
+          "Hardware": ""
+        },
+        "VocalistOnlyFlag": "False",
+        "PreferAliases": "False",
+        "AIScript": "",
+        "RemixTitleGeneratorID": "REMIXTITLES_GenericSuomisaundi"
+      },
+      {
+        "BandMainGenre": "Finnish Psytrance",
+        "Name": "Squaremeat",
+        "BandStartYear": "2000",
+        "SoloProject": "1",
+        "Members": {
+          "Artist": {
+            "Gender": "male",
+            "Country": "Norway",
+            "City": "Oslo",
+            "BirthYear": "1987",
+            "FirstName": "Gjertru",
+            "LastName": "Blom",
+            "Handle": "Gjertru",
+            "PrimaryRole": "DJ",
+            "MemberJoinYear": "2000",
+            "MemberWillLeaveBand": "0",
+            "SecondaryRole": "Producer",
+            "Turntables": "77",
+            "Playing": "66",
+            "StagePresence": "47",
+            "Mixing": "71",
+            "Composing": "81",
+            "Hardware": "73",
+            "Software": "41",
+            "Business": "81",
+            "email": "gjertru@hotmail.com",
+            "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+            "MemberPhoto": "",
+            "ArtistBio": "",
+            "Voice": "0"
+          }
+        },
+        "BandFixedSubGenre": "True",
+        "Alt_Aliases": {
+          "Alias": [
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Lord Paska"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Urma Sperlu"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Sminki Pinki Pants"
+            }
+          ]
+        },
+        "BandSubGenre": "Suomisaundi",
+        "BandBiographyText": "",
+        "IsPlayerBand": "False",
+        "UseCustomNames": "False",
+        "Cash": "16698",
+        "SongNameGeneratorID": "",
+        "GearList": {
+          "Hardware": "",
+          "Software": "",
+          "SoundLibs": ""
+        },
+        "VocalistOnlyFlag": "False",
+        "PreferAliases": "False",
+        "AIScript": "",
+        "RemixTitleGeneratorID": "REMIXTITLES_GenericSuomisaundi"
+      },
+      {
+        "BandMainGenre": "Finnish Psytrance",
+        "Name": "Leipomon Posse",
+        "BandStartYear": "1995",
+        "SoloProject": "0",
+        "Members": {
+          "Artist": [
+            {
+              "Gender": "male",
+              "Country": "Finland",
+              "City": "Espoo",
+              "BirthYear": "1979",
+              "FirstName": "Erkki",
+              "LastName": "Seinäkello",
+              "Handle": "Perse-Eerikki",
+              "PrimaryRole": "DJ",
+              "MemberJoinYear": "1995",
+              "MemberWillLeaveBand": "0",
+              "SecondaryRole": "Producer",
+              "Turntables": "94",
+              "Playing": "68",
+              "StagePresence": "96",
+              "Mixing": "96",
+              "Composing": "100",
+              "Hardware": "86",
+              "Software": "82",
+              "Business": "99",
+              "email": "erkkis@hotmail.com",
+              "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+              "MemberPhoto": "diplo.jpg",
+              "ArtistBio": "Age: %AGECALC(2007)%, born %BORN_YEAR%<br>City: %ARTIST_CITY%",
+              "MemberLeaveYear": "-1",
+              "Voice": "100"
+            },
+            {
+              "Gender": "male",
+              "Country": "Finland",
+              "City": "Tampere",
+              "BirthYear": "1980",
+              "FirstName": "Henkka",
+              "LastName": "Loossi",
+              "Handle": "Leipomon Setä",
+              "PrimaryRole": "DJ",
+              "MemberJoinYear": "1995",
+              "MemberWillLeaveBand": "0",
+              "SecondaryRole": "Producer",
+              "Turntables": "100",
+              "Playing": "91",
+              "StagePresence": "100",
+              "Mixing": "100",
+              "Composing": "98",
+              "Hardware": "93",
+              "Software": "97",
+              "Business": "100",
+              "email": "wolfgang@hotmail.com",
+              "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+              "MemberPhoto": "952_34563.jpg",
+              "ArtistBio": "Age: %AGECALC(2007)%, born %BORN_YEAR%<br>City: %ARTIST_CITY%",
+              "MemberLeaveYear": "-1",
+              "Voice": "100"
+            },
+            {
+              "Gender": "female",
+              "Country": "Finland",
+              "City": "Vantaa",
+              "BirthYear": "1978",
+              "FirstName": "Anni",
+              "LastName": "Heinonen",
+              "Handle": "Tuhma-Anni",
+              "PrimaryRole": "Vocalist",
+              "MemberJoinYear": "1995",
+              "MemberWillLeaveBand": "0",
+              "SecondaryRole": "Keyboardist",
+              "Turntables": "85",
+              "Playing": "62",
+              "StagePresence": "81",
+              "Mixing": "43",
+              "Composing": "72",
+              "Hardware": "81",
+              "Software": "92",
+              "Business": "100",
+              "email": "kutkalutka@hotmail.com",
+              "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+              "MemberPhoto": "FEMIMG055_256.jpg",
+              "ArtistBio": "Age: %AGECALC(2007)%, born %BORN_YEAR%<br>\nCity: %ARTIST_CITY%",
+              "MemberLeaveYear": "-1",
+              "Voice": "100"
+            },
+            {
+              "Gender": "female",
+              "Country": "Finland",
+              "City": "Vantaa",
+              "BirthYear": "1975",
+              "FirstName": "Riikka",
+              "LastName": "Reivilä",
+              "Handle": "Reivaaja-Riikka",
+              "PrimaryRole": "Dancer",
+              "MemberJoinYear": "1995",
+              "MemberWillLeaveBand": "0",
+              "SecondaryRole": "Vocalist",
+              "Turntables": "89",
+              "Playing": "95",
+              "StagePresence": "71",
+              "Mixing": "96",
+              "Composing": "97",
+              "Hardware": "100",
+              "Software": "98",
+              "Business": "96",
+              "email": "sexygirl83@hotmail.com",
+              "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+              "MemberPhoto": "FEMIMG063_256.jpg",
+              "ArtistBio": "Age: %AGECALC(2007)%, born %BORN_YEAR%<br>City: %ARTIST_CITY%",
+              "MemberLeaveYear": "-1",
+              "Voice": "100"
+            }
+          ]
+        },
+        "BandFixedSubGenre": "True",
+        "Alt_Aliases": {
+          "Alias": [
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "Psychedelic / Dark psy",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Signals Of Psyke"
+            },
+            {
+              "@diff_genre": "True",
+              "@genreoverride": "Psychedelic / Progressive Psytrance",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Progeruukki"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Koinsyömä Lepakko"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Marvel Comic Talent"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Mursu ja Apina"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Pöytälaatikon Jämäbiisit"
+            },
+            {
+              "@diff_genre": "True",
+              "@genreoverride": "Hardcore / Speedcore",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Kukka Ruukku"
+            },
+            {
+              "@diff_genre": "False",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@genreoverride": "",
+              "#text": "Pollen Sukkahousu"
+            },
+            {
+              "@diff_genre": "False",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@genreoverride": "",
+              "#text": "Jolly Jolkottajat"
+            },
+            {
+              "@diff_genre": "False",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@genreoverride": "",
+              "#text": "Jullin Iso Kulli"
+            },
+            {
+              "@diff_genre": "False",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@genreoverride": "",
+              "#text": "Pure Nyrjähdys"
+            },
+            {
+              "@diff_genre": "False",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@genreoverride": "",
+              "#text": "The Setämies"
+            }
+          ]
+        },
+        "BandSubGenre": "Suomisaundi",
+        "BandBiographyText": "%MEMBERALIAS(0)%, %MEMBERALIAS(1)%, %MEMBERALIAS(2)% and %MEMBERALIAS(3)% are an extremely strange suomisaundi act from Finland.\nTheir music is so weird that it makes your brain explode with makkara.",
+        "IsPlayerBand": "False",
+        "UseCustomNames": "False",
+        "SongNameGeneratorID": "",
+        "Cash": "26801",
+        "GearList": {
+          "Software": "",
+          "SoundLibs": "",
+          "Hardware": ""
+        },
+        "VocalistOnlyFlag": "False",
+        "PreferAliases": "False",
+        "AIScript": "",
+        "RemixTitleGeneratorID": "REMIXTITLES_GenericSuomisaundi"
+      },
+      {
+        "BandMainGenre": "Finnish Psytrance",
+        "Name": "Nahkaruoska",
+        "BandStartYear": "1996",
+        "SoloProject": "0",
+        "Members": {
+          "Artist": {
+            "Gender": "male",
+            "Country": "Finland",
+            "City": "Espoo",
+            "BirthYear": "1976",
+            "FirstName": "Aleksi",
+            "LastName": "Berner",
+            "Handle": "Aleksi",
+            "PrimaryRole": "DJ",
+            "MemberJoinYear": "1996",
+            "MemberWillLeaveBand": "0",
+            "SecondaryRole": "Producer",
+            "Turntables": "100",
+            "Playing": "69",
+            "StagePresence": "91",
+            "Mixing": "100",
+            "Composing": "81",
+            "Hardware": "78",
+            "Software": "93",
+            "Business": "96",
+            "email": "aleksi@hotmail.com",
+            "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+            "MemberPhoto": "MALEIMG_007.jpg",
+            "ArtistBio": "",
+            "Voice": "85",
+            "MemberLeaveYear": "-1"
+          }
+        },
+        "BandFixedSubGenre": "True",
+        "Alt_Aliases": {
+          "Alias": [
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Rumpalin Ripuli"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Ryystäjät"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Sieni ja Suonioja"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Hurmus"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Lepakon Perse"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "The Helsinki Connection"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Turkkuse Poja"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Kyl Maar Ny"
+            }
+          ]
+        },
+        "BandSubGenre": "Suomisaundi",
+        "BandBiographyText": "",
+        "IsPlayerBand": "False",
+        "UseCustomNames": "False",
+        "Cash": "46799",
+        "SongNameGeneratorID": "",
+        "GearList": {
+          "Software": "",
+          "SoundLibs": "",
+          "Hardware": ""
+        },
+        "VocalistOnlyFlag": "False",
+        "PreferAliases": "False",
+        "AIScript": "",
+        "RemixTitleGeneratorID": "REMIXTITLES_GenericSuomisaundi"
+      },
+      {
+        "BandMainGenre": "Finnish Psytrance",
+        "Name": "Jarppi Ja Sepi",
+        "BandStartYear": "1995",
+        "SoloProject": "1",
+        "Members": {
+          "Artist": [
+            {
+              "Gender": "male",
+              "Country": "Finland",
+              "City": "Espoo",
+              "BirthYear": "1981",
+              "FirstName": "Jarno",
+              "LastName": "Muuronen",
+              "Handle": "Jarppi",
+              "PrimaryRole": "DJ",
+              "MemberJoinYear": "1996",
+              "MemberWillLeaveBand": "0",
+              "SecondaryRole": "Producer",
+              "Turntables": "72",
+              "Playing": "76",
+              "StagePresence": "54",
+              "Mixing": "67",
+              "Composing": "100",
+              "Hardware": "100",
+              "Software": "97",
+              "Business": "82",
+              "email": "viktor@hotmail.com",
+              "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+              "MemberLeaveYear": "-1",
+              "ArtistBio": "",
+              "MemberPhoto": "",
+              "Voice": "0"
+            },
+            {
+              "FirstName": "Seppo",
+              "LastName": "Leinonen",
+              "BirthYear": "1976",
+              "Handle": "Sepi",
+              "Gender": "male",
+              "Country": "Finland",
+              "City": "Hyvinkää",
+              "email": "sepi@hotmail.com",
+              "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+              "PrimaryRole": "DJ",
+              "SecondaryRole": "Producer",
+              "Turntables": "96",
+              "Playing": "82",
+              "StagePresence": "88",
+              "Mixing": "91",
+              "Composing": "98",
+              "Hardware": "96",
+              "Software": "87",
+              "Business": "84",
+              "MemberJoinYear": "1996",
+              "MemberWillLeaveBand": "0",
+              "MemberLeaveYear": "-1",
+              "ArtistBio": "",
+              "MemberPhoto": "",
+              "Voice": "0"
+            }
+          ]
+        },
+        "BandFixedSubGenre": "True",
+        "Alt_Aliases": {
+          "Alias": [
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Hoilaavat Hipit"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Kusipäiden Keittokirja"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Rampa Pale"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Pizzeria Ninja"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Lavatanssittajat"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Saviaivo"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Kakoileva Kallo"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Polkkatähkä"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Parallel Murdah"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Runkkutukko"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Seppo Sepon Seppä"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Sampio"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Väinämöinen Kännissä"
+            },
+            {
+              "@diff_genre": "False",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@genreoverride": "",
+              "#text": "Psykoottinen Kala"
+            },
+            {
+              "@diff_genre": "False",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@genreoverride": "",
+              "#text": "Uffe Sundqvist"
+            },
+            {
+              "@diff_genre": "False",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@genreoverride": "",
+              "#text": "Toukopouko"
+            }
+          ]
+        },
+        "BandSubGenre": "Suomisaundi",
+        "BandBiographyText": "Also known as:<p>%ALIASES%</p><br>Current Releases:<br>%DISCOGSUMMARY%",
+        "IsPlayerBand": "False",
+        "UseCustomNames": "False",
+        "Cash": "20555",
+        "SongNameGeneratorID": "",
+        "GearList": {
+          "Software": "",
+          "SoundLibs": "",
+          "Hardware": ""
+        },
+        "VocalistOnlyFlag": "False",
+        "PreferAliases": "True",
+        "AIScript": "",
+        "RemixTitleGeneratorID": "REMIXTITLES_GenericSuomisaundi"
+      },
+      {
+        "BandMainGenre": "Finnish Psytrance",
+        "Name": "Aarniometsä",
+        "BandStartYear": "1998",
+        "SoloProject": "1",
+        "Members": {
+          "Artist": [
+            {
+              "Gender": "female",
+              "Country": "Finland",
+              "City": "Nurmijärvi",
+              "BirthYear": "1980",
+              "FirstName": "Susanna",
+              "LastName": "Aarnio",
+              "Handle": "Suzyke",
+              "PrimaryRole": "DJ",
+              "MemberJoinYear": "1998",
+              "MemberWillLeaveBand": "0",
+              "SecondaryRole": "Producer",
+              "Turntables": "74",
+              "Playing": "79",
+              "StagePresence": "83",
+              "Mixing": "100",
+              "Composing": "93",
+              "Hardware": "97",
+              "Software": "96",
+              "Business": "91",
+              "email": "susannaaarnio@gmail.com",
+              "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+              "MemberLeaveYear": "-1",
+              "ArtistBio": "Age: %AGECALC(2007)% (Born %BORN_YEAR%)",
+              "MemberPhoto": "FEMIMG061_256.jpg",
+              "Voice": "98"
+            },
+            {
+              "FirstName": "Mikko",
+              "LastName": "Rissanen",
+              "BirthYear": "1975",
+              "Handle": "The Mixa",
+              "Gender": "male",
+              "Country": "Finland",
+              "City": "Hyvinkää",
+              "email": "mikko@hotmail.com",
+              "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+              "PrimaryRole": "DJ",
+              "SecondaryRole": "Producer",
+              "Turntables": "96",
+              "Playing": "96",
+              "StagePresence": "98",
+              "Mixing": "83",
+              "Composing": "75",
+              "Hardware": "100",
+              "Software": "95",
+              "Business": "89",
+              "MemberJoinYear": "1998",
+              "MemberWillLeaveBand": "0",
+              "MemberLeaveYear": "-1",
+              "ArtistBio": "",
+              "MemberPhoto": "MALEIMG_006.jpg",
+              "Voice": "96"
+            }
+          ]
+        },
+        "BandFixedSubGenre": "True",
+        "Alt_Aliases": {
+          "Alias": [
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Romppeli"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Fuks Sake"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Mats-Q"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Blimp Posse"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Funkadelics"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Los Horos"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Rekkalesbo Ja Kansikuvamies"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Tissibaarin Tiina"
+            }
+          ]
+        },
+        "BandSubGenre": "Suomisaundi",
+        "BandBiographyText": "",
+        "IsPlayerBand": "False",
+        "UseCustomNames": "False",
+        "Cash": "28111",
+        "SongNameGeneratorID": "",
+        "GearList": {
+          "Software": "",
+          "SoundLibs": "",
+          "Hardware": ""
+        },
+        "VocalistOnlyFlag": "False",
+        "PreferAliases": "False",
+        "AIScript": "",
+        "RemixTitleGeneratorID": "REMIXTITLES_GenericSuomisaundi"
+      },
+      {
+        "BandMainGenre": "Finnish Psytrance",
+        "Name": "Omituisten Otusten Kerho",
+        "BandStartYear": "2000",
+        "SoloProject": "1",
+        "Members": {
+          "Artist": {
+            "Gender": "male",
+            "Country": "Netherlands",
+            "City": "Den Haag",
+            "BirthYear": "1979",
+            "FirstName": "James",
+            "LastName": "Nijman",
+            "Handle": "James",
+            "PrimaryRole": "DJ",
+            "MemberJoinYear": "2000",
+            "MemberWillLeaveBand": "0",
+            "SecondaryRole": "Producer",
+            "Turntables": "84",
+            "Playing": "55",
+            "StagePresence": "71",
+            "Mixing": "41",
+            "Composing": "86",
+            "Hardware": "70",
+            "Software": "88",
+            "Business": "64",
+            "email": "james@hotmail.com",
+            "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+            "MemberPhoto": "",
+            "ArtistBio": "",
+            "Voice": "0"
+          }
+        },
+        "BandFixedSubGenre": "1",
+        "Alt_Aliases": {
+          "Alias": [
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Stereo Spindex"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Lyypekin Lumooja"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Kalmarin Audio"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Ryyppy Funk"
+            }
+          ]
+        },
+        "BandSubGenre": "Suomisaundi",
+        "BandBiographyText": "",
+        "IsPlayerBand": "False",
+        "UseCustomNames": "False",
+        "Cash": "44539",
+        "SongNameGeneratorID": "",
+        "VocalistOnlyFlag": "False",
+        "PreferAliases": "False",
+        "GearList": {
+          "Software": "",
+          "SoundLibs": "",
+          "Hardware": ""
+        },
+        "AIScript": "",
+        "RemixTitleGeneratorID": "REMIXTITLES_GenericSuomisaundi"
+      },
+      {
+        "BandMainGenre": "Finnish Psytrance",
+        "Name": "DJ Popo",
+        "BandStartYear": "1998",
+        "SoloProject": "1",
+        "Members": {
+          "Artist": {
+            "Gender": "male",
+            "Country": "Poland",
+            "City": "Gdynia",
+            "BirthYear": "1972",
+            "FirstName": "Josip",
+            "LastName": "Stasko",
+            "Handle": "Josip",
+            "PrimaryRole": "DJ",
+            "MemberJoinYear": "1998",
+            "MemberWillLeaveBand": "0",
+            "SecondaryRole": "Producer",
+            "Turntables": "53",
+            "Playing": "51",
+            "StagePresence": "91",
+            "Mixing": "95",
+            "Composing": "71",
+            "Hardware": "77",
+            "Software": "99",
+            "Business": "91",
+            "email": "josip@hotmail.com",
+            "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+            "MemberPhoto": "",
+            "ArtistBio": "",
+            "Voice": "0"
+          }
+        },
+        "BandFixedSubGenre": "True",
+        "Alt_Aliases": {
+          "Alias": [
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Trippi Stippi"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Splindex"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Skåude"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Lö Splööt"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Chaveaux De La Krunge"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Sly Stallone's Bones"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Mylsä"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Schlong"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Kioskin Myyjä"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Mämmikoura"
+            }
+          ]
+        },
+        "BandSubGenre": "Suomisaundi",
+        "BandBiographyText": "",
+        "IsPlayerBand": "False",
+        "UseCustomNames": "False",
+        "Cash": "54564",
+        "SongNameGeneratorID": "",
+        "GearList": {
+          "Software": "",
+          "SoundLibs": "",
+          "Hardware": ""
+        },
+        "VocalistOnlyFlag": "False",
+        "PreferAliases": "False",
+        "RemixTitleGeneratorID": "REMIXTITLES_GenericSuomisaundi",
+        "AIScript": ""
+      },
+      {
+        "BandMainGenre": "Finnish Psytrance",
+        "Name": "Kaivohuoneen Kiekuja",
+        "BandStartYear": "2001",
+        "SoloProject": "0",
+        "Members": {
+          "Artist": {
+            "Gender": "female",
+            "Country": "Finland",
+            "City": "Vantaa",
+            "BirthYear": "1982",
+            "FirstName": "Riikka",
+            "LastName": "Järvinen",
+            "Handle": "Riikka",
+            "PrimaryRole": "DJ",
+            "MemberJoinYear": "2001",
+            "MemberWillLeaveBand": "0",
+            "SecondaryRole": "Producer",
+            "Turntables": "98",
+            "Playing": "81",
+            "StagePresence": "100",
+            "Mixing": "68",
+            "Composing": "61",
+            "Hardware": "82",
+            "Software": "85",
+            "Business": "95",
+            "email": "paula@hotmail.com",
+            "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+            "MemberPhoto": "FEMIMG042_256.jpg",
+            "ArtistBio": "",
+            "Voice": "91",
+            "MemberLeaveYear": "-1"
+          }
+        },
+        "BandFixedSubGenre": "1",
+        "Alt_Aliases": "",
+        "BandSubGenre": "Suomisaundi",
+        "BandBiographyText": "",
+        "IsPlayerBand": "False",
+        "UseCustomNames": "False",
+        "Cash": "48271",
+        "SongNameGeneratorID": "",
+        "VocalistOnlyFlag": "False",
+        "PreferAliases": "False",
+        "GearList": {
+          "Software": "",
+          "SoundLibs": "",
+          "Hardware": ""
+        },
+        "RemixTitleGeneratorID": "REMIXTITLES_GenericSuomisaundi",
+        "AIScript": ""
+      },
+      {
+        "BandMainGenre": "Finnish Psytrance",
+        "Name": "DJ Spindexter",
+        "BandStartYear": "1995",
+        "SoloProject": "1",
+        "Members": {
+          "Artist": {
+            "Gender": "male",
+            "Country": "Finland",
+            "City": "Vantaa",
+            "BirthYear": "1976",
+            "FirstName": "Matti",
+            "LastName": "Rantala",
+            "Handle": "Palle Svensson",
+            "PrimaryRole": "DJ",
+            "MemberJoinYear": "1995",
+            "MemberWillLeaveBand": "0",
+            "SecondaryRole": "Producer",
+            "Turntables": "41",
+            "Playing": "67",
+            "StagePresence": "68",
+            "Mixing": "38",
+            "Composing": "55",
+            "Hardware": "69",
+            "Software": "90",
+            "Business": "55",
+            "email": "gary@hotmail.com",
+            "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+            "MemberPhoto": "",
+            "ArtistBio": "",
+            "MemberLeaveYear": "-1",
+            "Voice": "0"
+          }
+        },
+        "BandFixedSubGenre": "1",
+        "Alt_Aliases": "",
+        "BandSubGenre": "Suomisaundi",
+        "BandBiographyText": "",
+        "IsPlayerBand": "False",
+        "UseCustomNames": "False",
+        "Cash": "41229",
+        "SongNameGeneratorID": "",
+        "GearList": {
+          "Software": "",
+          "SoundLibs": "",
+          "Hardware": ""
+        },
+        "VocalistOnlyFlag": "False",
+        "PreferAliases": "False",
+        "AIScript": "",
+        "RemixTitleGeneratorID": "REMIXTITLES_GenericSuomisaundi"
+      },
+      {
+        "BandMainGenre": "Finnish Psytrance",
+        "BandFixedSubGenre": "True",
+        "IsPlayerBand": "False",
+        "BandSubGenre": "Suomisaundi",
+        "Name": "Sry Mänky",
+        "BandStartYear": "2005",
+        "SoloProject": "1",
+        "Members": {
+          "Artist": {
+            "Gender": "female",
+            "Country": "Finland",
+            "City": "Tampere",
+            "BirthYear": "1977",
+            "FirstName": "Sanna",
+            "LastName": "Eloranta",
+            "Handle": "Sanna",
+            "PrimaryRole": "DJ",
+            "MemberJoinYear": "2005",
+            "MemberWillLeaveBand": "0",
+            "SecondaryRole": "Producer",
+            "Turntables": "69",
+            "Playing": "11",
+            "StagePresence": "84",
+            "Mixing": "91",
+            "Composing": "35",
+            "Hardware": "73",
+            "Software": "56",
+            "Business": "61",
+            "Voice": "64",
+            "email": "sanna@hotmail.com",
+            "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+            "MemberPhoto": "FEMIMG039_256.jpg",
+            "ArtistBio": "",
+            "MemberLeaveYear": "-1"
+          }
+        },
+        "Alt_Aliases": {
+          "Alias": [
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Luminainen"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Mannen Potkija"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Mustalaane"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Laiton Tyttönen"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Sanna Eloranta"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Sanniz"
+            }
+          ]
+        },
+        "BandBiographyText": "",
+        "UseCustomNames": "False",
+        "Cash": "58551",
+        "SongNameGeneratorID": "",
+        "VocalistOnlyFlag": "False",
+        "PreferAliases": "False",
+        "GearList": {
+          "Software": "",
+          "SoundLibs": "",
+          "Hardware": ""
+        },
+        "AIScript": "",
+        "RemixTitleGeneratorID": "REMIXTITLES_GenericSuomisaundi"
+      },
+      {
+        "BandMainGenre": "Finnish Psytrance",
+        "BandFixedSubGenre": "True",
+        "IsPlayerBand": "False",
+        "BandSubGenre": "Suomisaundi",
+        "Name": "Turpasauna",
+        "BandStartYear": "1995",
+        "SoloProject": "0",
+        "Members": {
+          "Artist": {
+            "Gender": "male",
+            "Country": "Finland",
+            "City": "Hyvinkää",
+            "BirthYear": "1979",
+            "FirstName": "Mikko",
+            "LastName": "Karvonen",
+            "Handle": "Micke",
+            "PrimaryRole": "DJ",
+            "MemberJoinYear": "1995",
+            "MemberWillLeaveBand": "0",
+            "SecondaryRole": "Producer",
+            "Turntables": "86",
+            "Playing": "95",
+            "StagePresence": "87",
+            "Mixing": "86",
+            "Composing": "97",
+            "Hardware": "99",
+            "Software": "100",
+            "Business": "69",
+            "Voice": "65",
+            "email": "micke@hotmail.com",
+            "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+            "MemberPhoto": "",
+            "ArtistBio": "",
+            "MemberLeaveYear": "-1"
+          }
+        },
+        "Alt_Aliases": {
+          "Alias": [
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Slerba"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Komisario Sörsselssön"
+            }
+          ]
+        },
+        "BandBiographyText": "",
+        "UseCustomNames": "False",
+        "SongNameGeneratorID": "",
+        "Cash": "55026",
+        "GearList": {
+          "Software": "",
+          "SoundLibs": "",
+          "Hardware": ""
+        },
+        "VocalistOnlyFlag": "False",
+        "PreferAliases": "False",
+        "RemixTitleGeneratorID": "REMIXTITLES_GenericSuomisaundi",
+        "AIScript": ""
+      },
+      {
+        "BandMainGenre": "Finnish Psytrance",
+        "BandFixedSubGenre": "True",
+        "IsPlayerBand": "False",
+        "BandSubGenre": "Suomisaundi",
+        "Name": "Sienimetsän Asukit",
+        "BandStartYear": "1996",
+        "SoloProject": "0",
+        "Members": {
+          "Artist": {
+            "Gender": "male",
+            "Country": "Finland",
+            "City": "Vantaa",
+            "BirthYear": "1975",
+            "FirstName": "Toni",
+            "LastName": "Ahtiainen",
+            "Handle": "Tontsa",
+            "PrimaryRole": "DJ",
+            "MemberJoinYear": "1996",
+            "MemberWillLeaveBand": "0",
+            "SecondaryRole": "Producer",
+            "Turntables": "92",
+            "Playing": "90",
+            "StagePresence": "62",
+            "Mixing": "100",
+            "Composing": "54",
+            "Hardware": "64",
+            "Software": "91",
+            "Business": "94",
+            "Voice": "70",
+            "email": "tetsuyuki@hotmail.com",
+            "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+            "MemberPhoto": "",
+            "MemberLeaveYear": "-1",
+            "ArtistBio": ""
+          }
+        },
+        "Alt_Aliases": {
+          "Alias": [
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Kapteeni Homo"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Äänimies Esko"
+            }
+          ]
+        },
+        "BandBiographyText": "",
+        "UseCustomNames": "False",
+        "SongNameGeneratorID": "",
+        "Cash": "40823",
+        "GearList": {
+          "Software": "",
+          "SoundLibs": "",
+          "Hardware": ""
+        },
+        "VocalistOnlyFlag": "False",
+        "PreferAliases": "False",
+        "RemixTitleGeneratorID": "REMIXTITLES_GenericSuomisaundi",
+        "AIScript": ""
+      },
+      {
+        "BandMainGenre": "Finnish Psytrance",
+        "BandFixedSubGenre": "True",
+        "IsPlayerBand": "False",
+        "BandSubGenre": "Suomisaundi",
+        "Name": "DJ Erämies",
+        "BandStartYear": "2005",
+        "SoloProject": "1",
+        "Members": {
+          "Artist": {
+            "Gender": "male",
+            "Country": "Finland",
+            "City": "Kouvola",
+            "BirthYear": "1977",
+            "FirstName": "Väinö",
+            "LastName": "Rinne",
+            "Handle": "Väinö",
+            "PrimaryRole": "DJ",
+            "MemberJoinYear": "2005",
+            "MemberWillLeaveBand": "0",
+            "SecondaryRole": "Producer",
+            "Turntables": "26",
+            "Playing": "14",
+            "StagePresence": "82",
+            "Mixing": "80",
+            "Composing": "25",
+            "Hardware": "59",
+            "Software": "62",
+            "Business": "99",
+            "Voice": "42",
+            "email": "väinö@hotmail.com",
+            "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+            "MemberPhoto": "",
+            "ArtistBio": ""
+          }
+        },
+        "Alt_Aliases": "",
+        "BandBiographyText": "",
+        "UseCustomNames": "False",
+        "Cash": "33798",
+        "SongNameGeneratorID": "",
+        "VocalistOnlyFlag": "False",
+        "PreferAliases": "False",
+        "RemixTitleGeneratorID": "REMIXTITLES_GenericSuomisaundi",
+        "AIScript": ""
+      },
+      {
+        "BandMainGenre": "Finnish Psytrance",
+        "BandFixedSubGenre": "True",
+        "IsPlayerBand": "False",
+        "BandSubGenre": "Suomisaundi",
+        "Name": "Ernesti Erimieli",
+        "BandStartYear": "1997",
+        "SoloProject": "1",
+        "Members": {
+          "Artist": {
+            "Gender": "female",
+            "Country": "Italy",
+            "City": "Rome",
+            "BirthYear": "1980",
+            "FirstName": "Primina",
+            "LastName": "Yuppa",
+            "Handle": "Primina",
+            "PrimaryRole": "DJ",
+            "MemberJoinYear": "1997",
+            "MemberWillLeaveBand": "0",
+            "SecondaryRole": "Producer",
+            "Turntables": "65",
+            "Playing": "17",
+            "StagePresence": "62",
+            "Mixing": "93",
+            "Composing": "64",
+            "Hardware": "61",
+            "Software": "69",
+            "Business": "32",
+            "Voice": "70",
+            "email": "primina@hotmail.com",
+            "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+            "MemberPhoto": "",
+            "ArtistBio": "",
+            "MemberLeaveYear": "-1"
+          }
+        },
+        "Alt_Aliases": "",
+        "BandBiographyText": "",
+        "UseCustomNames": "False",
+        "Cash": "15560",
+        "SongNameGeneratorID": "",
+        "GearList": {
+          "Software": "",
+          "SoundLibs": "",
+          "Hardware": ""
+        },
+        "VocalistOnlyFlag": "False",
+        "PreferAliases": "False",
+        "RemixTitleGeneratorID": "REMIXTITLES_GenericSuomisaundi",
+        "AIScript": ""
+      },
+      {
+        "BandMainGenre": "Finnish Psytrance",
+        "BandFixedSubGenre": "True",
+        "IsPlayerBand": "False",
+        "BandSubGenre": "Suomisaundi",
+        "Name": "Siviilipalvelusmies",
+        "BandStartYear": "2004",
+        "SoloProject": "1",
+        "Members": {
+          "Artist": {
+            "Gender": "male",
+            "Country": "Germany",
+            "City": "Munich",
+            "BirthYear": "1979",
+            "FirstName": "Frank",
+            "LastName": "Steinmeier",
+            "Handle": "Frank",
+            "PrimaryRole": "DJ",
+            "MemberJoinYear": "2004",
+            "MemberWillLeaveBand": "0",
+            "SecondaryRole": "Producer",
+            "Turntables": "35",
+            "Playing": "54",
+            "StagePresence": "37",
+            "Mixing": "54",
+            "Composing": "19",
+            "Hardware": "75",
+            "Software": "53",
+            "Business": "69",
+            "Voice": "56",
+            "email": "frank@hotmail.com",
+            "FavouriteGenre": "Finnish Psytrance / Progestyge",
+            "MemberPhoto": "",
+            "ArtistBio": ""
+          }
+        },
+        "Alt_Aliases": "",
+        "BandBiographyText": "",
+        "UseCustomNames": "False",
+        "Cash": "55991",
+        "SongNameGeneratorID": "",
+        "GearList": {
+          "Hardware": "",
+          "Software": "",
+          "SoundLibs": ""
+        },
+        "VocalistOnlyFlag": "False",
+        "PreferAliases": "False",
+        "RemixTitleGeneratorID": "REMIXTITLES_GenericSuomisaundi",
+        "AIScript": ""
+      },
+      {
+        "BandMainGenre": "Finnish Psytrance",
+        "BandFixedSubGenre": "True",
+        "IsPlayerBand": "False",
+        "BandSubGenre": "Suomisaundi",
+        "Name": "DJ Epänormaali",
+        "BandStartYear": "2000",
+        "SoloProject": "0",
+        "Members": {
+          "Artist": [
+            {
+              "Gender": "male",
+              "Country": "Italy",
+              "City": "Palermo",
+              "BirthYear": "1988",
+              "FirstName": "Filippo",
+              "LastName": "Vuono",
+              "Handle": "Filippo",
+              "PrimaryRole": "DJ",
+              "MemberJoinYear": "2000",
+              "MemberWillLeaveBand": "0",
+              "SecondaryRole": "Producer",
+              "Turntables": "71",
+              "Playing": "36",
+              "StagePresence": "86",
+              "Mixing": "57",
+              "Composing": "67",
+              "Hardware": "52",
+              "Software": "44",
+              "Business": "63",
+              "Voice": "68",
+              "email": "filippo@hotmail.com",
+              "FavouriteGenre": "Finnish Psytrance / Progestyge",
+              "MemberPhoto": "",
+              "ArtistBio": ""
+            },
+            {
+              "Gender": "male",
+              "Country": "United States",
+              "City": "Washington D.C.",
+              "BirthYear": "1984",
+              "FirstName": "John",
+              "LastName": "Devore",
+              "Handle": "John",
+              "PrimaryRole": "DJ",
+              "MemberJoinYear": "2000",
+              "MemberWillLeaveBand": "0",
+              "SecondaryRole": "Producer",
+              "Turntables": "67",
+              "Playing": "56",
+              "StagePresence": "44",
+              "Mixing": "48",
+              "Composing": "75",
+              "Hardware": "89",
+              "Software": "90",
+              "Business": "69",
+              "Voice": "64",
+              "email": "john@hotmail.com",
+              "FavouriteGenre": "Finnish Psytrance / Jazz Tech Funk",
+              "MemberPhoto": "",
+              "ArtistBio": ""
+            }
+          ]
+        },
+        "Alt_Aliases": "",
+        "BandBiographyText": "",
+        "UseCustomNames": "False",
+        "SongNameGeneratorID": "",
+        "Cash": "14659",
+        "VocalistOnlyFlag": "False",
+        "PreferAliases": "False",
+        "GearList": {
+          "Software": "",
+          "SoundLibs": "",
+          "Hardware": ""
+        },
+        "RemixTitleGeneratorID": "REMIXTITLES_GenericSuomisaundi",
+        "AIScript": ""
+      },
+      {
+        "BandMainGenre": "Finnish Psytrance",
+        "BandFixedSubGenre": "True",
+        "IsPlayerBand": "False",
+        "BandSubGenre": "Suomisaundi",
+        "Name": "Pavel Svimba",
+        "BandStartYear": "2001",
+        "SoloProject": "1",
+        "Members": {
+          "Artist": {
+            "Gender": "male",
+            "Country": "Finland",
+            "City": "Vantaa",
+            "BirthYear": "1982",
+            "FirstName": "Joonas",
+            "LastName": "Wahlsten",
+            "Handle": "Joonas",
+            "PrimaryRole": "DJ",
+            "MemberJoinYear": "2001",
+            "MemberWillLeaveBand": "0",
+            "SecondaryRole": "Producer",
+            "Turntables": "58",
+            "Playing": "54",
+            "StagePresence": "79",
+            "Mixing": "93",
+            "Composing": "68",
+            "Hardware": "86",
+            "Software": "91",
+            "Business": "64",
+            "Voice": "61",
+            "email": "joonas@hotmail.com",
+            "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+            "MemberPhoto": "",
+            "ArtistBio": "",
+            "MemberLeaveYear": "-1"
+          }
+        },
+        "Alt_Aliases": "",
+        "BandBiographyText": "",
+        "UseCustomNames": "False",
+        "SongNameGeneratorID": "",
+        "Cash": "45053",
+        "GearList": {
+          "Hardware": "",
+          "Software": "",
+          "SoundLibs": ""
+        },
+        "VocalistOnlyFlag": "False",
+        "PreferAliases": "False",
+        "RemixTitleGeneratorID": "REMIXTITLES_GenericSuomisaundi",
+        "AIScript": ""
+      },
+      {
+        "BandMainGenre": "Finnish Psytrance",
+        "BandFixedSubGenre": "True",
+        "IsPlayerBand": "False",
+        "BandSubGenre": "Suomisaundi",
+        "Name": "Psyorganic Oranki",
+        "BandStartYear": "1996",
+        "SoloProject": "1",
+        "Members": {
+          "Artist": {
+            "Gender": "female",
+            "Country": "Sweden",
+            "City": "Uppsala",
+            "BirthYear": "1974",
+            "FirstName": "Susanna",
+            "LastName": "Jansson",
+            "Handle": "Susanna",
+            "PrimaryRole": "DJ",
+            "MemberJoinYear": "1996",
+            "MemberWillLeaveBand": "0",
+            "SecondaryRole": "Producer",
+            "Turntables": "65",
+            "Playing": "31",
+            "StagePresence": "97",
+            "Mixing": "42",
+            "Composing": "39",
+            "Hardware": "92",
+            "Software": "86",
+            "Business": "42",
+            "Voice": "98",
+            "email": "susanna@hotmail.com",
+            "FavouriteGenre": "Finnish Psytrance / Progestyge",
+            "MemberPhoto": "",
+            "ArtistBio": ""
+          }
+        },
+        "Alt_Aliases": "",
+        "BandBiographyText": "",
+        "UseCustomNames": "False",
+        "Cash": "17327",
+        "SongNameGeneratorID": "",
+        "GearList": {
+          "Software": "",
+          "SoundLibs": "",
+          "Hardware": ""
+        },
+        "VocalistOnlyFlag": "False",
+        "PreferAliases": "False",
+        "RemixTitleGeneratorID": "REMIXTITLES_GenericSuomisaundi",
+        "AIScript": ""
+      },
+      {
+        "BandMainGenre": "Finnish Psytrance",
+        "BandFixedSubGenre": "True",
+        "IsPlayerBand": "False",
+        "BandSubGenre": "Suomisaundi",
+        "Name": "Kerrostalokyttääjä",
+        "BandStartYear": "2002",
+        "SoloProject": "0",
+        "Members": {
+          "Artist": {
+            "Gender": "female",
+            "Country": "Finland",
+            "City": "Vantaa",
+            "BirthYear": "1983",
+            "FirstName": "Riikka",
+            "LastName": "Aaltonen",
+            "Handle": "Riikka",
+            "PrimaryRole": "DJ",
+            "MemberJoinYear": "2002",
+            "MemberWillLeaveBand": "0",
+            "SecondaryRole": "Producer",
+            "Turntables": "100",
+            "Playing": "96",
+            "StagePresence": "96",
+            "Mixing": "100",
+            "Composing": "95",
+            "Hardware": "89",
+            "Software": "92",
+            "Business": "93",
+            "Voice": "93",
+            "email": "riikkaa@hotmail.com",
+            "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+            "MemberPhoto": "FEMIMG343_256.jpg",
+            "ArtistBio": "",
+            "MemberLeaveYear": "-1"
+          }
+        },
+        "Alt_Aliases": {
+          "Alias": [
+            {
+              "@diff_genre": "False",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@genreoverride": "",
+              "#text": "Riikka Aaltonen"
+            },
+            {
+              "@diff_genre": "False",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@genreoverride": "",
+              "#text": "Levoton Lutka"
+            },
+            {
+              "@diff_genre": "False",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@genreoverride": "",
+              "#text": "The Seksikäs Punapää"
+            },
+            {
+              "@diff_genre": "False",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@genreoverride": "",
+              "#text": "Holy Honkers"
+            },
+            {
+              "@diff_genre": "False",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@genreoverride": "",
+              "#text": "Monte Neekeri"
+            },
+            {
+              "@diff_genre": "False",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@genreoverride": "",
+              "#text": "Tollo Peloton"
+            },
+            {
+              "@diff_genre": "False",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@genreoverride": "",
+              "#text": "Tonnikalasalaatti"
+            },
+            {
+              "@diff_genre": "False",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@genreoverride": "",
+              "#text": "Romantic Robin"
+            }
+          ]
+        },
+        "BandBiographyText": "",
+        "UseCustomNames": "False",
+        "SongNameGeneratorID": "",
+        "Cash": "17820",
+        "VocalistOnlyFlag": "False",
+        "PreferAliases": "False",
+        "GearList": {
+          "Software": "",
+          "SoundLibs": "",
+          "Hardware": ""
+        },
+        "RemixTitleGeneratorID": "REMIXTITLES_GenericSuomisaundi",
+        "AIScript": ""
+      },
+      {
+        "BandMainGenre": "Finnish Psytrance",
+        "BandFixedSubGenre": "True",
+        "IsPlayerBand": "False",
+        "BandSubGenre": "Suomisaundi",
+        "Name": "Vitun Deejiit",
+        "BandStartYear": "2003",
+        "SoloProject": "0",
+        "Members": {
+          "Artist": [
+            {
+              "Gender": "female",
+              "Country": "France",
+              "City": "Lyon",
+              "BirthYear": "1979",
+              "FirstName": "Vera",
+              "LastName": "Veronne",
+              "Handle": "Vera",
+              "PrimaryRole": "DJ",
+              "MemberJoinYear": "2003",
+              "MemberWillLeaveBand": "0",
+              "SecondaryRole": "Producer",
+              "Turntables": "69",
+              "Playing": "15",
+              "StagePresence": "73",
+              "Mixing": "52",
+              "Composing": "24",
+              "Hardware": "61",
+              "Software": "40",
+              "Business": "70",
+              "Voice": "75",
+              "email": "vera@hotmail.com",
+              "FavouriteGenre": "Finnish Psytrance / Progestyge",
+              "MemberPhoto": "",
+              "ArtistBio": ""
+            },
+            {
+              "Gender": "male",
+              "Country": "Germany",
+              "City": "Frankfurt",
+              "BirthYear": "1974",
+              "FirstName": "Wolfgang",
+              "LastName": "Norris",
+              "Handle": "Wolfgang",
+              "PrimaryRole": "DJ",
+              "MemberJoinYear": "2003",
+              "MemberWillLeaveBand": "0",
+              "SecondaryRole": "Producer",
+              "Turntables": "94",
+              "Playing": "7",
+              "StagePresence": "30",
+              "Mixing": "58",
+              "Composing": "51",
+              "Hardware": "74",
+              "Software": "34",
+              "Business": "97",
+              "Voice": "43",
+              "email": "wolfgang@hotmail.com",
+              "FavouriteGenre": "Finnish Psytrance / Progestyge",
+              "MemberPhoto": "",
+              "ArtistBio": ""
+            }
+          ]
+        },
+        "Alt_Aliases": "",
+        "BandBiographyText": "",
+        "UseCustomNames": "False",
+        "Cash": "16465",
+        "SongNameGeneratorID": "",
+        "VocalistOnlyFlag": "False",
+        "PreferAliases": "False",
+        "GearList": {
+          "Software": "",
+          "SoundLibs": "",
+          "Hardware": ""
+        },
+        "RemixTitleGeneratorID": "REMIXTITLES_GenericSuomisaundi",
+        "AIScript": ""
+      },
+      {
+        "BandMainGenre": "Finnish Psytrance",
+        "BandFixedSubGenre": "True",
+        "IsPlayerBand": "False",
+        "BandSubGenre": "Suomisaundi",
+        "Name": "Hellz Angelz",
+        "BandStartYear": "2003",
+        "SoloProject": "0",
+        "Members": {
+          "Artist": {
+            "Gender": "male",
+            "Country": "Finland",
+            "City": "Vantaa",
+            "BirthYear": "1978",
+            "FirstName": "Janne",
+            "LastName": "Nimonen",
+            "Handle": "Janne",
+            "PrimaryRole": "DJ",
+            "MemberJoinYear": "2003",
+            "MemberWillLeaveBand": "0",
+            "SecondaryRole": "Producer",
+            "Turntables": "38",
+            "Playing": "82",
+            "StagePresence": "89",
+            "Mixing": "73",
+            "Composing": "57",
+            "Hardware": "89",
+            "Software": "40",
+            "Business": "75",
+            "Voice": "51",
+            "email": "janne@hotmail.com",
+            "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+            "MemberPhoto": "",
+            "ArtistBio": "",
+            "MemberLeaveYear": "-1"
+          }
+        },
+        "Alt_Aliases": "",
+        "BandBiographyText": "Discography summary:\n\n%DISCOGSUMMARY%",
+        "UseCustomNames": "False",
+        "Cash": "55811",
+        "SongNameGeneratorID": "",
+        "GearList": {
+          "Hardware": "",
+          "Software": "",
+          "SoundLibs": ""
+        },
+        "VocalistOnlyFlag": "False",
+        "PreferAliases": "False",
+        "RemixTitleGeneratorID": "REMIXTITLES_GenericSuomisaundi",
+        "AIScript": ""
+      },
+      {
+        "BandMainGenre": "Finnish Psytrance",
+        "BandFixedSubGenre": "True",
+        "IsPlayerBand": "False",
+        "BandSubGenre": "Suomisaundi",
+        "Name": "Karcinogen",
+        "BandStartYear": "1997",
+        "SoloProject": "1",
+        "Members": {
+          "Artist": {
+            "Gender": "male",
+            "Country": "Finland",
+            "City": "Kerava",
+            "BirthYear": "1978",
+            "FirstName": "Jori",
+            "LastName": "Laukkanen",
+            "Handle": "Jori",
+            "PrimaryRole": "DJ",
+            "MemberJoinYear": "1997",
+            "MemberWillLeaveBand": "0",
+            "SecondaryRole": "Producer",
+            "Turntables": "66",
+            "Playing": "28",
+            "StagePresence": "62",
+            "Mixing": "80",
+            "Composing": "100",
+            "Hardware": "81",
+            "Software": "87",
+            "Business": "89",
+            "Voice": "83",
+            "email": "jim@hotmail.com",
+            "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+            "MemberPhoto": "",
+            "ArtistBio": "",
+            "MemberLeaveYear": "-1"
+          }
+        },
+        "Alt_Aliases": {
+          "Alias": [
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Kummitusjuna"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Mannet Hirteen"
+            }
+          ]
+        },
+        "BandBiographyText": "",
+        "UseCustomNames": "False",
+        "Cash": "21893",
+        "SongNameGeneratorID": "",
+        "GearList": {
+          "Hardware": "",
+          "Software": "",
+          "SoundLibs": ""
+        },
+        "VocalistOnlyFlag": "False",
+        "PreferAliases": "False",
+        "RemixTitleGeneratorID": "REMIXTITLES_GenericSuomisaundi",
+        "AIScript": ""
+      },
+      {
+        "BandMainGenre": "Finnish Psytrance",
+        "BandFixedSubGenre": "True",
+        "IsPlayerBand": "False",
+        "BandSubGenre": "Suomisaundi",
+        "Name": "Skandinavian Skoude",
+        "BandStartYear": "1998",
+        "SoloProject": "1",
+        "Members": {
+          "Artist": {
+            "Gender": "female",
+            "Country": "Finland",
+            "City": "Espoo",
+            "BirthYear": "1977",
+            "FirstName": "Heini",
+            "LastName": "Salminen",
+            "Handle": "Heini",
+            "PrimaryRole": "DJ",
+            "MemberJoinYear": "1998",
+            "MemberWillLeaveBand": "0",
+            "SecondaryRole": "Producer",
+            "Turntables": "39",
+            "Playing": "49",
+            "StagePresence": "100",
+            "Mixing": "94",
+            "Composing": "100",
+            "Hardware": "97",
+            "Software": "92",
+            "Business": "93",
+            "Voice": "48",
+            "email": "heini@hotmail.com",
+            "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+            "MemberPhoto": "FEMIMG053_256.jpg",
+            "ArtistBio": "",
+            "MemberLeaveYear": "-1"
+          }
+        },
+        "Alt_Aliases": {
+          "Alias": [
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Liukuruikula"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Smithsonia"
+            },
+            {
+              "@diff_genre": "False",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@genreoverride": "",
+              "#text": "Floating Punks"
+            },
+            {
+              "@diff_genre": "False",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@genreoverride": "",
+              "#text": "Lentävät Luupäät"
+            },
+            {
+              "@diff_genre": "False",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@genreoverride": "",
+              "#text": "Libi Lippiz"
+            },
+            {
+              "@diff_genre": "False",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@genreoverride": "",
+              "#text": "Luulosairas"
+            }
+          ]
+        },
+        "BandBiographyText": "",
+        "UseCustomNames": "False",
+        "Cash": "55220",
+        "SongNameGeneratorID": "",
+        "GearList": {
+          "Hardware": "",
+          "Software": "",
+          "SoundLibs": ""
+        },
+        "VocalistOnlyFlag": "False",
+        "PreferAliases": "False",
+        "RemixTitleGeneratorID": "REMIXTITLES_GenericSuomisaundi",
+        "AIScript": ""
+      },
+      {
+        "BandMainGenre": "Finnish Psytrance",
+        "BandFixedSubGenre": "True",
+        "IsPlayerBand": "False",
+        "BandSubGenre": "Suomisaundi",
+        "Name": "Salakavala",
+        "BandStartYear": "2002",
+        "SoloProject": "0",
+        "Members": {
+          "Artist": {
+            "Gender": "male",
+            "Country": "United Kingdom",
+            "City": "Glasgow",
+            "BirthYear": "1974",
+            "FirstName": "Henry",
+            "LastName": "Urhausen",
+            "Handle": "Henry",
+            "PrimaryRole": "DJ",
+            "MemberJoinYear": "2002",
+            "MemberWillLeaveBand": "0",
+            "SecondaryRole": "Producer",
+            "Turntables": "52",
+            "Playing": "41",
+            "StagePresence": "76",
+            "Mixing": "99",
+            "Composing": "38",
+            "Hardware": "71",
+            "Software": "86",
+            "Business": "85",
+            "Voice": "71",
+            "email": "henry@hotmail.com",
+            "FavouriteGenre": "Finnish Psytrance / Progestyge",
+            "MemberPhoto": "",
+            "ArtistBio": ""
+          }
+        },
+        "Alt_Aliases": "",
+        "BandBiographyText": "",
+        "UseCustomNames": "False",
+        "Cash": "29769",
+        "SongNameGeneratorID": "",
+        "VocalistOnlyFlag": "False",
+        "PreferAliases": "False",
+        "GearList": {
+          "Software": "",
+          "SoundLibs": "",
+          "Hardware": ""
+        },
+        "RemixTitleGeneratorID": "REMIXTITLES_GenericSuomisaundi",
+        "AIScript": ""
+      },
+      {
+        "Name": "Dawnchaser",
+        "Alt_Aliases": "",
+        "SoloProject": "1",
+        "Cash": "10000",
+        "IsPlayerBand": "False",
+        "UseCustomNames": "False",
+        "BandStartYear": "2006",
+        "BandFixedSubGenre": "True",
+        "BandMainGenre": "Trance",
+        "Members": {
+          "Artist": {
+            "FirstName": "Dave",
+            "LastName": "Andersson",
+            "BirthYear": "1989",
+            "Handle": "Dawnchaser",
+            "Gender": "male",
+            "Country": "United States",
+            "City": "Tuscaloosa, Alabama",
+            "email": "technomonzter@earthlink.net",
+            "FavouriteGenre": "Trance / Melodic Trance",
+            "PrimaryRole": "DJ",
+            "SecondaryRole": "Producer",
+            "Turntables": "91",
+            "Playing": "92",
+            "StagePresence": "83",
+            "Mixing": "78",
+            "Composing": "88",
+            "Hardware": "93",
+            "Software": "93",
+            "Business": "96",
+            "Voice": "90",
+            "MemberJoinYear": "2006",
+            "MemberWillLeaveBand": "0",
+            "MemberLeaveYear": "-1",
+            "MemberPhoto": "",
+            "ArtistBio": ""
+          }
+        },
+        "SongNameGeneratorID": "",
+        "BandBiographyText": "Dawnchaser. The adventurer DJ. The creator of Heroic trance. Dance music for the adventurer. Combining hard, driving dance music with epic & dark breakdowns, Dawnchaser has created a new sound set to burn dancefloors and get you moving! In the summer of 2007, Cloudrunners and The Causes of War took over clubs in Capetown, and found success at the raves in South Africa. Giza By Night has done well in Seattle and Copenhagen, and more DJs are picking up the Dawnchaser sound! More new releases are coming out, and more are in production! So if you want some good music for hiking, dancing, or biking to, go and get Dawnchaser's tunes on any download store! And stay tuned, there's more to come!",
+        "BandSubGenre": "Heroic Trance",
+        "GearList": {
+          "Hardware": ""
+        },
+        "VocalistOnlyFlag": "False",
+        "PreferAliases": "False"
+      },
+      {
+        "Name": "Hippie Killers",
+        "Alt_Aliases": "",
+        "SoloProject": "0",
+        "Cash": "50000",
+        "IsPlayerBand": "False",
+        "UseCustomNames": "False",
+        "BandStartYear": "1997",
+        "BandFixedSubGenre": "True",
+        "BandMainGenre": "Finnish Psytrance",
+        "BandSubGenre": "Suomisaundi",
+        "Members": {
+          "Artist": {
+            "FirstName": "Juha",
+            "LastName": "Vuorela",
+            "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+            "BirthYear": "1971",
+            "MemberJoinYear": "1997",
+            "Gender": "male",
+            "Handle": "Juha",
+            "PrimaryRole": "DJ",
+            "SecondaryRole": "Producer",
+            "MemberWillLeaveBand": "0",
+            "BandLeader": "0",
+            "Country": "Finland",
+            "City": "Helsinki",
+            "Turntables": "97",
+            "Playing": "90",
+            "StagePresence": "94",
+            "Mixing": "97",
+            "Composing": "92",
+            "Hardware": "94",
+            "Software": "95",
+            "Business": "95",
+            "Voice": "97",
+            "ArtistBio": "",
+            "MemberPhoto": "",
+            "email": "juhavuorela@gmail.com"
+          }
+        },
+        "SongNameGeneratorID": "",
+        "BandBiographyText": "",
+        "GearList": {
+          "Software": "",
+          "SoundLibs": "",
+          "Hardware": ""
+        },
+        "VocalistOnlyFlag": "False",
+        "PreferAliases": "False",
+        "AIScript": "",
+        "RemixTitleGeneratorID": "REMIXTITLES_GenericSuomisaundi"
+      },
+      {
+        "Name": "Darth Phader",
+        "Alt_Aliases": {
+          "Alias": [
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Sorbiino"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Nakkikioskin Nasse"
+            }
+          ]
+        },
+        "SoloProject": "0",
+        "Cash": "50000",
+        "IsPlayerBand": "False",
+        "UseCustomNames": "False",
+        "BandStartYear": "1995",
+        "BandFixedSubGenre": "True",
+        "BandMainGenre": "Finnish Psytrance",
+        "BandSubGenre": "Suomisaundi",
+        "Members": {
+          "Artist": {
+            "FirstName": "Toni",
+            "LastName": "Aittoniemi",
+            "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+            "BirthYear": "1982",
+            "MemberJoinYear": "1995",
+            "Gender": "male",
+            "Handle": "Toni",
+            "PrimaryRole": "DJ",
+            "SecondaryRole": "Producer",
+            "MemberWillLeaveBand": "0",
+            "BandLeader": "0",
+            "Country": "Finland",
+            "City": "Helsinki",
+            "Turntables": "92",
+            "Playing": "100",
+            "StagePresence": "87",
+            "Mixing": "95",
+            "Composing": "61",
+            "Hardware": "47",
+            "Software": "100",
+            "Business": "90",
+            "Voice": "90",
+            "ArtistBio": "",
+            "MemberPhoto": "",
+            "email": "darthphader@gmail.com",
+            "MemberLeaveYear": "-1"
+          }
+        },
+        "SongNameGeneratorID": "",
+        "BandBiographyText": "",
+        "GearList": {
+          "Software": "",
+          "SoundLibs": "",
+          "Hardware": ""
+        },
+        "VocalistOnlyFlag": "False",
+        "PreferAliases": "False",
+        "AIScript": "",
+        "RemixTitleGeneratorID": "REMIXTITLES_GenericSuomisaundi"
+      },
+      {
+        "Name": "Punainen Lanka",
+        "Alt_Aliases": {
+          "Alias": [
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Rillumareikä"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Huippu Kunto"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Kakkelin Pakkelit"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Meinung Swat"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Funki Fisk"
+            }
+          ]
+        },
+        "SoloProject": "0",
+        "Cash": "50000",
+        "IsPlayerBand": "False",
+        "UseCustomNames": "False",
+        "BandStartYear": "1996",
+        "BandFixedSubGenre": "True",
+        "BandMainGenre": "Finnish Psytrance",
+        "BandSubGenre": "Suomisaundi",
+        "Members": {
+          "Artist": {
+            "FirstName": "Jesse",
+            "LastName": "Kyrö",
+            "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+            "BirthYear": "1979",
+            "MemberJoinYear": "1996",
+            "Gender": "male",
+            "Handle": "Jesse",
+            "PrimaryRole": "DJ",
+            "SecondaryRole": "Producer",
+            "MemberWillLeaveBand": "0",
+            "BandLeader": "0",
+            "Country": "Finland",
+            "City": "Oulu",
+            "Turntables": "27",
+            "Playing": "47",
+            "StagePresence": "56",
+            "Mixing": "39",
+            "Composing": "32",
+            "Hardware": "54",
+            "Software": "44",
+            "Business": "38",
+            "Voice": "61",
+            "email": "jessekyrö@gmail.com",
+            "MemberPhoto": "",
+            "MemberLeaveYear": "-1",
+            "ArtistBio": ""
+          }
+        },
+        "SongNameGeneratorID": "",
+        "BandBiographyText": "",
+        "GearList": {
+          "Software": "",
+          "SoundLibs": "",
+          "Hardware": ""
+        },
+        "VocalistOnlyFlag": "False",
+        "PreferAliases": "False",
+        "AIScript": "",
+        "RemixTitleGeneratorID": "REMIXTITLES_GenericSuomisaundi"
+      },
+      {
+        "Name": "Lämsänperäläiset",
+        "Alt_Aliases": {
+          "Alias": [
+            {
+              "@diff_genre": "False",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@genreoverride": "",
+              "#text": "Janne Kataja"
+            },
+            {
+              "@diff_genre": "False",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@genreoverride": "",
+              "#text": "Lauluryhmä Ruusberi"
+            },
+            {
+              "@diff_genre": "False",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@genreoverride": "",
+              "#text": "Rumpali Palikka"
+            },
+            {
+              "@diff_genre": "False",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@genreoverride": "",
+              "#text": "Nosferatu Kiiskinen"
+            },
+            {
+              "@diff_genre": "False",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@genreoverride": "",
+              "#text": "Psykovski"
+            }
+          ]
+        },
+        "SoloProject": "0",
+        "Cash": "50000",
+        "IsPlayerBand": "False",
+        "UseCustomNames": "False",
+        "BandStartYear": "1998",
+        "BandFixedSubGenre": "True",
+        "BandMainGenre": "Finnish Psytrance",
+        "BandSubGenre": "Suomisaundi",
+        "Members": {
+          "Artist": [
+            {
+              "FirstName": "Jörgen",
+              "LastName": "Jönsson",
+              "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+              "BirthYear": "1975",
+              "MemberJoinYear": "1998",
+              "Gender": "male",
+              "Handle": "Jörgen",
+              "PrimaryRole": "DJ",
+              "SecondaryRole": "Producer",
+              "MemberWillLeaveBand": "0",
+              "BandLeader": "0",
+              "Country": "Finland",
+              "City": "Helsinki",
+              "Turntables": "64",
+              "Playing": "75",
+              "StagePresence": "59",
+              "Mixing": "55",
+              "Composing": "72",
+              "Hardware": "52",
+              "Software": "97",
+              "Business": "94",
+              "Voice": "92",
+              "ArtistBio": "",
+              "MemberPhoto": "",
+              "email": "jörgenjönsson@gmail.com",
+              "MemberLeaveYear": "-1"
+            },
+            {
+              "FirstName": "Janne",
+              "LastName": "Kouhia",
+              "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+              "BirthYear": "1971",
+              "MemberJoinYear": "1998",
+              "Gender": "male",
+              "Handle": "Janne",
+              "PrimaryRole": "DJ",
+              "SecondaryRole": "Producer",
+              "MemberWillLeaveBand": "0",
+              "BandLeader": "0",
+              "Country": "Finland",
+              "City": "Helsinki",
+              "Turntables": "99",
+              "Playing": "90",
+              "StagePresence": "90",
+              "Mixing": "94",
+              "Composing": "90",
+              "Hardware": "94",
+              "Software": "98",
+              "Business": "90",
+              "Voice": "94",
+              "ArtistBio": "",
+              "MemberPhoto": "",
+              "email": "jannekouhia@gmail.com"
+            }
+          ]
+        },
+        "SongNameGeneratorID": "",
+        "BandBiographyText": "",
+        "GearList": {
+          "Software": "",
+          "SoundLibs": "",
+          "Hardware": ""
+        },
+        "VocalistOnlyFlag": "False",
+        "PreferAliases": "False",
+        "AIScript": "",
+        "RemixTitleGeneratorID": "REMIXTITLES_GenericSuomisaundi"
+      },
+      {
+        "Name": "Mutakarvakuono",
+        "Alt_Aliases": {
+          "Alias": [
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Lusikka"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Matriisin Kosto"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Luukuttaja-Mimmit"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Harsh Realm"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Releet Kunnossa"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Kela-Konsultti"
+            },
+            {
+              "@diff_genre": "False",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@genreoverride": "",
+              "#text": "Crazy Ho's"
+            }
+          ]
+        },
+        "SoloProject": "0",
+        "Cash": "23612",
+        "IsPlayerBand": "False",
+        "UseCustomNames": "False",
+        "BandStartYear": "1996",
+        "BandFixedSubGenre": "True",
+        "BandMainGenre": "Finnish Psytrance",
+        "BandSubGenre": "Suomisaundi",
+        "Members": {
+          "Artist": [
+            {
+              "FirstName": "Sanna",
+              "LastName": "Matilainen",
+              "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+              "BirthYear": "1978",
+              "MemberJoinYear": "1996",
+              "Gender": "female",
+              "Handle": "Sanna",
+              "PrimaryRole": "DJ",
+              "SecondaryRole": "Producer",
+              "MemberWillLeaveBand": "0",
+              "BandLeader": "0",
+              "Country": "Finland",
+              "City": "Helsinki",
+              "Turntables": "94",
+              "Playing": "100",
+              "StagePresence": "100",
+              "Mixing": "95",
+              "Composing": "71",
+              "Hardware": "87",
+              "Software": "100",
+              "Business": "91",
+              "Voice": "90",
+              "email": "sannamatilainen@gmail.com",
+              "MemberPhoto": "FEMIMG058_256.jpg",
+              "MemberLeaveYear": "-1",
+              "ArtistBio": ""
+            },
+            {
+              "FirstName": "Mari",
+              "LastName": "Kokkonen",
+              "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+              "BirthYear": "1975",
+              "MemberJoinYear": "1996",
+              "Gender": "female",
+              "Handle": "Mari",
+              "PrimaryRole": "DJ",
+              "SecondaryRole": "Producer",
+              "MemberWillLeaveBand": "0",
+              "BandLeader": "0",
+              "Country": "Finland",
+              "City": "Helsinki",
+              "Turntables": "99",
+              "Playing": "96",
+              "StagePresence": "99",
+              "Mixing": "95",
+              "Composing": "97",
+              "Hardware": "93",
+              "Software": "93",
+              "Business": "94",
+              "Voice": "94",
+              "email": "marikokkonen@gmail.com",
+              "MemberPhoto": "FEMIMG031_256.jpg",
+              "MemberLeaveYear": "-1",
+              "ArtistBio": ""
+            },
+            {
+              "FirstName": "Minna",
+              "LastName": "Mäkinen",
+              "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+              "BirthYear": "1972",
+              "MemberJoinYear": "1996",
+              "Gender": "female",
+              "Handle": "Minna",
+              "PrimaryRole": "DJ",
+              "SecondaryRole": "Producer",
+              "MemberWillLeaveBand": "0",
+              "BandLeader": "0",
+              "Country": "Finland",
+              "City": "Helsinki",
+              "Turntables": "96",
+              "Playing": "98",
+              "StagePresence": "93",
+              "Mixing": "95",
+              "Composing": "98",
+              "Hardware": "98",
+              "Software": "97",
+              "Business": "95",
+              "Voice": "94",
+              "email": "mmakinen@gmail.com",
+              "MemberPhoto": "FEMIMG059_256.jpg",
+              "MemberLeaveYear": "-1",
+              "ArtistBio": ""
+            }
+          ]
+        },
+        "SongNameGeneratorID": "",
+        "BandBiographyText": "Three crazy female Suomisaundi producers from Finland. They're right up there with Blondiorkesteri and Psyke Machine.<br>\n<br>",
+        "GearList": {
+          "Software": "",
+          "SoundLibs": "",
+          "Hardware": ""
+        },
+        "VocalistOnlyFlag": "False",
+        "PreferAliases": "False",
+        "AIScript": "",
+        "RemixTitleGeneratorID": "REMIXTITLES_GenericSuomisaundi"
+      },
+      {
+        "Name": "Dragon's Fart",
+        "Alt_Aliases": "",
+        "SoloProject": "1",
+        "Cash": "50000",
+        "IsPlayerBand": "False",
+        "UseCustomNames": "False",
+        "BandStartYear": "1997",
+        "BandFixedSubGenre": "True",
+        "BandMainGenre": "Finnish Psytrance",
+        "BandSubGenre": "Suomisaundi",
+        "Members": {
+          "Artist": {
+            "FirstName": "Markku",
+            "LastName": "Lehikoinen",
+            "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+            "BirthYear": "1975",
+            "MemberJoinYear": "1997",
+            "Gender": "male",
+            "Handle": "Markku",
+            "PrimaryRole": "DJ",
+            "SecondaryRole": "Producer",
+            "MemberWillLeaveBand": "0",
+            "BandLeader": "0",
+            "Country": "Finland",
+            "City": "Helsinki",
+            "Turntables": "90",
+            "Playing": "93",
+            "StagePresence": "95",
+            "Mixing": "95",
+            "Composing": "93",
+            "Hardware": "90",
+            "Software": "91",
+            "Business": "91",
+            "Voice": "90",
+            "MemberPhoto": "",
+            "ArtistBio": "",
+            "email": "markkulehikoinen@gmail.com"
+          }
+        },
+        "SongNameGeneratorID": "",
+        "BandBiographyText": "",
+        "GearList": {
+          "Hardware": "",
+          "Software": "",
+          "SoundLibs": ""
+        },
+        "VocalistOnlyFlag": "False",
+        "PreferAliases": "False",
+        "AIScript": "",
+        "RemixTitleGeneratorID": "REMIXTITLES_GenericSuomisaundi"
+      },
+      {
+        "Name": "The Ghettomasters",
+        "Alt_Aliases": "",
+        "SoloProject": "0",
+        "Cash": "50000",
+        "IsPlayerBand": "False",
+        "UseCustomNames": "False",
+        "BandStartYear": "1996",
+        "BandFixedSubGenre": "True",
+        "BandMainGenre": "Finnish Psytrance",
+        "BandSubGenre": "Suomisaundi",
+        "Members": {
+          "Artist": [
+            {
+              "FirstName": "Lauri",
+              "LastName": "Kotilainen",
+              "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+              "BirthYear": "1974",
+              "MemberJoinYear": "1996",
+              "Gender": "male",
+              "Handle": "Lauri",
+              "PrimaryRole": "DJ",
+              "SecondaryRole": "Producer",
+              "MemberWillLeaveBand": "0",
+              "BandLeader": "0",
+              "Country": "Finland",
+              "City": "Järvenpää",
+              "Turntables": "16",
+              "Playing": "32",
+              "StagePresence": "44",
+              "Mixing": "20",
+              "Composing": "93",
+              "Hardware": "11",
+              "Software": "26",
+              "Business": "17",
+              "Voice": "51",
+              "email": "laurikotilainen@gmail.com",
+              "MemberPhoto": "",
+              "MemberLeaveYear": "-1",
+              "ArtistBio": ""
+            },
+            {
+              "FirstName": "Sami",
+              "LastName": "Hentunen",
+              "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+              "BirthYear": "1976",
+              "MemberJoinYear": "1996",
+              "Gender": "male",
+              "Handle": "Sami",
+              "PrimaryRole": "DJ",
+              "SecondaryRole": "Producer",
+              "MemberWillLeaveBand": "0",
+              "BandLeader": "0",
+              "Country": "Finland",
+              "City": "Järvenpää",
+              "Turntables": "93",
+              "Playing": "43",
+              "StagePresence": "91",
+              "Mixing": "39",
+              "Composing": "23",
+              "Hardware": "92",
+              "Software": "50",
+              "Business": "12",
+              "Voice": "49",
+              "email": "samihentunen@gmail.com",
+              "MemberPhoto": "",
+              "MemberLeaveYear": "-1",
+              "ArtistBio": ""
+            }
+          ]
+        },
+        "SongNameGeneratorID": "",
+        "BandBiographyText": "",
+        "GearList": {
+          "Software": "",
+          "SoundLibs": "",
+          "Hardware": ""
+        },
+        "VocalistOnlyFlag": "False",
+        "PreferAliases": "False",
+        "AIScript": "",
+        "RemixTitleGeneratorID": "REMIXTITLES_GenericSuomisaundi"
+      },
+      {
+        "Name": "Party Dyyd",
+        "Alt_Aliases": "",
+        "SoloProject": "1",
+        "Cash": "50000",
+        "IsPlayerBand": "False",
+        "UseCustomNames": "False",
+        "BandStartYear": "1997",
+        "BandFixedSubGenre": "True",
+        "BandMainGenre": "Finnish Psytrance",
+        "BandSubGenre": "Suomisaundi",
+        "Members": {
+          "Artist": {
+            "FirstName": "Antti",
+            "LastName": "Hokkanen",
+            "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+            "BirthYear": "1970",
+            "MemberJoinYear": "1997",
+            "Gender": "male",
+            "Handle": "Antti",
+            "PrimaryRole": "DJ",
+            "SecondaryRole": "Producer",
+            "MemberWillLeaveBand": "0",
+            "BandLeader": "0",
+            "Country": "Finland",
+            "City": "Hanko",
+            "Turntables": "98",
+            "Playing": "44",
+            "StagePresence": "98",
+            "Mixing": "70",
+            "Composing": "38",
+            "Hardware": "92",
+            "Software": "43",
+            "Business": "92",
+            "Voice": "91",
+            "email": "anttihokkanen@gmail.com",
+            "MemberPhoto": "",
+            "MemberLeaveYear": "-1",
+            "ArtistBio": ""
+          }
+        },
+        "SongNameGeneratorID": "",
+        "BandBiographyText": "",
+        "GearList": {
+          "Software": "",
+          "SoundLibs": "",
+          "Hardware": ""
+        },
+        "VocalistOnlyFlag": "False",
+        "PreferAliases": "False",
+        "AIScript": "",
+        "RemixTitleGeneratorID": "REMIXTITLES_GenericSuomisaundi"
+      },
+      {
+        "Name": "Selluloid Solenoid",
+        "Alt_Aliases": "",
+        "SoloProject": "1",
+        "Cash": "50000",
+        "IsPlayerBand": "False",
+        "UseCustomNames": "False",
+        "BandStartYear": "1998",
+        "BandFixedSubGenre": "True",
+        "BandMainGenre": "Finnish Psytrance",
+        "BandSubGenre": "Suomisaundi",
+        "Members": {
+          "Artist": {
+            "FirstName": "Sami",
+            "LastName": "Laitinen",
+            "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+            "BirthYear": "1970",
+            "MemberJoinYear": "1998",
+            "Gender": "male",
+            "Handle": "Sami",
+            "PrimaryRole": "DJ",
+            "SecondaryRole": "Producer",
+            "MemberWillLeaveBand": "0",
+            "BandLeader": "0",
+            "Country": "Finland",
+            "City": "Mikkeli",
+            "Turntables": "93",
+            "Playing": "99",
+            "StagePresence": "91",
+            "Mixing": "97",
+            "Composing": "99",
+            "Hardware": "92",
+            "Software": "99",
+            "Business": "91",
+            "Voice": "94",
+            "email": "samilaitinen@gmail.com",
+            "MemberPhoto": "",
+            "MemberLeaveYear": "-1",
+            "ArtistBio": ""
+          }
+        },
+        "SongNameGeneratorID": "",
+        "BandBiographyText": "",
+        "GearList": {
+          "Software": "",
+          "SoundLibs": "",
+          "Hardware": ""
+        },
+        "VocalistOnlyFlag": "False",
+        "PreferAliases": "False",
+        "AIScript": "",
+        "RemixTitleGeneratorID": "REMIXTITLES_GenericSuomisaundi"
+      },
+      {
+        "Name": "Eternia",
+        "Alt_Aliases": {
+          "Alias": [
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Mageet Maahiset"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Velhon Nakki"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Hobitti ja Koponen"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Laitahyökkääjä ja Pakki"
+            }
+          ]
+        },
+        "SoloProject": "1",
+        "Cash": "50000",
+        "IsPlayerBand": "False",
+        "UseCustomNames": "True",
+        "BandStartYear": "2001",
+        "BandFixedSubGenre": "True",
+        "BandMainGenre": "Finnish Psytrance",
+        "BandSubGenre": "Suomisaundi",
+        "Members": {
+          "Artist": [
+            {
+              "FirstName": "Laura",
+              "LastName": "Heinäluoma",
+              "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+              "BirthYear": "1981",
+              "MemberJoinYear": "2001",
+              "Gender": "female",
+              "Handle": "Laura",
+              "PrimaryRole": "DJ",
+              "SecondaryRole": "Producer",
+              "MemberWillLeaveBand": "0",
+              "BandLeader": "0",
+              "Country": "Finland",
+              "City": "Helsinki",
+              "Turntables": "98",
+              "Playing": "98",
+              "StagePresence": "99",
+              "Mixing": "97",
+              "Composing": "91",
+              "Hardware": "99",
+              "Software": "99",
+              "Business": "90",
+              "Voice": "98",
+              "ArtistBio": "",
+              "MemberPhoto": "FEMIMG050_256.jpg",
+              "email": "lauraheinäluoma@gmail.com",
+              "MemberLeaveYear": "-1"
+            },
+            {
+              "FirstName": "Tiina",
+              "LastName": "Ahoniemi",
+              "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+              "BirthYear": "1983",
+              "MemberJoinYear": "2001",
+              "Gender": "female",
+              "Handle": "Tiina",
+              "PrimaryRole": "DJ",
+              "SecondaryRole": "Producer",
+              "MemberWillLeaveBand": "0",
+              "BandLeader": "0",
+              "Country": "Finland",
+              "City": "Helsinki",
+              "Turntables": "92",
+              "Playing": "92",
+              "StagePresence": "93",
+              "Mixing": "91",
+              "Composing": "97",
+              "Hardware": "92",
+              "Software": "95",
+              "Business": "96",
+              "Voice": "92",
+              "ArtistBio": "",
+              "MemberPhoto": "FEMIMG048_256.jpg",
+              "email": "tiinaahoniemi@gmail.com",
+              "MemberLeaveYear": "-1"
+            }
+          ]
+        },
+        "SongNameGeneratorID": "SONG_NAME_GEN_Eternia",
+        "BandBiographyText": "<br><center><img src=\"{gfxpath}BandLogos\\Eternia.jpg\" border=\"1\"></center><br>\nEternia is a psytrance project from Finland consisting of two girls: Laura & Tiina. They are very different from the usual suomi trance producers in that their music is heavily influenced with medieval and fantasy themes. This is reflected in their track names and the song themselves.<br><br>\n\nThey also have several aliases that have their own distinct themes as well such as Laitahyökkääjä ja Pakki in which the girls use samples from ice hockey matches and do a lot of other crazy things.",
+        "GearList": {
+          "Software": "",
+          "SoundLibs": "",
+          "Hardware": {
+            "HWItem": [
+              {
+                "@priceoverride": "-1",
+                "@proto": "Roland JV-80",
+                "@title": "Roland JV-80",
+                "Connections": ""
+              },
+              {
+                "@priceoverride": "-1",
+                "@proto": "Quasimidi Sirius",
+                "@title": "Quasimidi Sirius",
+                "Connections": ""
+              },
+              {
+                "@priceoverride": "-1",
+                "@proto": "Alesis Fusion 8HD",
+                "@title": "Alesis Fusion 8HD",
+                "Connections": ""
+              }
+            ]
+          }
+        },
+        "VocalistOnlyFlag": "False",
+        "PreferAliases": "True",
+        "AIScript": "Eternia.dws",
+        "RemixTitleGeneratorID": "REMIXTITLES_Eternia"
+      },
+      {
+        "Name": "Antiscarp Warriors",
+        "Alt_Aliases": "",
+        "SoloProject": "1",
+        "Cash": "50000",
+        "IsPlayerBand": "False",
+        "UseCustomNames": "False",
+        "BandStartYear": "1997",
+        "BandFixedSubGenre": "True",
+        "BandMainGenre": "Finnish Psytrance",
+        "BandSubGenre": "Suomisaundi",
+        "Members": {
+          "Artist": [
+            {
+              "FirstName": "Ville",
+              "LastName": "Ruoho",
+              "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+              "BirthYear": "1976",
+              "MemberJoinYear": "1997",
+              "Gender": "male",
+              "Handle": "Ville",
+              "PrimaryRole": "DJ",
+              "SecondaryRole": "Producer",
+              "MemberWillLeaveBand": "0",
+              "BandLeader": "0",
+              "Country": "Finland",
+              "City": "Helsinki",
+              "Turntables": "92",
+              "Playing": "95",
+              "StagePresence": "95",
+              "Mixing": "91",
+              "Composing": "98",
+              "Hardware": "98",
+              "Software": "95",
+              "Business": "92",
+              "Voice": "90",
+              "MemberPhoto": "",
+              "ArtistBio": "",
+              "email": "villeruoho@gmail.com"
+            },
+            {
+              "FirstName": "Mats",
+              "LastName": "Lemstrom",
+              "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+              "BirthYear": "1978",
+              "MemberJoinYear": "1997",
+              "Gender": "male",
+              "Handle": "Mats",
+              "PrimaryRole": "DJ",
+              "SecondaryRole": "Producer",
+              "MemberWillLeaveBand": "0",
+              "BandLeader": "0",
+              "Country": "Finland",
+              "City": "Helsinki",
+              "Turntables": "96",
+              "Playing": "99",
+              "StagePresence": "97",
+              "Mixing": "92",
+              "Composing": "90",
+              "Hardware": "99",
+              "Software": "96",
+              "Business": "98",
+              "Voice": "96",
+              "MemberPhoto": "",
+              "ArtistBio": "",
+              "email": "matslemstrom@gmail.com"
+            }
+          ]
+        },
+        "SongNameGeneratorID": "",
+        "BandBiographyText": "",
+        "GearList": {
+          "Hardware": "",
+          "Software": "",
+          "SoundLibs": ""
+        },
+        "VocalistOnlyFlag": "False",
+        "PreferAliases": "False",
+        "AIScript": "",
+        "RemixTitleGeneratorID": "REMIXTITLES_GenericSuomisaundi"
+      },
+      {
+        "Name": "Igor Swamp",
+        "Alt_Aliases": "",
+        "SoloProject": "1",
+        "Cash": "50000",
+        "IsPlayerBand": "False",
+        "UseCustomNames": "False",
+        "BandStartYear": "1998",
+        "BandFixedSubGenre": "True",
+        "BandMainGenre": "Finnish Psytrance",
+        "BandSubGenre": "Suomisaundi",
+        "Members": {
+          "Artist": {
+            "FirstName": "Toni",
+            "LastName": "Sorsa",
+            "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+            "BirthYear": "1971",
+            "MemberJoinYear": "1998",
+            "Gender": "male",
+            "Handle": "Toni",
+            "PrimaryRole": "DJ",
+            "SecondaryRole": "Producer",
+            "MemberWillLeaveBand": "0",
+            "BandLeader": "0",
+            "Country": "Finland",
+            "City": "Helsinki",
+            "Turntables": "97",
+            "Playing": "90",
+            "StagePresence": "99",
+            "Mixing": "95",
+            "Composing": "93",
+            "Hardware": "94",
+            "Software": "91",
+            "Business": "90",
+            "Voice": "90",
+            "ArtistBio": "",
+            "MemberPhoto": "",
+            "email": "tonisorsa@gmail.com"
+          }
+        },
+        "SongNameGeneratorID": "",
+        "BandBiographyText": "",
+        "GearList": {
+          "Software": "",
+          "SoundLibs": "",
+          "Hardware": ""
+        },
+        "VocalistOnlyFlag": "False",
+        "PreferAliases": "False",
+        "RemixTitleGeneratorID": "REMIXTITLES_GenericSuomisaundi",
+        "AIScript": ""
+      },
+      {
+        "Name": "Oikeusjyvä",
+        "Alt_Aliases": "",
+        "SoloProject": "1",
+        "Cash": "50000",
+        "IsPlayerBand": "False",
+        "UseCustomNames": "False",
+        "BandStartYear": "1997",
+        "BandFixedSubGenre": "True",
+        "BandMainGenre": "Finnish Psytrance",
+        "BandSubGenre": "Suomisaundi",
+        "Members": {
+          "Artist": {
+            "FirstName": "Jukka",
+            "LastName": "Surakka",
+            "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+            "BirthYear": "1978",
+            "MemberJoinYear": "1997",
+            "Gender": "male",
+            "Handle": "Jukka",
+            "PrimaryRole": "DJ",
+            "SecondaryRole": "Producer",
+            "MemberWillLeaveBand": "0",
+            "BandLeader": "0",
+            "Country": "Finland",
+            "City": "Helsinki",
+            "Turntables": "97",
+            "Playing": "92",
+            "StagePresence": "97",
+            "Mixing": "91",
+            "Composing": "91",
+            "Hardware": "99",
+            "Software": "91",
+            "Business": "99",
+            "Voice": "99",
+            "ArtistBio": "",
+            "MemberPhoto": "",
+            "email": "jukkasurakka@gmail.com"
+          }
+        },
+        "SongNameGeneratorID": "",
+        "BandBiographyText": "",
+        "GearList": {
+          "Software": "",
+          "SoundLibs": "",
+          "Hardware": ""
+        },
+        "VocalistOnlyFlag": "False",
+        "PreferAliases": "False",
+        "RemixTitleGeneratorID": "REMIXTITLES_GenericSuomisaundi",
+        "AIScript": ""
+      },
+      {
+        "Name": "Galactic Disco",
+        "Alt_Aliases": {
+          "Alias": [
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Diskomies"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "The Spugedelik Lepakkomies"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Läskiperze"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Spugedelik Skillsters"
+            },
+            {
+              "@diff_genre": "False",
+              "@genreoverride": "",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@GroupMembers": "",
+              "#text": "Serial Piller"
+            }
+          ]
+        },
+        "SoloProject": "1",
+        "Cash": "50000",
+        "IsPlayerBand": "False",
+        "UseCustomNames": "False",
+        "BandStartYear": "1998",
+        "BandFixedSubGenre": "True",
+        "BandMainGenre": "Finnish Psytrance",
+        "BandSubGenre": "Suomisaundi",
+        "Members": {
+          "Artist": {
+            "FirstName": "Timo",
+            "LastName": "Suuronen",
+            "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+            "BirthYear": "1975",
+            "MemberJoinYear": "1998",
+            "Gender": "male",
+            "Handle": "Timo",
+            "PrimaryRole": "DJ",
+            "SecondaryRole": "Producer",
+            "MemberWillLeaveBand": "0",
+            "BandLeader": "0",
+            "Country": "Finland",
+            "City": "Helsinki",
+            "Turntables": "95",
+            "Playing": "95",
+            "StagePresence": "93",
+            "Mixing": "97",
+            "Composing": "91",
+            "Hardware": "94",
+            "Software": "94",
+            "Business": "97",
+            "Voice": "94",
+            "ArtistBio": "",
+            "MemberPhoto": "",
+            "email": "timosuuronen@gmail.com"
+          }
+        },
+        "SongNameGeneratorID": "",
+        "BandBiographyText": "",
+        "GearList": {
+          "Software": "",
+          "SoundLibs": "",
+          "Hardware": ""
+        },
+        "VocalistOnlyFlag": "False",
+        "PreferAliases": "False",
+        "AIScript": "",
+        "RemixTitleGeneratorID": "REMIXTITLES_GenericSuomisaundi"
+      },
+      {
+        "Name": "Lemon Slide",
+        "Alt_Aliases": "",
+        "SoloProject": "1",
+        "Cash": "50000",
+        "IsPlayerBand": "False",
+        "UseCustomNames": "False",
+        "BandStartYear": "1998",
+        "BandFixedSubGenre": "True",
+        "BandMainGenre": "Finnish Psytrance",
+        "BandSubGenre": "Suomisaundi",
+        "Members": {
+          "Artist": [
+            {
+              "FirstName": "Oinen",
+              "LastName": "Lebahaiska",
+              "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+              "BirthYear": "1978",
+              "MemberJoinYear": "1998",
+              "Gender": "male",
+              "Handle": "Oinen",
+              "PrimaryRole": "DJ",
+              "SecondaryRole": "Producer",
+              "MemberWillLeaveBand": "0",
+              "BandLeader": "0",
+              "Country": "Finland",
+              "City": "Helsinki",
+              "Turntables": "97",
+              "Playing": "91",
+              "StagePresence": "90",
+              "Mixing": "99",
+              "Composing": "90",
+              "Hardware": "93",
+              "Software": "97",
+              "Business": "95",
+              "Voice": "98",
+              "ArtistBio": "",
+              "MemberPhoto": "",
+              "email": "oinenlebahaiska@gmail.com"
+            },
+            {
+              "FirstName": "Janne",
+              "LastName": "Seppänen",
+              "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+              "BirthYear": "1974",
+              "MemberJoinYear": "1998",
+              "Gender": "male",
+              "Handle": "Janne",
+              "PrimaryRole": "DJ",
+              "SecondaryRole": "Producer",
+              "MemberWillLeaveBand": "0",
+              "BandLeader": "0",
+              "Country": "Finland",
+              "City": "Helsinki",
+              "Turntables": "98",
+              "Playing": "91",
+              "StagePresence": "92",
+              "Mixing": "92",
+              "Composing": "99",
+              "Hardware": "94",
+              "Software": "92",
+              "Business": "93",
+              "Voice": "98",
+              "ArtistBio": "",
+              "MemberPhoto": "",
+              "email": "janneseppänen@gmail.com"
+            }
+          ]
+        },
+        "SongNameGeneratorID": "",
+        "BandBiographyText": "",
+        "GearList": {
+          "Software": "",
+          "SoundLibs": "",
+          "Hardware": ""
+        },
+        "VocalistOnlyFlag": "False",
+        "PreferAliases": "False",
+        "RemixTitleGeneratorID": "REMIXTITLES_GenericSuomisaundi",
+        "AIScript": ""
+      },
+      {
+        "Name": "Huopatossu Mononen",
+        "Alt_Aliases": "",
+        "SoloProject": "1",
+        "Cash": "50000",
+        "IsPlayerBand": "False",
+        "UseCustomNames": "False",
+        "BandStartYear": "1997",
+        "BandFixedSubGenre": "True",
+        "BandMainGenre": "Finnish Psytrance",
+        "BandSubGenre": "Suomisaundi",
+        "Members": {
+          "Artist": {
+            "FirstName": "Max",
+            "LastName": "Lainen",
+            "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+            "BirthYear": "1974",
+            "MemberJoinYear": "1997",
+            "Gender": "male",
+            "Handle": "Max",
+            "PrimaryRole": "DJ",
+            "SecondaryRole": "Producer",
+            "MemberWillLeaveBand": "0",
+            "BandLeader": "0",
+            "Country": "Finland",
+            "City": "Helsinki",
+            "Turntables": "99",
+            "Playing": "92",
+            "StagePresence": "95",
+            "Mixing": "95",
+            "Composing": "98",
+            "Hardware": "90",
+            "Software": "99",
+            "Business": "97",
+            "Voice": "97",
+            "ArtistBio": "",
+            "MemberPhoto": "",
+            "email": "maxlainen@gmail.com"
+          }
+        },
+        "SongNameGeneratorID": "",
+        "BandBiographyText": "",
+        "GearList": {
+          "Software": "",
+          "SoundLibs": "",
+          "Hardware": ""
+        },
+        "VocalistOnlyFlag": "False",
+        "PreferAliases": "False",
+        "RemixTitleGeneratorID": "REMIXTITLES_GenericSuomisaundi",
+        "AIScript": ""
+      },
+      {
+        "Name": "Psyke Machine",
+        "Alt_Aliases": "",
+        "SoloProject": "0",
+        "Cash": "50000",
+        "IsPlayerBand": "False",
+        "UseCustomNames": "True",
+        "BandStartYear": "2001",
+        "BandFixedSubGenre": "True",
+        "BandMainGenre": "Finnish Psytrance",
+        "BandSubGenre": "Suomisaundi",
+        "VocalistOnlyFlag": "False",
+        "Members": {
+          "Artist": [
+            {
+              "FirstName": "Laura",
+              "LastName": "Koskinen",
+              "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+              "BirthYear": "1983",
+              "MemberJoinYear": "2001",
+              "Gender": "female",
+              "Handle": "Laura",
+              "PrimaryRole": "DJ",
+              "SecondaryRole": "Producer",
+              "MemberWillLeaveBand": "0",
+              "BandLeader": "0",
+              "Country": "Finland",
+              "City": "Helsinki",
+              "Turntables": "90",
+              "Playing": "93",
+              "StagePresence": "96",
+              "Mixing": "94",
+              "Composing": "99",
+              "Hardware": "91",
+              "Software": "90",
+              "Business": "90",
+              "Voice": "91",
+              "email": "laurakoskinen@gmail.com",
+              "MemberPhoto": "FEMIMG027_256.jpg",
+              "MemberLeaveYear": "-1",
+              "ArtistBio": ""
+            },
+            {
+              "FirstName": "Anna",
+              "LastName": "Halonen",
+              "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+              "BirthYear": "1979",
+              "MemberJoinYear": "2001",
+              "Gender": "female",
+              "Handle": "Anna",
+              "PrimaryRole": "DJ",
+              "SecondaryRole": "Producer",
+              "MemberWillLeaveBand": "0",
+              "BandLeader": "0",
+              "Country": "Finland",
+              "City": "Helsinki",
+              "Turntables": "96",
+              "Playing": "96",
+              "StagePresence": "98",
+              "Mixing": "91",
+              "Composing": "91",
+              "Hardware": "95",
+              "Software": "92",
+              "Business": "92",
+              "Voice": "96",
+              "MemberPhoto": "FEMIMG022_256.jpg",
+              "email": "annahalonen@gmail.com",
+              "MemberLeaveYear": "-1",
+              "ArtistBio": ""
+            }
+          ]
+        },
+        "PreferAliases": "False",
+        "SongNameGeneratorID": "SONG_NAME_GEN_Psyke Machine",
+        "BandBiographyText": "Discography summary:<br><br><pre>%DISCOGSUMMARY%</pre>",
+        "GearList": {
+          "Hardware": "",
+          "Software": "",
+          "SoundLibs": ""
+        },
+        "AIScript": "",
+        "RemixTitleGeneratorID": "REMIXTITLES_GenericSuomisaundi"
+      },
+      {
+        "Name": "Lilith",
+        "Alt_Aliases": {
+          "Alias": [
+            {
+              "@diff_genre": "False",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@genreoverride": "",
+              "#text": "Laila Luupää"
+            },
+            {
+              "@diff_genre": "False",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@genreoverride": "",
+              "#text": "Darling Klementine"
+            },
+            {
+              "@diff_genre": "False",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@genreoverride": "",
+              "#text": "Etukylän Nainen"
+            },
+            {
+              "@diff_genre": "False",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@genreoverride": "",
+              "#text": "Metsäpuukottaja"
+            }
+          ]
+        },
+        "SoloProject": "1",
+        "Cash": "10000",
+        "IsPlayerBand": "False",
+        "VocalistOnlyFlag": "False",
+        "UseCustomNames": "True",
+        "BandStartYear": "2002",
+        "BandFixedSubGenre": "True",
+        "BandMainGenre": "Finnish Psytrance",
+        "Members": {
+          "Artist": {
+            "FirstName": "Noora",
+            "LastName": "Lilja",
+            "BirthYear": "1982",
+            "Handle": "Noora",
+            "Gender": "female",
+            "Country": "Finland",
+            "City": "Hyvinkää",
+            "email": "hennah@gmail.com",
+            "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+            "PrimaryRole": "DJ",
+            "SecondaryRole": "Producer",
+            "Turntables": "92",
+            "Playing": "89",
+            "StagePresence": "96",
+            "Mixing": "79",
+            "Composing": "100",
+            "Hardware": "73",
+            "Software": "93",
+            "Business": "100",
+            "Voice": "99",
+            "MemberJoinYear": "2001",
+            "MemberWillLeaveBand": "0",
+            "MemberLeaveYear": "-1",
+            "MemberPhoto": "FEMIMG078_256.jpg",
+            "ArtistBio": ""
+          }
+        },
+        "PreferAliases": "False",
+        "SongNameGeneratorID": "SONG_NAME_GEN_Lilith",
+        "BandSubGenre": "Suomisaundi",
+        "BandBiographyText": "",
+        "GearList": {
+          "Hardware": "",
+          "Software": "",
+          "SoundLibs": ""
+        },
+        "AIScript": "Lilith.dws",
+        "RemixTitleGeneratorID": "REMIXTITLES_GenericSuomisaundi"
+      },
+      {
+        "Name": "Masatronics",
+        "Alt_Aliases": "",
+        "SoloProject": "1",
+        "Cash": "10000",
+        "IsPlayerBand": "False",
+        "VocalistOnlyFlag": "False",
+        "UseCustomNames": "False",
+        "BandStartYear": "2004",
+        "BandFixedSubGenre": "True",
+        "BandMainGenre": "Finnish Psytrance",
+        "PreferAliases": "False",
+        "Members": {
+          "Artist": {
+            "FirstName": "Mats",
+            "LastName": "Lemström",
+            "BirthYear": "1980",
+            "Handle": "Mats",
+            "Gender": "male",
+            "Country": "Finland",
+            "City": "Raahe",
+            "email": "mlemstrom@gmail.com",
+            "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+            "PrimaryRole": "DJ",
+            "SecondaryRole": "Producer",
+            "Turntables": "85",
+            "Playing": "91",
+            "StagePresence": "93",
+            "Mixing": "95",
+            "Composing": "94",
+            "Hardware": "92",
+            "Software": "91",
+            "Business": "95",
+            "Voice": "100",
+            "MemberJoinYear": "1995",
+            "MemberWillLeaveBand": "0",
+            "MemberLeaveYear": "-1",
+            "MemberPhoto": ""
+          }
+        },
+        "SongNameGeneratorID": "",
+        "BandSubGenre": "Suomisaundi",
+        "AIScript": "",
+        "RemixTitleGeneratorID": "REMIXTITLES_GenericSuomisaundi"
+      },
+      {
+        "Name": "Mullet Mohawk",
+        "Alt_Aliases": "",
+        "SoloProject": "0",
+        "Cash": "50000",
+        "IsPlayerBand": "False",
+        "UseCustomNames": "False",
+        "BandStartYear": "2001",
+        "BandFixedSubGenre": "True",
+        "BandMainGenre": "Finnish Psytrance",
+        "BandSubGenre": "Suomisaundi",
+        "PreferAliases": "False",
+        "VocalistOnlyFlag": "False",
+        "Members": {
+          "Artist": [
+            {
+              "FirstName": "Joonas",
+              "LastName": "Liukas",
+              "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+              "BirthYear": "1976",
+              "MemberJoinYear": "2001",
+              "Gender": "male",
+              "Handle": "Joonas",
+              "PrimaryRole": "DJ",
+              "SecondaryRole": "Producer",
+              "MemberWillLeaveBand": "0",
+              "BandLeader": "0",
+              "Country": "Finland",
+              "City": "Helsinki",
+              "Turntables": "98",
+              "Playing": "92",
+              "StagePresence": "98",
+              "Mixing": "98",
+              "Composing": "98",
+              "Hardware": "96",
+              "Software": "96",
+              "Business": "98",
+              "Voice": "90",
+              "MemberPhoto": "",
+              "email": "joonasliukas@gmail.com"
+            },
+            {
+              "FirstName": "Fraktaali",
+              "LastName": "Güntter",
+              "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+              "BirthYear": "1976",
+              "MemberJoinYear": "2001",
+              "Gender": "male",
+              "Handle": "Fraktaali",
+              "PrimaryRole": "DJ",
+              "SecondaryRole": "Producer",
+              "MemberWillLeaveBand": "0",
+              "BandLeader": "0",
+              "Country": "Finland",
+              "City": "Helsinki",
+              "Turntables": "99",
+              "Playing": "94",
+              "StagePresence": "98",
+              "Mixing": "93",
+              "Composing": "94",
+              "Hardware": "99",
+              "Software": "95",
+              "Business": "98",
+              "Voice": "91",
+              "MemberPhoto": "",
+              "email": "fraktaaligüntter@gmail.com"
+            }
+          ]
+        },
+        "SongNameGeneratorID": "",
+        "BandBiographyText": "",
+        "RemixTitleGeneratorID": "REMIXTITLES_GenericSuomisaundi",
+        "AIScript": ""
+      },
+      {
+        "Name": "Sienis",
+        "Alt_Aliases": "",
+        "SoloProject": "0",
+        "Cash": "50000",
+        "IsPlayerBand": "False",
+        "UseCustomNames": "False",
+        "BandStartYear": "2003",
+        "BandFixedSubGenre": "True",
+        "BandMainGenre": "Finnish Psytrance",
+        "BandSubGenre": "Suomisaundi",
+        "PreferAliases": "False",
+        "VocalistOnlyFlag": "False",
+        "Members": {
+          "Artist": {
+            "FirstName": "Erkki",
+            "LastName": "Jokisalo",
+            "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+            "BirthYear": "1976",
+            "MemberJoinYear": "2003",
+            "Gender": "male",
+            "Handle": "Erkki",
+            "PrimaryRole": "DJ",
+            "SecondaryRole": "Producer",
+            "MemberWillLeaveBand": "0",
+            "BandLeader": "0",
+            "Country": "Finland",
+            "City": "Helsinki",
+            "Turntables": "92",
+            "Playing": "91",
+            "StagePresence": "95",
+            "Mixing": "92",
+            "Composing": "91",
+            "Hardware": "96",
+            "Software": "95",
+            "Business": "95",
+            "Voice": "96",
+            "MemberPhoto": "",
+            "email": "erkkijokisalo@gmail.com",
+            "ArtistBio": ""
+          }
+        },
+        "SongNameGeneratorID": "",
+        "AIScript": "",
+        "RemixTitleGeneratorID": "REMIXTITLES_GenericSuomisaundi",
+        "BandBiographyText": "",
+        "GearList": {
+          "Hardware": ""
+        }
+      },
+      {
+        "BandMainGenre": "Psychedelic",
+        "BandFixedSubGenre": "True",
+        "PreferAliases": "False",
+        "VocalistOnlyFlag": "False",
+        "IsPlayerBand": "False",
+        "UseCustomNames": "False",
+        "Cash": "75085",
+        "BandSubGenre": "Full On",
+        "Name": "Tristan",
+        "BandStartYear": "2003",
+        "SoloProject": "0",
+        "Members": {
+          "Artist": {
+            "Gender": "male",
+            "Country": "Greece",
+            "City": "Athens",
+            "BirthYear": "1984",
+            "FirstName": "Harilaos",
+            "LastName": "Papadakis",
+            "Handle": "Harilaos",
+            "PrimaryRole": "DJ",
+            "MemberJoinYear": "2003",
+            "MemberWillLeaveBand": "0",
+            "SecondaryRole": "Producer",
+            "Turntables": "53",
+            "Playing": "17",
+            "StagePresence": "81",
+            "Mixing": "120",
+            "Composing": "46",
+            "Hardware": "71",
+            "Software": "89",
+            "Business": "88",
+            "Voice": "92",
+            "email": "harilaos@hotmail.com",
+            "FavouriteGenre": "Psychedelic / Goa Trance",
+            "MemberPhoto": ""
+          }
+        },
+        "SongNameGeneratorID": "",
+        "AIScript": "",
+        "Alt_Aliases": ""
+      },
+      {
+        "Name": "Club Kooma",
+        "Alt_Aliases": "",
+        "SoloProject": "1",
+        "Cash": "10000",
+        "IsPlayerBand": "False",
+        "VocalistOnlyFlag": "False",
+        "UseCustomNames": "False",
+        "BandStartYear": "2002",
+        "BandFixedSubGenre": "True",
+        "BandMainGenre": "Finnish Psytrance",
+        "PreferAliases": "False",
+        "Members": {
+          "Artist": {
+            "FirstName": "Jaakko",
+            "LastName": "Hannula",
+            "BirthYear": "1978",
+            "Handle": "Psyke-Jakke",
+            "Gender": "male",
+            "Country": "Finland",
+            "City": "Espoo",
+            "email": "jaakkohannula@gmail.com",
+            "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+            "PrimaryRole": "DJ",
+            "SecondaryRole": "Producer",
+            "Turntables": "100",
+            "Playing": "100",
+            "StagePresence": "93",
+            "Mixing": "94",
+            "Composing": "88",
+            "Hardware": "95",
+            "Software": "94",
+            "Business": "93",
+            "Voice": "93",
+            "MemberJoinYear": "2002",
+            "MemberWillLeaveBand": "0",
+            "MemberLeaveYear": "-1",
+            "MemberPhoto": "",
+            "ArtistBio": ""
+          }
+        },
+        "SongNameGeneratorID": "",
+        "AIScript": "",
+        "BandSubGenre": "Suomisaundi",
+        "BandBiographyText": "",
+        "GearList": {
+          "Hardware": ""
+        },
+        "RemixTitleGeneratorID": "REMIXTITLES_GenericSuomisaundi"
+      },
+      {
+        "Name": "Mega Meisseli",
+        "Alt_Aliases": "",
+        "SoloProject": "0",
+        "Cash": "50000",
+        "IsPlayerBand": "False",
+        "UseCustomNames": "False",
+        "BandStartYear": "2002",
+        "BandFixedSubGenre": "True",
+        "BandMainGenre": "Finnish Psytrance",
+        "BandSubGenre": "Suomisaundi",
+        "PreferAliases": "False",
+        "VocalistOnlyFlag": "False",
+        "Members": {
+          "Artist": {
+            "Gender": "female",
+            "Country": "Finland",
+            "City": "Vaasa",
+            "BirthYear": "1981",
+            "FirstName": "Ilona",
+            "LastName": "Rinnemaa",
+            "Handle": "Ilona",
+            "PrimaryRole": "DJ",
+            "MemberJoinYear": "2002",
+            "MemberWillLeaveBand": "0",
+            "SecondaryRole": "Producer",
+            "Turntables": "79",
+            "Playing": "17",
+            "StagePresence": "79",
+            "Mixing": "100",
+            "Composing": "100",
+            "Hardware": "78",
+            "Software": "96",
+            "Business": "90",
+            "Voice": "93",
+            "email": "ilona@hotmail.com",
+            "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+            "MemberPhoto": "FEMIMG060_256.jpg",
+            "MemberLeaveYear": "-1",
+            "ArtistBio": ""
+          }
+        },
+        "SongNameGeneratorID": "",
+        "AIScript": "",
+        "BandBiographyText": "",
+        "RemixTitleGeneratorID": "REMIXTITLES_GenericSuomisaundi",
+        "GearList": {
+          "Hardware": ""
+        }
+      },
+      {
+        "Name": "DJ Sanna V",
+        "Alt_Aliases": {
+          "Alias": [
+            {
+              "@diff_genre": "False",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@genreoverride": "",
+              "#text": "Väärä Niemi"
+            },
+            {
+              "@diff_genre": "False",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@genreoverride": "",
+              "#text": "Trancana"
+            },
+            {
+              "@diff_genre": "False",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@genreoverride": "",
+              "#text": "Scofield"
+            },
+            {
+              "@diff_genre": "False",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@genreoverride": "Psychedelic / Dark psy",
+              "@GroupMembers": "",
+              "#text": "Psyykelääke"
+            },
+            {
+              "@diff_genre": "False",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@genreoverride": "",
+              "#text": "Kallen Maksapasteija"
+            },
+            {
+              "@diff_genre": "False",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@genreoverride": "",
+              "#text": "Lusty Lurker"
+            },
+            {
+              "@diff_genre": "False",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@genreoverride": "",
+              "#text": "Kalsium Kopteri"
+            }
+          ]
+        },
+        "SoloProject": "0",
+        "Cash": "50000",
+        "IsPlayerBand": "False",
+        "UseCustomNames": "False",
+        "BandStartYear": "2001",
+        "BandFixedSubGenre": "True",
+        "BandMainGenre": "Finnish Psytrance",
+        "BandSubGenre": "Suomisaundi",
+        "PreferAliases": "False",
+        "VocalistOnlyFlag": "False",
+        "Members": {
+          "Artist": {
+            "Gender": "female",
+            "Country": "Finland",
+            "City": "Hanko",
+            "BirthYear": "1984",
+            "FirstName": "Sanna",
+            "LastName": "Vääräniemi",
+            "Handle": "Sanna",
+            "PrimaryRole": "DJ",
+            "MemberJoinYear": "2001",
+            "MemberWillLeaveBand": "0",
+            "SecondaryRole": "Producer",
+            "Turntables": "100",
+            "Playing": "90",
+            "StagePresence": "94",
+            "Mixing": "100",
+            "Composing": "36",
+            "Hardware": "99",
+            "Software": "73",
+            "Business": "90",
+            "Voice": "90",
+            "email": "kirsi@hotmail.com",
+            "MemberPhoto": "FEMIMG049_256.jpg",
+            "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+            "MemberLeaveYear": "-1",
+            "ArtistBio": ""
+          }
+        },
+        "SongNameGeneratorID": "",
+        "AIScript": "",
+        "BandBiographyText": "",
+        "GearList": {
+          "Hardware": ""
+        },
+        "RemixTitleGeneratorID": "REMIXTITLES_GenericSuomisaundi"
+      },
+      {
+        "Name": "Haulikkomies",
+        "Alt_Aliases": "",
+        "SoloProject": "0",
+        "Cash": "50000",
+        "IsPlayerBand": "False",
+        "UseCustomNames": "False",
+        "BandStartYear": "1999",
+        "BandFixedSubGenre": "True",
+        "BandMainGenre": "Finnish Psytrance",
+        "BandSubGenre": "Suomisaundi",
+        "PreferAliases": "False",
+        "VocalistOnlyFlag": "False",
+        "Members": {
+          "Artist": {
+            "Gender": "male",
+            "Country": "Finland",
+            "City": "Kotka",
+            "BirthYear": "1976",
+            "FirstName": "Petri",
+            "LastName": "Aulis",
+            "Handle": "Petri",
+            "PrimaryRole": "DJ",
+            "MemberJoinYear": "1999",
+            "MemberWillLeaveBand": "0",
+            "SecondaryRole": "Producer",
+            "Turntables": "28",
+            "Playing": "48",
+            "StagePresence": "92",
+            "Mixing": "149",
+            "Composing": "67",
+            "Hardware": "83",
+            "Software": "71",
+            "Business": "94",
+            "Voice": "96",
+            "email": "petri@hotmail.com",
+            "MemberPhoto": "",
+            "ArtistBio": "",
+            "FavouriteGenre": "Finnish Psytrance / Suomisaundi"
+          }
+        },
+        "SongNameGeneratorID": "",
+        "AIScript": "",
+        "BandBiographyText": "",
+        "GearList": {
+          "Hardware": ""
+        },
+        "RemixTitleGeneratorID": "REMIXTITLES_GenericSuomisaundi"
+      },
+      {
+        "Name": "Erkko Porkkana",
+        "Alt_Aliases": {
+          "Alias": [
+            {
+              "@diff_genre": "False",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@genreoverride": "",
+              "#text": "Super Kopter"
+            },
+            {
+              "@diff_genre": "False",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@genreoverride": "",
+              "#text": "Party Rat"
+            },
+            {
+              "@diff_genre": "False",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@genreoverride": "",
+              "#text": "Eduskunnan Manne"
+            },
+            {
+              "@diff_genre": "False",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@genreoverride": "",
+              "#text": "Lindström's Biffe"
+            }
+          ]
+        },
+        "SoloProject": "0",
+        "Cash": "50000",
+        "IsPlayerBand": "False",
+        "UseCustomNames": "False",
+        "BandStartYear": "1999",
+        "BandFixedSubGenre": "True",
+        "BandMainGenre": "Finnish Psytrance",
+        "BandSubGenre": "Suomisaundi",
+        "PreferAliases": "False",
+        "VocalistOnlyFlag": "False",
+        "Members": {
+          "Artist": {
+            "Gender": "male",
+            "Country": "Finland",
+            "City": "Nurmijärvi",
+            "BirthYear": "1983",
+            "FirstName": "Aleksanteri",
+            "LastName": "Puurunen",
+            "Handle": "Aleksanteri",
+            "PrimaryRole": "DJ",
+            "MemberJoinYear": "1999",
+            "MemberWillLeaveBand": "0",
+            "SecondaryRole": "Producer",
+            "Turntables": "55",
+            "Playing": "41",
+            "StagePresence": "86",
+            "Mixing": "100",
+            "Composing": "73",
+            "Hardware": "93",
+            "Software": "71",
+            "Business": "82",
+            "Voice": "90",
+            "email": "aleksanteri@hotmail.com",
+            "MemberPhoto": "MALEIMG_003.jpg",
+            "ArtistBio": "",
+            "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+            "MemberLeaveYear": "-1"
+          }
+        },
+        "SongNameGeneratorID": "",
+        "AIScript": "",
+        "BandBiographyText": "",
+        "GearList": {
+          "Hardware": ""
+        },
+        "RemixTitleGeneratorID": "REMIXTITLES_GenericSuomisaundi"
+      },
+      {
+        "Name": "DJ Mortti",
+        "Alt_Aliases": "",
+        "SoloProject": "0",
+        "Cash": "50000",
+        "IsPlayerBand": "False",
+        "UseCustomNames": "False",
+        "BandStartYear": "2001",
+        "BandFixedSubGenre": "True",
+        "BandMainGenre": "Finnish Psytrance",
+        "BandSubGenre": "Suomisaundi",
+        "PreferAliases": "False",
+        "VocalistOnlyFlag": "False",
+        "Members": {
+          "Artist": {
+            "Gender": "female",
+            "Country": "Finland",
+            "City": "Helsinki",
+            "BirthYear": "1981",
+            "FirstName": "Elisa",
+            "LastName": "Hannula",
+            "Handle": "Elisa",
+            "PrimaryRole": "DJ",
+            "MemberJoinYear": "2001",
+            "MemberWillLeaveBand": "0",
+            "SecondaryRole": "Producer",
+            "Turntables": "26",
+            "Playing": "81",
+            "StagePresence": "75",
+            "Mixing": "122",
+            "Composing": "21",
+            "Hardware": "90",
+            "Software": "73",
+            "Business": "82",
+            "Voice": "91",
+            "email": "elisa@hotmail.com",
+            "MemberPhoto": "",
+            "FavouriteGenre": "Finnish Psytrance / Suomisaundi"
+          }
+        },
+        "SongNameGeneratorID": "",
+        "AIScript": "",
+        "RemixTitleGeneratorID": "REMIXTITLES_GenericSuomisaundi"
+      },
+      {
+        "Name": "Venttikeila",
+        "Alt_Aliases": "",
+        "SoloProject": "0",
+        "Cash": "50000",
+        "IsPlayerBand": "False",
+        "UseCustomNames": "False",
+        "BandStartYear": "2001",
+        "BandFixedSubGenre": "True",
+        "BandMainGenre": "Finnish Psytrance",
+        "BandSubGenre": "Suomisaundi",
+        "PreferAliases": "False",
+        "VocalistOnlyFlag": "False",
+        "Members": {
+          "Artist": {
+            "Gender": "female",
+            "Country": "Finland",
+            "City": "Toijala",
+            "BirthYear": "1979",
+            "FirstName": "Essi",
+            "LastName": "Vanpera",
+            "Handle": "Essi",
+            "PrimaryRole": "DJ",
+            "MemberJoinYear": "2001",
+            "MemberWillLeaveBand": "0",
+            "SecondaryRole": "Producer",
+            "Turntables": "96",
+            "Playing": "97",
+            "StagePresence": "92",
+            "Mixing": "100",
+            "Composing": "100",
+            "Hardware": "89",
+            "Software": "72",
+            "Business": "95",
+            "Voice": "96",
+            "email": "essi@hotmail.com",
+            "MemberPhoto": "FEMIMG043_256.jpg",
+            "ArtistBio": "",
+            "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+            "MemberLeaveYear": "-1"
+          }
+        },
+        "SongNameGeneratorID": "",
+        "AIScript": "",
+        "BandBiographyText": "",
+        "GearList": {
+          "Hardware": ""
+        },
+        "RemixTitleGeneratorID": "REMIXTITLES_GenericSuomisaundi"
+      },
+      {
+        "Name": "Lemuava Mummo",
+        "Alt_Aliases": "",
+        "SoloProject": "0",
+        "Cash": "50000",
+        "IsPlayerBand": "False",
+        "UseCustomNames": "False",
+        "BandStartYear": "2001",
+        "BandFixedSubGenre": "True",
+        "BandMainGenre": "Finnish Psytrance",
+        "BandSubGenre": "Suomisaundi",
+        "PreferAliases": "False",
+        "VocalistOnlyFlag": "False",
+        "Members": {
+          "Artist": {
+            "Gender": "male",
+            "Country": "Finland",
+            "City": "Kouvola",
+            "BirthYear": "1984",
+            "FirstName": "Jukka",
+            "LastName": "Nordgren",
+            "Handle": "Jukka",
+            "PrimaryRole": "DJ",
+            "MemberJoinYear": "2001",
+            "MemberWillLeaveBand": "0",
+            "SecondaryRole": "Producer",
+            "Turntables": "67",
+            "Playing": "70",
+            "StagePresence": "86",
+            "Mixing": "132",
+            "Composing": "24",
+            "Hardware": "77",
+            "Software": "78",
+            "Business": "89",
+            "Voice": "91",
+            "email": "jukka@hotmail.com",
+            "MemberPhoto": "",
+            "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+            "ArtistBio": ""
+          }
+        },
+        "SongNameGeneratorID": "",
+        "AIScript": "",
+        "BandBiographyText": "",
+        "RemixTitleGeneratorID": "REMIXTITLES_GenericSuomisaundi",
+        "GearList": {
+          "Hardware": ""
+        }
+      },
+      {
+        "Name": "Spugedelik Science",
+        "Alt_Aliases": "",
+        "SoloProject": "0",
+        "Cash": "50000",
+        "IsPlayerBand": "False",
+        "UseCustomNames": "False",
+        "BandStartYear": "2001",
+        "BandFixedSubGenre": "True",
+        "BandMainGenre": "Finnish Psytrance",
+        "BandSubGenre": "Suomisaundi",
+        "PreferAliases": "False",
+        "VocalistOnlyFlag": "False",
+        "Members": {
+          "Artist": {
+            "Gender": "male",
+            "Country": "Finland",
+            "City": "Mikkeli",
+            "BirthYear": "1982",
+            "FirstName": "Riku",
+            "LastName": "Salmi",
+            "Handle": "Riku",
+            "PrimaryRole": "DJ",
+            "MemberJoinYear": "2001",
+            "MemberWillLeaveBand": "0",
+            "SecondaryRole": "Producer",
+            "Turntables": "100",
+            "Playing": "100",
+            "StagePresence": "74",
+            "Mixing": "100",
+            "Composing": "93",
+            "Hardware": "73",
+            "Software": "83",
+            "Business": "89",
+            "Voice": "94",
+            "email": "riku@hotmail.com",
+            "MemberPhoto": "MALEIMG_010.jpg",
+            "ArtistBio": "",
+            "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+            "MemberLeaveYear": "-1"
+          }
+        },
+        "SongNameGeneratorID": "",
+        "AIScript": "",
+        "BandBiographyText": "",
+        "GearList": {
+          "Hardware": ""
+        },
+        "RemixTitleGeneratorID": "REMIXTITLES_GenericSuomisaundi"
+      },
+      {
+        "Name": "Virta-Avain",
+        "Alt_Aliases": "",
+        "SoloProject": "0",
+        "Cash": "50000",
+        "IsPlayerBand": "False",
+        "UseCustomNames": "False",
+        "BandStartYear": "2002",
+        "BandFixedSubGenre": "True",
+        "BandMainGenre": "Finnish Psytrance",
+        "BandSubGenre": "Suomisaundi",
+        "PreferAliases": "False",
+        "VocalistOnlyFlag": "False",
+        "Members": {
+          "Artist": {
+            "Gender": "female",
+            "Country": "Finland",
+            "City": "Espoo",
+            "BirthYear": "1977",
+            "FirstName": "Marianne",
+            "LastName": "Niskakangas",
+            "Handle": "Marianne",
+            "PrimaryRole": "DJ",
+            "MemberJoinYear": "2002",
+            "MemberWillLeaveBand": "0",
+            "SecondaryRole": "Producer",
+            "Turntables": "75",
+            "Playing": "75",
+            "StagePresence": "98",
+            "Mixing": "100",
+            "Composing": "46",
+            "Hardware": "98",
+            "Software": "89",
+            "Business": "99",
+            "Voice": "97",
+            "email": "marianne@hotmail.com",
+            "MemberPhoto": "FEMIMG051_256.jpg",
+            "ArtistBio": "",
+            "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+            "MemberLeaveYear": "-1"
+          }
+        },
+        "SongNameGeneratorID": "",
+        "AIScript": "",
+        "BandBiographyText": "",
+        "GearList": {
+          "Hardware": ""
+        },
+        "RemixTitleGeneratorID": "REMIXTITLES_GenericSuomisaundi"
+      },
+      {
+        "Name": "KolmioSilmäKulmio",
+        "Alt_Aliases": "",
+        "SoloProject": "0",
+        "Cash": "50000",
+        "IsPlayerBand": "False",
+        "UseCustomNames": "False",
+        "BandStartYear": "2001",
+        "BandFixedSubGenre": "True",
+        "BandMainGenre": "Finnish Psytrance",
+        "BandSubGenre": "Suomisaundi",
+        "PreferAliases": "False",
+        "VocalistOnlyFlag": "False",
+        "Members": {
+          "Artist": {
+            "Gender": "female",
+            "Country": "Finland",
+            "City": "Helsinki",
+            "BirthYear": "1985",
+            "FirstName": "Jonna",
+            "LastName": "Parviainen",
+            "Handle": "Jonna",
+            "PrimaryRole": "DJ",
+            "MemberJoinYear": "2001",
+            "MemberWillLeaveBand": "0",
+            "SecondaryRole": "Producer",
+            "Turntables": "98",
+            "Playing": "96",
+            "StagePresence": "86",
+            "Mixing": "100",
+            "Composing": "53",
+            "Hardware": "87",
+            "Software": "75",
+            "Business": "99",
+            "Voice": "93",
+            "email": "taru@hotmail.com",
+            "MemberPhoto": "FEMIMG045_256.jpg",
+            "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+            "MemberLeaveYear": "-1",
+            "ArtistBio": ""
+          }
+        },
+        "SongNameGeneratorID": "",
+        "AIScript": "",
+        "BandBiographyText": "",
+        "GearList": {
+          "Hardware": ""
+        },
+        "RemixTitleGeneratorID": "REMIXTITLES_GenericSuomisaundi"
+      },
+      {
+        "Name": "Kalmis",
+        "Alt_Aliases": {
+          "Alias": [
+            {
+              "@diff_genre": "False",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@genreoverride": "",
+              "#text": "Miss Kalmio"
+            },
+            {
+              "@diff_genre": "False",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@genreoverride": "",
+              "#text": "Vera The Vampire"
+            },
+            {
+              "@diff_genre": "False",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@genreoverride": "",
+              "#text": "DJ Mäkitie"
+            },
+            {
+              "@diff_genre": "False",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@genreoverride": "",
+              "#text": "First Hand On Deck"
+            },
+            {
+              "@diff_genre": "False",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@genreoverride": "",
+              "#text": "Malenkij Marsipaan"
+            }
+          ]
+        },
+        "SoloProject": "0",
+        "Cash": "50000",
+        "IsPlayerBand": "False",
+        "UseCustomNames": "False",
+        "BandStartYear": "2001",
+        "BandFixedSubGenre": "True",
+        "BandMainGenre": "Finnish Psytrance",
+        "BandSubGenre": "Suomisaundi",
+        "PreferAliases": "True",
+        "VocalistOnlyFlag": "False",
+        "Members": {
+          "Artist": {
+            "Gender": "female",
+            "Country": "Finland",
+            "City": "Lappeenranta",
+            "BirthYear": "1978",
+            "FirstName": "Vera",
+            "LastName": "Mäkitie",
+            "Handle": "Vera",
+            "PrimaryRole": "DJ",
+            "MemberJoinYear": "2001",
+            "MemberWillLeaveBand": "0",
+            "SecondaryRole": "Producer",
+            "Turntables": "53",
+            "Playing": "20",
+            "StagePresence": "80",
+            "Mixing": "100",
+            "Composing": "70",
+            "Hardware": "89",
+            "Software": "93",
+            "Business": "96",
+            "Voice": "99",
+            "email": "vera@hotmail.com",
+            "MemberPhoto": "FEMIMG068_256.jpg",
+            "ArtistBio": "",
+            "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+            "MemberLeaveYear": "-1"
+          }
+        },
+        "SongNameGeneratorID": "",
+        "AIScript": "",
+        "BandBiographyText": "",
+        "GearList": {
+          "Hardware": ""
+        },
+        "RemixTitleGeneratorID": "REMIXTITLES_GenericSuomisaundi"
+      },
+      {
+        "Name": "Calincca",
+        "Alt_Aliases": "",
+        "SoloProject": "0",
+        "Cash": "50000",
+        "IsPlayerBand": "False",
+        "UseCustomNames": "False",
+        "BandStartYear": "2001",
+        "BandFixedSubGenre": "True",
+        "BandMainGenre": "Finnish Psytrance",
+        "BandSubGenre": "Suomisaundi",
+        "PreferAliases": "False",
+        "VocalistOnlyFlag": "False",
+        "Members": {
+          "Artist": {
+            "Gender": "female",
+            "Country": "Finland",
+            "City": "Hyvinkää",
+            "BirthYear": "1981",
+            "FirstName": "Elina",
+            "LastName": "Kauranen",
+            "Handle": "Elina",
+            "PrimaryRole": "DJ",
+            "MemberJoinYear": "2001",
+            "MemberWillLeaveBand": "0",
+            "SecondaryRole": "Producer",
+            "Turntables": "51",
+            "Playing": "72",
+            "StagePresence": "85",
+            "Mixing": "100",
+            "Composing": "77",
+            "Hardware": "96",
+            "Software": "96",
+            "Business": "84",
+            "Voice": "91",
+            "email": "elina@hotmail.com",
+            "MemberPhoto": "FEMIMG056_256.jpg",
+            "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+            "MemberLeaveYear": "-1",
+            "ArtistBio": ""
+          }
+        },
+        "SongNameGeneratorID": "",
+        "AIScript": "",
+        "BandBiographyText": "",
+        "GearList": {
+          "Hardware": ""
+        },
+        "RemixTitleGeneratorID": "REMIXTITLES_GenericSuomisaundi"
+      },
+      {
+        "Name": "Pudasjärven Painajainen",
+        "Alt_Aliases": "",
+        "SoloProject": "0",
+        "Cash": "50000",
+        "IsPlayerBand": "False",
+        "UseCustomNames": "False",
+        "BandStartYear": "1999",
+        "BandFixedSubGenre": "True",
+        "BandMainGenre": "Finnish Psytrance",
+        "BandSubGenre": "Suomisaundi",
+        "PreferAliases": "False",
+        "VocalistOnlyFlag": "False",
+        "Members": {
+          "Artist": {
+            "Gender": "male",
+            "Country": "Finland",
+            "City": "Oulu",
+            "BirthYear": "1980",
+            "FirstName": "Otto",
+            "LastName": "Lansivuoni",
+            "Handle": "Otto",
+            "PrimaryRole": "DJ",
+            "MemberJoinYear": "1999",
+            "MemberWillLeaveBand": "0",
+            "SecondaryRole": "Producer",
+            "Turntables": "80",
+            "Playing": "72",
+            "StagePresence": "86",
+            "Mixing": "90",
+            "Composing": "31",
+            "Hardware": "95",
+            "Software": "81",
+            "Business": "86",
+            "Voice": "99",
+            "email": "otto@hotmail.com",
+            "MemberPhoto": "",
+            "ArtistBio": "",
+            "FavouriteGenre": "Finnish Psytrance / Suomisaundi"
+          }
+        },
+        "SongNameGeneratorID": "",
+        "AIScript": "",
+        "BandBiographyText": "",
+        "RemixTitleGeneratorID": "REMIXTITLES_GenericSuomisaundi"
+      },
+      {
+        "Name": "Sir Manne Reivilä",
+        "Alt_Aliases": "",
+        "SoloProject": "0",
+        "Cash": "50000",
+        "IsPlayerBand": "False",
+        "UseCustomNames": "False",
+        "BandStartYear": "2000",
+        "BandFixedSubGenre": "True",
+        "BandMainGenre": "Finnish Psytrance",
+        "BandSubGenre": "Suomisaundi",
+        "PreferAliases": "False",
+        "VocalistOnlyFlag": "False",
+        "Members": {
+          "Artist": {
+            "FirstName": "Markus",
+            "LastName": "Reivilä",
+            "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+            "BirthYear": "1971",
+            "MemberJoinYear": "2000",
+            "Gender": "male",
+            "Handle": "Markus",
+            "PrimaryRole": "DJ",
+            "SecondaryRole": "Producer",
+            "MemberWillLeaveBand": "0",
+            "BandLeader": "0",
+            "Country": "Finland",
+            "City": "Espoo",
+            "Turntables": "93",
+            "Playing": "94",
+            "StagePresence": "99",
+            "Mixing": "99",
+            "Composing": "93",
+            "Hardware": "96",
+            "Software": "92",
+            "Business": "91",
+            "Voice": "97",
+            "MemberPhoto": "MALEIMG_009.jpg",
+            "ArtistBio": "",
+            "email": "markusreivilä@gmail.com",
+            "MemberLeaveYear": "-1"
+          }
+        },
+        "SongNameGeneratorID": "",
+        "AIScript": "",
+        "BandBiographyText": "",
+        "GearList": {
+          "Hardware": ""
+        },
+        "RemixTitleGeneratorID": "REMIXTITLES_GenericSuomisaundi"
+      },
+      {
+        "Name": "Tero Nuppi ja Esa Nahka",
+        "Alt_Aliases": "",
+        "SoloProject": "0",
+        "Cash": "50000",
+        "IsPlayerBand": "False",
+        "UseCustomNames": "False",
+        "BandStartYear": "2002",
+        "BandFixedSubGenre": "True",
+        "BandMainGenre": "Finnish Psytrance",
+        "BandSubGenre": "Suomisaundi",
+        "PreferAliases": "False",
+        "VocalistOnlyFlag": "False",
+        "Members": {
+          "Artist": [
+            {
+              "FirstName": "Tero",
+              "LastName": "Liikanen",
+              "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+              "BirthYear": "1982",
+              "MemberJoinYear": "2002",
+              "Gender": "male",
+              "Handle": "Tero",
+              "PrimaryRole": "DJ",
+              "SecondaryRole": "Producer",
+              "MemberWillLeaveBand": "0",
+              "BandLeader": "0",
+              "Country": "Finland",
+              "City": "Espoo",
+              "Turntables": "90",
+              "Playing": "97",
+              "StagePresence": "93",
+              "Mixing": "99",
+              "Composing": "96",
+              "Hardware": "92",
+              "Software": "96",
+              "Business": "94",
+              "Voice": "96",
+              "MemberPhoto": "MALEIMG_012.jpg",
+              "ArtistBio": "",
+              "email": "teroliikanen@gmail.com",
+              "MemberLeaveYear": "-1"
+            },
+            {
+              "FirstName": "Esa",
+              "LastName": "Lahti",
+              "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+              "BirthYear": "1977",
+              "MemberJoinYear": "2002",
+              "Gender": "male",
+              "Handle": "Esa",
+              "PrimaryRole": "DJ",
+              "SecondaryRole": "Producer",
+              "MemberWillLeaveBand": "0",
+              "BandLeader": "0",
+              "Country": "Finland",
+              "City": "Espoo",
+              "Turntables": "90",
+              "Playing": "90",
+              "StagePresence": "98",
+              "Mixing": "92",
+              "Composing": "95",
+              "Hardware": "90",
+              "Software": "97",
+              "Business": "97",
+              "Voice": "90",
+              "MemberPhoto": "MALEIMG_002.jpg",
+              "ArtistBio": "",
+              "email": "esalahti@gmail.com",
+              "MemberLeaveYear": "-1"
+            }
+          ]
+        },
+        "SongNameGeneratorID": "",
+        "AIScript": "",
+        "BandBiographyText": "",
+        "GearList": {
+          "Hardware": ""
+        },
+        "RemixTitleGeneratorID": "REMIXTITLES_GenericSuomisaundi"
+      },
+      {
+        "Name": "Mirella",
+        "Alt_Aliases": {
+          "Alias": [
+            {
+              "@diff_genre": "False",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@genreoverride": "",
+              "#text": "Mirakle"
+            },
+            {
+              "@diff_genre": "False",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@genreoverride": "",
+              "#text": "Kettutyttö"
+            },
+            {
+              "@diff_genre": "False",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@genreoverride": "",
+              "#text": "The Ultimate Pissis"
+            },
+            {
+              "@diff_genre": "False",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@genreoverride": "",
+              "#text": "Sweet Teen Sex"
+            },
+            {
+              "@diff_genre": "False",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@genreoverride": "",
+              "#text": "Horrible Horatsu"
+            }
+          ]
+        },
+        "SoloProject": "0",
+        "Cash": "50000",
+        "IsPlayerBand": "False",
+        "UseCustomNames": "False",
+        "BandStartYear": "2002",
+        "BandFixedSubGenre": "True",
+        "BandMainGenre": "Finnish Psytrance",
+        "BandSubGenre": "Suomisaundi",
+        "PreferAliases": "False",
+        "VocalistOnlyFlag": "False",
+        "Members": {
+          "Artist": {
+            "FirstName": "Mira",
+            "LastName": "Koskela",
+            "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+            "BirthYear": "1981",
+            "MemberJoinYear": "2002",
+            "Gender": "female",
+            "Handle": "Mira",
+            "PrimaryRole": "DJ",
+            "SecondaryRole": "Producer",
+            "MemberWillLeaveBand": "0",
+            "BandLeader": "0",
+            "Country": "Finland",
+            "City": "Tuusula",
+            "Turntables": "93",
+            "Playing": "94",
+            "StagePresence": "97",
+            "Mixing": "99",
+            "Composing": "93",
+            "Hardware": "90",
+            "Software": "92",
+            "Business": "92",
+            "Voice": "95",
+            "email": "mirakoskela@gmail.com",
+            "MemberPhoto": "FEMIMG076_256.jpg",
+            "MemberLeaveYear": "-1",
+            "ArtistBio": ""
+          }
+        },
+        "RemixTitleGeneratorID": "REMIXTITLES_GenericSuomisaundi",
+        "SongNameGeneratorID": "",
+        "AIScript": "",
+        "BandBiographyText": "",
+        "GearList": {
+          "Hardware": ""
+        }
+      },
+      {
+        "Name": "Schmoozer",
+        "Alt_Aliases": {
+          "Alias": [
+            {
+              "@diff_genre": "False",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@genreoverride": "",
+              "#text": "Virtasen Jenni"
+            },
+            {
+              "@diff_genre": "False",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@genreoverride": "",
+              "#text": "Amazing Hooters"
+            },
+            {
+              "@diff_genre": "False",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@genreoverride": "",
+              "#text": "Bongo Bongo"
+            },
+            {
+              "@diff_genre": "False",
+              "@AliasIsGroup": "False",
+              "@HideMembersInTitle": "False",
+              "@genreoverride": "",
+              "#text": "Pani Sinko"
+            }
+          ]
+        },
+        "SoloProject": "0",
+        "Cash": "50000",
+        "IsPlayerBand": "False",
+        "UseCustomNames": "False",
+        "BandStartYear": "2002",
+        "BandFixedSubGenre": "True",
+        "BandMainGenre": "Finnish Psytrance",
+        "BandSubGenre": "Suomisaundi",
+        "PreferAliases": "False",
+        "VocalistOnlyFlag": "False",
+        "Members": {
+          "Artist": {
+            "FirstName": "Jenni",
+            "LastName": "Virtanen",
+            "FavouriteGenre": "Finnish Psytrance / Suomisaundi",
+            "BirthYear": "1979",
+            "MemberJoinYear": "2002",
+            "Gender": "female",
+            "Handle": "Jenni",
+            "PrimaryRole": "DJ",
+            "SecondaryRole": "Producer",
+            "MemberWillLeaveBand": "0",
+            "BandLeader": "0",
+            "Country": "Finland",
+            "City": "Tuusula",
+            "Turntables": "98",
+            "Playing": "97",
+            "StagePresence": "93",
+            "Mixing": "95",
+            "Composing": "91",
+            "Hardware": "98",
+            "Software": "90",
+            "Business": "95",
+            "Voice": "90",
+            "MemberPhoto": "HotChick1.jpg",
+            "email": "jennivirtanen@gmail.com",
+            "ArtistBio": "",
+            "MemberLeaveYear": "-1"
+          }
+        },
+        "RemixTitleGeneratorID": "REMIXTITLES_GenericSuomisaundi",
+        "SongNameGeneratorID": "",
+        "AIScript": "",
+        "BandBiographyText": "",
+        "GearList": {
+          "Hardware": ""
+        }
+      }
+    ]
+  }
+}

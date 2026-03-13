@@ -1,0 +1,3472 @@
+{
+  "CompilationNames": {
+    "CompNameGroup": [
+      {
+        "@genre": "Trance / Progressive Trance",
+        "LabelNamePool": [
+          {
+            "@reclabel": "AVA Recordings",
+            "Compilation": [
+              {
+                "@vol_format": "%year% vol %number%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Progressive Nation"
+              },
+              {
+                "@vol_format": "%year% Chapter %wordnum%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "AVA Recordings Sampler"
+              }
+            ]
+          },
+          {
+            "@reclabel": "AVA Blue"
+          },
+          {
+            "@reclabel": "AVA Digital"
+          },
+          {
+            "@reclabel": "Armind"
+          },
+          {
+            "@reclabel": "Armind Limited"
+          },
+          {
+            "@reclabel": "Captivating Sounds"
+          },
+          {
+            "@reclabel": "Coldharbour Recordings"
+          },
+          {
+            "@reclabel": "Coldharbour Recordings Red"
+          },
+          {
+            "@reclabel": "Cyber Records"
+          },
+          {
+            "@reclabel": "Comx"
+          },
+          {
+            "@reclabel": "E=MC2"
+          },
+          {
+            "@reclabel": "Einhorn"
+          },
+          {
+            "@reclabel": "Different Pieces"
+          },
+          {
+            "@reclabel": "Electronic Elements"
+          },
+          {
+            "@reclabel": "Morrison Recordings"
+          },
+          {
+            "@reclabel": "Pilot6 Recordings"
+          },
+          {
+            "@reclabel": "Re*Brand"
+          },
+          {
+            "@reclabel": "S107 Recordings"
+          },
+          {
+            "@reclabel": "Anjunadeep"
+          },
+          {
+            "@reclabel": "Airtight"
+          },
+          {
+            "@reclabel": "Sedna Recordings"
+          },
+          {
+            "@reclabel": "Insatiable records"
+          },
+          {
+            "@reclabel": "Tirade Records"
+          },
+          {
+            "@reclabel": "No Future"
+          },
+          {
+            "@reclabel": "Precinct Recordings"
+          },
+          {
+            "@reclabel": "Prolekult"
+          },
+          {
+            "@reclabel": "Top Banana Recordings"
+          },
+          {
+            "@reclabel": "Monster Deep"
+          },
+          {
+            "@reclabel": "Aropa Records"
+          },
+          {
+            "@reclabel": "Bandung"
+          },
+          {
+            "@reclabel": "Club Elite"
+          },
+          {
+            "@reclabel": "Bonzai Trance Progressive UK"
+          },
+          {
+            "@reclabel": "XTC UK"
+          },
+          {
+            "@reclabel": "Unearthed Subliminal"
+          },
+          {
+            "@reclabel": "Intuition Deep"
+          }
+        ]
+      },
+      {
+        "@genre": "Trance / Melodic Trance",
+        "LabelNamePool": [
+          {
+            "@reclabel": "Armada Music",
+            "Compilation": {
+              "@vol_format": "Vol %number%",
+              "@cover_image": "",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "Armada Tunes"
+            }
+          },
+          {
+            "@reclabel": "Anjunabeats",
+            "Compilation": [
+              {
+                "@vol_format": "Volume %numword%",
+                "@cover_image": "",
+                "@labelsamplerflag": "True",
+                "@oneshotcomp": "False",
+                "@minimum_tracks": "8",
+                "@maximum_tracks": "9",
+                "@allowexclusives": "True",
+                "@max_exclusives": "4",
+                "@cover_filepattern": "",
+                "#text": "Anjunabeats Selections"
+              },
+              {
+                "@vol_format": "Volume %numword%",
+                "@cover_image": "",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "True",
+                "@max_exclusives": "5",
+                "@cover_filepattern": "",
+                "#text": "Trance Around The World"
+              },
+              {
+                "@vol_format": "Part %numword%",
+                "@cover_image": "",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@minimum_tracks": "5",
+                "@maximum_tracks": "9",
+                "@cover_filepattern": "",
+                "@allowexclusives": "True",
+                "@max_exclusives": "4",
+                "#text": "Global Trance Nation"
+              }
+            ]
+          },
+          {
+            "@reclabel": "euphonic",
+            "Compilation": {
+              "@vol_format": "%lzeronumber%",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "@cover_image": "",
+              "#text": "euphonic traxx"
+            }
+          },
+          {
+            "@reclabel": "High Contrast Recordings",
+            "Compilation": {
+              "@vol_format": "Chapter %number%",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "@cover_image": "",
+              "#text": "High Contrast Trance"
+            }
+          },
+          {
+            "@reclabel": "Euphoric Visions",
+            "Compilation": [
+              {
+                "@vol_format": "- The %numord% Chapter",
+                "@cover_image": "",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Vision Of Trance"
+              },
+              {
+                "@vol_format": "%number%/%year%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Trance Nation"
+              }
+            ]
+          },
+          {
+            "@reclabel": "Ligaya Recordings",
+            "Compilation": {
+              "@vol_format": "Part %numword%",
+              "@cover_image": "",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "Trance From Ligaya"
+            }
+          },
+          {
+            "@reclabel": "Nebula Records",
+            "Compilation": {
+              "@vol_format": "%number%",
+              "@cover_image": "",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "Nebula Trance Selections"
+            }
+          },
+          {
+            "@reclabel": "Daif Records",
+            "Compilation": {
+              "@vol_format": "%year% Volume %number%",
+              "@cover_image": "",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "Daif Collective Series"
+            }
+          },
+          {
+            "@reclabel": "Black Hole Recordings",
+            "Compilation": {
+              "@vol_format": "volume %number%",
+              "@cover_image": "",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "Black Hole Trance"
+            }
+          },
+          {
+            "@reclabel": "Trance Base Records",
+            "Compilation": {
+              "@vol_format": "Vol %number%",
+              "@cover_image": "",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "Trance Bass Collection"
+            }
+          },
+          {
+            "@reclabel": "Monster Tunes",
+            "Compilation": {
+              "@vol_format": "Volume %number%",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "Monster Collection"
+            }
+          },
+          {
+            "@reclabel": "Club Tools",
+            "Compilation": [
+              {
+                "@vol_format": "%number%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Ultimate Club HIts"
+              },
+              {
+                "@vol_format": "vol %number%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Trance For The Masses"
+              },
+              {
+                "@vol_format": "vol %number%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Trance Hit Zone"
+              }
+            ]
+          },
+          {
+            "@reclabel": "Flux Delux",
+            "Compilation": {
+              "@vol_format": "vol %number%",
+              "@cover_image": "",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "Tranceflux"
+            }
+          },
+          {
+            "@reclabel": "Captured Music",
+            "Compilation": {
+              "@vol_format": "Vol %number%",
+              "@cover_image": "",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "Captured Music Trance Collection"
+            }
+          },
+          {
+            "@reclabel": "Blue Trance Records",
+            "Compilation": {
+              "@vol_format": "Volume %number%",
+              "@cover_image": "",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "The Blue Trance Compilation"
+            }
+          },
+          {
+            "@reclabel": "Emotive Sounds",
+            "Compilation": {
+              "@vol_format": "vol %number%",
+              "@cover_filepattern": "",
+              "@cover_image": "",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "Emotive Sampler"
+            }
+          },
+          {
+            "@reclabel": "Perceptive Recordings"
+          },
+          {
+            "@reclabel": "A State Of Trance"
+          },
+          {
+            "@reclabel": "Armada Digital"
+          },
+          {
+            "@reclabel": "FSOE Recordings"
+          },
+          {
+            "@reclabel": "Magic Island Records"
+          },
+          {
+            "@reclabel": "Soundpiercing"
+          },
+          {
+            "@reclabel": "State Recordings"
+          },
+          {
+            "@reclabel": "AnjunaDigital"
+          },
+          {
+            "@reclabel": "In Trance We Trust"
+          },
+          {
+            "@reclabel": "Appia Music"
+          },
+          {
+            "@reclabel": "Avanti"
+          },
+          {
+            "@reclabel": "Black Hole Recordings Download Only"
+          },
+          {
+            "@reclabel": "Black Hole UK"
+          },
+          {
+            "@reclabel": "Captured Digital"
+          },
+          {
+            "@reclabel": "Emotive Vibes"
+          },
+          {
+            "@reclabel": "Lost Language"
+          },
+          {
+            "@reclabel": "Solaris Recordings"
+          },
+          {
+            "@reclabel": "Crashing Waves"
+          },
+          {
+            "@reclabel": "Eternity Recordings"
+          },
+          {
+            "@reclabel": "Monster Classics"
+          },
+          {
+            "@reclabel": "Monster Digital"
+          },
+          {
+            "@reclabel": "Monster Force"
+          },
+          {
+            "@reclabel": "Monster Limited"
+          },
+          {
+            "@reclabel": "Monster Pure"
+          },
+          {
+            "@reclabel": "Monster Sampler Series"
+          },
+          {
+            "@reclabel": "Mondo Records"
+          },
+          {
+            "@reclabel": "Fundamental Recordings"
+          },
+          {
+            "@reclabel": "nu-depth Recordings"
+          },
+          {
+            "@reclabel": "68 Recordings"
+          },
+          {
+            "@reclabel": "A State Of Trance Limited"
+          },
+          {
+            "@reclabel": "Royal Tek Records"
+          },
+          {
+            "@reclabel": "Elliptical Recordings"
+          },
+          {
+            "@reclabel": "Redux Digital"
+          },
+          {
+            "@reclabel": "Redux Recordings"
+          },
+          {
+            "@reclabel": "Connective Sounds"
+          },
+          {
+            "@reclabel": "Redux Red"
+          },
+          {
+            "@reclabel": "Bonzai Records"
+          },
+          {
+            "@reclabel": "Bonzai Club Grooves"
+          },
+          {
+            "@reclabel": "Bonzai Records UK"
+          },
+          {
+            "@reclabel": "UK Bonzai"
+          },
+          {
+            "@reclabel": "UK Bonzai Gold Series"
+          },
+          {
+            "@reclabel": "Unearthed Records"
+          },
+          {
+            "@reclabel": "Crystal Source Recordings"
+          },
+          {
+            "@reclabel": "Unearthed Red"
+          },
+          {
+            "@reclabel": "Emphase Recordings"
+          },
+          {
+            "@reclabel": "Combined Forces"
+          },
+          {
+            "@reclabel": "Sunflower Records"
+          },
+          {
+            "@reclabel": "Intuition Recordings"
+          }
+        ]
+      },
+      {
+        "@genre": "Trance / Tech Trance",
+        "LabelNamePool": [
+          {
+            "@reclabel": "Metro Tech Records",
+            "Compilation": {
+              "@vol_format": "Volume %number%",
+              "@cover_image": "",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "Tech Thumpers"
+            }
+          },
+          {
+            "@reclabel": "Acid Science Records",
+            "Compilation": [
+              {
+                "@vol_format": "Vol %number%",
+                "@cover_image": "",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Technological Headbang"
+              },
+              {
+                "@vol_format": "vol %number%",
+                "@cover_image": "",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Tech Traxx"
+              }
+            ]
+          },
+          {
+            "@reclabel": "Gangsta Audio"
+          },
+          {
+            "@reclabel": "F.B.I. (Future Beat Instructions)"
+          },
+          {
+            "@reclabel": "Monster Hard"
+          }
+        ]
+      },
+      {
+        "@genre": "Trance / Uplifting Trance",
+        "LabelNamePool": {
+          "@reclabel": "Interactive Beat Records",
+          "Compilation": {
+            "@vol_format": "%number%",
+            "@labelsamplerflag": "False",
+            "@oneshotcomp": "False",
+            "@minimum_tracks": "-1",
+            "@maximum_tracks": "-1",
+            "@allowexclusives": "False",
+            "@max_exclusives": "0",
+            "#text": "Uplifters"
+          }
+        }
+      },
+      {
+        "@genre": "Hard Dance / Hard House",
+        "LabelNamePool": [
+          {
+            "@reclabel": "Dope On Plastic",
+            "Compilation": {
+              "@vol_format": "Chapter %numword%",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@cover_image": "",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "Dope Shit"
+            }
+          },
+          {
+            "@reclabel": "Deep Bass 9",
+            "Compilation": {
+              "@vol_format": "Volume %numword%",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "@cover_image": "",
+              "#text": "Deep Bass Traxx"
+            }
+          },
+          {
+            "@reclabel": "Hellfury Records",
+            "Compilation": {
+              "@vol_format": "Vol %number%",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "@cover_image": "",
+              "#text": "Hellfury Hardtranz"
+            }
+          },
+          {
+            "@reclabel": "Tidy Trax",
+            "Compilation": [
+              {
+                "@vol_format": "Vol %number%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Tidy Trashed Traxx"
+              },
+              {
+                "@vol_format": "Vol %number%",
+                "@cover_image": "",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Bass Monsters"
+              }
+            ]
+          },
+          {
+            "@reclabel": "Banging Bass Traxx",
+            "Compilation": [
+              {
+                "@vol_format": "Vol %number%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Hard House Euphoria"
+              },
+              {
+                "@vol_format": "Volume %numword%",
+                "@cover_image": "",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "This Is Hard House"
+              }
+            ]
+          },
+          {
+            "@reclabel": "Oldskool Gangsta Sound",
+            "Compilation": {
+              "@vol_format": "Vol %number%",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "Kinky Oldskool Traxx"
+            }
+          },
+          {
+            "@reclabel": "Nukleuz",
+            "Compilation": [
+              {
+                "@vol_format": "Part %number%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Nukleuz Blue"
+              },
+              {
+                "@vol_format": "Part %number%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Nukleuz Black"
+              }
+            ]
+          },
+          {
+            "@reclabel": "Tinrib Recordings"
+          },
+          {
+            "@reclabel": "Dirty House Grooves"
+          },
+          {
+            "@reclabel": "Frequency 8 Records"
+          },
+          {
+            "@reclabel": "Resurrection Recordings"
+          },
+          {
+            "@reclabel": "Kaktai Records"
+          },
+          {
+            "@reclabel": "Vicious Circle Recordings"
+          },
+          {
+            "@reclabel": "Tidy"
+          },
+          {
+            "@reclabel": "Cybergroove Digital"
+          },
+          {
+            "@reclabel": "Recharge"
+          },
+          {
+            "@reclabel": "Tinrib Digital"
+          },
+          {
+            "@reclabel": "Oktane Records"
+          },
+          {
+            "@reclabel": "Tidy Two"
+          },
+          {
+            "@reclabel": "Tidy Digital"
+          },
+          {
+            "@reclabel": "Flashover Recordings"
+          },
+          {
+            "@reclabel": "Neonate"
+          },
+          {
+            "@reclabel": "Wasa-B"
+          },
+          {
+            "@reclabel": "Spinball Records"
+          },
+          {
+            "@reclabel": "Infectious Recordings"
+          },
+          {
+            "@reclabel": "Tripoli Trax"
+          },
+          {
+            "@reclabel": "Synapse"
+          },
+          {
+            "@reclabel": "Tidy White"
+          },
+          {
+            "@reclabel": "Untidy Trax"
+          },
+          {
+            "@reclabel": "Frantic"
+          },
+          {
+            "@reclabel": "Hotwax Traxx"
+          },
+          {
+            "@reclabel": "Lotek Records"
+          },
+          {
+            "@reclabel": "Energy UK Records"
+          },
+          {
+            "@reclabel": "Knuckleheadz Records"
+          },
+          {
+            "@reclabel": "Deprivation Recordings"
+          },
+          {
+            "@reclabel": "Mad Cow Records UK"
+          },
+          {
+            "@reclabel": "Nose Bleed Records"
+          },
+          {
+            "@reclabel": "Killer Hurts Recordings"
+          },
+          {
+            "@reclabel": "Pure NRG"
+          },
+          {
+            "@reclabel": "Toolbox Recordings"
+          },
+          {
+            "@reclabel": "Kung Fu Wax"
+          },
+          {
+            "@reclabel": "Flashpoint Records"
+          },
+          {
+            "@reclabel": "Deprivation Digital"
+          },
+          {
+            "@reclabel": "Killer Hurts Digital"
+          },
+          {
+            "@reclabel": "Turtle Dog Digital"
+          },
+          {
+            "@reclabel": "Fireball Recordings"
+          },
+          {
+            "@reclabel": "Deprivation Masterclass"
+          },
+          {
+            "@reclabel": "Deprivation Recordings Limited"
+          },
+          {
+            "@reclabel": "Deprived Of Funk"
+          },
+          {
+            "@reclabel": "Deprived Of Funk Digital"
+          },
+          {
+            "@reclabel": "Tidy Classics"
+          },
+          {
+            "@reclabel": "Spinball Digital"
+          },
+          {
+            "@reclabel": "Footloose Records"
+          },
+          {
+            "@reclabel": "Hammerheads"
+          },
+          {
+            "@reclabel": "Toolbox Choons"
+          },
+          {
+            "@reclabel": "Toolbox House"
+          },
+          {
+            "@reclabel": "Toolbox White"
+          },
+          {
+            "@reclabel": "Fireball Digital"
+          }
+        ]
+      },
+      {
+        "@genre": "Hard Dance / Hard Trance",
+        "LabelNamePool": [
+          {
+            "@reclabel": "Hard Dance Hustlers"
+          },
+          {
+            "@reclabel": "Hard On Recordings"
+          },
+          {
+            "@reclabel": "69 Records"
+          }
+        ]
+      },
+      {
+        "@genre": "Hard Dance / Hardstyle",
+        "LabelNamePool": [
+          {
+            "@reclabel": "Bass Creators",
+            "Compilation": {
+              "@vol_format": "Volume %numword%",
+              "@cover_image": "",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "Bass Creations"
+            }
+          },
+          {
+            "@reclabel": "Scantraxx",
+            "Compilation": [
+              {
+                "@vol_format": "Volume %number%",
+                "@cover_image": "",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Scantraxx Selections"
+              },
+              {
+                "@vol_format": "Chapter %number%",
+                "@cover_image": "",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@cover_filepattern": "",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Hardbass System"
+              },
+              {
+                "@vol_format": "%number%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "True",
+                "@cover_filepattern": "",
+                "@cover_image": "",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Scantraxx Rootz"
+              },
+              {
+                "@vol_format": "%number%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "True",
+                "@cover_filepattern": "",
+                "@cover_image": "",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Hardbass Culture"
+              },
+              {
+                "@vol_format": "%number%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "True",
+                "@cover_filepattern": "",
+                "@cover_image": "",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Bass Dropperz"
+              },
+              {
+                "@vol_format": "%number%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "True",
+                "@cover_filepattern": "",
+                "@cover_image": "",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Scan The Traxx"
+              },
+              {
+                "@vol_format": "%number%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "True",
+                "@cover_filepattern": "",
+                "@cover_image": "",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Raving Bass Society"
+              },
+              {
+                "@vol_format": "%number%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "True",
+                "@cover_filepattern": "",
+                "@cover_image": "",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Hardest Stylez"
+              }
+            ]
+          },
+          {
+            "@reclabel": "Blutonium Records",
+            "Compilation": {
+              "@vol_format": "Volume %number%",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@cover_filepattern": "",
+              "@cover_image": "",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "Blutonium Bombz"
+            }
+          },
+          {
+            "@reclabel": "Global Hardstyle Records",
+            "Compilation": {
+              "@vol_format": "vol %number%",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@cover_filepattern": "",
+              "@cover_image": "",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "Global Hardstyle"
+            }
+          },
+          {
+            "@reclabel": "Droppin' Beats",
+            "Compilation": {
+              "@vol_format": "Chapter %number%",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@cover_filepattern": "",
+              "@cover_image": "",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "Hardstyle Collection"
+            }
+          },
+          {
+            "@reclabel": "Dutch Master Works",
+            "Compilation": {
+              "@vol_format": "vol %number%",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@cover_filepattern": "",
+              "@cover_image": "",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "Dutch Master Works Compilation"
+            }
+          },
+          {
+            "@reclabel": "Green Force",
+            "Compilation": {
+              "@vol_format": "vol %number%",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@cover_filepattern": "",
+              "@cover_image": "",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "Green Force Traxx"
+            }
+          },
+          {
+            "@reclabel": "Eardrumz",
+            "Compilation": {
+              "@vol_format": "Vol %number%",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@cover_filepattern": "",
+              "@cover_image": "",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "Bust Da Eardrumz"
+            }
+          },
+          {
+            "@reclabel": "Q-Dance",
+            "Compilation": {
+              "@vol_format": "volume %number%",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@cover_filepattern": "",
+              "@cover_image": "",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "The Best Of Q-Dance"
+            }
+          },
+          {
+            "@reclabel": "Seismic Records",
+            "Compilation": [
+              {
+                "@vol_format": "vol %number%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@cover_filepattern": "",
+                "@cover_image": "",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Hardstyle Earthquake"
+              },
+              {
+                "@vol_format": "vol %number%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@cover_filepattern": "",
+                "@cover_image": "",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Seismic Selections"
+              }
+            ]
+          },
+          {
+            "@reclabel": "Sigma Traxx",
+            "Compilation": {
+              "@vol_format": "vol %number%",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@cover_filepattern": "",
+              "@cover_image": "",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "Sigma Dropz"
+            }
+          },
+          {
+            "@reclabel": "Zoom Records",
+            "Compilation": {
+              "@vol_format": "vol %number%",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@cover_filepattern": "",
+              "@cover_image": "",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "Zoom Da Bass"
+            }
+          },
+          {
+            "@reclabel": "Ipnotika"
+          },
+          {
+            "@reclabel": "Musique Electronique"
+          },
+          {
+            "@reclabel": "T-Wisted"
+          },
+          {
+            "@reclabel": "Wicked Records"
+          },
+          {
+            "@reclabel": "Activa Records"
+          },
+          {
+            "@reclabel": "NuRules Recordings"
+          },
+          {
+            "@reclabel": "Fusion Records"
+          },
+          {
+            "@reclabel": "A² Records"
+          },
+          {
+            "@reclabel": "M!D!FY"
+          },
+          {
+            "@reclabel": "M!D!FY Digital"
+          },
+          {
+            "@reclabel": "Paint It Black"
+          },
+          {
+            "@reclabel": "Scantraxx Evolutionz"
+          },
+          {
+            "@reclabel": "Scantraxx Italy"
+          },
+          {
+            "@reclabel": "Scantraxx Reloaded"
+          },
+          {
+            "@reclabel": "Scantraxx Silver"
+          },
+          {
+            "@reclabel": "Scantraxx Specials"
+          },
+          {
+            "@reclabel": "Squaretraxx"
+          }
+        ]
+      },
+      {
+        "@genre": "Hard Dance / Nu-NRG"
+      },
+      {
+        "@genre": "Hard Dance / Hard NRG"
+      },
+      {
+        "@genre": "Hard Dance / Freeform"
+      },
+      {
+        "@genre": "Hard Dance / UK Hardcore"
+      },
+      {
+        "@genre": "Hard Dance / Jumpstyle"
+      },
+      {
+        "@genre": "Hardcore / Gabber",
+        "LabelNamePool": [
+          {
+            "@reclabel": "Trashcan Records",
+            "Compilation": [
+              {
+                "@vol_format": "Vol %number%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@cover_image": "",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Take Out The Motherfucking Garbage"
+              },
+              {
+                "@vol_format": "vol %number%",
+                "@labelsamplerflag": "True",
+                "@oneshotcomp": "False",
+                "@cover_filepattern": "",
+                "@cover_image": "",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Trashcan Singles"
+              }
+            ]
+          },
+          {
+            "@reclabel": "Mokum Records",
+            "Compilation": [
+              {
+                "@vol_format": "%number%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "@cover_image": "",
+                "#text": "Fucking Hardcore"
+              },
+              {
+                "@vol_format": "- The %numord% Strike",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "@cover_image": "",
+                "#text": "Mokum Hammer"
+              }
+            ]
+          },
+          {
+            "@reclabel": "Midtown Records",
+            "Compilation": [
+              {
+                "@vol_format": "%number%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Midtown Gabber"
+              },
+              {
+                "@vol_format": "Volume %number%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Het Is Die Hakkuh"
+              }
+            ]
+          },
+          {
+            "@reclabel": "Brain Damage Recordings",
+            "Compilation": {
+              "@vol_format": "Volume %number%",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "@cover_image": "",
+              "#text": "Total Brain Damage"
+            }
+          },
+          {
+            "@reclabel": "Terror Traxx",
+            "Compilation": {
+              "@vol_format": "vol %number%",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "@cover_image": "",
+              "#text": "The Best Of Terror Traxx"
+            }
+          },
+          {
+            "@reclabel": "H2OH Recordings",
+            "Compilation": [
+              {
+                "@vol_format": "Vol %number%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "The Sound Of H2OH"
+              },
+              {
+                "@vol_format": "vol %number%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Gabba Power"
+              }
+            ]
+          },
+          {
+            "@reclabel": "Blue Murder Music",
+            "Compilation": {
+              "@vol_format": "Vol %number%",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@cover_image": "",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "Blue Murda"
+            }
+          },
+          {
+            "@reclabel": "ID&T",
+            "Compilation": [
+              {
+                "@vol_format": "%numroman%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@cover_filepattern": "",
+                "@cover_image": "",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Thunderdome"
+              },
+              {
+                "@vol_format": "%number%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@cover_filepattern": "",
+                "@cover_image": "",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Hellsound"
+              },
+              {
+                "@vol_format": "%number%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "True",
+                "@cover_filepattern": "",
+                "@cover_image": "",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Hardcore For The Headstrong"
+              },
+              {
+                "@vol_format": "%number%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@cover_filepattern": "",
+                "@cover_image": "",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Heroes Of Hardcore"
+              },
+              {
+                "@vol_format": "%numroman%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@cover_filepattern": "",
+                "@cover_image": "",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Earthquake"
+              }
+            ]
+          },
+          {
+            "@reclabel": "Industrial Strength Records"
+          },
+          {
+            "@reclabel": "Mid-Town Records"
+          },
+          {
+            "@reclabel": "Rotterdam Records"
+          },
+          {
+            "@reclabel": "Hellsound Records"
+          },
+          {
+            "@reclabel": "160 BPM Speedlimit"
+          },
+          {
+            "@reclabel": "A1 Records"
+          },
+          {
+            "@reclabel": "Aquatic Plant"
+          },
+          {
+            "@reclabel": "Aussie Records"
+          },
+          {
+            "@reclabel": "Back Spin Records"
+          },
+          {
+            "@reclabel": "Bad Vibes Records"
+          },
+          {
+            "@reclabel": "Boedha Records"
+          },
+          {
+            "@reclabel": "Cinq Etoiles"
+          },
+          {
+            "@reclabel": "Dead Fly Cuts"
+          },
+          {
+            "@reclabel": "Devil Records"
+          },
+          {
+            "@reclabel": "Division By Zero"
+          },
+          {
+            "@reclabel": "Dreamplant Records"
+          },
+          {
+            "@reclabel": "Dreamteam Productions"
+          },
+          {
+            "@reclabel": "Emergency Broadcast"
+          },
+          {
+            "@reclabel": "European Rave Records"
+          },
+          {
+            "@reclabel": "European Trance Records"
+          },
+          {
+            "@reclabel": "Frisbeat Records"
+          },
+          {
+            "@reclabel": "Hard Attack Records"
+          },
+          {
+            "@reclabel": "ID&T Germany"
+          },
+          {
+            "@reclabel": "ID&T Music Germany"
+          },
+          {
+            "@reclabel": "Non Stop Records"
+          },
+          {
+            "@reclabel": "Pengo Records"
+          },
+          {
+            "@reclabel": "Praying Mantis Productions"
+          },
+          {
+            "@reclabel": "Shockers"
+          },
+          {
+            "@reclabel": "Signature"
+          },
+          {
+            "@reclabel": "Simstim"
+          },
+          {
+            "@reclabel": "Slamdunk"
+          },
+          {
+            "@reclabel": "Step"
+          },
+          {
+            "@reclabel": "Test Crash Records"
+          },
+          {
+            "@reclabel": "Test Crash Limited"
+          },
+          {
+            "@reclabel": "Thunderdome Records"
+          },
+          {
+            "@reclabel": "Timeless Records"
+          },
+          {
+            "@reclabel": "TriPax Records"
+          },
+          {
+            "@reclabel": "Waxweazle"
+          },
+          {
+            "@reclabel": "XXX Rated"
+          },
+          {
+            "@reclabel": "Megarave Records"
+          },
+          {
+            "@reclabel": "Sonic Solution"
+          },
+          {
+            "@reclabel": "Randy 909 % Records"
+          },
+          {
+            "@reclabel": "Ruffneck Records"
+          },
+          {
+            "@reclabel": "Ruff Intelligenze"
+          },
+          {
+            "@reclabel": "Ruffex"
+          },
+          {
+            "@reclabel": "Gangsta Audiovisuals"
+          },
+          {
+            "@reclabel": "Bionic Recordings"
+          },
+          {
+            "@reclabel": "TDP Productions"
+          }
+        ]
+      },
+      {
+        "@genre": "Hardcore / Nustyle Hardcore",
+        "LabelNamePool": [
+          {
+            "@reclabel": "Masters Of Hardcore",
+            "Compilation": {
+              "@vol_format": "Volume %number%",
+              "@cover_image": "",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "Masters Of Hardcore"
+            }
+          },
+          {
+            "@reclabel": "Third Movement",
+            "Compilation": [
+              {
+                "@vol_format": "Chapter %number%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Newskool Terrorism"
+              },
+              {
+                "@vol_format": "Vol %number%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Beats By Gabber Demand"
+              },
+              {
+                "@vol_format": "- Volume %numword%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Deze Gabber Menschen"
+              }
+            ]
+          },
+          {
+            "@reclabel": "Traxtorm Records",
+            "Compilation": {
+              "@vol_format": "Vol %number%",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "@cover_image": "",
+              "#text": "Fucking Nustyle Gabber"
+            }
+          },
+          {
+            "@reclabel": "Rige"
+          },
+          {
+            "@reclabel": "DNA Tracks",
+            "Compilation": {
+              "@vol_format": "%number%",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@cover_filepattern": "",
+              "@cover_image": "",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "Dark Negative Antisocial"
+            }
+          },
+          {
+            "@reclabel": "Offensive Records"
+          },
+          {
+            "@reclabel": "Hardcore Blasters"
+          },
+          {
+            "@reclabel": "Traxtorm Records Sinful Edition"
+          },
+          {
+            "@reclabel": "Impulse Records"
+          },
+          {
+            "@reclabel": "DT6 Inc."
+          },
+          {
+            "@reclabel": "Rotterdam Records Special"
+          },
+          {
+            "@reclabel": "The Third Movement"
+          },
+          {
+            "@reclabel": "Altern-Hate"
+          },
+          {
+            "@reclabel": "No Core Records"
+          },
+          {
+            "@reclabel": "Striking Wave Records"
+          },
+          {
+            "@reclabel": "Dark Temple"
+          },
+          {
+            "@reclabel": "Born Ultraviolent"
+          },
+          {
+            "@reclabel": "G-Net Records"
+          },
+          {
+            "@reclabel": "Enzyme Records"
+          },
+          {
+            "@reclabel": "ScantraXXL"
+          }
+        ]
+      },
+      {
+        "@genre": "Hardcore / Speedcore",
+        "LabelNamePool": [
+          {
+            "@reclabel": "Shockwave Recordings",
+            "Compilation": {
+              "@vol_format": "Volume %number%",
+              "@cover_image": "",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "Shockwave Hardcore"
+            }
+          },
+          {
+            "@reclabel": "United Hardcore Hippies",
+            "Compilation": {
+              "@vol_format": "Vol %number%",
+              "@cover_image": "",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "Speedcore Attack"
+            }
+          },
+          {
+            "@reclabel": "United Ravers Records",
+            "Compilation": {
+              "@vol_format": "Vol %number%",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "United Ravers Collection"
+            }
+          },
+          {
+            "@reclabel": "Canadian Speedcore Resistance",
+            "Compilation": [
+              {
+                "@vol_format": "Volume %number%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "CSR Collective Shit"
+              },
+              {
+                "@vol_format": "Volume %number%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Muthafucking Speedcorekillah"
+              }
+            ]
+          },
+          {
+            "@reclabel": "Distorted Noize Records",
+            "Compilation": [
+              {
+                "@vol_format": "Chapter %numword%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Fucking Noize"
+              },
+              {
+                "@vol_format": "vol %number%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Gabber Pillz"
+              },
+              {
+                "@vol_format": "Volume %numword%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "@cover_image": "",
+                "#text": "Best Of Distorted Noize"
+              },
+              {
+                "@vol_format": "Volume %number%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "@cover_image": "",
+                "#text": "H Is For Hardcore"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "@genre": "Hardcore / Metalcore"
+      },
+      {
+        "@genre": "Hardcore / Terrorcore",
+        "LabelNamePool": [
+          {
+            "@reclabel": "Hardcore Motherfucker Records",
+            "Compilation": {
+              "@vol_format": "Chapter %numword%",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "HC Muthafuckas"
+            }
+          },
+          {
+            "@reclabel": "Hardcore Overdose",
+            "Compilation": {
+              "@vol_format": "Volume %number%",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "Hardcore Terrorism"
+            }
+          },
+          {
+            "@reclabel": "T.I.T. Records"
+          }
+        ]
+      },
+      {
+        "@genre": "Hardcore / Noisecore",
+        "LabelNamePool": [
+          {
+            "@reclabel": "Maniac Psycho Records",
+            "Compilation": {
+              "@vol_format": "%number%",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "Shit & Noize"
+            }
+          },
+          {
+            "@reclabel": "Noizecore Cunt Fuckers",
+            "Compilation": {
+              "@vol_format": "Volume %numword%",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "Cunt Fucking Traxx"
+            }
+          },
+          {
+            "@reclabel": "Eat My Shit Records",
+            "Compilation": {
+              "@vol_format": "vol %number%",
+              "@cover_image": "",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "Eat This Shit"
+            }
+          },
+          {
+            "@reclabel": "Original Crapcore Productions",
+            "Compilation": {
+              "@vol_format": "- The %numord% Attack",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "Crapcore Massacre"
+            }
+          },
+          {
+            "@reclabel": "Noisegabba Productions",
+            "Compilation": {
+              "@vol_format": "Volume %number%",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "Noisy Gabber"
+            }
+          }
+        ]
+      },
+      {
+        "@genre": "Hardcore / Rave"
+      },
+      {
+        "@genre": "House / Disco House",
+        "LabelNamePool": [
+          {
+            "@reclabel": "Funky Ass House Records",
+            "Compilation": [
+              {
+                "@vol_format": "Volume %number%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "This Is Disco House"
+              },
+              {
+                "@vol_format": "Chapter %numword%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "House Nation"
+              }
+            ]
+          },
+          {
+            "@reclabel": "Discodroid Records",
+            "Compilation": {
+              "@vol_format": "Volume %number%",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "Discodroid's Finest"
+            }
+          },
+          {
+            "@reclabel": "Fame Recordings"
+          },
+          {
+            "@reclabel": "Bite The Dust"
+          },
+          {
+            "@reclabel": "Hed Kandi Records"
+          },
+          {
+            "@reclabel": "Monkey Tail Records"
+          }
+        ]
+      },
+      {
+        "@genre": "House / Electro House"
+      },
+      {
+        "@genre": "House / French House"
+      },
+      {
+        "@genre": "House / Filter House",
+        "LabelNamePool": {
+          "@reclabel": "Jacuzzi"
+        }
+      },
+      {
+        "@genre": "House / Tech House",
+        "LabelNamePool": {
+          "@reclabel": "Crazy Cuts"
+        }
+      },
+      {
+        "@genre": "House / Progressive House",
+        "LabelNamePool": [
+          {
+            "@reclabel": "Stoney Boy Music"
+          },
+          {
+            "@reclabel": "Remote Recordings"
+          },
+          {
+            "@reclabel": "Fatal Tracks"
+          }
+        ]
+      },
+      {
+        "@genre": "Drum'n'Bass / Techstep",
+        "LabelNamePool": [
+          {
+            "@reclabel": "Bassrollers United",
+            "Compilation": {
+              "@vol_format": "Vol %number%",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "Tech Steps"
+            }
+          },
+          {
+            "@reclabel": "Audioflow Records",
+            "Compilation": {
+              "@vol_format": "%year% - Volume %number%",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "Audio Flow Sampler"
+            }
+          }
+        ]
+      },
+      {
+        "@genre": "Drum'n'Bass / Hardstep",
+        "LabelNamePool": {
+          "@reclabel": "Hardstepping Recordings",
+          "Compilation": [
+            {
+              "@vol_format": "Vol %number%",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "Drum'n'Bass Smash Hits"
+            },
+            {
+              "@vol_format": "Volume %numword%",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "Speakerfood"
+            }
+          ]
+        }
+      },
+      {
+        "@genre": "Dance / Eurodance"
+      },
+      {
+        "@genre": "Dance / Eurotrance",
+        "LabelNamePool": {
+          "@reclabel": "Sheffield Tunes",
+          "Compilation": {
+            "@vol_format": "Vol %number%",
+            "@cover_image": "",
+            "@labelsamplerflag": "False",
+            "@oneshotcomp": "False",
+            "@minimum_tracks": "-1",
+            "@maximum_tracks": "-1",
+            "@allowexclusives": "False",
+            "@max_exclusives": "0",
+            "#text": "Sheffield Shit"
+          }
+        }
+      },
+      {
+        "@genre": "Dance / Hands Up"
+      },
+      {
+        "@genre": "Dance / Club Trance"
+      },
+      {
+        "@genre": "Psychedelic / Dark psy",
+        "LabelNamePool": [
+          {
+            "@reclabel": "Full Moon Records",
+            "Compilation": {
+              "@vol_format": "%year% - Volume %numword%",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@minimum_tracks": "9",
+              "@maximum_tracks": "9",
+              "@cover_filepattern": "",
+              "@cover_image": "",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "Full Moon Psy"
+            }
+          },
+          {
+            "@reclabel": "Darkness Records",
+            "Compilation": [
+              {
+                "@vol_format": "Vol %number%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@minimum_tracks": "9",
+                "@maximum_tracks": "9",
+                "@cover_filepattern": "",
+                "@cover_image": "",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Dark Generator"
+              },
+              {
+                "@vol_format": "%numword%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@minimum_tracks": "9",
+                "@maximum_tracks": "9",
+                "@cover_filepattern": "",
+                "@cover_image": "",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Trippy Juice"
+              },
+              {
+                "@vol_format": "Vol %number%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "@cover_image": "",
+                "#text": "The Gathering Of Psymaniacs"
+              }
+            ]
+          },
+          {
+            "@reclabel": "LSD Countdown",
+            "Compilation": {
+              "@vol_format": "Vol %number%",
+              "@cover_image": "",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@minimum_tracks": "9",
+              "@maximum_tracks": "9",
+              "@cover_filepattern": "",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "LSD Countdown Sampler"
+            }
+          },
+          {
+            "@reclabel": "Leaping Frog Productions",
+            "Compilation": {
+              "@vol_format": "Vol %number%",
+              "@cover_image": "",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@minimum_tracks": "9",
+              "@maximum_tracks": "9",
+              "@cover_filepattern": "",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "Psychedelic Moonjuice"
+            }
+          },
+          {
+            "@reclabel": "Dark Matter",
+            "Compilation": [
+              {
+                "@vol_format": "Vol %number%",
+                "@cover_image": "",
+                "@labelsamplerflag": "True",
+                "@oneshotcomp": "False",
+                "@cover_filepattern": "",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Dark Matter Release Sampler"
+              },
+              {
+                "@vol_format": "vol %number%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@cover_filepattern": "",
+                "@cover_image": "",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "A Matter Of Darkness"
+              },
+              {
+                "@vol_format": "Part %number%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@cover_filepattern": "",
+                "@cover_image": "",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Darkpsy Delights"
+              }
+            ]
+          },
+          {
+            "@reclabel": "Flow Records",
+            "Compilation": {
+              "@vol_format": "%number%",
+              "@cover_image": "",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "Feel The Flow"
+            }
+          },
+          {
+            "@reclabel": "Psyplanet Technologies Records",
+            "Compilation": {
+              "@vol_format": "Chapter %numword%",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@cover_image": "",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "Psyplanet Technologies"
+            }
+          },
+          {
+            "@reclabel": "Unknown Terror Records",
+            "Compilation": [
+              {
+                "@vol_format": "Vol %number%",
+                "@cover_image": "",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Psychedelic Terror"
+              },
+              {
+                "@vol_format": "Vol %number%",
+                "@cover_image": "",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Unknown Planets"
+              }
+            ]
+          },
+          {
+            "@reclabel": "Looney Toons United",
+            "Compilation": {
+              "@vol_format": "Vol %number%",
+              "@cover_image": "",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "LSD NIghtmare"
+            }
+          },
+          {
+            "@reclabel": "Bouncing Frogs On Acid",
+            "Compilation": {
+              "@vol_format": "Vol %number%",
+              "@cover_image": "",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "Bouncing Frog Psytronics"
+            }
+          },
+          {
+            "@reclabel": "Encrypted Records",
+            "Compilation": [
+              {
+                "@vol_format": "Vol %number%",
+                "@cover_image": "",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Encrypted"
+              },
+              {
+                "@vol_format": "Vol %number%",
+                "@cover_image": "",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Psychedelic Massive"
+              }
+            ]
+          },
+          {
+            "@reclabel": "Stoned Vortex",
+            "Compilation": {
+              "@vol_format": "vol %number%",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@minimum_tracks": "9",
+              "@maximum_tracks": "9",
+              "@allowexclusives": "True",
+              "@max_exclusives": "4",
+              "@cover_filepattern": "",
+              "@cover_image": "",
+              "#text": "Stoned Vortex Psychedelic Selectah"
+            }
+          },
+          {
+            "@reclabel": "Manic Dragon Records"
+          },
+          {
+            "@reclabel": "Mechanical Dragon Records"
+          }
+        ]
+      },
+      {
+        "@genre": "Psychedelic / Full On",
+        "LabelNamePool": [
+          {
+            "@reclabel": "Wavelength Records",
+            "Compilation": {
+              "@vol_format": "%number%",
+              "@cover_image": "",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@minimum_tracks": "9",
+              "@maximum_tracks": "9",
+              "@cover_filepattern": "",
+              "@allowexclusives": "True",
+              "@max_exclusives": "3",
+              "#text": "Wavelength Collection"
+            }
+          },
+          {
+            "@reclabel": "Yellow Sunshine Explosion",
+            "Compilation": {
+              "@vol_format": "%year% vol %number%",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@minimum_tracks": "9",
+              "@maximum_tracks": "9",
+              "@cover_filepattern": "",
+              "@cover_image": "",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "Goa Trance"
+            }
+          },
+          {
+            "@reclabel": "New Age Of Sound Records",
+            "Compilation": {
+              "@vol_format": "%number%",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "@cover_image": "",
+              "#text": "New Age Of Psytrance"
+            }
+          },
+          {
+            "@reclabel": "Full On Psychedelic Sounds",
+            "Compilation": [
+              {
+                "@vol_format": "Vol %number%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Full On Psychedelics"
+              },
+              {
+                "@vol_format": "%number%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "@cover_image": "",
+                "#text": "Morning Trance Twisters"
+              }
+            ]
+          },
+          {
+            "@reclabel": "Acid Skunk Records",
+            "Compilation": {
+              "@vol_format": "%number%",
+              "@cover_image": "",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "Skunks On Acid"
+            }
+          },
+          {
+            "@reclabel": "Hypnotraxx",
+            "Compilation": {
+              "@vol_format": "Vol %number%",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "@cover_filepattern": "",
+              "@cover_image": "",
+              "#text": "Hypnotic Traxx"
+            }
+          },
+          {
+            "@reclabel": "Dubplate Gangsters Music",
+            "Compilation": {
+              "@vol_format": "Vol %number%",
+              "@cover_image": "",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@minimum_tracks": "9",
+              "@maximum_tracks": "9",
+              "@cover_filepattern": "",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "Dubplate Style"
+            }
+          },
+          {
+            "@reclabel": "Killah Tea"
+          },
+          {
+            "@reclabel": "Sundance Records"
+          },
+          {
+            "@reclabel": "Sonic Dragon Records"
+          },
+          {
+            "@reclabel": "Elektrik Dragon Records"
+          },
+          {
+            "@reclabel": "Ektoplazm"
+          },
+          {
+            "@reclabel": "Cosmogenesis Recordings"
+          }
+        ]
+      },
+      {
+        "@genre": "Psychedelic / Goa Trance",
+        "LabelNamePool": {
+          "@reclabel": "Goa Mantra Records",
+          "Compilation": [
+            {
+              "@vol_format": "Vol %number%",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "Goapsychonauts"
+            },
+            {
+              "@vol_format": "Vol %number%",
+              "@cover_image": "",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "Trip To Goa"
+            }
+          ]
+        }
+      },
+      {
+        "@genre": "Psychedelic / Progressive Psytrance",
+        "LabelNamePool": [
+          {
+            "@reclabel": "High Spirit Records",
+            "Compilation": {
+              "@vol_format": "Vol %number%",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "Progressive Trance"
+            }
+          },
+          {
+            "@reclabel": "Clouds In My Coffee",
+            "Compilation": {
+              "@vol_format": "Vol %number%",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "@cover_image": "",
+              "#text": "Clouds In My Coffee"
+            }
+          },
+          {
+            "@reclabel": "Celestial Dragon Records"
+          }
+        ]
+      },
+      {
+        "@genre": "Breakbeat / Big Beat",
+        "LabelNamePool": [
+          {
+            "@reclabel": "Breakbeat Troopers Incorporated",
+            "Compilation": {
+              "@vol_format": "%number%",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "Breakbeat Busta"
+            }
+          },
+          {
+            "@reclabel": "Skint Records",
+            "Compilation": [
+              {
+                "@vol_format": "Part %numword%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Big Fat Funky Beats"
+              },
+              {
+                "@vol_format": "Vol %number%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Big Beat Boutique"
+              },
+              {
+                "@vol_format": "Vol %number%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Breaking New Grounds"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "@genre": "Breakbeat / Nu skool breaks",
+        "LabelNamePool": [
+          {
+            "@reclabel": "Jaegermeister Records",
+            "Compilation": {
+              "@vol_format": "%number%",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "The Dopest Shit"
+            }
+          },
+          {
+            "@reclabel": "Nu Skool Gangsters",
+            "Compilation": {
+              "@vol_format": "Volume %number%",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "Nu Skool Collection"
+            }
+          },
+          {
+            "@reclabel": "Funkatech",
+            "Compilation": [
+              {
+                "@vol_format": "vol %number%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Fundamental Funksters"
+              },
+              {
+                "@vol_format": "volume %number%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Ghetto Funk Breaks"
+              }
+            ]
+          },
+          {
+            "@reclabel": "Sub Frequency Funk"
+          }
+        ]
+      },
+      {
+        "@genre": "Breakbeat / Raggacore"
+      },
+      {
+        "@genre": "Breakbeat / Chemical breaks",
+        "LabelNamePool": {
+          "@reclabel": "Chemical Blackout",
+          "Compilation": {
+            "@vol_format": "vol %number%",
+            "@labelsamplerflag": "False",
+            "@oneshotcomp": "False",
+            "@minimum_tracks": "-1",
+            "@maximum_tracks": "-1",
+            "@allowexclusives": "False",
+            "@max_exclusives": "0",
+            "#text": "Chemical Blackout"
+          }
+        }
+      },
+      {
+        "@genre": "Breakbeat / Progressive breaks"
+      },
+      {
+        "@genre": "Acid / Acid House",
+        "LabelNamePool": [
+          {
+            "@reclabel": "Acid Gangsters LTD",
+            "Compilation": {
+              "@vol_format": "Vol %number%",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "Fucking Acid"
+            }
+          },
+          {
+            "@reclabel": "Acid Maniacs Publishing",
+            "Compilation": [
+              {
+                "@vol_format": "Vol %number%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Acid Flash"
+              },
+              {
+                "@vol_format": "Vol %number%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Muthafucking Acid Techno"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "@genre": "Acid / Acid Trance",
+        "LabelNamePool": [
+          {
+            "@reclabel": "Acid Genocide",
+            "Compilation": {
+              "@vol_format": "- Chapter %numword%",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "The Genocide"
+            }
+          },
+          {
+            "@reclabel": "Lithium Acid Foundation",
+            "Compilation": [
+              {
+                "@vol_format": "Vol %number%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Bounzy Acid Tracks"
+              },
+              {
+                "@vol_format": "Vol %number%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Acid Terminators"
+              },
+              {
+                "@vol_format": "Volume %numword%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Bleepin Da Funk"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "@genre": "Finnish Psytrance / Suomisaundi",
+        "LabelNamePool": [
+          {
+            "@reclabel": "Freakdance Records",
+            "Compilation": {
+              "@vol_format": "vol %number%",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@cover_filepattern": "",
+              "@cover_image": "",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "Freakdance"
+            }
+          },
+          {
+            "@reclabel": "Vinku Intia Productions",
+            "Compilation": {
+              "@vol_format": "%number%",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "True",
+              "@max_exclusives": "6",
+              "@cover_filepattern": "",
+              "@cover_image": "",
+              "#text": "Spugedelic Grooves"
+            }
+          },
+          {
+            "@reclabel": "Stoned Mursu Productions",
+            "Compilation": [
+              {
+                "@vol_format": "%number%",
+                "@cover_filepattern": "StonedMursuComp_%d.jpg",
+                "@cover_image": "StonedMursuComp_1.jpg",
+                "@labelsamplerflag": "True",
+                "@oneshotcomp": "False",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Stoned Mursu Compilation"
+              },
+              {
+                "@vol_format": "Osa %number%",
+                "@cover_filepattern": "Sienimetsa_%d.jpg",
+                "@cover_image": "Sienimetsa_1.jpg",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "True",
+                "@max_exclusives": "3",
+                "#text": "Sienimetsän Tuotokset"
+              },
+              {
+                "@vol_format": "vol %number%",
+                "@cover_filepattern": "Spugedelia_%d.jpg",
+                "@cover_image": "Spugedelia_1.jpg",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@minimum_tracks": "9",
+                "@maximum_tracks": "9",
+                "@allowexclusives": "True",
+                "@max_exclusives": "4",
+                "#text": "Spugedelia Finlandica"
+              },
+              {
+                "@vol_format": "%number%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "True",
+                "@cover_filepattern": "",
+                "@cover_image": "jannutsoittaa.jpg",
+                "@minimum_tracks": "9",
+                "@maximum_tracks": "9",
+                "@allowexclusives": "True",
+                "@max_exclusives": "3",
+                "#text": "Jannut Soittaa Psykee"
+              },
+              {
+                "@vol_format": "%number%",
+                "@labelsamplerflag": "True",
+                "@oneshotcomp": "True",
+                "@cover_filepattern": "",
+                "@cover_image": "FukinSuomiTrance.jpg",
+                "@minimum_tracks": "9",
+                "@maximum_tracks": "9",
+                "@allowexclusives": "True",
+                "@max_exclusives": "5",
+                "#text": "Fukin Suomi Trance"
+              },
+              {
+                "@vol_format": "%number%",
+                "@labelsamplerflag": "True",
+                "@oneshotcomp": "True",
+                "@cover_filepattern": "",
+                "@cover_image": "MursutPilvessa.jpg",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "True",
+                "@max_exclusives": "4",
+                "#text": "Mursut Pilvessä"
+              },
+              {
+                "@vol_format": "%number%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "True",
+                "@cover_filepattern": "",
+                "@cover_image": "AllTimeBest.jpg",
+                "@minimum_tracks": "12",
+                "@maximum_tracks": "12",
+                "@allowexclusives": "True",
+                "@max_exclusives": "3",
+                "#text": "Best Of Suomisaundi"
+              },
+              {
+                "@vol_format": "%number%",
+                "@labelsamplerflag": "True",
+                "@oneshotcomp": "True",
+                "@minimum_tracks": "12",
+                "@maximum_tracks": "12",
+                "@cover_filepattern": "",
+                "@cover_image": "",
+                "@allowexclusives": "True",
+                "@max_exclusives": "3",
+                "#text": "Pumping Spugedelic Party Tunes"
+              }
+            ]
+          },
+          {
+            "@reclabel": "Sammakon Kurnutus Records",
+            "Compilation": [
+              {
+                "@vol_format": "Vol. %number%",
+                "@cover_filepattern": "",
+                "@cover_image": "",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Jätkät Soittaa Psygee"
+              },
+              {
+                "@vol_format": "Chapter %number%",
+                "@cover_filepattern": "",
+                "@cover_image": "",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@minimum_tracks": "9",
+                "@maximum_tracks": "9",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Sammakon Kurnutukset"
+              }
+            ]
+          },
+          {
+            "@reclabel": "Spugedelic Spankology",
+            "Compilation": {
+              "@vol_format": "vol %number%",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@cover_image": "",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "@cover_filepattern": "",
+              "#text": "Spankologia"
+            }
+          },
+          {
+            "@reclabel": "Liimatrance Sounds United",
+            "Compilation": {
+              "@vol_format": "%number%",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "Liimatrance Volume"
+            }
+          },
+          {
+            "@reclabel": "Spugedelic Trancekarva Records",
+            "Compilation": [
+              {
+                "@vol_format": "Vol %number%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "The Karva Of Spuges"
+              },
+              {
+                "@vol_format": "Vol %number%",
+                "@cover_image": "",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Soppakulho"
+              },
+              {
+                "@vol_format": "vol %number%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Hairy Transe Dudes"
+              }
+            ]
+          },
+          {
+            "@reclabel": "Fear Foot Records",
+            "Compilation": {
+              "@vol_format": "Volume %number%",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "Tepon Kootut Paskaveisut"
+            }
+          },
+          {
+            "@reclabel": "OGEi Records",
+            "Compilation": {
+              "@vol_format": "Osa %number%",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "Suomalainen Psykecocktail"
+            }
+          },
+          {
+            "@reclabel": "NiiQ Niinii Recordings",
+            "Compilation": {
+              "@vol_format": "vol %number%",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@cover_filepattern": "",
+              "@cover_image": "",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "Niiq Vittu Tiäksä"
+            }
+          },
+          {
+            "@reclabel": "Antiscarp Records",
+            "Compilation": [
+              {
+                "@vol_format": "vol. %number%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@cover_filepattern": "BroadbandPasuuna_%d.jpg",
+                "@cover_image": "BroadbandPasuuna_1.jpg",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Broadband Pasuuna"
+              },
+              {
+                "@vol_format": "%number%",
+                "@labelsamplerflag": "True",
+                "@oneshotcomp": "True",
+                "@cover_filepattern": "",
+                "@cover_image": "CocoElma.jpg",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Coco Elma"
+              },
+              {
+                "@vol_format": "%number%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "True",
+                "@cover_filepattern": "",
+                "@cover_image": "FreestylePartytrance.jpg",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Freestyle Party Trance"
+              }
+            ]
+          },
+          {
+            "@reclabel": "Stoned Mursu Digital",
+            "Compilation": [
+              {
+                "@vol_format": "Volume %number%",
+                "@labelsamplerflag": "True",
+                "@oneshotcomp": "False",
+                "@cover_filepattern": "",
+                "@cover_image": "",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "True",
+                "@max_exclusives": "12",
+                "#text": "Digital Mursu Collection"
+              },
+              {
+                "@vol_format": "Osa %number%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@cover_filepattern": "",
+                "@cover_image": "",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "True",
+                "@max_exclusives": "9",
+                "#text": "Mursut Tykittää Humppaa"
+              }
+            ]
+          },
+          {
+            "@reclabel": "Hiiva Records",
+            "Compilation": {
+              "@vol_format": "Vol %number%",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@cover_filepattern": "",
+              "@cover_image": "",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "Hiivasienen Kootut Veisut"
+            }
+          },
+          {
+            "@reclabel": "Exogenic Records",
+            "Compilation": {
+              "@vol_format": "vol. %number%",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@cover_filepattern": "",
+              "@cover_image": "",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "Exogenic Stygez"
+            }
+          },
+          {
+            "@reclabel": "Space Boogie Productions",
+            "Compilation": [
+              {
+                "@vol_format": "vol %number%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@cover_filepattern": "",
+                "@cover_image": "",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Space Boogie Sound System"
+              },
+              {
+                "@vol_format": "vol. %number%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@cover_filepattern": "",
+                "@cover_image": "",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Funky Psysoundz"
+              }
+            ]
+          },
+          {
+            "@reclabel": "Faerie Dragon Records",
+            "Compilation": [
+              {
+                "@vol_format": "vol. %number%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@cover_filepattern": "",
+                "@cover_image": "",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Galactic Tracks"
+              },
+              {
+                "@vol_format": "Chapter %number%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@cover_filepattern": "",
+                "@cover_image": "",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Trancesonique"
+              },
+              {
+                "@vol_format": "vol. %number%",
+                "@labelsamplerflag": "True",
+                "@oneshotcomp": "False",
+                "@cover_filepattern": "",
+                "@cover_image": "",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Faerie Dragon Compilation"
+              }
+            ]
+          },
+          {
+            "@reclabel": "Nephilim Records",
+            "Compilation": [
+              {
+                "@vol_format": "vol %number%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@cover_filepattern": "",
+                "@cover_image": "",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Syncronis Nephilis"
+              },
+              {
+                "@vol_format": "vol. %number%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "False",
+                "@cover_filepattern": "",
+                "@cover_image": "",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Black Traxx"
+              },
+              {
+                "@vol_format": "%number%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "True",
+                "@cover_filepattern": "",
+                "@cover_image": "",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Liirum Laarum Perkele"
+              },
+              {
+                "@vol_format": "%number%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "True",
+                "@cover_filepattern": "",
+                "@cover_image": "",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Neptunuksen Negaatio"
+              },
+              {
+                "@vol_format": "%number%",
+                "@labelsamplerflag": "False",
+                "@oneshotcomp": "True",
+                "@cover_filepattern": "",
+                "@cover_image": "",
+                "@minimum_tracks": "-1",
+                "@maximum_tracks": "-1",
+                "@allowexclusives": "False",
+                "@max_exclusives": "0",
+                "#text": "Nyrjät Biisit"
+              }
+            ]
+          },
+          {
+            "@reclabel": "Psy-Harmonics",
+            "Compilation": {
+              "@vol_format": "Vol. %number%",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@cover_filepattern": "",
+              "@cover_image": "",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "Psychedelic Harmonium"
+            }
+          },
+          {
+            "@reclabel": "Demon Tea Recordings",
+            "Compilation": {
+              "@vol_format": "Vol. %number%",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@cover_filepattern": "",
+              "@cover_image": "",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "Demonien Teetä"
+            }
+          },
+          {
+            "@reclabel": "Hippie Killer Productions",
+            "Compilation": {
+              "@vol_format": "Volume %number%",
+              "@labelsamplerflag": "False",
+              "@oneshotcomp": "False",
+              "@cover_filepattern": "",
+              "@cover_image": "",
+              "@minimum_tracks": "-1",
+              "@maximum_tracks": "-1",
+              "@allowexclusives": "False",
+              "@max_exclusives": "0",
+              "#text": "Hippie Killer Collection"
+            }
+          },
+          {
+            "@reclabel": "Spankology Digital",
+            "Compilation": [
+              {
+                "@vol_format": "#%number%",
+                "@labelsamplerflag": "True",
+                "@oneshotcomp": "False",
+                "@minimum_tracks": "4",
+                "@maximum_tracks": "15",
+                "@cover_filepattern": "",
+                "@allowexclusives": "True",
+                "@max_exclusives": "5",
+                "@cover_image": "",
+                "#text": "Diigtal Spankology Sampler"
+              },
+              {
+                "@vol_format": "%number%",
+                "@labelsamplerflag": "True",
+                "@oneshotcomp": "False",
+                "@minimum_tracks": "4",
+                "@maximum_tracks": "4",
+                "@cover_filepattern": "",
+                "@allowexclusives": "True",
+                "@max_exclusives": "4",
+                "@cover_image": "",
+                "#text": "Spankology Specials EP"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "@genre": "Techno / Detroit Techno",
+        "LabelNamePool": {
+          "@reclabel": "Millennium Records"
+        }
+      },
+      {
+        "@genre": "Techno / Minimal Techno"
+      },
+      {
+        "@genre": "Techno / Schranz"
+      }
+    ]
+  }
+}

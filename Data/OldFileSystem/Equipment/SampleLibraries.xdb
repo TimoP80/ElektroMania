@@ -1,0 +1,116 @@
+<?xml version="1.0"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xdb="http://www.borland.com/schemas/delphi/6.0/XMLDataBinding">
+	<xs:element name="SampleLibraryDB" type="SampleLibraryDBType"/>
+	<xs:complexType name="SampleLibraryDBType"><xs:annotation>
+			<xs:appinfo xdb:docElement="SampleLibraryDB"/>
+		</xs:annotation>
+		<xs:sequence>
+			<xs:element name="SLibraryItem" type="SLibraryItemType" maxOccurs="unbounded"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="SLibraryItemType">
+		<xs:annotation>
+			<xs:appinfo xdb:repeated="True"/>
+		</xs:annotation>
+		<xs:sequence>
+			<xs:element name="Name" type="xs:string"/>
+			<xs:element name="Manufacturer" type="xs:string"/>
+			<xs:element name="DiskSpaceRequired" type="xs:integer"><xs:annotation>
+					<xs:appinfo xdb:dataType="Int64"/>
+				</xs:annotation>
+			</xs:element>
+			<xs:element name="Price" type="xs:integer"/>
+			<xs:element name="ReleaseYear" type="xs:integer"/>
+			<xs:element name="DiscFormat" type="xs:string"/>
+			<xs:element name="NumDiscs" type="xs:integer"/>
+			<xs:element name="Categorization" type="CategorizationType"/>
+			<xs:element name="ContentFlags" type="ContentFlagsType"/>
+			<xs:element name="LibraryContent" type="LibraryContentType"/>
+			<xs:element name="AdditionalFiles" type="AdditionalFilesType"/>
+			<xs:element name="FileSystem" type="FileSystemType"/>
+			<xs:element name="PurchaseDiaryAction" type="xs:string"/>
+			<xs:element name="ProductDescription" type="xs:string"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="CategorizationType">
+		<xs:sequence>
+			<xs:element name="MainCategory" type="xs:string"/>
+			<xs:element name="SubCategory" type="xs:string"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="ContentFlagsType">
+		<xs:sequence>
+			<xs:element name="Loops" type="xs:string"><xs:annotation>
+					<xs:appinfo xdb:dataType="Boolean"/>
+				</xs:annotation>
+			</xs:element>
+			<xs:element name="OneShots" type="xs:string"><xs:annotation>
+					<xs:appinfo xdb:dataType="Boolean"/>
+				</xs:annotation>
+			</xs:element>
+			<xs:element name="ConstructionKits" type="xs:string"><xs:annotation>
+					<xs:appinfo xdb:dataType="Boolean"/>
+				</xs:annotation>
+			</xs:element>
+			<xs:element name="Multisamples" type="xs:string"><xs:annotation>
+					<xs:appinfo xdb:dataType="Boolean"/>
+				</xs:annotation>
+			</xs:element>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="LibraryContentType">
+		<xs:sequence>
+			<xs:element name="Content" type="ContentType" maxOccurs="unbounded"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="ContentType">
+		<xs:simpleContent>
+			<xs:restriction base="xs:string">
+				<xs:attribute name="count" type="xs:integer"/>
+				<xs:attribute name="sizeperloop" type="xs:integer"/>
+				<xs:attribute name="applyvariance" type="xs:string"><xs:annotation>
+						<xs:appinfo xdb:dataType="Boolean"/>
+					</xs:annotation>
+				</xs:attribute>
+				<xs:attribute name="variancetype" type="xs:string"/>
+				<xs:attribute name="foldername" type="xs:string"/>
+				<xs:attribute name="filenameformat" type="xs:string"/>
+				<xs:attribute name="loop_bpm" type="xs:integer"/>
+				<xs:attribute name="content_type" type="xs:string"/>
+			</xs:restriction>
+		</xs:simpleContent>
+	</xs:complexType>
+	<xs:complexType name="AdditionalFilesType">
+		<xs:sequence>
+			<xs:element name="DataFolder" type="DataFolderType" maxOccurs="unbounded"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="DataFolderType">
+		<xs:sequence>
+			<xs:element name="File" type="FileType" maxOccurs="unbounded"/>
+		</xs:sequence>
+		<xs:attribute name="name" type="xs:string"/>
+	</xs:complexType>
+	<xs:complexType name="FileType">
+		<xs:simpleContent>
+			<xs:restriction base="xs:string">
+				<xs:attribute name="size" type="xs:integer"><xs:annotation>
+            <xs:appinfo xdb:dataType="Int64"/>
+          </xs:annotation>
+          
+        </xs:attribute>
+			</xs:restriction>
+		</xs:simpleContent>
+	</xs:complexType>
+	<xs:complexType name="FileSystemType">
+		<xs:sequence>
+			<xs:element name="Folder" type="FolderType" maxOccurs="unbounded"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="FolderType">
+		<xs:sequence>
+			<xs:element name="File" type="FileType" maxOccurs="unbounded"/>
+		</xs:sequence>
+		<xs:attribute name="name" type="xs:string"/>
+	</xs:complexType>
+</xs:schema>

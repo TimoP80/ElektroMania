@@ -1,0 +1,325 @@
+<?xml version="1.0"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xdb="http://www.borland.com/schemas/delphi/10.0/XMLDataBinding">
+	<xs:element name="PredefRecordLabels" type="PredefRecordLabelsType"/>
+	<xs:complexType name="PredefRecordLabelsType"><xs:annotation>
+			<xs:appinfo xmlns:xdb="http://www.borland.com/schemas/delphi/6.0/XMLDataBinding" xdb:docElement="PredefRecordLabels"/>
+			<xs:appinfo xdb:docElement="PredefRecordLabels"/>
+		</xs:annotation>
+		<xs:sequence>
+			<xs:element name="RecordLabel" type="RecordLabelType" maxOccurs="unbounded"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="RecordLabelType">
+		<xs:sequence>
+			<xs:element name="Name" type="xs:string"/>
+			<xs:element name="FoundedYear" type="xs:integer"/>
+			<xs:element name="LabelManagers" type="LabelManagersType"/>
+			<xs:element name="Releasecodes" type="ReleasecodesType"/>
+			<xs:element name="Contact" type="xs:string"/>
+			<xs:element name="ParentLabel" type="xs:string"/>
+			<xs:element name="PredefDiscoGraphy" type="PredefDiscoGraphyType" minOccurs="0"/>
+			<xs:element name="ReleaseSettings" type="ReleaseSettingsType"/>
+			<xs:element name="LabelStaff" type="LabelStaffType" minOccurs="0"/>
+			<xs:element name="WebsiteData" type="WebsiteDataType" minOccurs="0"/>
+			<xs:element name="LabelActive" type="xs:string"><xs:annotation>
+					<xs:appinfo xmlns:xdb="http://www.borland.com/schemas/delphi/6.0/XMLDataBinding" xdb:dataType="Boolean"/>
+					<xs:appinfo/>
+					<xs:appinfo xdb:dataType="Boolean"/>
+				</xs:annotation>
+			</xs:element>
+			<xs:element name="GenerateAIHypeText" type="xs:string"><xs:annotation>
+					<xs:appinfo xmlns:xdb="http://www.borland.com/schemas/delphi/6.0/XMLDataBinding" xdb:dataType="Boolean"/>
+					<xs:appinfo xdb:dataType="Boolean"/>
+				</xs:annotation>
+			</xs:element>
+			<xs:element name="LabelDefunctDate" type="xs:string" minOccurs="0"/>
+			<xs:element name="LabelDefunctAnnouncement" type="xs:string" minOccurs="0"/>
+			<xs:element name="LabelDescription" type="xs:string" minOccurs="0"/>
+			<xs:element name="SubLabels" type="xs:string" minOccurs="0"/>
+			<xs:element name="Staffsize" type="xs:integer"/>
+			<xs:element name="LogoImage" type="xs:string" minOccurs="0"/>
+			<xs:element name="ReleasesMainGenre" type="xs:string"/>
+			<xs:element name="ReleasesFixSubGenre" type="xs:string"><xs:annotation>
+					<xs:appinfo xmlns:xdb="http://www.borland.com/schemas/delphi/6.0/XMLDataBinding" xdb:dataType="Boolean"/>
+					<xs:appinfo/>
+					<xs:appinfo xdb:dataType="Boolean"/>
+				</xs:annotation>
+			</xs:element>
+			<xs:element name="ReleasesSubGenre" type="xs:string"/>
+			<xs:element name="SignedArtists" type="SignedArtistsType"/>
+			<xs:element name="Cash" type="xs:integer"/>
+			<xs:element name="FoundedDate" type="xs:string"/>
+			<xs:element name="ArtistAgeLimit" type="xs:integer"/>
+			<xs:element name="DemoQualityMinimum" type="xs:integer"/>
+			<xs:element name="LabelURL" type="xs:string" minOccurs="0"/>
+			<xs:element name="ReleaseVinylsDigitally" type="xs:string"><xs:annotation>
+					<xs:appinfo xmlns:xdb="http://www.borland.com/schemas/delphi/6.0/XMLDataBinding" xdb:dataType="Boolean"/>
+					<xs:appinfo/>
+					<xs:appinfo xdb:dataType="Boolean"/>
+				</xs:annotation>
+			</xs:element>
+			<xs:element name="DigitalReleaseSublabel" type="xs:string"/>
+			<xs:element name="DigitalReleaseStartDate" type="xs:string"/>
+			<xs:element name="SwitchToDigitalReleases" type="xs:string"/>
+			<xs:element name="LabelDigitalSwitchMSGTitle" type="xs:string" minOccurs="0"/>
+			<xs:element name="LabelDigitalSwitchMSGText" type="xs:string" minOccurs="0"/>
+			<xs:element name="UseSingleReleaseCode" type="xs:string"><xs:annotation>
+					<xs:appinfo xmlns:xdb="http://www.borland.com/schemas/delphi/6.0/XMLDataBinding" xdb:dataType="Boolean"/>
+					<xs:appinfo/>
+					<xs:appinfo/>
+					<xs:appinfo/>
+					<xs:appinfo/>
+					<xs:appinfo xdb:dataType="Boolean"/>
+				</xs:annotation>
+			</xs:element>
+			<xs:element name="LabelDefunctTerminateRemaining" type="xs:string"><xs:annotation>
+					<xs:appinfo xmlns:xdb="http://www.borland.com/schemas/delphi/6.0/XMLDataBinding" xdb:dataType="Boolean"/>
+					<xs:appinfo/>
+					<xs:appinfo/>
+					<xs:appinfo/>
+					<xs:appinfo xdb:dataType="Boolean"/>
+				</xs:annotation>
+			</xs:element>
+			<xs:element name="LabelLaunchMessage" type="xs:string" minOccurs="0"/>
+			<xs:element name="LabelRelaunchDate" type="xs:string" minOccurs="0"/>
+			<xs:element name="LabelRelaunchMessage" type="xs:string" minOccurs="0"/>
+			<xs:element name="LabelDefunctAction" type="xs:string" minOccurs="0"/>
+			<xs:element name="LabelDefunctSublabelSelection" type="xs:string" minOccurs="0"/>
+			<xs:element name="LabelDefunctMoveTarget" type="xs:string" minOccurs="0"/>
+			<xs:element name="ReleaseNumberStart" type="xs:integer"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="PredefDiscoGraphyType">
+		<xs:sequence>
+			<xs:element name="GeneratedRelease" type="GeneratedReleaseType" maxOccurs="unbounded"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="GeneratedReleaseType"><xs:annotation>
+			<xs:appinfo xmlns:xdb="http://www.borland.com/schemas/delphi/6.0/XMLDataBinding" xdb:repeated="True"/>
+			<xs:appinfo/>
+			<xs:appinfo/>
+			<xs:appinfo/>
+			<xs:appinfo/>
+			<xs:appinfo/>  <xs:appinfo/>
+    </xs:annotation>
+		<xs:sequence>
+			<xs:element name="Artist" type="xs:string"/>
+			<xs:element name="Title" type="xs:string"/>
+			<xs:element name="UseAlias" type="xs:string"><xs:annotation>
+					<xs:appinfo xmlns:xdb="http://www.borland.com/schemas/delphi/6.0/XMLDataBinding" xdb:dataType="Boolean"/>
+					<xs:appinfo/>
+					<xs:appinfo/>
+					<xs:appinfo xdb:dataType="Boolean"/>
+				</xs:annotation>
+			</xs:element>
+			<xs:element name="IsVA" type="xs:string"><xs:annotation>
+					<xs:appinfo xmlns:xdb="http://www.borland.com/schemas/delphi/6.0/XMLDataBinding" xdb:dataType="Boolean"/>
+					<xs:appinfo/>
+					<xs:appinfo xdb:dataType="Boolean"/>
+				</xs:annotation>
+			</xs:element>
+			<xs:element name="ReleaseAlias" type="xs:string"/>
+			<xs:element name="RecordLabel" type="xs:string"/>
+			<xs:element name="Triggered" type="xs:string"><xs:annotation>
+					<xs:appinfo xdb:dataType="Boolean"/>
+				</xs:annotation>
+			</xs:element>
+			<xs:element name="ReleaseTriggerDate" type="xs:string"/>
+			<xs:element name="ReleaseFormat" type="xs:string"/>
+			<xs:element name="ReleaseGenre" type="xs:string"/>
+			<xs:element name="ReleaseNotes" type="xs:string"/>
+			<xs:element name="ReleaseUID" type="xs:string"/>
+			<xs:element name="ReleaseParentUID" type="xs:string"/>
+			<xs:element name="NumPressings" type="xs:integer"/>
+			<xs:element name="PressingLimit" type="xs:integer"/>
+			<xs:element name="CoverFront" type="xs:string"/>
+			<xs:element name="CoverBack" type="xs:string"/>
+			<xs:element name="IsTrueVA" type="xs:string"><xs:annotation>
+					<xs:appinfo xmlns:xdb="http://www.borland.com/schemas/delphi/6.0/XMLDataBinding" xdb:dataType="Boolean"/>
+					<xs:appinfo/>
+					<xs:appinfo xdb:dataType="Boolean"/>
+				</xs:annotation>
+			</xs:element>
+			<xs:element name="CDrFlag" type="xs:string"><xs:annotation>
+					<xs:appinfo xmlns:xdb="http://www.borland.com/schemas/delphi/6.0/XMLDataBinding" xdb:dataType="Boolean"/>
+					<xs:appinfo/>
+					<xs:appinfo xdb:dataType="Boolean"/>
+				</xs:annotation>
+			</xs:element>
+			<xs:element name="TracksContainer" type="TracksContainerType"/>
+			<xs:element name="ReleaseArtists" type="ReleaseArtistsType"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="TracksContainerType">
+		<xs:sequence>
+			<xs:element name="GeneratedDisc" type="GeneratedDiscType" maxOccurs="unbounded"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="ReleaseArtistsType">
+		<xs:sequence>
+			<xs:element name="ReleaseArtistData" type="ReleaseArtistEntryType" maxOccurs="unbounded"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="ReleaseArtistEntryType">
+		<xs:annotation>
+			<xs:appinfo xmlns:xdb="http://www.borland.com/schemas/delphi/6.0/XMLDataBinding" xdb:repeated="True"/>
+			<xs:appinfo/>
+			<xs:appinfo/>
+			<xs:appinfo/>
+			<xs:appinfo/>
+			<xs:appinfo/>  <xs:appinfo/>
+    </xs:annotation>
+		<xs:simpleContent>
+			<xs:restriction base="xs:string">
+				<xs:attribute name="join" type="xs:string"/>
+			</xs:restriction>
+		</xs:simpleContent>
+	</xs:complexType>
+	<xs:complexType name="GeneratedDiscType">
+		<xs:sequence>
+			<xs:element name="CDMixed" type="xs:string"><xs:annotation>
+					<xs:appinfo xmlns:xdb="http://www.borland.com/schemas/delphi/6.0/XMLDataBinding" xdb:dataType="Boolean"/>
+					<xs:appinfo/>
+					<xs:appinfo xdb:dataType="Boolean"/>
+				</xs:annotation>
+			</xs:element><xs:annotation>
+				<xs:appinfo xmlns:xdb="http://www.borland.com/schemas/delphi/6.0/XMLDataBinding" xdb:dataType="Boolean"/>
+			</xs:annotation>
+		</xs:sequence>
+		<xs:sequence>
+			<xs:element name="GeneratedTrack" type="GeneratedTrackType" maxOccurs="unbounded"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="GeneratedTrackType">
+		<xs:annotation>
+			<xs:appinfo xmlns:xdb="http://www.borland.com/schemas/delphi/6.0/XMLDataBinding" xdb:repeated="True"/>
+			<xs:appinfo xdb:repeated="True"/>
+		</xs:annotation>
+		<xs:simpleContent>
+			<xs:restriction base="xs:string">
+				<xs:attribute name="len" type="xs:integer"/>
+				<xs:attribute name="Featuring" type="xs:string"/>
+				<xs:attribute name="GenreOverride" type="xs:string"/>
+				<xs:attribute name="Artist" type="xs:string"/>
+				<xs:attribute name="ArtistJoin" type="xs:string"/>
+				<xs:attribute name="Remixer" type="xs:string"/>
+			</xs:restriction>
+		</xs:simpleContent>
+	</xs:complexType>
+	<xs:complexType name="LabelManagersType">
+		<xs:sequence>
+			<xs:element name="Person" type="xs:string" maxOccurs="unbounded" minOccurs="0"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="ReleasecodesType">
+		<xs:sequence>
+			<xs:element name="Vinyl" type="xs:string"/>
+			<xs:element name="CD" type="xs:string"/>
+			<xs:element name="Digital" type="xs:string"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="ReleaseSettingsType">
+		<xs:sequence/>
+		<xs:attribute name="cd" type="xs:string"><xs:annotation>
+				<xs:appinfo xmlns:xdb="http://www.borland.com/schemas/delphi/6.0/XMLDataBinding" xdb:dataType="Boolean"/>
+				<xs:appinfo/>
+				<xs:appinfo xdb:dataType="Boolean"/>
+			</xs:annotation>
+		</xs:attribute>
+		<xs:attribute name="vinyl" type="xs:string"><xs:annotation>
+				<xs:appinfo xmlns:xdb="http://www.borland.com/schemas/delphi/6.0/XMLDataBinding" xdb:dataType="Boolean"/>
+				<xs:appinfo/>
+				<xs:appinfo xdb:dataType="Boolean"/>
+			</xs:annotation>
+		</xs:attribute>
+		<xs:attribute name="digital" type="xs:string"><xs:annotation>
+				<xs:appinfo xmlns:xdb="http://www.borland.com/schemas/delphi/6.0/XMLDataBinding" xdb:dataType="Boolean"/>
+				<xs:appinfo/>
+				<xs:appinfo xdb:dataType="Boolean"/>
+			</xs:annotation>
+		</xs:attribute>
+	</xs:complexType>
+	<xs:complexType name="LabelStaffType">
+		<xs:sequence>
+			<xs:element name="StaffMember" type="StaffMemberType" maxOccurs="unbounded"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="StaffMemberType">
+		<xs:sequence/>
+		<xs:attribute name="job" type="xs:string"/>
+		<xs:attribute name="email" type="xs:string"/>
+	</xs:complexType>
+	<xs:complexType name="WebsiteDataType">
+		<xs:sequence>
+			<xs:element name="NewsPosts" type="NewsPostsType"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="NewsPostsType">
+		<xs:sequence>
+			<xs:element name="WebPost" type="WebPostType" maxOccurs="unbounded"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="WebPostType">
+		<xs:sequence>
+			<xs:element name="PostDate" type="xs:string"/>
+			<xs:element name="Title" type="xs:string"/>
+			<xs:element name="PostedBy" type="xs:string"/>
+			<xs:element name="Text" type="xs:string"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="SignedArtistsType">
+		<xs:sequence>
+			<xs:element name="Contract" type="ContractType" maxOccurs="unbounded" minOccurs="0"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="ContractType">
+		<xs:simpleContent>
+			<xs:restriction base="xs:string">
+				<xs:attribute name="sign_status_artist" type="xs:string"/>
+				<xs:attribute name="sign_status_label" type="xs:string"/>
+				<xs:attribute name="releaseroyalty_artist" type="xs:string"><xs:annotation>
+						<xs:appinfo xmlns:xdb="http://www.borland.com/schemas/delphi/6.0/XMLDataBinding" xdb:dataType="Extended"/>
+						<xs:appinfo/>
+						<xs:appinfo/>
+						<xs:appinfo/>
+						<xs:appinfo/>
+						<xs:appinfo/>  <xs:appinfo xdb:dataType="Extended"/>
+          </xs:annotation>
+				</xs:attribute>
+				<xs:attribute name="releaseroyalty_label" type="xs:string"><xs:annotation>
+						<xs:appinfo xmlns:xdb="http://www.borland.com/schemas/delphi/6.0/XMLDataBinding" xdb:dataType="Extended"/>
+						<xs:appinfo/>
+						<xs:appinfo/>
+						<xs:appinfo/>
+						<xs:appinfo/>
+						<xs:appinfo/>  <xs:appinfo xdb:dataType="Extended"/>
+          </xs:annotation>
+				</xs:attribute>
+				<xs:attribute name="advanceminimum" type="xs:integer"/>
+				<xs:attribute name="advancemaximum" type="xs:integer"/>
+				<xs:attribute name="livecut_artist" type="xs:string"><xs:annotation>
+						<xs:appinfo xmlns:xdb="http://www.borland.com/schemas/delphi/6.0/XMLDataBinding" xdb:dataType="Extended"/>
+						<xs:appinfo/>
+						<xs:appinfo/>
+						<xs:appinfo/>
+						<xs:appinfo/>
+						<xs:appinfo/>  <xs:appinfo xdb:dataType="Extended"/>
+          </xs:annotation>
+				</xs:attribute>
+				<xs:attribute name="livecut_label" type="xs:string"><xs:annotation>
+						<xs:appinfo xmlns:xdb="http://www.borland.com/schemas/delphi/6.0/XMLDataBinding" xdb:dataType="Extended"/>
+						<xs:appinfo/>
+						<xs:appinfo/>
+						<xs:appinfo/>
+						<xs:appinfo/>
+						<xs:appinfo/>  <xs:appinfo xdb:dataType="Extended"/>
+          </xs:annotation>
+				</xs:attribute>
+				<xs:attribute name="signed_since" type="xs:string"/>
+				<xs:attribute name="contract_expire" type="xs:string"/>
+				<xs:attribute name="release_singles" type="xs:integer"/>
+				<xs:attribute name="release_albums" type="xs:integer"/>
+			</xs:restriction>
+		</xs:simpleContent>
+	</xs:complexType>
+</xs:schema>

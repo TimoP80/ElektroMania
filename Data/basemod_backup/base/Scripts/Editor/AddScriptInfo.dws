@@ -1,0 +1,17 @@
+// 
+// New editor script from ElektroMania Editor
+// Code starts from the line below these comments
+// 
+var name: string;
+var description: string;
+var username: string;
+
+name := InputBox('ScriptRequest','Enter name:','');
+description := InputBox('ScriptRequest','Enter description:','');
+username := InputBox('ScriptRequest','Enter username:','');
+
+ScriptEditor_AddComment('Name: '+name);
+ScriptEditor_AddComment('Description: '+description);
+ScriptEditor_AddComment('Script last updated by '+username+' on '+datetimetostr(now));
+
+

@@ -1,0 +1,81 @@
+// ElektroMania Band AI Script
+// 
+// Band name: Blondiorkesteri
+// Genre:     Finnish Psytrance / Suomisaundi
+//
+var 
+AI_Self: TBandInfo;
+
+// This event occurs when the band gets signed to a record label
+procedure OnBandSigned;
+begin
+end;
+
+// This event occurs when the game world is being simulated
+procedure OnGameWorldSimulate;
+var choice: integer;
+begin
+
+// - Get current band executing this script
+AI_Self := Band_CurrentScriptExecutor;
+DebugMessage('Calling AI script on '+AI_Self.Name);
+
+choice := RandomInt(200);
+DebugMessage('Choice = '+inttostr(choice)+' vs 1..16, 100..110');
+if (choice < 76)  then
+begin
+DebugMessage('Generating New Single');
+CurrentAI_GenerateSingle(RandomInt(5));
+end else
+if (choice > 100) and (choice < 110) then
+begin
+DebugMessage('Generating New Album');
+CurrentAI_GenerateAlbum(RandomInt(5));
+end;
+
+
+end;
+
+// This event occurs whenever a song name is generated
+// this is a workaround for having different songname pools for
+// artists's aliases
+// 
+// The parameter artistname is passed from the script engine
+// 
+function OnGenerateSongName (artistname: string): string;
+var choice: integer;
+begin
+
+choice := RandomInt(356);
+if choice < 230 then 
+Result := Game_UseSongGenerator('SONG_NAME_GEN_Blondiorkesteri') else
+Result := Game_GenerateDefaultTrackname('Finnish Psytrance'); 
+
+debugmessage('Blondiorkesteri OnGenerateSongname -- '+result); 
+end;
+
+// This event occurs when the player requests a remix from
+// this band
+//
+// If the band has no script assigned, a default action occurs
+procedure OnPlayerRemixRequest;
+begin
+end;
+
+// This event occurs when the band's contract expires
+//
+// Code can be written here to determine what to do next
+// => Get new contract
+// => Renew contract with existing label etc
+procedure OnBandContractExpire;
+begin
+end;
+
+// This event occurs when the band's latest single/album/etc has
+// been released
+procedure OnBandRelease;
+begin
+end;
+
+
+DebugMessage('Hello world, this is blondiorkesteri''s script!');

@@ -1,0 +1,140 @@
+<EquipmentDB>
+	<GearItem>
+		<Name>Hardware Template Example</Name>
+		<Price>
+			<BasicPrice>500</BasicPrice>
+			<DynamicPrice>True</DynamicPrice>
+			<PriceChanges>
+				<Year value="1990">521</Year>
+				<Year value="1993">232</Year>
+				<Year value="1996">843</Year>
+				<Year value="1998">616</Year>
+			</PriceChanges>
+		</Price>
+		<ManufacturingStart>1985</ManufacturingStart>
+		<ManufacturingEnd>1987</ManufacturingEnd>
+		<SynthesisType>None</SynthesisType>
+		<HasIOConnectors>True</HasIOConnectors>
+		<EquipmentFlags>
+			<HasKeyboard>False</HasKeyboard>
+			<Synth>True</Synth>
+			<Effect>False</Effect>
+			<Computer>True</Computer>
+			<Sequencer>True</Sequencer>
+			<Workstation>True</Workstation>
+			<DrumMachine>False</DrumMachine>
+			<Sampler>False</Sampler>
+			<MidiController>False</MidiController>
+			<MidiCable>False</MidiCable>
+			<PCISoundCard>False</PCISoundCard>
+			<USBSoundCard>False</USBSoundCard>
+			<HardDrive>True</HardDrive>
+			<Processor>True</Processor>
+			<MemoryModule>True</MemoryModule>
+			<DJMidiController>False</DJMidiController>
+			<VinylTurntable>False</VinylTurntable>
+			<CDTurntable>False</CDTurntable>
+			<DigitalTurntable>False</DigitalTurntable>
+			<PowerSupply>False</PowerSupply>
+			<StereoAudioCable>False</StereoAudioCable>
+			<XLRAudioCable>False</XLRAudioCable>
+			<Microphone>False</Microphone>
+			<Speaker>False</Speaker>
+			<Amplifier>False</Amplifier>
+			<DisplayCard>False</DisplayCard>
+			<Mixer>False</Mixer>
+		</EquipmentFlags>
+		<HasAttachedHardware>True</HasAttachedHardware>
+		<ProcessorData>
+			<Speed>3460</Speed>
+			<NumCores>4</NumCores>
+			<L1CacheCode>64</L1CacheCode>
+			<L1CacheData>64</L1CacheData>
+			<L2Cache>1024</L2Cache>
+			<Socket>775</Socket>
+			<Technologies data="SSE2,SSE3,3dNow!+,EIST"/>
+		</ProcessorData>
+		<ComputerData>
+			<CPUSocket>AM2</CPUSocket>
+			<ProcessorInstalled>AMD Athlon 64 X2 4600+</ProcessorInstalled>
+			<DisplayCard>Club3d GeForce 8500GT</DisplayCard>
+			<HardDrives>
+			<HDChannel chtype="SATA2" num="0">Seagate 160gb SATA2 Hard Drive</HDChannel>
+			</HardDrives>
+			<OperatingSystem platform="win32">Windows XP SP2 32-bit</OperatingSystem>
+			<MemoryType>DDR2</MemoryType>
+			<NumMemorySlots>4</NumMemorySlots>
+			<MemoryBanks>
+				<Slot memory_installed="true" num="0">Kingston DDR2 1024mb</Slot>
+				<Slot memory_installed="true" num="1">Kingston DDR2 1024mb</Slot>
+				<Slot memory_installed="false" num="2">Free</Slot>
+				<Slot memory_installed="false" num="3">Free</Slot>		
+			</MemoryBanks>
+		</ComputerData>
+		<SpeakerData>
+			<FrequencyResponse low="16" high="25000" />
+			<RMSPower>250W</RMSPower>
+			<SpeakerType>Active nearfield  monitor</SpeakerType>
+			<NumSpeakers>2.1</NumSpeakers>
+			<Subwoofer>true</Subwoofer>
+			<Surround>false</Surround>
+		</SpeakerData>
+		<DisplayCardData>
+			<Interface>PCI-E</Interface>
+			<GraphicsChip>G92</GraphicsChip>
+			<GPUFreq>725</GPUFreq>
+			<MemoryFreq>1100</MemoryFreq>
+			<ShaderProcessors>96</ShaderProcessors>
+			<BusWidth>512</BusWidth>
+			<ROPs>8</ROPs>
+			<ShaderModel>4.0</ShaderModel>
+			<DirectXVersion>10</DirectXVersion>
+		</DisplayCardData>
+		<SynthData>
+			<Monophonic>False</Monophonic>
+			<Polyphony>16</Polyphony>
+			<Filters>
+				<Filter db="12" type="low pass"/>
+				<Filter db="12" type="band pass"/>
+			</Filters>
+			<VCOCount>1</VCOCount>
+			<Oscillators>
+				<Osc type="analog" count="1">osc</Osc>
+				<Osc type="vector" count="1">osc 2</Osc>
+			</Oscillators>
+		</SynthData>
+		<HDData>
+			<StorageCapacity>46000</StorageCapacity>
+			<Interface>IDE</Interface>
+			<External>False</External>
+			<RPM>7200</RPM>
+			<CacheSize>16</CacheSize>
+			<SeekTime>8.7</SeekTime>
+		</HDData>
+		<MemoryData>
+			<ModuleSize>0</ModuleSize>
+			<Type/>
+			<Speed>0</Speed>
+			<ECC>False</ECC>
+			<CASLatency>CL5</CASLatency>
+			<Latencies TCL="0" Trcd="0" Trp="0" Tras="0"/>
+		</MemoryData>
+		<Manufacturer>Roland</Manufacturer>
+		<Categorization>
+			<MainCategory>Hardware Analogue Synth</MainCategory>
+			<SubCategory>Monophonic Synth</SubCategory>
+		</Categorization>
+		<IOConnectors>
+			<Connector id="test1" direction="In" interface="Midi">test 1</Connector>
+			<Connector id="test2" direction="In" interface="AC Power">test 2</Connector>
+			<Connector id="test3" direction="In" interface="XLR">test 3</Connector>
+		</IOConnectors>
+		<AttachedHardware>
+			<Attachment attached_input="test1">Roland Hardware Template Example</Attachment>
+			<Attachment attached_input="test2">Roland Hardware Template Example</Attachment>
+			<Attachment attached_input="test3">Roland Hardware Template Example</Attachment>
+		</AttachedHardware>
+		<Description>this is just to add more stuff to the xml data structure!</Description>
+		<PurchaseDiaryAction/>
+	</GearItem>
+</EquipmentDB>

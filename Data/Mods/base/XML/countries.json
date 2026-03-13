@@ -1,0 +1,997 @@
+{
+  "Countries": {
+    "Country": [
+      {
+        "@total_population": "13896381",
+        "@shortcode": "US",
+        "@name": "United States",
+        "@lastnamesid": "generic",
+        "@countryid": "eng",
+        "@has_states": "1",
+        "City": [
+          {
+            "@state": "Alabama",
+            "@id": "tuscaloosa",
+            "@population": "116000",
+            "#text": "Tuscaloosa"
+          },
+          {
+            "@state": "Alabama",
+            "@id": "birmingham",
+            "@population": "1060000",
+            "#text": "Birmingham"
+          },
+          {
+            "@population": "581530",
+            "@id": "washington",
+            "@state": "Maryland",
+            "#text": "Washington D.C."
+          },
+          {
+            "@population": "8143197",
+            "@id": "new york",
+            "@state": "New York",
+            "#text": "New York City"
+          },
+          {
+            "@population": "1937195",
+            "@id": "manhattan",
+            "@state": "New York",
+            "#text": "Manhattan"
+          },
+          {
+            "@population": "279746",
+            "@id": "buffalo",
+            "@state": "New York",
+            "#text": "Buffalo"
+          },
+          {
+            "@population": "211091",
+            "@id": "rochester",
+            "@state": "New York",
+            "#text": "Rochester"
+          },
+          {
+            "@population": "325125",
+            "@id": "seattle",
+            "@state": "Washington",
+            "#text": "Seattle"
+          },
+          {
+            "@id": "mobile",
+            "@population": "192830",
+            "@state": "Alabama",
+            "#text": "Mobile"
+          },
+          {
+            "@id": "huntsville",
+            "@population": "168132",
+            "@state": "Alabama",
+            "#text": "Huntsville"
+          },
+          {
+            "@id": "dothan",
+            "@population": "64053",
+            "@state": "Alabama",
+            "#text": "Dothan"
+          },
+          {
+            "@id": "auburn",
+            "@population": "51906",
+            "@state": "Alabama",
+            "#text": "Auburn"
+          },
+          {
+            "@id": "gadsden",
+            "@population": "37291",
+            "@state": "Alabama",
+            "#text": "Gadsden"
+          },
+          {
+            "@id": "madison",
+            "@population": "36824",
+            "@state": "Alabama",
+            "#text": "Madison"
+          },
+          {
+            "@id": "florence",
+            "@population": "36721",
+            "@state": "Alabama",
+            "#text": "Florence"
+          },
+          {
+            "@id": "prattville",
+            "@population": "31119",
+            "@state": "Alabama",
+            "#text": "Prattville"
+          },
+          {
+            "@population": "623621",
+            "@id": "los_angeles",
+            "@state": "California",
+            "#text": "Los Angeles"
+          },
+          {
+            "@population": "0",
+            "@id": "denver",
+            "@state": "Colorado",
+            "#text": "Denver"
+          },
+          {
+            "@population": "534562",
+            "@id": "ghent",
+            "@state": "New York",
+            "#text": "Ghent"
+          }
+        ]
+      },
+      {
+        "@name": "Finland",
+        "@shortcode": "FI",
+        "@lastnamesid": "finnish",
+        "@countryid": "finnish",
+        "@has_states": "0",
+        "@total_population": "2737487",
+        "City": [
+          {
+            "@id": "helsinki",
+            "@population": "565881",
+            "#text": "Helsinki"
+          },
+          {
+            "@id": "espoo",
+            "@population": "236505",
+            "#text": "Espoo"
+          },
+          {
+            "@id": "vantaa",
+            "@population": "191221",
+            "#text": "Vantaa"
+          },
+          {
+            "@id": "hyvinkaa",
+            "@population": "44390",
+            "#text": "Hyvinkää"
+          },
+          {
+            "@id": "jarvenpaa",
+            "@population": "37639",
+            "#text": "Järvenpää"
+          },
+          {
+            "@id": "kerava",
+            "@population": "32680",
+            "#text": "Kerava"
+          },
+          {
+            "@id": "kirkkonummi",
+            "@population": "34571",
+            "#text": "Kirkkonummi"
+          },
+          {
+            "@id": "nurmijarvi",
+            "@population": "62100",
+            "#text": "Nurmijärvi"
+          },
+          {
+            "@id": "sipoo",
+            "@population": "236571",
+            "#text": "Sipoo"
+          },
+          {
+            "@id": "tuusula",
+            "@population": "148571",
+            "#text": "Tuusula"
+          },
+          {
+            "@id": "vihti",
+            "@population": "14571",
+            "#text": "Vihti"
+          },
+          {
+            "@id": "tampere",
+            "@population": "207936",
+            "#text": "Tampere"
+          },
+          {
+            "@population": "59460",
+            "@id": "lappeenranta",
+            "@state": "",
+            "#text": "Lappeenranta"
+          },
+          {
+            "@population": "56000",
+            "@id": "kotka",
+            "@state": "",
+            "#text": "Kotka"
+          },
+          {
+            "@population": "57800",
+            "@id": "kouvola",
+            "@state": "",
+            "#text": "Kouvola"
+          },
+          {
+            "@population": "35125",
+            "@id": "virrat",
+            "@state": "",
+            "#text": "Virrat"
+          },
+          {
+            "@population": "35623",
+            "@id": "imatra",
+            "@state": "",
+            "#text": "Imatra"
+          },
+          {
+            "@population": "53723",
+            "@id": "porvoo",
+            "@state": "",
+            "#text": "Porvoo"
+          },
+          {
+            "@population": "53612",
+            "@id": "loviisa",
+            "@state": "",
+            "#text": "Loviisa"
+          },
+          {
+            "@population": "9708",
+            "@id": "hanko",
+            "@state": "",
+            "#text": "Hanko"
+          },
+          {
+            "@population": "130459",
+            "@id": "oulu",
+            "@state": "",
+            "#text": "Oulu"
+          },
+          {
+            "@population": "8984",
+            "@id": "sodankylä",
+            "@state": "",
+            "#text": "Sodankylä"
+          },
+          {
+            "@population": "22496",
+            "@id": "raahe",
+            "@state": "",
+            "#text": "Raahe"
+          },
+          {
+            "@population": "58062",
+            "@id": "vaasa",
+            "@state": "",
+            "#text": "Vaasa"
+          },
+          {
+            "@population": "175336",
+            "@id": "turku",
+            "@state": "",
+            "#text": "Turku"
+          },
+          {
+            "@population": "8356",
+            "@id": "toijala",
+            "@state": "",
+            "#text": "Toijala"
+          },
+          {
+            "@population": "48682",
+            "@id": "mikkeli",
+            "@state": "",
+            "#text": "Mikkeli"
+          },
+          {
+            "@population": "58290",
+            "@id": "savonlinna",
+            "@state": "",
+            "#text": "Savonlinna"
+          },
+          {
+            "@population": "53135",
+            "@id": "hämeenlinna",
+            "@state": "",
+            "#text": "Hämeenlinna"
+          }
+        ]
+      },
+      {
+        "@shortcode": "NL",
+        "@name": "Netherlands",
+        "@lastnamesid": "dutch",
+        "@countryid": "dutch",
+        "@has_states": "0",
+        "@total_population": "2923105",
+        "City": [
+          {
+            "@id": "rotterdam",
+            "@population": "628934",
+            "#text": "Rotterdam"
+          },
+          {
+            "@id": "amsterdam",
+            "@population": "1834334",
+            "#text": "Amsterdam"
+          },
+          {
+            "@id": "nijmegen",
+            "@population": "125000",
+            "#text": "Nijmegen"
+          },
+          {
+            "@id": "haarlem",
+            "@population": "69203",
+            "#text": "Haarlem"
+          },
+          {
+            "@id": "denhaag",
+            "@population": "89235",
+            "#text": "Den Haag"
+          },
+          {
+            "@id": "groningen",
+            "@population": "150000",
+            "#text": "Groningen"
+          },
+          {
+            "@population": "26399",
+            "@id": "breda",
+            "@state": "",
+            "#text": "Breda"
+          }
+        ]
+      },
+      {
+        "@shortcode": "DE",
+        "@name": "Germany",
+        "@lastnamesid": "german",
+        "@countryid": "german",
+        "@has_states": "0",
+        "@total_population": "39323212",
+        "City": [
+          {
+            "@id": "berlin",
+            "@population": "3400000",
+            "#text": "Berlin"
+          },
+          {
+            "@population": "10717000",
+            "@id": "stuttgart",
+            "@state": "",
+            "#text": "Stuttgart"
+          },
+          {
+            "@population": "700213",
+            "@id": "frankfurt",
+            "@state": "",
+            "#text": "Frankfurt"
+          },
+          {
+            "@population": "12444000",
+            "@id": "munich",
+            "@state": "",
+            "#text": "Munich"
+          },
+          {
+            "@population": "8001000",
+            "@id": "hanover",
+            "@state": "",
+            "#text": "Hanover"
+          },
+          {
+            "@population": "4061000",
+            "@id": "mainz",
+            "@state": "",
+            "#text": "Mainz"
+          }
+        ]
+      },
+      {
+        "@name": "United Kingdom",
+        "@has_states": "0",
+        "@countryid": "eng",
+        "@lastnamesid": "eng",
+        "@shortcode": "UK",
+        "@total_population": "10987671",
+        "City": [
+          {
+            "@id": "london",
+            "@population": "7512400",
+            "@state": "",
+            "#text": "London"
+          },
+          {
+            "@population": "1001200",
+            "@id": "birmingham",
+            "@state": "",
+            "#text": "Birmingham"
+          },
+          {
+            "@population": "600000",
+            "@id": "glasgow",
+            "@state": "",
+            "#text": "Glasgow"
+          },
+          {
+            "@population": "447500",
+            "@id": "liverpool",
+            "@state": "",
+            "#text": "Liverpool"
+          },
+          {
+            "@population": "457247",
+            "@id": "leeds",
+            "@state": "",
+            "#text": "Leeds"
+          },
+          {
+            "@population": "520700",
+            "@id": "sheffield",
+            "@state": "",
+            "#text": "Sheffield"
+          },
+          {
+            "@population": "448624",
+            "@id": "edinburgh",
+            "@state": "",
+            "#text": "Edinburgh"
+          }
+        ]
+      },
+      {
+        "@name": "Sweden",
+        "@shortcode": "SWE",
+        "@lastnamesid": "swedish",
+        "@countryid": "swedish",
+        "@has_states": "0",
+        "@total_population": "2191300",
+        "City": [
+          {
+            "@population": "1723000",
+            "@id": "stockholm",
+            "@state": "",
+            "#text": "Stockholm"
+          },
+          {
+            "@population": "468300",
+            "@id": "uppsala",
+            "@state": "",
+            "#text": "Uppsala"
+          }
+        ]
+      },
+      {
+        "@name": "France",
+        "@shortcode": "FR",
+        "@lastnamesid": "french",
+        "@countryid": "french",
+        "@has_states": "0",
+        "@total_population": "15819386",
+        "City": [
+          {
+            "@population": "11117473",
+            "@id": "paris",
+            "@state": "",
+            "#text": "Paris"
+          },
+          {
+            "@population": "1648216",
+            "@id": "lyon",
+            "@state": "",
+            "#text": "Lyon"
+          },
+          {
+            "@population": "925253",
+            "@id": "bordeaux",
+            "@state": "",
+            "#text": "Bordeaux"
+          },
+          {
+            "@population": "1516340",
+            "@id": "marseille",
+            "@state": "",
+            "#text": "Marseille"
+          },
+          {
+            "@population": "612104",
+            "@id": "strasbourg",
+            "@state": "",
+            "#text": "Strasbourg"
+          }
+        ]
+      },
+      {
+        "@name": "Norway",
+        "@shortcode": "NO",
+        "@lastnamesid": "norwegian",
+        "@countryid": "norwegian",
+        "@has_states": "0",
+        "@total_population": "814667",
+        "City": [
+          {
+            "@population": "553396",
+            "@id": "oslo",
+            "@state": "",
+            "#text": "Oslo"
+          },
+          {
+            "@population": "261271",
+            "@id": "trondheim",
+            "@state": "",
+            "#text": "Trondheim"
+          }
+        ]
+      },
+      {
+        "@name": "Italy",
+        "@shortcode": "IT",
+        "@lastnamesid": "italian",
+        "@countryid": "italian",
+        "@has_states": "0",
+        "@total_population": "12942785",
+        "City": [
+          {
+            "@population": "5705603",
+            "@id": "rome",
+            "@state": "",
+            "#text": "Rome"
+          },
+          {
+            "@population": "7237182",
+            "@id": "palermo",
+            "@state": "",
+            "#text": "Palermo"
+          }
+        ]
+      },
+      {
+        "@name": "Russia",
+        "@shortcode": "RU",
+        "@lastnamesid": "russian",
+        "@countryid": "russian",
+        "@has_states": "0",
+        "@total_population": "12811695",
+        "City": [
+          {
+            "@population": "10443424",
+            "@id": "moscow",
+            "@state": "",
+            "#text": "Moscow"
+          },
+          {
+            "@population": "2368271",
+            "@id": "st. petersburg",
+            "@state": "",
+            "#text": "St. Petersburg"
+          }
+        ]
+      },
+      {
+        "@name": "Poland",
+        "@shortcode": "PL",
+        "@lastnamesid": "slovakian",
+        "@countryid": "slovakian",
+        "@has_states": "0",
+        "@total_population": "4983618",
+        "City": [
+          {
+            "@population": "360048",
+            "@id": "krakova",
+            "@state": "",
+            "#text": "Krakova"
+          },
+          {
+            "@population": "263870",
+            "@id": "warsaw",
+            "@state": "",
+            "#text": "Warsaw"
+          },
+          {
+            "@population": "3468200",
+            "@id": "gdynia",
+            "@state": "",
+            "#text": "Gdynia"
+          },
+          {
+            "@population": "434600",
+            "@id": "gdansk",
+            "@state": "",
+            "#text": "Gdansk"
+          },
+          {
+            "@population": "209962",
+            "@id": "kielce",
+            "@state": "",
+            "#text": "Kielce"
+          },
+          {
+            "@population": "246938",
+            "@id": "rybnik",
+            "@state": "",
+            "#text": "Rybnik"
+          }
+        ]
+      },
+      {
+        "@name": "Japan",
+        "@shortcode": "JP",
+        "@lastnamesid": "japanese",
+        "@countryid": "japanese",
+        "@has_states": "0",
+        "@total_population": "19091828",
+        "City": [
+          {
+            "@population": "12623700",
+            "@id": "tokyo",
+            "@state": "",
+            "#text": "Tokyo"
+          },
+          {
+            "@population": "363299",
+            "@id": "okinawa",
+            "@state": "",
+            "#text": "Okinawa"
+          },
+          {
+            "@population": "374271",
+            "@id": "nagasaki",
+            "@state": "",
+            "#text": "Nagasaki"
+          },
+          {
+            "@population": "347237",
+            "@id": "yokohama",
+            "@state": "",
+            "#text": "Yokohama"
+          },
+          {
+            "@population": "236182",
+            "@id": "kagoshima",
+            "@state": "",
+            "#text": "Kagoshima"
+          },
+          {
+            "@population": "235822",
+            "@id": "koriyama",
+            "@state": "",
+            "#text": "Koriyama"
+          },
+          {
+            "@population": "682361",
+            "@id": "kunitachi",
+            "@state": "",
+            "#text": "Kunitachi"
+          },
+          {
+            "@population": "416126",
+            "@id": "akishima",
+            "@state": "",
+            "#text": "Akishima"
+          },
+          {
+            "@population": "2945824",
+            "@id": "tachikawa",
+            "@state": "",
+            "#text": "Tachikawa"
+          },
+          {
+            "@population": "631835",
+            "@id": "inagi",
+            "@state": "",
+            "#text": "Inagi"
+          },
+          {
+            "@population": "235172",
+            "@id": "higashiyamato",
+            "@state": "",
+            "#text": "Higashiyamato"
+          }
+        ]
+      },
+      {
+        "@name": "Denmark",
+        "@shortcode": "DK",
+        "@lastnamesid": "norwegian",
+        "@countryid": "norwegian",
+        "@has_states": "0",
+        "@total_population": "723713",
+        "City": {
+          "@population": "723713",
+          "@id": "copenhagen",
+          "@state": "",
+          "#text": "Copenhagen"
+        }
+      },
+      {
+        "@name": "Greece",
+        "@shortcode": "GR",
+        "@lastnamesid": "greek",
+        "@countryid": "greek",
+        "@has_states": "0",
+        "@total_population": "3237271",
+        "City": {
+          "@population": "3237271",
+          "@id": "athens",
+          "@state": "",
+          "#text": "Athens"
+        }
+      },
+      {
+        "@name": "Saudi Arabia",
+        "@shortcode": "SA",
+        "@lastnamesid": "arabic",
+        "@countryid": "arabic",
+        "@has_states": "0",
+        "@total_population": "4700000",
+        "City": {
+          "@population": "4700000",
+          "@id": "riyadh",
+          "@state": "",
+          "#text": "Riyadh"
+        }
+      },
+      {
+        "@name": "Spain",
+        "@shortcode": "ES",
+        "@lastnamesid": "spanish",
+        "@countryid": "spanish",
+        "@has_states": "0",
+        "@total_population": "3500000",
+        "City": {
+          "@population": "3500000",
+          "@id": "madrid",
+          "@state": "",
+          "#text": "Madrid"
+        }
+      },
+      {
+        "@name": "India",
+        "@shortcode": "IN",
+        "@lastnamesid": "hindi",
+        "@countryid": "hindi",
+        "@has_states": "0",
+        "@total_population": "7237172",
+        "City": {
+          "@population": "7237172",
+          "@id": "delhi",
+          "@state": "",
+          "#text": "Delhi"
+        }
+      },
+      {
+        "@name": "Belgium",
+        "@shortcode": "BE",
+        "@lastnamesid": "dutch",
+        "@countryid": "dutch",
+        "@has_states": "0",
+        "@total_population": "2318880",
+        "City": [
+          {
+            "@population": "457749",
+            "@id": "antwerp",
+            "@state": "",
+            "#text": "Antwerp"
+          },
+          {
+            "@population": "117251",
+            "@id": "bruges",
+            "@state": "",
+            "#text": "Bruges"
+          },
+          {
+            "@population": "201373",
+            "@id": "charleroi",
+            "@state": "",
+            "#text": "Charleroi"
+          },
+          {
+            "@population": "185574",
+            "@id": "liege",
+            "@state": "",
+            "#text": "Liege"
+          },
+          {
+            "@population": "107178",
+            "@id": "namur",
+            "@state": "",
+            "#text": "Namur"
+          },
+          {
+            "@population": "1018804",
+            "@id": "brussels",
+            "@state": "",
+            "#text": "Brussels"
+          },
+          {
+            "@population": "230951",
+            "@id": "ghent",
+            "@state": "",
+            "#text": "Ghent"
+          }
+        ]
+      },
+      {
+        "@name": "Australia",
+        "@shortcode": "AU",
+        "@lastnamesid": "generic",
+        "@countryid": "eng",
+        "@has_states": "0",
+        "@total_population": "1081602",
+        "City": [
+          {
+            "@population": "886633",
+            "@id": "melbourne",
+            "@state": "",
+            "#text": "Melbourne"
+          },
+          {
+            "@population": "76623",
+            "@id": "canberra",
+            "@state": "",
+            "#text": "Canberra"
+          },
+          {
+            "@population": "118346",
+            "@id": "sydney",
+            "@state": "",
+            "#text": "Sydney"
+          }
+        ]
+      },
+      {
+        "@name": "Hungary",
+        "@shortcode": "HU",
+        "@lastnamesid": "slovenian",
+        "@countryid": "eng",
+        "@has_states": "0",
+        "@total_population": "234623",
+        "City": {
+          "@population": "234623",
+          "@id": "budapest",
+          "@state": "",
+          "#text": "Budapest"
+        }
+      },
+      {
+        "@name": "Canada",
+        "@shortcode": "CA",
+        "@lastnamesid": "eng",
+        "@countryid": "eng",
+        "@has_states": "0",
+        "@total_population": "544570",
+        "City": [
+          {
+            "@population": "77324",
+            "@id": "quebec",
+            "@state": "",
+            "#text": "Quebec"
+          },
+          {
+            "@population": "88347",
+            "@id": "toronto",
+            "@state": "",
+            "#text": "Toronto"
+          },
+          {
+            "@population": "77246",
+            "@id": "montreal",
+            "@state": "",
+            "#text": "Montreal"
+          },
+          {
+            "@population": "33634",
+            "@id": "vancouver",
+            "@state": "",
+            "#text": "Vancouver"
+          },
+          {
+            "@population": "57824",
+            "@id": "calgary",
+            "@state": "",
+            "#text": "Calgary"
+          },
+          {
+            "@population": "64372",
+            "@id": "edmonton",
+            "@state": "",
+            "#text": "Edmonton"
+          },
+          {
+            "@population": "62361",
+            "@id": "winnipeg",
+            "@state": "",
+            "#text": "Winnipeg"
+          },
+          {
+            "@population": "83462",
+            "@id": "hamilton",
+            "@state": "",
+            "#text": "Hamilton"
+          }
+        ]
+      },
+      {
+        "@name": "Israel",
+        "@shortcode": "IL",
+        "@lastnamesid": "arabic",
+        "@countryid": "arabic",
+        "@has_states": "0",
+        "@total_population": "4467623",
+        "City": [
+          {
+            "@population": "910300",
+            "@id": "jerusalem",
+            "@state": "",
+            "#text": "Jerusalem"
+          },
+          {
+            "@population": "34623",
+            "@id": "kiryat-gat",
+            "@state": "",
+            "#text": "Kiryat-Gat"
+          },
+          {
+            "@population": "1227000",
+            "@id": "tel aviv",
+            "@state": "",
+            "#text": "Tel Aviv"
+          },
+          {
+            "@population": "1242100",
+            "@id": "nazareth",
+            "@state": "",
+            "#text": "Nazareth"
+          },
+          {
+            "@population": "1053600",
+            "@id": "beersheba",
+            "@state": "",
+            "#text": "Beersheba"
+          }
+        ]
+      },
+      {
+        "@name": "Estonia",
+        "@shortcode": "EE",
+        "@lastnamesid": "",
+        "@countryid": "",
+        "@has_states": "0",
+        "@total_population": "669754",
+        "City": [
+          {
+            "@population": "435245",
+            "@id": "tallinn",
+            "@state": "",
+            "#text": "Tallinn"
+          },
+          {
+            "@population": "97117",
+            "@id": "pärnu",
+            "@state": "",
+            "#text": "Pärnu"
+          },
+          {
+            "@population": "58663",
+            "@id": "tartu",
+            "@state": "",
+            "#text": "Tartu"
+          },
+          {
+            "@population": "41528",
+            "@id": "narva",
+            "@state": "",
+            "#text": "Narva"
+          },
+          {
+            "@population": "37201",
+            "@id": "kohtla-järve",
+            "@state": "",
+            "#text": "Kohtla-Järve"
+          }
+        ]
+      }
+    ]
+  }
+}

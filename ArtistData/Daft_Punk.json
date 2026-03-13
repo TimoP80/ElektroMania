@@ -1,0 +1,171 @@
+{
+  "id": "band_001",
+  "name": "Daft Punk",
+  "real_name": "",
+  "is_band": true,
+  "biography": "Daft Punk were a French electronic music duo formed in 1993 in Paris by Guy-Manuel de Homem-Christo and Thomas Bangalter. They achieved popularity in the late 1990s as part of the French house movement, combining elements of house music with funk, techno, disco, indie rock and pop. The duo are considered one of the most influential acts in dance music history.",
+  "formed_year": 1993,
+  "disbanded_year": 2021,
+  "is_active": false,
+  "country": "France",
+  "city": "Paris",
+  "genres": [
+    {
+      "name": "Electronic",
+      "subgenre": "French House"
+    },
+    {
+      "name": "Electronic",
+      "subgenre": "House"
+    },
+    {
+      "name": "Electronic",
+      "subgenre": "Disco"
+    },
+    {
+      "name": "Electronic",
+      "subgenre": "Synthpop"
+    }
+  ],
+  "members": [
+    {
+      "name": "Thomas Bangalter",
+      "role": "Producer, Keyboards, Synthesizers",
+      "joined_year": 1993,
+      "left_year": 2021,
+      "is_active": false
+    },
+    {
+      "name": "Guy-Manuel de Homem-Christo",
+      "role": "Producer, Keyboards, Synthesizers",
+      "joined_year": 1993,
+      "left_year": 2021,
+      "is_active": false
+    }
+  ],
+  "releases": [
+    {
+      "id": "rel_101",
+      "title": "Homework",
+      "year": 1997,
+      "type": "Album"
+    },
+    {
+      "id": "rel_102",
+      "title": "Discovery",
+      "year": 2001,
+      "type": "Album"
+    },
+    {
+      "id": "rel_103",
+      "title": "Human After All",
+      "year": 2005,
+      "type": "Album"
+    },
+    {
+      "id": "rel_104",
+      "title": "Random Access Memories",
+      "year": 2013,
+      "type": "Album"
+    },
+    {
+      "id": "rel_105",
+      "title": "Alive 1997",
+      "year": 2001,
+      "type": "Album"
+    },
+    {
+      "id": "rel_106",
+      "title": "Alive 2007",
+      "year": 2007,
+      "type": "Album"
+    },
+    {
+      "id": "rel_107",
+      "title": "Da Funk",
+      "year": 1995,
+      "type": "Single"
+    },
+    {
+      "id": "rel_108",
+      "title": "Around the World",
+      "year": 1997,
+      "type": "Single"
+    },
+    {
+      "id": "rel_109",
+      "title": "One More Time",
+      "year": 2000,
+      "type": "Single"
+    },
+    {
+      "id": "rel_110",
+      "title": "Harder, Better, Faster, Stronger",
+      "year": 2001,
+      "type": "Single"
+    },
+    {
+      "id": "rel_111",
+      "title": "Get Lucky",
+      "year": 2013,
+      "type": "Single"
+    }
+  ],
+  "awards": [
+    {
+      "name": "Grammy Awards",
+      "year": 2009,
+      "category": "Best Electronic/Dance Album",
+      "won": true
+    },
+    {
+      "name": "Grammy Awards",
+      "year": 2014,
+      "category": "Album of the Year",
+      "won": true
+    },
+    {
+      "name": "Grammy Awards",
+      "year": 2014,
+      "category": "Record of the Year",
+      "won": true
+    },
+    {
+      "name": "Grammy Awards",
+      "year": 2014,
+      "category": "Best Pop Duo/Group Performance",
+      "won": true
+    },
+    {
+      "name": "Grammy Awards",
+      "year": 2014,
+      "category": "Best Engineered Album, Non-Classical",
+      "won": true
+    },
+    {
+      "name": "MTV Video Music Awards",
+      "year": 1997,
+      "category": "Best Dance Video",
+      "won": true
+    },
+    {
+      "name": "Brit Awards",
+      "year": 2014,
+      "category": "Best International Group",
+      "won": true
+    }
+  ],
+  "social_media": {
+    "website": "https://www.daftpunk.com",
+    "facebook": "https://www.facebook.com/daftpunk",
+    "twitter": "https://twitter.com/daftpunk",
+    "instagram": "https://www.instagram.com/daftpunk",
+    "youtube": "https://www.youtube.com/user/daftpunk",
+    "soundcloud": "https://soundcloud.com/daftpunk",
+    "spotify": "https://open.spotify.com/artist/4tZwfgrHOc3mvqYlEYSvVi"
+  },
+  "record_label": "Columbia Records",
+  "manager": "Paul Hahn",
+  "booking_agent": "WME"
+}
+

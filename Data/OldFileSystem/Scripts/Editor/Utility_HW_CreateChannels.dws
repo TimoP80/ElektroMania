@@ -1,0 +1,25 @@
+var i,cnt: integer;
+  var deviceprefix: string;
+
+ClearConnectors(GetSelectedDeviceName);
+
+
+cnt :=strtoint(InputBox('How many channels?','Enter channel count','0'));
+
+if cnt>0 then
+begin
+	deviceprefix := InputBox('Device Prefix?','Device Prefix','');
+
+	for i := 0 to cnt-1 do
+begin
+AddIOConnector(deviceprefix+' '+inttostr(i+1),'In','Audio',GetSelectedDeviceName,lowercase(deviceprefix)+'_'+inttostr(i+1));
+
+end;
+
+AddIOConnector ('Stereo Out Left','Out','Audio',GetSelectedDeviceName,'stereoleft');
+AddIOConnector ('Stereo Out Right','Out','Audio',GetSelectedDeviceName,'stereoleft');
+AddIOConnector ('Power In','In','AC Power',GetSelectedDeviceName,'acpower');
+
+RefreshConnectors;
+    
+end;

@@ -1,0 +1,526 @@
+{
+  "EquipmentCategoryDB": {
+    "HardwareManufacturers": {
+      "Company": [
+        "Roland",
+        "Korg",
+        "Access",
+        "Kurzweil",
+        "Yamaha",
+        "Alesis",
+        "E-mu",
+        "Ensoniq",
+        "Clavia",
+        "Novation",
+        "Oberheim",
+        "Quasimidi",
+        "Club3D",
+        "Palit",
+        "MSI",
+        "Gainward",
+        "Gigabyte",
+        "XFX",
+        "Sapphire",
+        "Connect3D",
+        "Cybertech",
+        "Intel",
+        "AMD",
+        "Waldorf",
+        "Pulsetronic",
+        "TechnoFreax",
+        "Ultimate DJ Tools",
+        "Panasonic",
+        "Numark",
+        "Kingston",
+        "PQi",
+        "Corsair",
+        "Samsung",
+        "Western Digital",
+        "Seagate",
+        "IBM",
+        "Hewlett Packard",
+        "AKG",
+        "Boss",
+        "M-Audio",
+        "OCZ",
+        "Rocktron",
+        "The Sssnake",
+        "Miditech",
+        "Technics",
+        "Denon",
+        "Allen & Heath",
+        "Behringer",
+        "Gemini",
+        "Fairlight",
+        "Akai",
+        "Steinberg",
+        "Native Instruments",
+        "Spectrasonics",
+        "Tone2",
+        "ReFX",
+        "Vember Audio",
+        "Audioholics",
+        "Audiorealism",
+        "d16 Group",
+        "RGCAudio",
+        "Funky Logic",
+        "FXPansion",
+        "Ueberschall",
+        "Loopmasters",
+        "Zero-G",
+        "Best Service",
+        "Monster Sounds",
+        "Jeskola",
+        "Madwave",
+        "Trancemaniacs",
+        "Sample Fusion",
+        "Soundboyz",
+        "Vengeance",
+        "nVidia",
+        "AMG",
+        "Sample Magic",
+        "Vipzone",
+        "Hartmann",
+        "Kawai",
+        "Starbreeze Studios",
+        "Triton",
+        "Taktik & Phazze",
+        "Mutekki Media",
+        "Propellerheads",
+        "Synthation",
+        "DriveSmart",
+        "Pioneer"
+      ]
+    },
+    "MainCategory": [
+      {
+        "@id": "hw_analogue",
+        "@name": "Hardware Analogue Synth",
+        "Subcategories": {
+          "Subcategory": [
+            {
+              "@id": "monoseq",
+              "#text": "Monophonic Step Sequencer"
+            },
+            {
+              "@id": "monosynth",
+              "#text": "Monophonic Synth"
+            },
+            {
+              "@id": "polysynth",
+              "#text": "Polyphonic Synth"
+            },
+            {
+              "@id": "monophonicsequencer",
+              "#text": "Monophonic Sequencer"
+            },
+            {
+              "@id": "subtractivevirtualanalog",
+              "#text": "Subtractive Virtual Analog"
+            },
+            {
+              "@id": "fmsynth",
+              "#text": "FM Synthesizer"
+            },
+            {
+              "@id": "mono_rack",
+              "#text": "Monophonic Rack Synthesizer"
+            },
+            {
+              "@id": "poly_rack",
+              "#text": "Polyphonic Rack Synthesizer"
+            },
+            {
+              "@id": "analogsynthmodule",
+              "#text": "Analog Synth Module"
+            }
+          ]
+        }
+      },
+      {
+        "@id": "hw_workstation",
+        "@name": "Hardware Synth Workstations",
+        "Subcategories": {
+          "Subcategory": [
+            {
+              "@id": "multisyn_ws",
+              "#text": "Multisynthesis Workstation"
+            },
+            {
+              "@id": "vamodeling",
+              "#text": "Virtual Analog Modeling"
+            },
+            {
+              "@id": "subsyn",
+              "#text": "Subtractive Synthesizer"
+            },
+            {
+              "@id": "pmsynth",
+              "#text": "Physical Modeling Synthesizer"
+            },
+            {
+              "@id": "cyberaisyn",
+              "#text": "Cybernetic AI Synth"
+            }
+          ]
+        }
+      },
+      {
+        "@name": "Hardware Drum Machine",
+        "@id": "hwdrums",
+        "Subcategories": {
+          "Subcategory": [
+            {
+              "@id": "adm",
+              "#text": "Analogue Drum Machine"
+            },
+            {
+              "@id": "pcm",
+              "#text": "PCM Sample-based Drum Machine"
+            },
+            {
+              "@id": "pm",
+              "#text": "Physical Modelling Drum Machine"
+            },
+            {
+              "@id": "qp_drummachine",
+              "#text": "Quantum Physics Drum Machine"
+            }
+          ]
+        }
+      },
+      {
+        "@name": "Hardware Digital Synth",
+        "@id": "digisyn",
+        "Subcategories": {
+          "Subcategory": [
+            {
+              "@id": "subsyn",
+              "#text": "Subtractive Synthesizer"
+            },
+            {
+              "@id": "wavetable",
+              "#text": "Wavetable Synthesizer"
+            },
+            {
+              "@id": "samplesyn",
+              "#text": "Sample-based Synthesizer"
+            },
+            {
+              "@id": "hybridsyn",
+              "#text": "Hybrid Synthesizer"
+            },
+            {
+              "@id": "vectorsyn",
+              "#text": "Vector Synthesizer"
+            },
+            {
+              "@id": "fmsynth",
+              "#text": "FM Synthesizer"
+            },
+            {
+              "@id": "neuralnet",
+              "#text": "Neural Network Synthesizer"
+            }
+          ]
+        }
+      },
+      {
+        "@name": "Sample Libraries",
+        "@id": "samplecdmulti",
+        "Subcategories": {
+          "Subcategory": [
+            {
+              "@id": "vocals",
+              "#text": "Vocals"
+            },
+            {
+              "@id": "drumloops",
+              "#text": "Drum Loops"
+            },
+            {
+              "@id": "orchestral",
+              "#text": "Orchestral"
+            },
+            {
+              "@id": "instrloops",
+              "#text": "Instrument Loops"
+            },
+            {
+              "@id": "assortedsamples",
+              "#text": "Assorted Samples"
+            },
+            {
+              "@id": "instmulti",
+              "#text": "Instrument Multisamples"
+            },
+            {
+              "@id": "ethnicsounds",
+              "#text": "Ethnic Sounds"
+            }
+          ]
+        }
+      },
+      {
+        "@name": "Audio Sample CD's",
+        "@id": "samplecdaudio",
+        "Subcategories": {
+          "Subcategory": [
+            {
+              "@id": "loops",
+              "#text": "Loops"
+            },
+            {
+              "@id": "dumhits",
+              "#text": "Drum Hits"
+            },
+            {
+              "@id": "vocals",
+              "#text": "Vocals"
+            },
+            {
+              "@id": "various",
+              "#text": "Various"
+            }
+          ]
+        }
+      },
+      {
+        "@name": "Virtual Instruments",
+        "@id": "virtualins",
+        "Subcategories": {
+          "Subcategory": [
+            {
+              "@id": "ambientvinst",
+              "#text": "Ambient Sounds"
+            },
+            {
+              "@id": "analogsounds",
+              "#text": "Analogue Sounds"
+            },
+            {
+              "@id": "realinstruments",
+              "#text": "Real Instruments"
+            }
+          ]
+        }
+      },
+      {
+        "@name": "PC Workstations",
+        "@id": "pcworkstation",
+        "Subcategories": {
+          "Subcategory": [
+            {
+              "@id": "intelbased",
+              "#text": "Intel-based Computer"
+            },
+            {
+              "@id": "amdbased",
+              "#text": "AMD-based Computer"
+            },
+            {
+              "@id": "cybertechbased",
+              "#text": "Cybertech-based Computer"
+            }
+          ]
+        }
+      },
+      {
+        "@name": "MAC Workstations",
+        "@id": "macworkstation",
+        "Subcategories": {
+          "Subcategory": [
+            {
+              "@id": "powerpc",
+              "#text": "PowerPC-based Computer"
+            },
+            {
+              "@id": "macpro",
+              "#text": "Mac Pro Workstation"
+            }
+          ]
+        }
+      },
+      {
+        "@name": "Hardware Effects",
+        "@id": "hardwareeffects",
+        "Subcategories": {
+          "Subcategory": [
+            {
+              "@id": "reverb",
+              "#text": "Reverb"
+            },
+            {
+              "@id": "phaser",
+              "#text": "Phaser"
+            },
+            {
+              "@id": "flanger",
+              "#text": "Flanger"
+            },
+            {
+              "@id": "multifx",
+              "#text": "Multi-FX"
+            },
+            {
+              "@id": "vocoder",
+              "#text": "Vocoder"
+            },
+            {
+              "@id": "distortion",
+              "#text": "Distortion"
+            }
+          ]
+        }
+      },
+      {
+        "@name": "DJ Equipment",
+        "@id": "djequipment",
+        "Subcategories": {
+          "Subcategory": [
+            {
+              "@id": "vinylturntable",
+              "#text": "Vinyl Turntable System"
+            },
+            {
+              "@id": "cdturntable",
+              "#text": "CD Turntable System"
+            },
+            {
+              "@id": "digitalturntable",
+              "#text": "Digital Turntable System"
+            },
+            {
+              "@id": "usb_dj_controller",
+              "#text": "USB DJ Controller"
+            },
+            {
+              "@id": "combo_system",
+              "#text": "DJ Combo System"
+            }
+          ]
+        }
+      },
+      {
+        "@name": "Accessories",
+        "@id": "computer_accessory",
+        "Subcategories": {
+          "Subcategory": [
+            {
+              "@id": "",
+              "#text": "Memory Module"
+            },
+            {
+              "@id": "",
+              "#text": "Hard Drive"
+            },
+            {
+              "@id": "",
+              "#text": "USB Cable"
+            },
+            {
+              "@id": "midicable",
+              "#text": "MIDI cable"
+            },
+            {
+              "@id": "display_card",
+              "#text": "Display Card"
+            },
+            {
+              "@id": "sound_card_pci",
+              "#text": "PCI Sound Card"
+            },
+            {
+              "@id": "usb_sound_card",
+              "#text": "USB Sound Card"
+            },
+            {
+              "@id": "processorsinglecore",
+              "#text": "Single-Core Processor"
+            },
+            {
+              "@id": "processormulticore",
+              "#text": "Multi-Core Processor"
+            },
+            {
+              "@id": "rom_exp",
+              "#text": "ROM Expansion Card"
+            },
+            {
+              "@id": "power_cable",
+              "#text": "Power Cable"
+            }
+          ]
+        }
+      },
+      {
+        "@name": "Software",
+        "@id": "software",
+        "Subcategories": {
+          "Subcategory": [
+            {
+              "@id": "soft_os",
+              "#text": "Operating Systems"
+            },
+            {
+              "@id": "daw_seq",
+              "#text": "DAW Sequencers"
+            },
+            {
+              "@id": "tracker",
+              "#text": "Tracker Software"
+            },
+            {
+              "@id": "modularseq",
+              "#text": "Modular Sequencers"
+            },
+            {
+              "@id": "vsti",
+              "#text": "VST Instruments"
+            }
+          ]
+        }
+      },
+      {
+        "@name": "Robotics",
+        "@id": "robotics",
+        "Subcategories": {
+          "Subcategory": [
+            {
+              "@id": "cyborg",
+              "#text": "Cyborgs"
+            },
+            {
+              "@id": "android",
+              "#text": "Androids"
+            }
+          ]
+        }
+      },
+      {
+        "@name": "Audio Equipment",
+        "@id": "audioeq",
+        "Subcategories": {
+          "Subcategory": [
+            {
+              "@id": "studiomon",
+              "#text": "Studio Monitor"
+            },
+            {
+              "@id": "mmspeaker",
+              "#text": "Multimedia Speaker"
+            },
+            {
+              "@id": "headphone",
+              "#text": "Headphone"
+            },
+            {
+              "@id": "mixer",
+              "#text": "Mixing Desk"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<artist>
+  <id>artist_001</id>
+  <name>Armin van Buuren</name>
+  <real_name>Armin Jozef Jacobus Daniël van Buuren</real_name>
+  <is_band>false</is_band>
+  
+  <biography>Armin van Buuren is a Dutch DJ and record producer. Since 2001, he has hosted A State of Trance (ASOT), a weekly radio show, which is broadcast to nearly 40 million listeners in 84 countries on over 100 FM radio stations. According to DJs and Festivals, "the radio show propelled him to stardom and helped cultivate an interest in trance music around the world."</biography>
+  
+  <formed_year>1995</formed_year>
+  <disbanded_year>0</disbanded_year>
+  <is_active>true</is_active>
+  
+  <country>Netherlands</country>
+  <city>Leiden</city>
+  
+  <genres>
+    <genre>
+      <name>Electronic</name>
+      <subgenre>Trance</subgenre>
+    </genre>
+    <genre>
+      <name>Electronic</name>
+      <subgenre>Progressive Trance</subgenre>
+    </genre>
+    <genre>
+      <name>Electronic</name>
+      <subgenre>Uplifting Trance</subgenre>
+    </genre>
+  </genres>
+  
+  <releases>
+    <release>
+      <id>rel_001</id>
+      <title>76</title>
+      <year>2003</year>
+      <type>Album</type>
+    </release>
+    <release>
+      <id>rel_002</id>
+      <title>Shivers</title>
+      <year>2005</year>
+      <type>Album</type>
+    </release>
+    <release>
+      <id>rel_003</id>
+      <title>Imagine</title>
+      <year>2008</year>
+      <type>Album</type>
+    </release>
+    <release>
+      <id>rel_004</id>
+      <title>Mirage</title>
+      <year>2010</year>
+      <type>Album</type>
+    </release>
+    <release>
+      <id>rel_005</id>
+      <title>Intense</title>
+      <year>2013</year>
+      <type>Album</type>
+    </release>
+    <release>
+      <id>rel_006</id>
+      <title>Embrace</title>
+      <year>2015</year>
+      <type>Album</type>
+    </release>
+    <release>
+      <id>rel_007</id>
+      <title>Balance</title>
+      <year>2019</year>
+      <type>Album</type>
+    </release>
+    <release>
+      <id>rel_008</id>
+      <title>Communication</title>
+      <year>1999</year>
+      <type>Single</type>
+    </release>
+    <release>
+      <id>rel_009</id>
+      <title>Blue Fear</title>
+      <year>1997</year>
+      <type>Single</type>
+    </release>
+    <release>
+      <id>rel_010</id>
+      <title>This Is What It Feels Like</title>
+      <year>2013</year>
+      <type>Single</type>
+    </release>
+  </releases>
+  
+  <awards>
+    <award>
+      <name>DJ Mag Top 100 DJs</name>
+      <year>2007</year>
+      <category>Number 1 DJ</category>
+      <won>true</won>
+    </award>
+    <award>
+      <name>DJ Mag Top 100 DJs</name>
+      <year>2008</year>
+      <category>Number 1 DJ</category>
+      <won>true</won>
+    </award>
+    <award>
+      <name>DJ Mag Top 100 DJs</name>
+      <year>2009</year>
+      <category>Number 1 DJ</category>
+      <won>true</won>
+    </award>
+    <award>
+      <name>DJ Mag Top 100 DJs</name>
+      <year>2010</year>
+      <category>Number 1 DJ</category>
+      <won>true</won>
+    </award>
+    <award>
+      <name>DJ Mag Top 100 DJs</name>
+      <year>2012</year>
+      <category>Number 1 DJ</category>
+      <won>true</won>
+    </award>
+    <award>
+      <name>Grammy Awards</name>
+      <year>2014</year>
+      <category>Best Dance Recording</category>
+      <won>false</won>
+    </award>
+    <award>
+      <name>International Dance Music Awards</name>
+      <year>2010</year>
+      <category>Best Trance DJ</category>
+      <won>true</won>
+    </award>
+  </awards>
+  
+  <social_media>
+    <website>https://www.arminvanbuuren.com</website>
+    <facebook>https://www.facebook.com/arminvanbuuren</facebook>
+    <twitter>https://twitter.com/arminvanbuuren</twitter>
+    <instagram>https://www.instagram.com/arminvanbuuren</instagram>
+    <youtube>https://www.youtube.com/user/arminvanbuuren</youtube>
+    <soundcloud>https://soundcloud.com/arminvanbuuren</soundcloud>
+    <spotify>https://open.spotify.com/artist/0SfsnGyD8FpIN4U4WCkBZ5</spotify>
+  </social_media>
+  
+  <record_label>Armada Music</record_label>
+  <manager>Alda Events</manager>
+  <booking_agent>Alda Events</booking_agent>
+</artist>
+

@@ -1,0 +1,57 @@
+<ArtistRoleList>
+<Role>
+<name>DJ</name>
+<description>HELP_ROLE_DESCRIPTION_DJ</description>
+<SkillBonuses>
+<Bonus operation="add" skill="Mixing">45</Bonus>
+<Bonus operation="add" skill="Turntables">35</Bonus>
+</SkillBonuses>
+</Role>
+<Role>
+<name>Producer</name>
+<description>HELP_ROLE_DESCRIPTION_PRODUCER</description>
+<SkillBonuses>
+<Bonus operation="add" skill="Composing">20</Bonus>
+<Bonus operation="add" skill="Hardware">25</Bonus>
+<Bonus operation="add" skill="Software">15</Bonus>
+</SkillBonuses>
+</Role>
+<Role>
+<name>Vocalist</name>
+<description>HELP_ROLE_DESCRIPTION_VOCALIST</description>
+<SkillBonuses>
+<Bonus operation="add" skill="Vocals">50</Bonus>
+</SkillBonuses>
+</Role>
+<Role>
+<name>Keyboardist</name>
+<description>HELP_ROLE_DESCRIPTION_KEYBOARDIST</description>
+</Role>
+<Role>
+<name>MC/Rapper</name>
+<description>HELP_ROLE_DESCRIPTION_MCRAPPER</description>
+</Role>
+<Role>
+<name>Backing vocals</name>
+<description>HELP_ROLE_DESCRIPTION_BACKINGVOCALS</description>
+</Role>
+<Role>
+<name>Dancer</name>
+<description>HELP_ROLE_DESCRIPTION_DANCER</description>
+</Role>
+<Role>
+<name>Studio Engineer</name>
+<description>HELP_ROLE_DESCRIPTION_STUDIOENGINEER</description>
+<SkillBonuses>
+<Bonus operation="add" skill="Software">40</Bonus>
+<Bonus operation="add" skill="Hardware">40</Bonus>
+</SkillBonuses>
+</Role>
+<Role>
+<name>PR Manager</name>
+<description>HELP_ROLE_DESCRIPTION_PRMANAGER</description>
+<SkillBonuses>
+<Bonus operation="add" skill="Business">50</Bonus>
+</SkillBonuses>
+</Role>
+</ArtistRoleList>

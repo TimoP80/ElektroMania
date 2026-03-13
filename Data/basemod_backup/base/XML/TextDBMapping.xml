@@ -1,0 +1,14 @@
+<TextDBMapping>
+<MapFile name="MasterGameText.xml">Main Game Text Database</MapFile>
+<MapFile name="HelpText.xml">Game Help Text</MapFile>
+<MapFile name="ReleaseFlavourText.xml">Generated Flavour Text Chunks</MapFile>
+<MapFile name="ReleaseReviewText.xml">Generated Review Text Chunks</MapFile>
+<MapFile name="WorldEventText.xml">World Event Text</MapFile>
+<MapFile name="PlayerActionDiaryEntries.xml">Player action diary entries</MapFile>
+<MapFile name="EmailText.xml">E-mail text entries</MapFile>
+<MapFile name="SongNameGenerators.xml">Song Name Generators</MapFile>
+<MapFile name="BiographyRandomText.xml">Artist Biography Random Text</MapFile>
+<MapFile name="JointAliases.xml">Collaboration Aliases</MapFile>
+<MapFile name="YearDescriptions.xml">Year Descriptions</MapFile>
+<MapFile name="RemixTitles.xml">Artist Remix Titles</MapFile>
+</TextDBMapping>

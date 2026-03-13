@@ -1,0 +1,63 @@
+<?xml version="1.0"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xdb="http://www.borland.com/schemas/delphi/6.0/XMLDataBinding">
+	<xs:element name="LiveSetDB" type="LiveSetDBType"/>
+	<xs:complexType name="LiveSetDBType"><xs:annotation>
+			<xs:appinfo xdb:docElement="LiveSetDB"/>
+		</xs:annotation>
+		<xs:sequence>
+			<xs:element name="LiveSetTypes" type="LiveSetTypesType"/>
+			<xs:element name="LiveSet" type="LiveSetType" maxOccurs="unbounded"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="LiveSetTypesType">
+		<xs:sequence>
+			<xs:element name="LSType" type="LSType" maxOccurs="unbounded"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="LSType">
+		<xs:simpleContent>
+			<xs:restriction base="xs:string">
+				<xs:attribute name="displayname" type="xs:string"/>
+			</xs:restriction>
+		</xs:simpleContent>
+	</xs:complexType>
+	<xs:complexType name="LiveSetType">
+		<xs:annotation>
+			<xs:appinfo xdb:repeated="True"/>
+		</xs:annotation>
+		<xs:sequence>
+			<xs:element name="TrackList" type="TrackListType"/>
+		</xs:sequence>
+		<xs:attribute name="total_length" type="xs:integer"/>
+		<xs:attribute name="artist" type="xs:string"/>
+		<xs:attribute name="RadioShowID" type="xs:string"/>
+		<xs:attribute name="global_bpm" type="xs:integer"/>
+		<xs:attribute name="type" type="xs:string"/>
+		<xs:attribute name="name" type="xs:string"/>
+		<xs:attribute name="PerformDate" type="xs:string"/>
+		<xs:attribute name="VenueData" type="xs:string"/>
+	</xs:complexType>
+	<xs:complexType name="TrackListType">
+		<xs:sequence>
+			<xs:element name="Track" type="TrackType" maxOccurs="unbounded"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="TrackType">
+		<xs:simpleContent>
+			<xs:restriction base="xs:string">
+				<xs:attribute name="originalduration" type="xs:integer"/>
+				<xs:attribute name="playdurationpercentage" type="xs:integer"/>
+				<xs:attribute name="cdr" type="xs:string"><xs:annotation>
+						<xs:appinfo xdb:dataType="Boolean"/>
+					</xs:annotation>
+				</xs:attribute>
+				<xs:attribute name="ReleaseUID" type="xs:string"/>
+				<xs:attribute name="SongUID" type="xs:string"/>
+				<xs:attribute name="ExtraInfo" type="xs:string"/>
+				<xs:attribute name="recordlabel" type="xs:string"/>
+				<xs:attribute name="transitionquality" type="xs:integer"/>
+				<xs:attribute name="originalbpm" type="xs:integer"/>
+			</xs:restriction>
+		</xs:simpleContent>
+	</xs:complexType>
+</xs:schema>

@@ -1,0 +1,516 @@
+{
+  "MusicStoresDB": {
+    "Store": [
+      {
+        "Name": "Audiojelly",
+        "MediaType": "Digital",
+        "AllowAllGenres": "True",
+        "GenreFixed": "False",
+        "Established": "10.6.2004",
+        "DigitalFormats": {
+          "Format": [
+            {
+              "@pricepertrack": "1.49",
+              "#text": "mp3"
+            },
+            {
+              "@pricepertrack": "4.99",
+              "#text": "wav"
+            },
+            {
+              "@pricepertrack": "2.49",
+              "#text": "flac"
+            }
+          ]
+        },
+        "Founders": {
+          "Person": [
+            "Ricky Simmonds",
+            "Stephen Jones"
+          ]
+        },
+        "AcceptGenres": "",
+        "MSG_Established": "WE_AUDIOJELLY_FOUNDED",
+        "MSG_OrderReceipt": "AUDIOJELLY_RECEIPT",
+        "MSG_NewsLetter": "AUDIOJELLY_NEWSLETTER",
+        "AboutUs": "Audiojelly was founded in 2004 by songwriters and producers Ricky Simmonds and Stephen Jones. Together, they are the driving force behind major acts such as Lustral, The Space Brothers, Chakra, The Realm, Oxygen, Kaleidoscope and Ascension.\n      \n      Over the last decade they have released over 50 singles with independent and major labels including Manifesto, Virgin, Zomba, Perfecto, MCA, Ministry Of Sound, 3Beat Breaks, Hooj Choons, East West, Platipus, Ultra, Media, Sony, AM:PM, Cheeky, ZTT, Captivating Sounds, Additive, Xtravaganza, Boss and Warner Brothers. They have had 13 top 40 hits in the UK, and their songs have featured on compilations that have sold in excess of 14 million units worldwide.\n      \n      The motivation behind building a download store was to have a platform to sell dance music without relying on major record companies, distributors, record shops and the traditional channels of getting music heard by a broad audience.",
+        "MusicStockList": "",
+        "PhysicalCopyPriceMod": "1",
+        "PhysicalCopyShippingCost": "0",
+        "MaxShippingDays": "0"
+      },
+      {
+        "Name": "Gabber Heaven",
+        "AllowAllGenres": "False",
+        "GenreFixed": "True",
+        "MSG_Established": "",
+        "MSG_OrderReceipt": "",
+        "MSG_NewsLetter": "",
+        "Established": "7.5.1993",
+        "DigitalFormats": "",
+        "Founders": {
+          "Person": "Shane Smith"
+        },
+        "MediaType": "Vinyl,CD",
+        "AboutUs": "Gabber Heaven offers you the very best in the hardest genres of the electronica scene! We've got gabber, nustyle hardcore, speedcore, noisecore, terrorcore, ANY fucking core you want! We are 'Gabber Heaven', accept no substitutes! \n\nGabber Heaven has been there since May 1993 and we're still going strong.",
+        "AcceptGenres": {
+          "Accept": [
+            "Hardcore / Gabber",
+            "Hardcore / Nustyle Hardcore",
+            "Hardcore / Speedcore",
+            "Hardcore / Noisecore",
+            "Hard Dance / UK Hardcore",
+            "Hardcore / Terrorcore"
+          ]
+        },
+        "PhysicalCopyPriceMod": "1.35",
+        "PhysicalCopyShippingCost": "0.69",
+        "MaxShippingDays": "5"
+      },
+      {
+        "Name": "Spugedelia Finlandica",
+        "AllowAllGenres": "False",
+        "GenreFixed": "True",
+        "MSG_Established": "WE_BAND_RELEASE_SINGLE_12INCH",
+        "MSG_OrderReceipt": "",
+        "MSG_NewsLetter": "",
+        "Established": "12.12.1997",
+        "DigitalFormats": {
+          "Format": [
+            {
+              "@pricepertrack": "1.49",
+              "#text": "mp3"
+            },
+            {
+              "@pricepertrack": "3.6",
+              "#text": "wav"
+            }
+          ]
+        },
+        "Founders": {
+          "Person": "Sepi Höyry"
+        },
+        "MediaType": "Vinyl,CD,Digital",
+        "AboutUs": "Spugedelia Finlandica is one of the best places to get your fix for finnish psytrance and suomisaundi madness. Our prices are VERY low (50% off the retail price!)",
+        "AcceptGenres": {
+          "Accept": "Finnish Psytrance / Suomisaundi"
+        },
+        "PhysicalCopyPriceMod": "0.5",
+        "PhysicalCopyShippingCost": "0.99",
+        "MaxShippingDays": "2"
+      },
+      {
+        "Name": "Beatport",
+        "AllowAllGenres": "True",
+        "GenreFixed": "False",
+        "MSG_Established": "WE_BEATPORT_FOUNDED",
+        "MSG_OrderReceipt": "GENERIC_STORE_RECEIPT",
+        "MSG_NewsLetter": "",
+        "Established": "4.1.2004",
+        "DigitalFormats": {
+          "Format": [
+            {
+              "@pricepertrack": "1.49",
+              "#text": "mp3"
+            },
+            {
+              "@pricepertrack": "3.49",
+              "#text": "wav"
+            }
+          ]
+        },
+        "Founders": {
+          "Person": "John Collins"
+        },
+        "MediaType": "Digital",
+        "AboutUs": "Beatport is one of the largest digital music outlets online at the moment. Offering a wide range of electronic genres, you will surely find what you like.",
+        "AcceptGenres": "",
+        "PhysicalCopyPriceMod": "1",
+        "PhysicalCopyShippingCost": "0",
+        "MaxShippingDays": "0"
+      },
+      {
+        "Name": "Digital Hardcore",
+        "AllowAllGenres": "False",
+        "GenreFixed": "True",
+        "MSG_Established": "",
+        "MSG_OrderReceipt": "GENERIC_STORE_RECEIPT",
+        "MSG_NewsLetter": "",
+        "Established": "9.4.2002",
+        "DigitalFormats": {
+          "Format": [
+            {
+              "@pricepertrack": "0.99",
+              "#text": "mp3"
+            },
+            {
+              "@pricepertrack": "2.35",
+              "#text": "flac"
+            }
+          ]
+        },
+        "Founders": {
+          "Person": "Jack Frost"
+        },
+        "MediaType": "Digital",
+        "AboutUs": "Digital Hardcore offers the very best in harder side of dance music in pristine, crystal clear digital audio quality. In our selections we have the latest releases from the scene and also some digital reissues of older classics. The formats in which we deliver the music are 192-320kbps mp3 and FLAC.",
+        "AcceptGenres": {
+          "Accept": [
+            "Hardcore / Gabber",
+            "Hardcore / Speedcore",
+            "Hardcore / Nustyle Hardcore",
+            "Hardcore / Terrorcore",
+            "Hardcore / Noisecore",
+            "Hard Dance / Hard House",
+            "Hard Dance / Hardstyle",
+            "Hard Dance / Freeform",
+            "Hard Dance / UK Hardcore",
+            "Hard Dance / Hard Trance",
+            "Hardcore / Frenchcore",
+            "Hardcore / Industrial"
+          ]
+        },
+        "PhysicalCopyPriceMod": "1",
+        "PhysicalCopyShippingCost": "0",
+        "MaxShippingDays": "0"
+      },
+      {
+        "Name": "Vinyl Village",
+        "AllowAllGenres": "True",
+        "GenreFixed": "False",
+        "MSG_Established": "",
+        "MSG_OrderReceipt": "GENERIC_STORE_RECEIPT",
+        "MSG_NewsLetter": "",
+        "Established": "24.7.1997",
+        "DigitalFormats": "",
+        "Founders": {
+          "Person": [
+            "Jack Stone",
+            "Jim White"
+          ]
+        },
+        "MediaType": "Vinyl",
+        "AboutUs": "Vinyl Village is a music store specializing in vinyl releases of all possible genres. Fast delivery guaranteed!",
+        "AcceptGenres": "",
+        "PhysicalCopyPriceMod": "1.55",
+        "PhysicalCopyShippingCost": "0.79",
+        "MaxShippingDays": "2"
+      },
+      {
+        "Name": "The CD Paradise",
+        "AllowAllGenres": "True",
+        "GenreFixed": "False",
+        "MSG_Established": "",
+        "MSG_OrderReceipt": "GENERIC_STORE_RECEIPT",
+        "MSG_NewsLetter": "",
+        "Established": "14.6.1996",
+        "DigitalFormats": "",
+        "Founders": {
+          "Person": [
+            "Tina Hewitt",
+            "Laura Lopez"
+          ]
+        },
+        "MediaType": "CD",
+        "AboutUs": "The CD Paradise offers all kinds of genres in the compact disc format for DJ's using CD decks. Really cheap prices! 50% off the actual retail price.",
+        "AcceptGenres": "",
+        "PhysicalCopyPriceMod": "0.5",
+        "PhysicalCopyShippingCost": "3.5",
+        "MaxShippingDays": "6"
+      },
+      {
+        "Name": "Psyshop",
+        "AllowAllGenres": "False",
+        "GenreFixed": "True",
+        "MSG_Established": "",
+        "MSG_OrderReceipt": "GENERIC_STORE_RECEIPT",
+        "MSG_NewsLetter": "",
+        "Established": "12.2.1997",
+        "DigitalFormats": {
+          "Format": [
+            {
+              "@pricepertrack": "1.49",
+              "#text": "mp3"
+            },
+            {
+              "@pricepertrack": "2.39",
+              "#text": "flac"
+            }
+          ]
+        },
+        "Founders": {
+          "Person": "Jan Stevens"
+        },
+        "MediaType": "Vinyl,CD,Digital",
+        "AboutUs": "Psyshop concentrates only on the best of psychedelic trance and it's various subgenres. Here you can buy music in absolutely any format you like!",
+        "AcceptGenres": {
+          "Accept": [
+            "Psychedelic / Dark psy",
+            "Psychedelic / Full On",
+            "Psychedelic / Goa Trance",
+            "Psychedelic / Progressive Psytrance",
+            "Finnish Psytrance / Suomisaundi"
+          ]
+        },
+        "PhysicalCopyPriceMod": "0.9",
+        "PhysicalCopyShippingCost": "3.45",
+        "MaxShippingDays": "4"
+      },
+      {
+        "Name": "Juno Downloads",
+        "AllowAllGenres": "True",
+        "GenreFixed": "False",
+        "MSG_Established": "",
+        "MSG_OrderReceipt": "GENERIC_STORE_RECEIPT",
+        "MSG_NewsLetter": "",
+        "Established": "24.5.2006",
+        "DigitalFormats": {
+          "Format": [
+            {
+              "@pricepertrack": "1.49",
+              "#text": "mp3"
+            },
+            {
+              "@pricepertrack": "2.3",
+              "#text": "flac"
+            }
+          ]
+        },
+        "Founders": {
+          "Person": "Lars Kerskis"
+        },
+        "MediaType": "Digital",
+        "AboutUs": "",
+        "AcceptGenres": {
+          "Accept": [
+            "Psychedelic / Dark psy",
+            "Trance / Progressive Trance",
+            "Trance / Melodic Trance",
+            "Trance / Tech Trance",
+            "Hard Dance / Hard House",
+            "Hard Dance / Hardstyle",
+            "Hard Dance / UK Hardcore",
+            "Hard Dance / Hard Trance",
+            "Hardcore / Nustyle Hardcore",
+            "Hardcore / Speedcore",
+            "Hardcore / Gabber",
+            "House / Electro House",
+            "House / Disco House",
+            "Drum'n'Bass / Hardstep",
+            "Psychedelic / Full On",
+            "Psychedelic / Progressive Psytrance",
+            "Psychedelic / Goa Trance",
+            "Breakbeat / Big Beat",
+            "Breakbeat / Nu skool breaks",
+            "Finnish Psytrance / Suomisaundi",
+            "Acid / Acid House",
+            "Acid / Acid Trance"
+          ]
+        },
+        "PhysicalCopyPriceMod": "1",
+        "PhysicalCopyShippingCost": "0",
+        "MaxShippingDays": "0"
+      },
+      {
+        "Name": "Juno Records",
+        "AllowAllGenres": "True",
+        "GenreFixed": "False",
+        "MSG_Established": "",
+        "MSG_OrderReceipt": "GENERIC_STORE_RECEIPT",
+        "MSG_NewsLetter": "",
+        "Established": "4.2.1996",
+        "DigitalFormats": "",
+        "Founders": {
+          "Person": [
+            "Richard Atherton",
+            "Sharon Boyd"
+          ]
+        },
+        "MediaType": "Vinyl,CD",
+        "AboutUs": "Juno Records is one of the largest suppliers of vinyl, CD and digital downloads of all genres in dance music. At ridiculously high prices! LOL!",
+        "AcceptGenres": "",
+        "PhysicalCopyPriceMod": "1.19",
+        "PhysicalCopyShippingCost": "1.49",
+        "MaxShippingDays": "2"
+      },
+      {
+        "Name": "Digital Trance Mania",
+        "AllowAllGenres": "False",
+        "GenreFixed": "True",
+        "MSG_Established": "",
+        "MSG_OrderReceipt": "GENERIC_STORE_RECEIPT",
+        "MSG_NewsLetter": "",
+        "Established": "5.7.2006",
+        "DigitalFormats": {
+          "Format": [
+            {
+              "@pricepertrack": "0.98",
+              "#text": "mp3"
+            },
+            {
+              "@pricepertrack": "1.29",
+              "#text": "flac"
+            }
+          ]
+        },
+        "Founders": {
+          "Person": [
+            "David Forbes",
+            "Simon Patterson"
+          ]
+        },
+        "MediaType": "Digital",
+        "AboutUs": "Digital Trance Mania is all about trance music downloads. We offer competitive prices per track and other fine shiznitz! Also some releases may be on special discount offer.",
+        "AcceptGenres": {
+          "Accept": [
+            "Trance / Progressive Trance",
+            "Trance / Melodic Trance",
+            "Trance / Tech Trance",
+            "Trance / Uplifting Trance",
+            "Trance / Epic Trance",
+            "Trance / Heroic Trance"
+          ]
+        },
+        "PhysicalCopyPriceMod": "1",
+        "PhysicalCopyShippingCost": "0",
+        "MaxShippingDays": "0"
+      },
+      {
+        "Name": "Trackitdown",
+        "AllowAllGenres": "False",
+        "GenreFixed": "True",
+        "MSG_Established": "",
+        "MSG_OrderReceipt": "GENERIC_STORE_RECEIPT",
+        "MSG_NewsLetter": "",
+        "Established": "4.3.2004",
+        "DigitalFormats": {
+          "Format": [
+            {
+              "@pricepertrack": "1.99",
+              "#text": "mp3"
+            },
+            {
+              "@pricepertrack": "2.47",
+              "#text": "flac"
+            },
+            {
+              "@pricepertrack": "3.59",
+              "#text": "wav"
+            }
+          ]
+        },
+        "Founders": "",
+        "MediaType": "Digital",
+        "AboutUs": "",
+        "AcceptGenres": {
+          "Accept": [
+            "Trance / Progressive Trance",
+            "Trance / Melodic Trance",
+            "Trance / Tech Trance",
+            "Trance / Uplifting Trance",
+            "Trance / Epic Trance",
+            "Trance / Heroic Trance",
+            "Hard Dance / Hard House",
+            "Hard Dance / Hardstyle",
+            "Hardcore / Gabber",
+            "Hardcore / Nustyle Hardcore",
+            "Psychedelic / Dark psy",
+            "Psychedelic / Full On"
+          ]
+        },
+        "PhysicalCopyPriceMod": "1",
+        "PhysicalCopyShippingCost": "0",
+        "MaxShippingDays": "0"
+      },
+      {
+        "Name": "Catapult 100% Vinyl",
+        "AllowAllGenres": "False",
+        "GenreFixed": "True",
+        "MSG_Established": "",
+        "MSG_OrderReceipt": "GENERIC_STORE_RECEIPT",
+        "MSG_NewsLetter": "",
+        "Established": "2.3.1998",
+        "DigitalFormats": "",
+        "Founders": {
+          "Person": "Kunst Erkanson"
+        },
+        "MediaType": "Vinyl",
+        "AboutUs": "",
+        "AcceptGenres": {
+          "Accept": [
+            "Trance / Melodic Trance",
+            "Trance / Progressive Trance",
+            "Hard Dance / Hard House",
+            "Hard Dance / Hard Trance",
+            "Hardcore / Gabber",
+            "Hardcore / Frenchcore",
+            "House / Disco House",
+            "House / Progressive House",
+            "Breakbeat / Big Beat",
+            "Acid / Acid House",
+            "Acid / Acid Trance"
+          ]
+        },
+        "PhysicalCopyPriceMod": "1.48",
+        "PhysicalCopyShippingCost": "0.89",
+        "MaxShippingDays": "2"
+      },
+      {
+        "Name": "12 Inch Trance Heaven",
+        "AllowAllGenres": "False",
+        "GenreFixed": "True",
+        "PhysicalCopyPriceMod": "1.75",
+        "MSG_Established": "",
+        "MSG_OrderReceipt": "GENERIC_STORE_RECEIPT",
+        "MSG_NewsLetter": "",
+        "Established": "4.8.2003",
+        "DigitalFormats": "",
+        "Founders": {
+          "Person": "Jack Strounding"
+        },
+        "MediaType": "Vinyl",
+        "AboutUs": "Trance Heaven offers pure vinyl bliss for all trance lovers out there! Get your fix for teh vinyl right here.",
+        "AcceptGenres": {
+          "Accept": [
+            "Trance / Melodic Trance",
+            "Trance / Progressive Trance",
+            "Trance / Tech Trance",
+            "Trance / Uplifting Trance",
+            "Trance / Epic Trance",
+            "Trance / Heroic Trance"
+          ]
+        },
+        "PhysicalCopyShippingCost": "1.49",
+        "MaxShippingDays": "3"
+      },
+      {
+        "Name": "Urban Decay",
+        "AllowAllGenres": "False",
+        "GenreFixed": "False",
+        "PhysicalCopyPriceMod": "0.8",
+        "MSG_Established": "",
+        "MSG_OrderReceipt": "GENERIC_STORE_RECEIPT",
+        "MSG_NewsLetter": "",
+        "Established": "4.3.2004",
+        "DigitalFormats": "",
+        "Founders": {
+          "Person": "Sam Fisher"
+        },
+        "MediaType": "Vinyl",
+        "AboutUs": "Urban Decay is a new vinyl store speciaizing in underground drum'n'bass, techno and hardcore releases.",
+        "AcceptGenres": {
+          "Accept": [
+            "Hardcore / Speedcore",
+            "Hardcore / Terrorcore",
+            "Techno / Schranz",
+            "Drum'n'Bass / Techstep",
+            "Drum'n'Bass / Hardstep",
+            "Hardcore / Frenchcore"
+          ]
+        },
+        "PhysicalCopyShippingCost": "2.59",
+        "MaxShippingDays": "3"
+      }
+    ]
+  }
+}

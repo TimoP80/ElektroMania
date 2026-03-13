@@ -1,0 +1,147 @@
+{
+  "TextDB": {
+    "@version": "1.0",
+    "@creator": "Dj Unique",
+    "StaticTextDB": {
+      "StaticText": [
+        {
+          "@id": "NUM_FLAVOURTEMPLATES",
+          "#text": "1"
+        },
+        {
+          "@id": "FLAVOURTEXT_1_NTHRELEASE_SINGLE_TRANCE_NOREMIXES_NOALIAS",
+          "#text": "%ARTIST% presents %THEIR% %NTH% single called %RELEASENAME%. %FLAVOURTRANCE_TRACKS%."
+        },
+        {
+          "@id": "FLAVOURTEXT_1_NTHRELEASE_SINGLE_TRANCE_REMIXES_NOALIAS",
+          "#text": "%ARTIST% presents %THEIR% %NTH% single called %RELEASENAME%. %FLAVOURTRANCE_TRACKSREMIXES%."
+        },
+        {
+          "@id": "FLAVOURTEXT_1_NTHRELEASE_SINGLE_GENERIC_NOREMIXES_NOALIAS",
+          "#text": "%ARTIST% presents %THEIR% %NTH% single called %RELEASENAME%. %FLAVOURGENERIC_TRACKS%."
+        },
+        {
+          "@id": "FLAVOURTEXT_1_NTHRELEASE_SINGLE_GENERIC_REMIXES_NOALIAS",
+          "#text": "%ARTIST% presents %THEIR% %NTH% single called %RELEASENAME%. %FLAVOURGENERIC_TRACKSREMIXES%."
+        },
+        {
+          "@id": "FLAVOURTEXT_1_NTHRELEASE_SINGLE_GENERIC_NOREMIXES_USEALIAS",
+          "#text": "%ARTIST% presents %THEIR% %NTH% single under the %ALIAS% disguise called %RELEASENAME%. %FLAVOURGENERIC_TRACKS%."
+        },
+        {
+          "@id": "FLAVOURTEXT_1_NTHRELEASE_SINGLE_GENERIC_REMIXES_USEALIAS",
+          "#text": "%ARTIST% presents %THEIR% %NTH% single under the %ALIAS% disguise called %RELEASENAME%. %FLAVOURGENERIC_TRACKSREMIXES%."
+        },
+        {
+          "@id": "FLAVOURTEXT_1_NTHRELEASE_SINGLE_TRANCE_REMIXES_USEALIAS",
+          "#text": "%ALIAS% (an alias of %ARTIST%) presents %THEIR% %NTH% single called %RELEASENAME%. %FLAVOURTRANCE_TRACKSREMIXES%."
+        },
+        {
+          "@id": "FLAVOURTEXT_1_NTHRELEASE_SINGLE_TRANCE_NOREMIXES_USEALIAS",
+          "#text": "%ALIAS% (an alias of %ARTIST%) presents %THEIR% %NTH% single called %RELEASENAME%. %FLAVOURTRANCE_TRACKS%."
+        },
+        {
+          "@id": "FLAVOURTEXT_1_NTHRELEASE_ALBUM_GENERIC_NOALIAS",
+          "#text": "%ARTIST% presents %THEIR% latest %GENRE% album, %RELEASENAME%. This album is the %NTH% one from the artist."
+        },
+        {
+          "@id": "FLAVOURTEXT_1_NTHRELEASE_ALBUM_GENERIC_USEALIAS",
+          "#text": "%ALIAS% (%ARTIST%) presents %THEIR% latest %GENRE% album, %RELEASENAME%. This album is the %NTH% one from the artist."
+        },
+        {
+          "@id": "FLAVOURTEXT_1_NTHRELEASE_SINGLE_SPEEDCORE_NOREMIXES_NOALIAS",
+          "#text": "Here comes %ARTIST%, a natural born speedcore legend. %THEIR% %NTH% single is called %RELEASENAME%."
+        },
+        {
+          "@id": "FLAVOURTEXT_1_NTHRELEASE_ALBUM_SUOMISAUNDI_NOALIAS",
+          "#text": "%ARTIST% presents %THEIR% latest %GENRE% album, %RELEASENAME%. %RANDOM_1% %RANDOM_2%"
+        },
+        {
+          "@id": "FLAVOURTEXT_1_NTHRELEASE_SINGLE_GENERIC_NOREMIXES_JOINTALIAS",
+          "#text": "%JOINT_INTRO%%JOINT_CONT%. %FLAVOURTRANCE_TRACKS%."
+        },
+        {
+          "@id": "FLAVOURTEXT_1_NTHRELEASE_SINGLE_GENERIC_NOREMIXES_COPRODUCERS",
+          "#text": "%JOINT_INTRO2%%JOINT_CONT%. %FLAVOURTRANCE_TRACKS%."
+        },
+        {
+          "@id": "FLAVOURTEXT_1_NTHRELEASE_SINGLE_GENERIC_REMIXES_JOINTALIAS",
+          "#text": "%JOINT_INTRO%%JOINT_CONT%. %FLAVOURTRANCE_TRACKSREMIXES%."
+        },
+        {
+          "@id": "FLAVOURTEXT_1_NTHRELEASE_SINGLE_GENERIC_REMIXES_COPRODUCERS",
+          "#text": "%JOINT_INTRO2%%JOINT_CONT%. %FLAVOURTRANCE_TRACKSREMIXES%."
+        }
+      ]
+    },
+    "RandomTextDB": {
+      "RandomText": [
+        {
+          "@id": "FLAVOURTRANCE_TRACKS",
+          "RandomString": [
+            "Here we have %TRACKCNT% wicked dancefloor filling monster trance tunes. The tracks are: %TRACKLIST%. Of these particularly %RANDOMTRACK% is a very massive tune that a lot of DJs are already supporting worldwide.",
+            "In this release we have %TRACKCNT% trance gems that will certainly be played by many DJs for years to come. The tracks are %TRACKLIST%. %RANDOMTRACK% is our favourite and also the reason this release sees the daylight.",
+            "This time around the release contains %TRACKCNT% original tracks: %TRACKLIST%. %RANDOMTRACK% has been played by %RANDOMDJS%, for example.",
+            "%TRACKCNT% trance tunes that are really massive. Some top name DJs are already supporting this release in their sets. The tracks are: %TRACKLIST%."
+          ]
+        },
+        {
+          "@id": "FLAVOURTRANCE_TRACKSREMIXES",
+          "RandomString": [
+            "This release has %TRACKCNT% tracks with remixes from the following artists: %REMIXERLIST%.",
+            "The release boasts %REMIXCNT% remixes from such artists as %REMIXERLIST%. Quite a massive lineup!",
+            "In addition to the original mix, there are %REMIXCNT% remixes in this release.",
+            "Here we have %REMIXCNT% remixes from %REMIXERLIST%. Each version has something to add to the already fabulous original mix. During our promotion, artists such as %RANDOMDJS% have added it to their list of favourite records."
+          ]
+        },
+        {
+          "@id": "FLAVOURGENERIC_TRACKSREMIXES",
+          "RandomString": "This release has %TRACKCNT% tracks with remixes from the following artists: %REMIXERLIST%. So far it has been supported by such DJs as %RANDOMDJS%."
+        },
+        {
+          "@id": "FLAVOURGENERIC_TRACKS",
+          "RandomString": "This stomping %GENRE% release contains %TRACKCNT% wicked dancefloor filling monster tunes. %RANDOMDJS% have already played these tracks quite a lot."
+        },
+        {
+          "@id": "RANDOM_1",
+          "RandomString": [
+            "This eccentric suomisaundi act has been shocking audiences for quite some time. From the insane funk to the jazzy flavours and beyond.",
+            "%ARTIST% hits you with %TRACKCNT% weird ass tracks. They really describe the artist's insane mind with dead-on accuracy.",
+            "You really can't go wrong with this one. Tracks such as %RANDOMTRACK% are  surely going to drive you insane."
+          ]
+        },
+        {
+          "@id": "RANDOM_2",
+          "RandomString": [
+            "This release is an intriguing adventure to the sick mind of a suomisaundi producer.",
+            "This album features a plethora of humorously named tracks which are sure to make you laugh and cry at the same time."
+          ]
+        },
+        {
+          "@id": "JOINT_INTRO",
+          "RandomString": [
+            "%ARTIST%%CONJ%%PRODUCERS% present a joint production under the name %JOINTALIAS%",
+            "%ARTIST% joins forces with %PRODUCERS% under the name %JOINTALIAS%"
+          ]
+        },
+        {
+          "@id": "JOINT_CONT",
+          "RandomString": [
+            ", which combines the best of these people's talents and ensures an extremely high quality and polished production",
+            "which is set out to rock the world with this release.",
+            ", which is a perfect combination for a collaboration.",
+            ", which is a powerful combination not to be messed with.",
+            ", a wicked combination set out to rock the globe with their productions."
+          ]
+        },
+        {
+          "@id": "JOINT_INTRO2",
+          "RandomString": [
+            "%ARTIST% joins forces with %PRODUCERS% on this release.",
+            "%ARTIST%, %PRODUCERS% present a new collaboration release."
+          ]
+        }
+      ]
+    }
+  }
+}

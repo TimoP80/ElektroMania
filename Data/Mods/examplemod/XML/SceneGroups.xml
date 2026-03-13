@@ -1,0 +1,633 @@
+<ReleaseGroupDB>
+	<SceneGroup>
+		<Name>Swiss Quality</Name>
+		<Abbreviation>SQ</Abbreviation>
+		<ReleaseGenres>
+			<RelGenreData>Hardcore / Gabber</RelGenreData>
+			<RelGenreData>Hardcore / Speedcore</RelGenreData>
+			<RelGenreData>Hardcore / Terrorcore</RelGenreData><RelGenreData>Hardcore / Noisecore</RelGenreData><RelGenreData>Hardcore / Nustyle Hardcore</RelGenreData><RelGenreData>Hard Dance / Hard House</RelGenreData><RelGenreData>Hard Dance / Hardstyle</RelGenreData><RelGenreData>Hard Dance / Hard Trance</RelGenreData><RelGenreData>Hardcore / Metalcore</RelGenreData><RelGenreData>Hardcore / Rave</RelGenreData></ReleaseGenres>
+		<ReleaseFormats>
+			<RelFMT>CD</RelFMT><RelFMT>Vinyl</RelFMT><RelFMT>Digital</RelFMT></ReleaseFormats>
+		<OutputFormats>
+			<OutFMT>MP3 VBR</OutFMT><OutFMT>MP3 320</OutFMT><OutFMT>MP3 192</OutFMT></OutputFormats>
+		<GroupComment>Swiss Quality Rules da Scene!</GroupComment>
+		<NFOTemplate>Ripdate ...... : %RIPDATE%
+Artist ....... : %ARTIST%
+Title ........ : %TITLE%
+Label ........ : %LABEL%
+Catalog ...... : %CATALOG%
+Genre ........ : %GENRE%
+Type ......... : %TYPE%
+Source ....... : %SRC%
+Encoder ...... : %ENCODER%
+Quality ...... : %QUALITY%
+Tracks ....... : %TRACKS%
+Length ....... : %TOTALLENGTH%
+Filesize ..... : %SIZE%
+   
+     S w i s s                               S w i s s
+QUALiTY                                         QUALiTY
+
+              Only The Best in Gabba Noize
+
+R e l e a s e  n o t e s
+
+   %RELEASENOTES%
+
+T r a c k  l i s t
+
+   %TRACKLIST%
+
+G r e e t z 
+
+   %GREETS%</NFOTemplate><IncludeCatalogNo>True</IncludeCatalogNo></SceneGroup>
+	<SceneGroup><Name>Psychedelic Cyber Zone</Name><Abbreviation>PsyCZ</Abbreviation><ReleaseGenres><RelGenreData>Psychedelic / Dark psy</RelGenreData><RelGenreData>Psychedelic / Progressive Psytrance</RelGenreData><RelGenreData>Psychedelic / Full On</RelGenreData><RelGenreData>Psychedelic / Goa Trance</RelGenreData><RelGenreData>Finnish Psytrance / Suomisaundi</RelGenreData></ReleaseGenres><GroupComment>\\ PsyCZ %YEAR% //</GroupComment><ReleaseFormats><RelFMT>CD</RelFMT><RelFMT>Vinyl</RelFMT><RelFMT>Digital</RelFMT></ReleaseFormats><OutputFormats><OutFMT>MP3 VBR</OutFMT></OutputFormats><NFOTemplate>Psychedelic Cyber Zone
+
+Artist.....: %ARTIST%
+Album......: %TITLE%
+Type.......: %TYPE%
+Genre......: %GENRE%
+Label......: %LABEL%
+CatalogNr..: %CATALOG%
+Url........: %LABELURL%
+Rel.date...: %RIPDATE%
+Str.date...: %RELDATE%
+Source.....: %SRC%
+Encoder....: %ENCODER%
+Quality....: %QUALITY%
+Tracks.....: %TRACKS%
+Size.......: %SIZE%
+Length.....: %TOTALLENGTH%
+
+Tracklist
+
+%TRACKLIST%
+
+Total Time: %TOTALTIME%
+
+Release Notes
+
+%RELEASENOTES%
+
+Psychedelic Cyber Zone
+est. 2001</NFOTemplate><IncludeCatalogNo>False</IncludeCatalogNo></SceneGroup><SceneGroup><Name>Underground Psychedelic Energy</Name><Abbreviation>UPE</Abbreviation><ReleaseGenres><RelGenreData>Psychedelic / Full On</RelGenreData><RelGenreData>Psychedelic / Goa Trance</RelGenreData><RelGenreData>Psychedelic / Dark psy</RelGenreData><RelGenreData>Psychedelic / Progressive Psytrance</RelGenreData><RelGenreData>Finnish Psytrance / Suomisaundi</RelGenreData></ReleaseGenres><GroupComment></GroupComment><ReleaseFormats><RelFMT>CD</RelFMT><RelFMT>Vinyl</RelFMT><RelFMT>Digital</RelFMT></ReleaseFormats><OutputFormats><OutFMT>MP3 VBR</OutFMT></OutputFormats><NFOTemplate>Ripdate ...... : %RIPDATE%
+Artist ....... : %ARTIST%
+Title ........ : %TITLE%
+Label ........ : %LABEL%
+Catalog ...... : %CATALOG%
+Genre ........ : %GENRE%
+Type ......... : %TYPE%
+Source ....... : %SRC%
+Encoder ...... : %ENCODER%
+Quality ...... : %QUALITY%
+Tracks ....... : %TRACKS%
+Length ....... : %TOTALLENGTH%
+Filesize ..... : %SIZE%
+
+Tracklist
+
+%TRACKLIST%
+
+Total Time: %TOTALTIME%
+
+Release Notes
+
+%RELEASENOTES%
+
+-- Underground Psychedelic Energy --
+
+Greetz to: %GREETS%</NFOTemplate><IncludeCatalogNo>False</IncludeCatalogNo></SceneGroup><SceneGroup><Name>MYCEL</Name><Abbreviation>MYCEL</Abbreviation><ReleaseGenres><RelGenreData>Psychedelic / Full On</RelGenreData><RelGenreData>Psychedelic / Progressive Psytrance</RelGenreData><RelGenreData>Finnish Psytrance / Suomisaundi</RelGenreData></ReleaseGenres><GroupComment></GroupComment><ReleaseFormats><RelFMT>CD</RelFMT><RelFMT>Vinyl</RelFMT><RelFMT>Digital</RelFMT></ReleaseFormats><OutputFormats><OutFMT>MP3 VBR</OutFMT></OutputFormats><NFOTemplate>Ripdate ...... : %RIPDATE%
+Artist ....... : %ARTIST%
+Title ........ : %TITLE%
+Label ........ : %LABEL%
+Catalog ...... : %CATALOG%
+Genre ........ : %GENRE%
+Type ......... : %TYPE%
+Source ....... : %SRC%
+Encoder ...... : %ENCODER%
+Quality ...... : %QUALITY%
+Tracks ....... : %TRACKS%
+Length ....... : %TOTALLENGTH%
+Filesize ..... : %SIZE%
+
+Tracklist
+
+%TRACKLIST%
+
+Total Time: %TOTALTIME%
+
+Release Notes
+
+%RELEASENOTES%
+
+-- MYCEL %YEAR% --</NFOTemplate><IncludeCatalogNo>True</IncludeCatalogNo></SceneGroup><SceneGroup><Name>groov[e]mission</Name><Abbreviation>gEm</Abbreviation><ReleaseGenres><RelGenreData>Psychedelic / Dark psy</RelGenreData><RelGenreData>Psychedelic / Goa Trance</RelGenreData><RelGenreData>Psychedelic / Progressive Psytrance</RelGenreData><RelGenreData>Psychedelic / Full On</RelGenreData></ReleaseGenres><GroupComment></GroupComment><ReleaseFormats><RelFMT>CD</RelFMT><RelFMT>Vinyl</RelFMT><RelFMT>Digital</RelFMT></ReleaseFormats><OutputFormats><OutFMT>MP3 VBR</OutFMT></OutputFormats><NFOTemplate>                       Ü
+                                            ß          Ü²Ü      Ü
+            ß     Ü    ÜÜÛÜÜ  ßÜÜÜÜ°°    ° ÜÜÜß  ÜÜÛÜÜ  ß Ü°
+             ÜÜÛßß ÜÜÛÛÛÛÛÛÛÛÛÜÜÜ ßßÛÜÜÜÜÛßß ÜÜÛÛÛÛÛÛÛÛÛÜÜ ßßÛÜÜ    ß
+    Ü    ÜÜÛßß ÜÜÛÛÛÛ²²²ÛÛ²²²²²ÛÛÛÛÜÜ ßß ÜÜÛÛÛ²²²²²ÛÛ²²²²ÛÛÛÜÜ ßßÛÜÜ
+      ÜÛßß ÜÜÛÛÛÛ²²°°²²ÛÛ²²°°° °°°²²²Û  ÛÛ²°°°°°°°²²ÛÛ²²°°²²ÛÛÛÛÜÜ ßßÛÜ
+     ß ÜÜÛÛÛÛ²²°°°°°°°°ÛÛ²²°°     °²ÛÝ  ÞÛ°°   °°°²²ÛÛ²°°°°°°°²²ÛÛÛÛÜÜ ß
+    ÜÛÛÛÛ²²°°°  °° °°°ÞÛÛ²²°     °°²ß    ß°°°   °°²²ÛÛÝ°°  ° °°°°²²²ÛÛÛÛÜ
+   ÛÛÛ²°°°°   °°°°°°° ÛÛ²²°°    ÜÜÜÜÛÛÛ²²²ÜÜÜ°   °°²²ÛÛ°°°°°°°  °° °°²²ÛÛÛ
+  ÞÛÛ²° ° ÜÜÛÛÜ °°°° ÞÛÛ²²°  ÜÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛ²²Ü  °²²ÛÛÝ °°°° ÜÛÛÜÜ   °²ÛÛÝ
+  ÛÛ²° ° ÛÛ²°ÜÛÛ °°° ÛÛ²²°° ÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛ² °°²²ÛÛ °°  ÛÛÜ°²ÛÛ  °°²ÛÛ
+ ÞÛÛ²°°° ßÛÛÛÛß °°° ÞÛÛ²²° ÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛ °²²ÛÛÝ °°  ßÛÛÛÛß °° °²ÛÝ
+ ÛÛ²²°° °  ÜÜÜÜ  °° ÛÛÛ²²°ÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛ°²²ÛÛÛ °°° ÜÜÜÜ   °°°°²ÛÛ
+ÞÛÛ²° ÜÜÛÛÛÛÛÛÛÛÛ ° ÛÛ²²° ÛÛÛÛßÛ²ÛÛÛÛÛÛÛÛÛÛÛ²ÛßÛÛÛÛ °²²ÛÛ ° ÛÛÛÛÛÛÛÛÛÜÜ °°²ÛÝ
+ÛÛ²° ÛÛÛ²²²²²²ÛÛÛÛ ÞÛÛ²²° ÛÛÛ  ßÛ²ÛÛÛÛÛÛÛÛÛ²Ûß  ÛÛÛ °²²ÛÛÝ ÛÛÛÛ²²²²²²ÛÛÛ  ²ÛÛ
+ÛÛ° ÛÛ²²°° °°°²ÛÛÛÝÞÛÛ²²°  ÛÛ    ß²²ÛÛÛÛÛ²²ß    ÛÛ  °²²ÛÛÝÞÛÛÛ²°°° °°²²ÛÛ  ²Û
+Û° ÛÛ²²°    °°²²ÛÛÝÛÛ²²°°   ²Ý     Û²ÛÛÛ²Û     ÞÛ   °°²²ÛÛÞÛÛ²²°°    °²²ÛÛ °ÛÝ
+² ÛÛ²²°      °²²ÛÛ ÛÛ²²°°°   ÛÜ     ÛÛÛÛÛ     ÜÛ   °°°²²ÛÛ ÛÛ²²°      °²²ÛÛ ÛÝ
+° ÛÛ²²°     °°²ÛÛÝ Û²²°°°°°   ßÜ   °ÛÛÛÛÛ°   Üß   °°°°°²²Û ÞÛÛ²°°     °²²ÛÛ ÛÛ
+°  ÛÛ²²°   °°²ÛÛÛ ÛÛ²²°° ÜÜ²²ÛÜ ßÜÜÛÛÛÛÛÛÛÜÜß ÜÛ²²ÜÜ °°²²ÛÛ ÛÛÛ²°°   °²²ÛÛ  ÛÛ
+°°  ÛÛ²²°°°²ÛÛÛß ²Û²²° ÜÛÛÛÛÛÛÛÛÜ°ßÛÛÛÛÛÛÛß ÜÛÛÛÛÛÛÛÛÜ °²²Û  ßÛÛÛ²°°°²²ÛÛ  °ÛÛÝ
+° °° ßßÛÛÛÛßß °°°° ÜÜÛÛÛÛÛÛß²ÛÛÛÛÛÜ ßÛÛÛß ÜÛÛÛÛÛ²ßÛÛÛÛÛÛÜÜ °°°  ßßÛÛÛÛßß  °°ÛÛÝ
+ ° °°°      °° ÜÜÛÛÛÛÛÛßß  °°²²ÛÛÛÛÛÜ ß ÜÛÛÛÛÛÛ²°   ßßÛÛÛÛÛÛÜÜ°°°       °°°°²ÛÛ
+°°° ° °°°°°° ÜÛÛ²ÜÛÜÜÜ   Ü   Þ²ÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÝ  Ü   ÜÜÜÜÛ²²ÛÛÜ °°°°°°°°°°°²ÛÛ
+ °°°     ÜÜÛÛÛÛÛÛÛÛßßÛÛÛÛß   °ÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛ°  ßÛÛÛßßßßÛÛÛÛÛÛÛÛÜÜ  °°°  °²ÛÛ
+  °  ÜÜ²²ÛÛÛÛÛßß          Ü²Ü °ßß ÜÜÜÜÜÜÜÜÜ ßß²°             ßßÛÛÛÛÛÛÛÜÜ   °²²Û
+    ²ÛÛÛÛßßß   ÜÜÜÜÜÜÜÜÜÜÜ ß  ÜÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÜ   ÜÜÜÜÜÜÜÜÜÜÜ   ßßßÛÛÛÛÛ °²²²²
+°   ÜÜÜÜÜÛÛÛÛÛÛÛÛßßßßß°°²ÛÛÛ °ÛÛÛ²²°°°    °²²ÛÛÛ °ÛÛÛ²²ßßßßßßÛÛÛÛÛÛÛÛÜÜÛÜÜ  °°²
+   ÛÛÛ²²°°           °°²²²ÛÛ °ÛÛ²²°°        °²²Û °ÛÛ²²°°            °°²²ÛÛÛ  °°
+   ÛÛ²²°°          °°°²²²ÛÛÛ ÜÛÛ²ÜÜÜÜÜÜÜÜÜÜÜÜÜ²ÛÜ ÛÛÛ²²°°            °°²²ÛÛ
+°  ÛÛÛ²ÜÜÜÜÜÜÜÜÛÛÛÛÛßßßßßßÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛßßßßßß²²ÛÛÛÛÛÜÜÜÜÜÜÜÜ²ÛÛÛ  °
+ÛÛÛÛÛÛÛÛÛÛÛÛÛÛ²ß ÜÜÜÜßßßßÜÜ ßÛÛÛÛÛÛÛÛÛ²ÛÛÛÛÛÛß ÜÜÜÜßßßßÜÜ ß²ÛÛÛÛÛÛÛßÛÛÛÛÛÛÛÛÛ²°
+²ÛÛÛÛÛÛÛÛÛÛÛÛ²² ÛÛÛ²°      Û ²ÛÛÛÛÛÛÛÛ² ÜÜ ßÛ ÛÛÛ²° °    Û ²²ÛÛÛÛÛÜ°ÜÛÛÛÛÛÛÛÛ²
+²ÛÛÛÛß°ßÛÛÛÛÛÛÝÞÛÛ²°  ÜÜÜ ß Ü²²ÛÛÛÛÛÛ²²  ÛÛ ÝÞÛÛ²°  ÜÜÜ ß°Ü²ÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛÛ²²
+²²ßßßß ßßßßßßßß ÛÛÛÛÜÜÜ ßßßßßßß²ßßßß ÜÜÜÛÛß ß ÛÛÛÛÜÜÜ ßßßßßßß²ßßßßßß²ßßßßßßßÛ²
+² ÜÛÛÛÛÛÛÛÛÛÛÛÛÜ ÛÛÜÛÛÛÛÛÛÛÛÛÛÜ ÜÛÛÛÛÛÛÛÛÛÛÛÛÜ ÛÛÛÛÛÛÛÛÛÛÛÛÛÜ ÜÛÛÛ²°Û °²ÛÛÛÜ Û
+° ÛÜÛÛß °  ßÛÛÛÛ ÛÛÛÛß    ßÛÛÛÛ ÛÛÛÛß    ßÛÛÛÛ ÛÛ²²°°   ßÛÛÜÛ ÛÛ²²ß    ßÛÛÛÛ ²
+  ÛÛÛÛ  °   ßßßß ÛÛÛÛ     °ÛÛÛÛ ÛÜÛÛ   Ü  ÛÛÛÛ ÛÛÛ²°     ÛÛÛÛ ÛÛÛ²°Ü²ÛÜ ÛÛÛÛ °
+  ÛÛÛÛ  ²ÛÛÛÛÛÛÛ ÛÛÛÛ ÛÛÜÜÜ²ÛÛ  ÛÛÛÛ  Û   ÛÛÛÛ ÛÛÛÛ°  Ü²ÜÛÛÛÛ ÛÜÛÛ  ßß  ÛÛÛÛ
+° ÛÛÛÛ  ßßß°²²ÛÛ ÛÛÛÛ ßßßßÛÛÛÛÝ ÛÛÛÛ°  þÜ ÛÛÛÛ ÛÛÛÛ    ß ÛÛÛÛ ÛÛÛÛ      ÛÛÛÛ °
+² ÛÛÛ²°     ²ÛßÛ ÛÛÛÛ °    ÛÛÛÛ ÛÛÛÛ     Û²ÛÛÛ ÛÛÛÛ     °²ÛÛÛ ÛÛÛÛÛÜ  ÜÛÛÛÛÛ ²
+Û ÛÛ²²°°   ÜÛÜ Ü ÛÛÛÛ ²    ÛÛÛÛ ²ÛÛ²°°Üþß ²²ÛÛ ÛÛÛßÜ   °°²²ÛÛ  ßÛÛÛÛÛÛÛÛ²Ûß ÜÛ
+Û ßÛÛÛÛÛÛÛÛÛÛÛÛ² ßÛÛÛ Û  Û ²ÛÛÛ ß²²ÛÛÛÛÛÛÛÛÛÛß ßÛÛÛÛÛÛÛÛÛÛÛÛÛ ßÜ ßÛÛÛÛ²Ûß ÜÛß
+ßÛÜÜÜÜÜ   ßßßÛÛÛÛ  Û ÜÛßßÛÜÜÜÜÜ  Ü°ßß         ßÜÜÜÜ    ßßß²ÛÛÛ ÛÛÜÜÜÜÜÜÜÜÛßÛ
+   Ûß Ü        ÛÛÝ ² Û     Ûß Üþ Ü²ÛÛÛÛÛÛÛÛÛÛÛÜ Ûß Üß ßßÛÜ°²ÛÛÝÞÛ   Û      Û
+   Û Û        ÛÛÛ  °      ÜÛ Û   ÛÛÛÛß    ßÛÛÛÛ ß ÛÛÜ   °ÜÜÛÛÛ Û    ²      Û
+   ²  ßßÜÜÜÜßßßß   °     Ûß°Ü ßÜ ÛÛÛÛ   Ü  ÛÛÛ²°°  ÛßÛÛÛÛßßßß Üß    °      ²
+   °                    Û Ü²ÛÛÜ ßÛÛÛÛ²ÛÛÛ     °  ÜÛÛ²Ü  ÜÜÛßßß   ß  °      °
+   °   Ü         ÜÜÜÜÛßßß  ßÛß Ü ÛÛÛÛ°  ß  °  ßßÜ ßÛß  ßßßßßÛÜÜ       ß    °
+                Ûß ÜÜÜÜßßßßÜÜ ßÛ ÛÛÛ²°ßÜÜ  ²²ÛÛ Ûß ÜÜÜÜßßßßÜÜ ßÛ       ÜÜÛßßß
+ ÜÛßßÜ   Ü²Ü   ÜÛ ÛÛÛ²°     °Û Û ÛÛÛ²Ü   ßÛÛÛÛÛ Û ÛÛÛ²°     °Û Û Ü²Ü  Ûß ÜÜßßÜ
+ÛÛß °     ß   ÜÛÝÞÛÛ²° ÜÜÜÜ ß ÜÛ ß²ÛÛÛÛÛÛÛÛÛÛÛß ÝÞÛÛ²° ÜÜÜÜ ß ÜÛÜ ß  ÜÛ ÛÛ
+ÞÛÜ °ÛÜ ÛßßßßßÛßß ÛÛÛÛÜÜÜ ßßßßßßÛ °           Üß  ÛÛÛÛÜÜÜ ßßßßßßÛßßßßßÛ ²ÛÜ
+ ÛÛÛ²°ÛÜÛ ÛÛÛÜ Ü²Ü ÛÛÜÛÛÛÛÛÛÛÛÛÜ ÜÛÛÛÛÛÛÛÛÛÛÛÜ Ü²Ü ÛÛÛÛÛÛÛÛÛÛÛÛÜ ÜÛÛ² Û °ÛÛÛÛÝ
+ ÛÛÛÛÜ ß ÜÛÛÛ²°ÜÛÜÜÛÛÛ²ß   ßÛÛÛÛ ÛÛÛ²ß   ßÛÛÛÛÜÜÛÜ ÛÛÛ²    ß²ÛÛÛ°²ÛÛÛ    °²ÛÛÛ
+ ÛÛÛÛÛÛÜÛÛÛÛÛÛ ÛÛÛ ÛÛÛÛÜÜÜÜÜÜÜÜ  ÛÛÛÛÜÜÜÜÜÜÜÜ  ÛÛÛ ÛÛÛÛÜ²Ü  ÛÛÛÛ ÛÛÛÛÛÜ   ÛÛÛÜ
+ ÛÛÛÛ ßÛß ²ÛÛÛ ÛÛÛ ßÛÛÛÛÛÛÛÛÛÛÛÛ ßÛÛÛÛÛÛÛÛÛÛÛÛ ÛÛÛ ÛÛÛÛ ß   ÛßÛÛ ÛÛÛÛßÛÛÜ ÛÛÛÛ
+ ÛÛÛÛ     ÛÛÛÛ ÛÛÛ °      °°²²ÛÛ    °   °²²ÛÛÛ ÛÛÛ Ûß ß     ÛÛÛÛ ÛÛÛÛ  ßÛÛÛÛÛÛ
+ ÛÛÛ²     ÛÛÛÛ ÛÛÛ ²ÜÜÛ     ²ÛÛÛ ÜÜÜ²     ²ÛÛÛ ÛÛÛ ÛÛÜÛ°    ²ÛÛÛ ÛÛÛÛ    ß²ÛÛÛ
+ Ûß²²°°   ÛÛÛÛ ÛÛÜ ÛÛÛÛÜ    ÜÛÛÛ ²ÛÛÛÜ   °ÜÛÛÛ ÛÛÛ ÛÛÛ²²°  °²²ÛÛ ÛÛÜ²   °°²²ÛÛ
+ ÛÛÛ²Üßß  ÛÛÛß ²ÛÛ ßÛÛÛÛÛÛÛÛÛÛÛÛ ßÛÛÛÛÛÛÛÛÛÛÛÛ ÛÛ² ßÛÛÛÛÛÛÛÛÛÛÛÛ ßÛ²²  ßßÜÛÛÛÛ
+ÞÛÛß°ÜÜÜÜ°Û ÜÜÜ°ÜÜÜÜÜÜÜÜÜ ßßßÛÛÛÛ ÜÜÜÜÜÜ ßßßÛÛÜ  °ÜÜÜÜÜ°Ü ßßßÛÛÛÛ ÜÜÜÜÛÜÜÜ ßÛÛÝ
+ÛÛ  ßß    ²       ßß  Ü ßßßß °²ÛÛÝÞÛß  ßßßÛÜÜ ßÛ °    Ü°ßßßß °²ÛÛÝÞÛ     ßß  ÛÛ
+ßÛÛÜÜß    °      ÜÜÜ Û°     °²ÛÛÛ ß           ß      Û °    °²ÛÛÛ Ûß     ßÜÜÛ²ß
+           ÜÜÜÛÛÛÛÛÛÛÛÛÛÜÜÜÜÛßßß                      ßßÜÜÜÜÛßßß ÜÛÜ         °
+ ÜÜÜÜÜÜÛÛÛÛÛÛÛÛßß               groov[e]mission               ßßÛÛÛÛÛÛÛÛÜÜÜÜÜÜ
+ ²ÛÜÛßßßßßßßßÛÛ                    presents                     ÛÛßßßßßßßßÛÛÛ²
+ ÛÛÛ ÜÜÜÜÜÜ °ÛÛ                                                 ÛÛ° ÜÜÜÜÜÜ Û²²
+ ÛÛÛ Û ß  Û ²ÛÛ                %ARTIST% - %TITLE%                ÛÛ² Û    Û ÛÛ²
+ ÛÛÛ ÛÜÜÜÜÛ ÛÛÛ                                                 ÛÛÛ ÛÜÜ²ÜÛ ÛÛÛ
+ ßÛ²°       ÛÛ²°                                                ²ÛÛ       ÜÛÛÛ
+ ²²ÛÛÛÛÛÛÛÛÛÛÛÛßßßÛÛßßß ß                              ß ßßÛÛßßß²²ßÛÛÛÛÛÛÛÛÛÛÛ
+  °   °           Û                                         Û   °       °
+ Artist ....... %ARTIST%   
+ Title .......  %TITLE%   
+ Genre ........ %GENRE%                   
+ Source ....... %SRC%                   
+ Label ........ %LABEL%              
+ Catalog Nr. .. %CATALOG%            
+ Release Date . %RELDATE%            
+ Tracks ....... %TRACKS%          
+ Length ....... %TOTALLENGTH% 
+ Quality ...... %QUALITY% 
+ Encoder ...... %ENCODER% 
+ Size ......... %SIZE%
+                                                 
+ R e le a s e    n o t e s     
+
+ %RELEASENOTES%
+
+
+ T r a c k l i s t :
+
+ %TRACKLIST%
+
+ Ü ²ÛÛÛÛÛÛÛÛÛÜÜÜÜÜÜÜÜÜÜÜÜÜÜÛ                                   ÜÜÜÛÛÛÛÛÛÛÛÛ²
+   ÛÛ     ²ÛÛ                                                     ÛÛ²     ÛÛ
+   ÜÛ ß   ²²Û  Currently groov[e]mission is looking for talented  Û²²°  ß ÛÜ
+   ²ÛÛÛÛÛÛÛ²Û  rippers  who can  supply quality electronic music  Û²ÛÛÛÛÛÛÛ² Ü
+   °   Û   °Û  (CD's / vinyl / promos or livesets,  at least you  Û°   Û   °ß²ß
+ÛÛÛ²ÛÛÛÛÛ  ß²  should  be  able  to  order  from  online  stores  Û   ÛÛÛÛÛ²ÛÛÛ
+ÛÛ Ü   ÛÛÜÜÜÛ  *frequently*!) mainly  psychedelic &amp; ambient  but  ÛÜÜÜÛÛ   Ü ÛÛ
+ÛÛß²ß  ²Û   Û  all  other  good   electronic  music  is  welcome ÞÛ   Û²  ß²ßÛÛ
+²ÛÛÛÛÜÛÛÛ ÛßÛ  aswell! If  you think  you can  contribute to the °ÛßÛ ÛÛÛÜÛÛÛÛ²
+°  ßßÛÛÛÛÜÛ Û  legend  don't  hesitate  to  send  an  email  to:  Û ÛÜÛÛÛÛßß  °
+       ßÛÛÛÛÛ                groovemission@hush.com               ÛÛÛÛÛß
+ ÜÜ     °²ÛÛÝ              °                                   Ü °ÞÛÛ²°     ÜÜ
+ÛÛ     °²ÛÛÛ   Group Notes ²°°                                  þ  ÛÛÛ²°     ÛÛ
+ ßÛÛÜÜÛÛÛßÛÜÛÜÜÜÜÜÜÜÜÜÜÜÜÜÜÛ                                   ÜÜÜÛÜÛßÛÛÛÜÜÛÛß
+    ßß     ßÛß                                                   °Ûß     ßß
+            Û  After more than a half decade we think it is time  Û
+            Û  to change this message. The scene changed so much  Û
+            Û  in the past few years. Many lamers hangin' around  Û
+            ²  sharing scene  releases on  public places such as  ²
+            °  FXP-Pubs, DC++ hubs,  P2P  networks  and  so  on.  °
+            °                                                     °
+            °       WE  DON'T  WANT  OUR  RELEASES  GETTiNG       °
+            °          SPREAD  TO  SUCH  LAME  PLACES!!!          °
+            °                                                     °
+            °  The psytrance scene is kinda small and needs YOUR  °
+            °  SUPPORT. If  you LOVE  this  music  (like we do),  °
+            °  please BUY the music  (like we do)!  Artists work  °
+            °  long &amp; hard on their music.  Please be honest and  °
+            °  support the  artists &amp; labels  to make more great  °
+            °  music in the future too.  Every sold  CD  counts!  °
+            °  Our  releases are  meant  for promotion only - to  °
+            °  give  you  a  sample  of  the   retail   product.  °
+            °                                                     °
+            °  NEVER FORGET - THiS iS NOT A COPY, iT'S JUST MP3!  °
+            °                                                     °
+            °  Furthermore we wanna say thanks to all the people  °
+            ²  who made this  whole thing  happen,  in the past,  °
+            Û  present and future.  And finally, we want to send  Û
+           °²Ý  greetings  to  all our  fellow  friends  within  Þ²°
+           ÞÛÛ  the    scene!   You   know    who    you   are!  ÛÛÝ
+      ÛÛÛÛÛÛÛÛ²                                                 ²ÛÛÛÛÛÛÛÛ
+      ÛÛ  ß  ²Û  MUSiC WORTH LiSTENiNG iS MUSiC WORTH BUYiNG!!  Û²  ß  ÛÛ
+     ÜÛ² ß   ÛÛ                                                 ÛÛ   ß ²ÛÜ
+  ÜÛÛÛÛÛÛÛÛÛÛÛÛ  groov[e]mission - quality &amp; pride since 2ooo   ÛÛÛÛÛÛÛÛÛÛÛÛÜ
+ ÛÛÛÛßßß    Û                                                 ß   Û    ßßßÛÛÛÛ
+ÞÛÛ²      ÜÛÛÛ²ÛÛÛÛÛ   Ü²Ü ALL YOUR PSY ARE BELONG TO US!  ÛÛÛÛÛ²ÛÛÛ       ²ÛÛÝ
+ ÛÛÛ²ÜÜ    ÛÛ Ü   ²ÛÜÜ  ß                                ÜÜÛ²     ÛÛß   ÜÜ²ÛÛÛ
+  ßßÛÛÛÛÛÜÜÛÛß²ß  ²²ßßÛÛÛÜÜÜ                       ÜÜÜÛÛÛßß²²  ß  ÛÛÜÜÛÛÛÛÛßß °
+²ÛÛÛÛÛÛÛÛßß²ÛÛÛÛÜÛÛ²     ßß nfo update : 06/05/2oo7 ßß     ²ÛÛÜÛÛÛÛ²ßß²ÛÛÛÛÛÛÛ²
+ÛÛ     ²Û      ßßßÛÛÛ                                     ÛÛÛßßß      Ûß     ²²
+ÜÛ ß   ²²  ß        ÛÛ  * artwork by cpN of cRo in o4 *  ÛÛ         Ü ÛÛ   °°²Û
+²ÛÛÛÛÛÛÛ²          ßß                                     ßß       ß²ß²ÛÛÛÛÛÛÛÛ
+</NFOTemplate><IncludeCatalogNo>True</IncludeCatalogNo></SceneGroup><SceneGroup><Name>Musical Overdose</Name><Abbreviation>MOD</Abbreviation><ReleaseGenres><RelGenreData>Trance / Progressive Trance</RelGenreData><RelGenreData>Trance / Melodic Trance</RelGenreData><RelGenreData>Hard Dance / Hard House</RelGenreData><RelGenreData>Hard Dance / Hard Trance</RelGenreData><RelGenreData>Acid / Acid House</RelGenreData><RelGenreData>Acid / Acid Trance</RelGenreData><RelGenreData>Hard Dance / Hardstyle</RelGenreData><RelGenreData>Breakbeat / Nu skool breaks</RelGenreData><RelGenreData>Breakbeat / Chemical breaks</RelGenreData></ReleaseGenres><GroupComment></GroupComment><ReleaseFormats><RelFMT>CD</RelFMT><RelFMT>Vinyl</RelFMT><RelFMT>Digital</RelFMT></ReleaseFormats><OutputFormats><OutFMT>MP3 VBR</OutFMT></OutputFormats><NFOTemplate>               Musical Over Dose
+              is proud to present
+
+
+     Rls Name   : %ARTIST% - %TITLE%
+
+     Rls Date   : %RELDATE%
+     Street Date: %RIPDATE%
+     Rls Type   : %TYPE%
+     Company    : %LABEL%
+     Genre      : %GENRE%
+     Source     : %SRC%
+
+     Quality    : %QUALITY%
+
+     %TRACKLIST%
+     Release Notes
+
+     %RELEASENOTES%
+
+     Enjoy it!
+
+     MOD is currently looking for new people
+     feel free to msg us
+
+     mod@burp.afraid.org
+
+</NFOTemplate><IncludeCatalogNo>True</IncludeCatalogNo></SceneGroup><SceneGroup><Name>We Rock The Web</Name><Abbreviation>WTW</Abbreviation><ReleaseGenres><RelGenreData>Trance / Progressive Trance</RelGenreData><RelGenreData>Trance / Melodic Trance</RelGenreData><RelGenreData>Trance / Tech Trance</RelGenreData><RelGenreData>Trance / Uplifting Trance</RelGenreData></ReleaseGenres><GroupComment></GroupComment><ReleaseFormats><RelFMT>Digital</RelFMT></ReleaseFormats><OutputFormats><OutFMT>MP3 320</OutFMT></OutputFormats><NFOTemplate>	
+Artist(s) .........:: %ARTIST%
+Title .............:: %TITLE%
+
+Genre .............:: %GENRE%
+Record Label ......:: %LABEL%
+Catalogue Number ..:: %CATALOG%
+
+Source ............:: %SRC%
+Quality ...........:: %QUALITY%
+Duration ..........:: %TOTALHMS% (%SIZE%)
+Release Date ......:: %RELDATE%
+
+Tracklist
+
+%TRACKLIST%
+
+Release Notes
+
+%RELEASENOTES%</NFOTemplate><IncludeCatalogNo>False</IncludeCatalogNo></SceneGroup><SceneGroup><Name>BitHack</Name><Abbreviation>BiTHACK</Abbreviation><ReleaseGenres><RelGenreData>Trance / Progressive Trance</RelGenreData><RelGenreData>Trance / Melodic Trance</RelGenreData><RelGenreData>Trance / Tech Trance</RelGenreData><RelGenreData>Hard Dance / Hard House</RelGenreData><RelGenreData>Hard Dance / Hardstyle</RelGenreData><RelGenreData>Hardcore / Gabber</RelGenreData><RelGenreData>Hardcore / Speedcore</RelGenreData><RelGenreData>Psychedelic / Dark psy</RelGenreData><RelGenreData>Breakbeat / Nu skool breaks</RelGenreData></ReleaseGenres><GroupComment></GroupComment><ReleaseFormats><RelFMT>CD</RelFMT><RelFMT>Digital</RelFMT></ReleaseFormats><OutputFormats><OutFMT>FLAC HIGH</OutFMT><OutFMT>FLAC LOW</OutFMT></OutputFormats><NFOTemplate>Artist..................... %ARTIST%
+Title...................... %TITLE%
+
+Genre ..................... %GENRE%
+Label ..................... %LABEL%
+Catalogue Number .......... %CATALOG%
+
+Source .................... %SRC%
+Encoder / Quality ......... %ENCODER% / %QUALITY%
+Duration .................. %TOTALHMS%  (%SIZE%)
+Release Date .............. %RELDATE%
+
+Tracklist
+
+%TRACKLIST%
+
+Release Notes
+
+%RELEASENOTES%
+
+Greets
+
+%GREETS%</NFOTemplate><IncludeCatalogNo>False</IncludeCatalogNo></SceneGroup><SceneGroup><Name>Give A Fuck</Name><Abbreviation>GAF</Abbreviation><ReleaseGenres><RelGenreData>Trance / Melodic Trance</RelGenreData><RelGenreData>Trance / Progressive Trance</RelGenreData><RelGenreData>Hard Dance / Hard House</RelGenreData><RelGenreData>Hard Dance / Hard Trance</RelGenreData></ReleaseGenres><GroupComment></GroupComment><ReleaseFormats><RelFMT>Digital</RelFMT></ReleaseFormats><OutputFormats><OutFMT>FLAC HIGH</OutFMT><OutFMT>FLAC LOW</OutFMT></OutputFormats><NFOTemplate>Give A Fuck Proudly   P r e s e n t s
+
+iNFO
+
+RELEASE..:: %RELNAME%
+ARTiST ..:: %ARTIST%
+TiTLE ...:: %TITLE%
+
+LABEL ...:: %LABEL%
+CAT.NO ..:: %CATALOG%
+GENRE ...:: %GENRE%
+
+ENCODER..:: %ENCODER%
+SOURCE ..:: %SRC%
+
+QUALiTY .:: %QUALITY%
+TRACKs...:: %TRACKS%
+
+RLS.DATE.:: %RIPDATE%
+STR.DATE.:: %RELDATE%
+SiZE ....:: %SIZE%
+
+YEAR.....:: %YEAR%
+RiPPER...:: GAF
+
+NOTES ...:: GAF = The New BLING BLING
+
+NOTES
+
+Like = Buy What We Did
+Don't steal Our Releases PS
+
+EnJOY
+
+TRACKS
+
+%TRACKLIST%
+
+%SIZE%
+%TOTALLENGTH% min
+
+GREETS
+
+%GREETS%</NFOTemplate><IncludeCatalogNo>False</IncludeCatalogNo></SceneGroup><SceneGroup><Name>UKHx</Name><Abbreviation>UKHx</Abbreviation><ReleaseGenres><RelGenreData>Trance / Progressive Trance</RelGenreData><RelGenreData>Trance / Melodic Trance</RelGenreData><RelGenreData>Hard Dance / Hard House</RelGenreData><RelGenreData>Trance / Tech Trance</RelGenreData><RelGenreData>Breakbeat / Big Beat</RelGenreData><RelGenreData>Breakbeat / Nu skool breaks</RelGenreData></ReleaseGenres><GroupComment></GroupComment><ReleaseFormats><RelFMT>CD</RelFMT><RelFMT>Digital</RelFMT></ReleaseFormats><OutputFormats><OutFMT>MP3 320</OutFMT></OutputFormats><NFOTemplate>
+Artist(s) .........:: %ARTIST%
+Title .............:: %TITLE%
+
+Genre .............:: %GENRE%
+Record Label ......:: %LABEL%
+Catalogue Number ..:: %CATALOG%
+
+Source ............:: %SRC%
+Quality ...........:: %QUALITY%
+Duration ..........:: %TOTALHMS% (%SIZE%)
+Release Date ......:: %RELDATE%
+
+Tracklist
+
+%TRACKLIST%
+
+Release Notes
+
+%RELEASENOTES%
+
+Greetingz to these grps:
+
+%GREETS%</NFOTemplate><IncludeCatalogNo>False</IncludeCatalogNo></SceneGroup><SceneGroup><Name>Spugedelik Euphoria</Name><Abbreviation>SPG</Abbreviation><ReleaseGenres><RelGenreData>Finnish Psytrance / Suomisaundi</RelGenreData></ReleaseGenres><GroupComment></GroupComment><ReleaseFormats><RelFMT>CD</RelFMT><RelFMT>Vinyl</RelFMT></ReleaseFormats><OutputFormats><OutFMT>MP3 VBR</OutFMT><OutFMT>MP3 192</OutFMT></OutputFormats><NFOTemplate>-- Spugedelik Euphoria presents -- 
+
+Artist.....: %ARTIST%
+Album......: %TITLE%
+Type.......: %TYPE%
+Genre......: %GENRE%
+Label......: %LABEL%
+CatalogNr..: %CATALOG%
+Url........: %LABELURL%
+Rel.date...: %RIPDATE%
+Str.date...: %RELDATE%
+Source.....: %SRC%
+Encoder....: %ENCODER%
+Quality....: %QUALITY%
+Tracks.....: %TRACKS%
+Size.......: %SIZE%
+Length.....: %TOTALLENGTH%
+
+Tracklist
+
+%TRACKLIST%
+
+Total Time: %TOTALTIME%
+
+Release Notes
+
+%RELEASENOTES%
+ _________________________
+//                       \\
+\\  Spugedelik Euphoria  //
+// Bringing you the best \\
+\\ in Finnish psytrance  //
+ \_______________________/</NFOTemplate><IncludeCatalogNo>False</IncludeCatalogNo></SceneGroup><SceneGroup><Name>WAV</Name><Abbreviation>WAV</Abbreviation><ReleaseGenres><RelGenreData>Trance / Melodic Trance</RelGenreData><RelGenreData>Trance / Progressive Trance</RelGenreData><RelGenreData>Trance / Tech Trance</RelGenreData></ReleaseGenres><GroupComment></GroupComment><ReleaseFormats><RelFMT>Digital</RelFMT></ReleaseFormats><OutputFormats><OutFMT>MP3 320</OutFMT></OutputFormats><NFOTemplate>
+Artist(s) .........:: %ARTIST%
+Title .............:: %TITLE%
+
+Genre .............:: %GENRE%
+Record Label ......:: %LABEL%
+Catalogue Number ..:: %CATALOG%
+
+Source ............:: %SRC%
+Quality ...........:: %QUALITY%
+Duration ..........:: %TOTALHMS% (%SIZE%)
+Release Date ......:: %RELDATE%
+
+Tracklist
+
+%TRACKLIST%
+
+Release Notes
+
+%RELEASENOTES%</NFOTemplate><IncludeCatalogNo>False</IncludeCatalogNo></SceneGroup><SceneGroup><Name>ASOT</Name><Abbreviation>ASOT</Abbreviation><ReleaseGenres><RelGenreData>Trance / Melodic Trance</RelGenreData><RelGenreData>Trance / Progressive Trance</RelGenreData></ReleaseGenres><GroupComment></GroupComment><ReleaseFormats><RelFMT>CD</RelFMT><RelFMT>Digital</RelFMT></ReleaseFormats><OutputFormats><OutFMT>MP3 320</OutFMT></OutputFormats><NFOTemplate>
+Artist(s) .........:: %ARTIST%
+Title .............:: %TITLE%
+
+Genre .............:: %GENRE%
+Record Label ......:: %LABEL%
+Catalogue Number ..:: %CATALOG%
+
+Source ............:: %SRC%
+Quality ...........:: %QUALITY%
+Duration ..........:: %TOTALHMS% (%SIZE%)
+Release Date ......:: %RELDATE%
+
+Tracklist
+
+%TRACKLIST%
+
+Release Notes
+
+%RELEASENOTES%</NFOTemplate><IncludeCatalogNo>False</IncludeCatalogNo></SceneGroup><SceneGroup><Name>MiNiMAL</Name><Abbreviation>MiNiMAL</Abbreviation><ReleaseGenres><RelGenreData>Trance / Progressive Trance</RelGenreData><RelGenreData>Trance / Melodic Trance</RelGenreData><RelGenreData>Trance / Tech Trance</RelGenreData></ReleaseGenres><GroupComment></GroupComment><ReleaseFormats><RelFMT>CD</RelFMT><RelFMT>Digital</RelFMT></ReleaseFormats><OutputFormats><OutFMT>FLAC HIGH</OutFMT></OutputFormats><NFOTemplate>iNFO
+
+ARTiST..: %ARTIST%
+TiTLE...: %TITLE%
+
+LABEL...: %LABEL%
+CAT#....: %CATALOG%
+GENRE...: %GENRE%
+
+RLS DATE: %RELDATE%
+PRE DATE: %RIPDATE%
+
+SOURCE..: %SRC%
+ENCODER.: %ENCODER%
+QUALiTY.: %QUALITY%
+
+SiZE....: %SIZE%
+TRACKS..: %TRACKS%
+
+TRACKS
+
+%TRACKLIST%
+
+Total time: %TOTALTIME%
+
+NOTES
+
+GROUP
+
+MiNiMAL release in lossless format. We believe
+quality music should be heard in a quality format,
+and with that in mind we bring you this great release
+
+"Live for Lossless</NFOTemplate><IncludeCatalogNo>False</IncludeCatalogNo></SceneGroup><SceneGroup><Name>FLACFTW</Name><Abbreviation>FLACFTW</Abbreviation><ReleaseGenres><RelGenreData>Trance / Progressive Trance</RelGenreData><RelGenreData>Trance / Melodic Trance</RelGenreData><RelGenreData>Trance / Tech Trance</RelGenreData></ReleaseGenres><GroupComment></GroupComment><ReleaseFormats><RelFMT>CD</RelFMT><RelFMT>Digital</RelFMT></ReleaseFormats><OutputFormats><OutFMT>FLAC HIGH</OutFMT><OutFMT>WAVPACK</OutFMT><OutFMT>WAV</OutFMT></OutputFormats><NFOTemplate>Artist....: %ARTIST%
+Title.....: %TITLE%
+Label.....: %LABEL%
+Cat. No...: %CATALOG%
+Quality...: %QUALITY%
+Codec.....: %ENCODER%
+Date......: %RIPDATE%
+Source....: %SRC%
+Genre.....: %GENRE%
+Size......: %SIZE%
+
+
+Tracklist:
+
+%TRACKLIST%
+
+Notes:
+
+%RELEASENOTES%
+
+FLAC For The Win!
+
+Greets to %GREETS%</NFOTemplate><IncludeCatalogNo>False</IncludeCatalogNo></SceneGroup><SceneGroup><Name>Finski DigiTrax</Name><Abbreviation>FDT</Abbreviation><ReleaseGenres><RelGenreData>Finnish Psytrance / Suomisaundi</RelGenreData></ReleaseGenres><GroupComment></GroupComment><ReleaseFormats><RelFMT>Digital</RelFMT></ReleaseFormats><OutputFormats><OutFMT>MP3 320</OutFMT><OutFMT>FLAC HIGH</OutFMT></OutputFormats><NFOTemplate>-- Finski DigiTrax presents -- 
+
+Artist.....: %ARTIST%
+Album......: %TITLE%
+Type.......: %TYPE%
+Genre......: %GENRE%
+Label......: %LABEL%
+CatalogNr..: %CATALOG%
+Url........: %LABELURL%
+Rel.date...: %RIPDATE%
+Str.date...: %RELDATE%
+Source.....: %SRC%
+Encoder....: %ENCODER%
+Quality....: %QUALITY%
+Tracks.....: %TRACKS%
+Size.......: %SIZE%
+Length.....: %TOTALLENGTH%
+
+Tracklist
+
+%TRACKLIST%
+
+Total Time: %TOTALTIME%
+
+Release Notes
+
+%RELEASENOTES%
+
+Group Info
+
+We aim to bring you the best digital
+Suomisaundi releases in both LOSSLESS
+and 320kbps mp3 format!
+
+Greets to these peepz: %GREETS%</NFOTemplate><IncludeCatalogNo>False</IncludeCatalogNo></SceneGroup><SceneGroup><Name>USF</Name><Abbreviation>USF</Abbreviation><ReleaseGenres><RelGenreData>Trance / Progressive Trance</RelGenreData><RelGenreData>Trance / Melodic Trance</RelGenreData><RelGenreData>Trance / Tech Trance</RelGenreData><RelGenreData>House / Disco House</RelGenreData><RelGenreData>House / French House</RelGenreData><RelGenreData>House / Electro House</RelGenreData><RelGenreData>Breakbeat / Big Beat</RelGenreData><RelGenreData>Breakbeat / Chemical breaks</RelGenreData><RelGenreData>Breakbeat / Nu skool breaks</RelGenreData></ReleaseGenres><GroupComment></GroupComment><ReleaseFormats><RelFMT>CD</RelFMT><RelFMT>Digital</RelFMT></ReleaseFormats><OutputFormats><OutFMT>MP3 VBR</OutFMT><OutFMT>MP3 320</OutFMT></OutputFormats><NFOTemplate>Artist.....: %ARTIST%
+Title......: %TITLE%
+Label......: %LABEL%
+Catalogue :: %CATALOG%
+Genre......: %GENRE%
+Ripped on..: %RIPDATE%
+Quality....: %QUALITY%
+Size.......: %SIZE%
+Playtime...: %TOTALLENGTH%
+Encoder....: %ENCODER%
+
+%TRACKLIST%
+Release Notes:
+
+%RELEASENOTES%
+
+Greets:
+
+%GREETS%</NFOTemplate><IncludeCatalogNo>False</IncludeCatalogNo></SceneGroup><SceneGroup><Name>QMI</Name><Abbreviation>QMI</Abbreviation><ReleaseGenres><RelGenreData>Trance / Melodic Trance</RelGenreData><RelGenreData>Hardcore / Gabber</RelGenreData><RelGenreData>Hardcore / Speedcore</RelGenreData><RelGenreData>Trance / Tech Trance</RelGenreData><RelGenreData>Acid / Acid House</RelGenreData></ReleaseGenres><GroupComment></GroupComment><ReleaseFormats><RelFMT>CD</RelFMT><RelFMT>Vinyl</RelFMT><RelFMT>Digital</RelFMT></ReleaseFormats><OutputFormats><OutFMT>MP3 VBR</OutFMT></OutputFormats><NFOTemplate>Artist...:   %ARTIST%
+Title....:   %TITLE%
+Label....:   %LABEL% / %CATALOG%
+Genre....:   %GENRE%
+Quality..:   %QUALITY%
+Source...:   %SRC%
+Ripdate..:   %RIPDATE%
+Encoder..:   %ENCODER%
+Tracks...:   %TRACKS%
+
+Tracklist
+
+%TRACKLIST%
+%SIZE%</NFOTemplate><IncludeCatalogNo>False</IncludeCatalogNo></SceneGroup><SceneGroup><Name>Electronic Sound Transformers</Name><Abbreviation>eST</Abbreviation><ReleaseGenres><RelGenreData>Trance / Melodic Trance</RelGenreData><RelGenreData>Trance / Progressive Trance</RelGenreData><RelGenreData>Trance / Tech Trance</RelGenreData><RelGenreData>Hard Dance / Hard House</RelGenreData><RelGenreData>House / Disco House</RelGenreData><RelGenreData>Hardcore / Nustyle Hardcore</RelGenreData><RelGenreData>Hardcore / Gabber</RelGenreData></ReleaseGenres><GroupComment></GroupComment><ReleaseFormats><RelFMT>CD</RelFMT><RelFMT>Vinyl</RelFMT><RelFMT>Digital</RelFMT></ReleaseFormats><OutputFormats><OutFMT>MP3 VBR</OutFMT><OutFMT>MP3 320</OutFMT></OutputFormats><NFOTemplate>
+electronic Sound Transformers
+
+Presents
+
+Artist  :   %ARTIST%
+Album   :   %TITLE%
+Year    :   %YEAR%
+Date    :   %RIPDATE%
+Source  :   %SRC%
+Ripper  :   Team eST
+Genre   :   %GENRE%
+Label   :   %LABEL%
+Cat.Nr  :   %CATALOG%
+Url     :   %LABELURL%
+Encoder :   %ENCODER%
+Bitrate :   %QUALITY%
+Size    :   %SIZE%
+Runtime :   %TOTALTIME%
+
+Release Notes
+
+%RELEASENOTES%
+
+Tracklist
+
+%TRACKLIST%
+
+Total: %TOTALTIME%
+
+Group Notes
+
+We are only about to give you the best in electronic dance music  If you
+like this release,please go and buy it like we did  Support the artists
+Currently we are searching legit affilsites, .se .nl not needed 100Mbit
+Contact us: est78mail.ru
+
+Greetz fly out to %GREETS%
+
+team  eST</NFOTemplate><IncludeCatalogNo>False</IncludeCatalogNo></SceneGroup></ReleaseGroupDB>

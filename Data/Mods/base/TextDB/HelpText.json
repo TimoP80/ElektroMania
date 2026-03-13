@@ -1,0 +1,199 @@
+{
+  "TextDB": {
+    "@version": "1.0",
+    "@creator": "Dj Unique",
+    "StaticTextDB": {
+      "StaticText": [
+        {
+          "@id": "HELP_TEXT_FIRSTNAME",
+          "#text": "This field defines the first name of your character."
+        },
+        {
+          "@id": "HELP_TEXT_LASTNAME",
+          "#text": "This field defines the last name of your character."
+        },
+        {
+          "@id": "HELP_TEXT_HANDLE",
+          "#text": "This field defines the handle a.k.a alias for your character."
+        },
+        {
+          "@id": "HELP_TEXT_COUNTRY",
+          "#text": "From here you can select the country that your character will start in."
+        },
+        {
+          "@id": "HELP_TEXT_CITY",
+          "#text": "This will be the city that you start in. Remember: You can always travel around the world to visit different cities."
+        },
+        {
+          "@id": "HELP_TEXT_GENDER",
+          "#text": "This specifies your gender. It affects gameplay quite a bit, like how certain artists will disposition themselves towards you."
+        },
+        {
+          "@id": "HELP_TEXT_BAND_NAME",
+          "#text": "This defines the name of your band. You can also specify aliases that you may use while making music."
+        },
+        {
+          "@id": "HELP_TEXT_SKILL_TURNTABLES",
+          "#text": "This skill determines how well you can handle turntable equipment (Vinyl, CD, Digital style). Higher skill means better dj sets and additional trickery that can boost the audience mood."
+        },
+        {
+          "@id": "HELP_TEXT_SKILL_MIXING",
+          "#text": "This skill determines your ability to successfully beatmix a song into another during a DJ set. The higher the skill, the more likely it is for a track transition to be successful. This, in turn, affects the total outcome of your DJ sets."
+        },
+        {
+          "@id": "HELP_TEXT_SKILL_STAGEPRESENCE",
+          "#text": "This skill determines your stage presence during gigs. Higher skill provides better outcome from live performances or dj sets."
+        },
+        {
+          "@id": "HELP_TEXT_SKILL_PLAYING",
+          "#text": "This skill determines your character's ability to perform music live with different instruments."
+        },
+        {
+          "@id": "HELP_TEXT_SKILL_COMPOSING",
+          "#text": "This skill determines the quality of the songs you create. The higher the skill, the more likely you are to produce solid rockingtunes."
+        },
+        {
+          "@id": "HELP_TEXT_SKILL_HARDWARE",
+          "#text": "This skill determines your ability to handle different hardware, e.g. synthesizers, samplers, effect gear etc. Hardware skill affects song record quality.along with the software skill."
+        },
+        {
+          "@id": "HELP_TEXT_SKILL_SOFTWARE",
+          "#text": "This skill determines how well you can handle sequencer software in your studio setup. The higher the skill, the better the outcome."
+        },
+        {
+          "@id": "HELP_TEXT_SKILL_BUSINESS",
+          "#text": "This skill determines how profitable your releases will be if you are not under a recording contract. It also affects the various profit margins in recording deal offers you may receive."
+        },
+        {
+          "@id": "HELP_TEXT_SKILL_VOICE",
+          "#text": "While vocal skill is not mandatory for every character, it is very important if you are a vocalist. Higher skill means better vocal quality for songs, which in turn increases the overall score."
+        },
+        {
+          "@id": "HELP_TEXT_GENERIC_SKILLNAME",
+          "#text": "This is the value of the %SKILL% skill."
+        },
+        {
+          "@id": "HELP_TEXT_SKILLBUTTON_ADD",
+          "#text": "This button allocates 5 points to your %SKILL% skill. Note that you have a total of 200 points to spend at the start. During the course of the game you will gain more experience with each skill-related task."
+        },
+        {
+          "@id": "HELP_TEXT_SKILLBUTTON_REMOVE",
+          "#text": "This butto removes 5 points from your %SKILL% skill and makes it available for allocation to other skills."
+        },
+        {
+          "@id": "HELP_ROLE_DESCRIPTION_DJ",
+          "#text": "DJ's usually perform live before an audience or live on the air in radio stations."
+        },
+        {
+          "@id": "HELP_ROLE_DESCRIPTION_PRODUCER",
+          "#text": "Producers are the main people responsible for a project's or band's music. Another member may have composed the track but it's up to the producer(s) to create the final track."
+        },
+        {
+          "@id": "HELP_ROLE_DESCRIPTION_VOCALIST",
+          "#text": "Vocalists provide vocals for the project/band's songs. Most often they are female but there are a lot of male vocalists around."
+        },
+        {
+          "@id": "HELP_ROLE_DESCRIPTION_KEYBOARDIST",
+          "#text": "Keyboardists play a major role in live performances. They may not necessarily be playing a synthesizer or a keyboard, but rather program complex sequences on a digital/analog synth sequencer such as the Roland TB-303 or the Korg Electribe."
+        },
+        {
+          "@id": "HELP_ROLE_DESCRIPTION_MCRAPPER",
+          "#text": "MC / Rapper refers to a person who provides rapping vocals for a song. Rapping is not very common in every genre of electronic music but some genres, such as Eurodance may utilize this."
+        },
+        {
+          "@id": "HELP_ROLE_DESCRIPTION_BACKINGVOCALS",
+          "#text": "Backing vocalists provide vocal harmonies (e.g. backing chords) for the lead vocalist. This will often create a much richer sounding chorus."
+        },
+        {
+          "@id": "HELP_ROLE_DESCRIPTION_DANCER",
+          "#text": "Dancers are most essential in live performances. They are usually female, dressed up in sexy clothing."
+        },
+        {
+          "@id": "HELP_ROLE_DESCRIPTION_STUDIOENGINEER",
+          "#text": "Being a studio engineer helps you boost the audio quality of your project's productions. You can always hire a studio engineer so this role is not necessary to have, unless you wanna save some cash. (Engineers can be expensive at some points)"
+        },
+        {
+          "@id": "HELP_ROLE_DESCRIPTION_PRMANAGER",
+          "#text": "Having a PR Manager in the band/project can be financially beneficial. They send out promos to various people such as DJs, other producers, record labels. They also help negotiate better recording deals if such are being offered."
+        },
+        {
+          "@id": "HELP_TEXT_PRIMARYROLE",
+          "#text": "This option sets your primary role. It will affect your skill starting points, kind of like a character class.\n\nNOTE: You must select a primary role for your character before starting the game."
+        },
+        {
+          "@id": "HELP_TEXT_SECONDARYROLE",
+          "#text": "This option sets your secondary role. It may give bonus to other skill areas."
+        },
+        {
+          "@id": "HELP_TEXT_BANDMAINGENRE",
+          "#text": "This specifies the main genre that your project will be focusing on. From there you will be able to choose a subgenre for each of your songs (unless you check the \"create song only of tihs subgenre\" checkbox)"
+        },
+        {
+          "@id": "HELP_TEXT_FIXSUBGENRE",
+          "#text": "This will determine whether your project will be focusing only on a subgenre of your choice."
+        },
+        {
+          "@id": "HELP_TEXT_BANDSUBGENRE",
+          "#text": "This determines the subgenre you will be focusing on. You can always change this in the middle of the game at any point."
+        },
+        {
+          "@id": "HELP_TEXT_BIRTHYEAR",
+          "#text": "This defines the year your character was born. Doesn't really affect anything (at least not in this beta build of the game) except the character's age."
+        },
+        {
+          "@id": "HELP_TEXT_COMPUTERLIST",
+          "#text": "This is a list of available computer systems that you can choose as your starting equipment. You can always upgrade your system to a beter one later in the game."
+        },
+        {
+          "@id": "HELP_TEXT_SEQUENCERLIST",
+          "#text": "This is a list of available sequencer software that you can choose from as your starting software."
+        },
+        {
+          "@id": "HELP_TEXT_SELECTEDHARDWARE",
+          "#text": "This is a list of hardware that you have chosen as your starting equipment. Note that you are given a certain amount of money to spend on your initial setup. You will be notified if you go over budget."
+        },
+        {
+          "@id": "HELP_TEXT_HWLIST",
+          "#text": "This is the list of hardware available for initial purchase."
+        },
+        {
+          "@id": "HELP_TEXT_SELECTEDSOUNDLIBS",
+          "#text": "These are the sound libraries you have chosen to start with."
+        },
+        {
+          "@id": "HELP_TEXT_SOUNDLIBLIST",
+          "#text": "This is a list of available sound libraries. Sound libraries are essential in making tracks since they provide for example all the percussion and other sounds such as sound effects & loops that are essential to the genre."
+        },
+        {
+          "@id": "HELP_TEXT_BIOGRAPHYTEXT",
+          "#text": "Here you can type a little biography for your character."
+        },
+        {
+          "@id": "HELP_TEXT_GENERATEBUTTON",
+          "#text": "This button will generate a random biography for you based on your character."
+        },
+        {
+          "@id": "HELP_TEXT_MISCGEAR",
+          "#text": "These are miscellaneous hardware items that you can choose to add to your setup. These include mixers, dj controllers, headphones, speakers, processors, video cards and various other miscellaneous gadgets."
+        },
+        {
+          "@id": "HELP_TEXT_SELECTEDMISCGEAR",
+          "#text": "These are the miscellaneous gear items that you have selected."
+        },
+        {
+          "@id": "HELP_TEXT_NEWRELEASE_SIGNED",
+          "#text": "NOTE: The tracks you select here are your own work. In order\nto get remixes for your release, right click on the track of your choice\nin the release tracklist and select 'Request label suggestions for remixers'.\n\nThe record label will then pick a variable amount of remixers for the chosen\ntracks and you will get to choose whether to accept them or reject them.\n\nYou can also request remixes from artists separately by contacting them\nvia e-mail. The remixes that they have done will appear in your available\nsongs list so you can build the single yourself without need for\nlabel input.\n\nOnce you submit this release to %RECORDLABEL%, they will pick remixers \nfor the release and send it back to you for approval."
+        },
+        {
+          "@id": "HELP_TEXT_NEWRELEASE_UNSIGNED",
+          "#text": "NOTE: When creating a demo, it is not possible to request remixes. The purpose of a demo\nis only to see which label will want to do further business with you."
+        },
+        {
+          "@id": "HELP_TEXT_EMAIL_ADDRESS",
+          "#text": "This field specifies your e-mail address that is displayed in the e-mail viewer. This is required for receiving e-mails."
+        }
+      ]
+    },
+    "RandomTextDB": ""
+  }
+}

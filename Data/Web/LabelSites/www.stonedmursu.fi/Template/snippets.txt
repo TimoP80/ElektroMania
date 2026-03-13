@@ -1,0 +1,83 @@
+{NewsEntry}{<h4>%POSTDATE% - %NEWS_TITLE%</h4><p>%NEWS_TEXT%</p>}
+
+{DateFormat}{dd.mm.yyyy}
+
+{LatestReleasesList}{<a href="Release_%RELCODE%.html">%RELEASENAME%</a><br>}
+
+{ArtistIndex}{<a href="Artist_%ARTISTNAME%.html">%ARTISTNAME%</a><br>}
+
+
+{ProcessAdditionalPages}{true}
+{ProcessPage}{news.html}
+
+{ArtistTable_Columns}{4}
+{ArtistTable_Enabled}{true}
+{ArtistTable_Row}{              <div class="art-content-layout-row">%LISTENTRY%</div>
+      }
+
+{ArtistList}{ <div class="art-layout-cell layout-item-2" style="width: 25%">
+         <center><img src="file:///%FIRSTMEMBERPHOTO%" width="100"></center><br>
+        <h4><center><a href="Artist_%ARTISTNAME%.html">%ARTISTNAME%</a></center></h4><br>
+         <h5><center>%ARTISTCOUNTRY%</center></h5><br>
+        
+    </div>}
+
+{ArtisteerTemplate}{false}
+
+{IncludeNewsPosts}{true}
+
+{IncludeSublabels}{true}
+{SubLabelData}{Stoned Mursu Productions / LabelsTitle / HasSubLabels / - / about.html}
+{SubLabelData}{Stoned Vortex / AboutSV / LabelActive / - / about.html}
+{SubLabelData}{Stoned Mursu Digital / AboutSMDJustLaunched / LabelJustLaunched / - / about.html}
+{SubLabelData}{Stoned Mursu Digital / AboutSMD / LabelActive / - / about.html}
+{SubLabelData}{Spugedelic Spankology / AboutSS / LabelActive / - / about.html}
+{SubLabelData}{Spugedelic Spankology / AboutSSDefunct / LabelDefunct / - / about.html}
+{SubLabelData}{Spankology Digital / AboutSD / LabelActive / - / about.html}
+
+{GroupReleasesByYear}{false}
+
+{LabelsTitle}{<h2>Our sublabels:</h2><br>}
+
+{AboutSS}{<h3>Spugedelik Spankology</h3>Spugedelic Spankology is another sublabel of ours, launched a little after we started in April 1999. The label focuses on funkier psy tracks with an insane freestyle vibe.<br>}
+{AboutSSDefunct}{<h3>Spugedelik Spankology</h3><h5>Status: Defunct (25.4.1999-3.6.2002)</h5><p>Spugedelic Spankology was a former sublabel of ours, now defunct. The legacy of Spankology will continue elsewhere. Erno Heikkilä, the manager of Spugedelic Spankology, says he had to close the label for personal reasons, as he no longer had time for maintaining a record label.</p>}
+
+{AboutSV}{<h3>Stoned Vortex</h3><h5>Status: Currently active</h5><p>Stoned Vortex was launched in the early 2002 by Amber Jackson, a female darkpsy dj and producer from UK, who wanted to become a part of the Stoned Mursu family. The labels are connected in that major part of the sonic influences come from our suomisaundi producers. This means that our artists release tracls amd remixes back and forth between the parent label and Stoned Vortex.</p>}
+
+{AboutSMD}{<h3>Stoned Mursu Digital</h3><h5>Status: Currently active</h5><p>In 2005 we launched a digital subdivision of this label, Stoned Mursu Digital. This sublabel is run by the girl power trio Blondiorkesteri. All our digital releases come through this subdivision as the main label focuses only on vinyl and CD releases.</p>}
+
+{AboutSMDJustLaunched}{<h3>Stoned Mursu Digital</h3><h5>Status: New sublabel</h5>We have recently started a new sublabel called Stoned Mursu Digital. This sublabel is run by the girl power trio Blondiorkesteri and it will be our digital release distributor as the main label focuses only on vinyl and CD releases.<br>}
+
+{AboutSD}{<h3>Spankology Digital</h3><h5>Status: Currently active</h5><p>Spankology Digital is our newest sublabel. It was founded by one of our resident artists, Jennifer Current. She decided that the funky psytrance needs to live again and set out to establish a new digital outlet for such releases. Most of the Spugedelic Spankology output will also be re-released here in crisp digital quality in case you missed the vinyl releases.</p>}
+
+
+{NoBio}{No biography available for this artist.}
+
+{AliasesMarkup}{<h3><strong>Aliases:<br />
+</strong></h3>
+%ALIASES%}
+
+{NoReleases}{This artist has not released anything on our label yet.}
+
+{ReleaseListing}{<a href="Release_%RELCODE%.html">%RELEASEARTIST% - %RELEASETITLE%</a>, %RELDATE%, %RECORDLABEL%<br>}
+
+{UpcomingReleaseList}{%RELEASEARTIST% - %RELEASETITLE% (%RELDATE%, %RECORDLABEL%)<br>}
+
+
+{OldReleaseListing}{<p><center><table width="498" border="0" cellpadding="8" cellspacing="8" class="table" id="">
+       <tr>
+         <td width="128" height="128" rowspan="3" align="center" class="table">%COVERIMAGE%</td>
+         <td width="302" align="center"><h3><a href="Artist_%LABELARTIST%.html">%RELEASEARTIST%</a></h31></td>
+          </tr>
+       <tr>
+         <td align="center" valign="middle"><h4><a href="Release_%RELCODE%.html">%RELEASETITLE%</a></h4></td>
+          </tr>
+       <tr>
+         <td align="center"><p class="tddown"><strong>%RELCODE% // %RELDATE% // %RELFORMAT% // %RECORDLABEL%</strong></p></td>
+          </tr>
+       <tr>
+         <td height="112" colspan="2"><h4>%TRACKLIST%</h4></td>
+          </tr>
+      </table></center></p>}
+
+{OldUpcomingReleaseList}{<h1 align="left">%RELEASEARTIST%</h1><h3 align="left">%RELEASETITLE%</h3><h3 align="left">%RELCODE% // %RELDATE% // %RELFORMAT%</h3><h4 align="left">%TRACKLIST%</h4><br>}

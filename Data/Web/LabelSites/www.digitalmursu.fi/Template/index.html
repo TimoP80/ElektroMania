@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="en-US"><head><!-- Created by Artisteer v4.1.0.59861 -->
+    <meta charset="utf-8">
+    <title>Home</title>
+    <meta name="viewport" content="initial-scale = 1.0, maximum-scale = 1.0, user-scalable = no, width = device-width">
+
+    <!--[if lt IE 9]><script src="https://html5shiv.googlecode.com/svn/trunk/html5.js"></script><![endif]-->
+    <link rel="stylesheet" href="style.css" media="screen">
+    <!--[if lte IE 7]><link rel="stylesheet" href="style.ie7.css" media="screen" /><![endif]-->
+    <link rel="stylesheet" href="style.responsive.css" media="all">
+<link rel="stylesheet" type="text/css" href="http://fonts.googleapis.com/css?family=Open+Sans|PT+Sans+Narrow&amp;subset=latin">
+
+
+    <script src="jquery.js"></script>
+    <script src="script.js"></script>
+    <script src="script.responsive.js"></script>
+
+
+<script>jQuery(function($) {
+    'use strict';
+    if ($.fn.slider) {
+        $(".art-slidecontainerFEMIMG014_2562").each(function () {
+            var slideContainer = $(this), tmp;
+            var inner = $(".art-slider-inner", slideContainer);
+            var helper = null;
+
+            if ($.support.transition) {
+                helper = new BackgroundHelper();
+                helper.init("fade", "next", $(".art-slide-item", inner).first().css($.support.transition.prefix + "transition-duration"));
+                inner.children().each(function () {
+                    helper.processSlide($(this));
+                });
+
+            }
+
+
+            inner.children().eq(0).addClass("active");
+            slideContainer.slider({
+                pause: 2600,
+                speed: 600,
+                repeat: true,
+                animation: "fade",
+                direction: "next",
+                navigator: slideContainer.siblings(".art-slidenavigatorFEMIMG014_2562"),
+                helper: helper                
+            });
+        });
+    }
+});
+</script><style>.art-content .art-postcontent-0 .layout-item-0 { margin-bottom: 10px;  }
+.art-content .art-postcontent-0 .layout-item-1 { padding-right: 10px;padding-left: 10px;  }
+.art-content .art-postcontent-0 .layout-item-2 { color: #122C3B; background: #D0E5F1;  }
+.art-content .art-postcontent-0 .layout-item-3 { border-right-style:solid;border-right-width:2px;border-right-color:#B6C0C9; color: #122C3B; padding-right: 10px;padding-left: 10px;  }
+.art-content .art-postcontent-0 .layout-item-4 { color: #122C3B; padding-right: 10px;padding-left: 10px;  }
+.ie7 .art-post .art-layout-cell {border:none !important; padding:0 !important; }
+.ie6 .art-post .art-layout-cell {border:none !important; padding:0 !important; }
+
+.art-slidecontainerFEMIMG014_2562 {
+    position: relative;
+        width: 256px;
+    height: 256px;
+        }
+
+.art-slidecontainerFEMIMG014_2562 .art-slide-item
+{
+
+}
+
+
+
+.art-slidecontainerFEMIMG014_2562 .art-slide-item {
+    -webkit-transition: 600ms ease-in-out opacity;
+    -moz-transition: 600ms ease-in-out opacity;
+    -ms-transition: 600ms ease-in-out opacity;
+    -o-transition: 600ms ease-in-out opacity;
+    transition: 600ms ease-in-out opacity;
+    position: absolute;
+    display: none;
+	left: 0;
+	top: 0;
+	opacity: 0;
+    width:  100%;
+    height: 100%;
+}
+
+.art-slidecontainerFEMIMG014_2562 .active, .art-slidecontainerFEMIMG014_2562 .next, .art-slidecontainerFEMIMG014_2562 .prev {
+    display: block;
+}
+
+.art-slidecontainerFEMIMG014_2562 .active {
+    opacity: 1;
+}
+
+.art-slidecontainerFEMIMG014_2562 .next, .art-slidecontainerFEMIMG014_2562 .prev {
+    width: 100%;
+}
+
+.art-slidecontainerFEMIMG014_2562 .next.forward, .art-slidecontainerFEMIMG014_2562 .prev.back {
+    opacity: 1;
+}
+
+.art-slidecontainerFEMIMG014_2562 .active.forward {
+    opacity: 0;
+}
+
+.art-slidecontainerFEMIMG014_2562 .active.back {
+    opacity: 0;
+}
+
+
+.art-slideFEMIMG014_25620 {
+    background-image:  url('images/slideFEMIMG014_25620.jpg');
+        background-size:  100%;
+        background-position:  0 0;
+    background-repeat: no-repeat;
+}
+.art-slideFEMIMG014_25621 {
+    background-image:  url('images/slideFEMIMG014_25621.jpg');
+        background-size:  100%;
+        background-position:  0 0;
+    background-repeat: no-repeat;
+}
+.art-slideFEMIMG014_25622 {
+    background-image:  url('images/slideFEMIMG014_25622.jpg');
+        background-size:  100%;
+        background-position:  0 0;
+    background-repeat: no-repeat;
+}
+
+
+.art-slidenavigatorFEMIMG014_2562 {
+  display: inline-block;
+  position: absolute;
+  direction: ltr !important;
+  top: 232px;
+  left: 75%;
+  z-index: 101;
+  line-height: 0 !important;
+  -webkit-background-origin: border !important;
+  -moz-background-origin: border !important;
+  background-origin: border-box !important;
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+  text-align: center;
+    white-space: nowrap;
+    }
+.art-slidenavigatorFEMIMG014_2562
+{
+background: #909FAD;background: transparent;
+-webkit-border-radius:15px;-moz-border-radius:15px;border-radius:15px;
+
+
+padding:7px;
+
+
+
+
+
+}
+.art-slidenavigatorFEMIMG014_2562 > a
+{
+background: #4C5A67;
+-webkit-border-radius:20%;-moz-border-radius:20%;border-radius:20%;
+
+
+
+margin:0 10px 0 0;
+
+width: 10px;
+
+height: 10px;
+}
+.art-slidenavigatorFEMIMG014_2562 > a.active
+{
+background: #2F779D;
+-webkit-border-radius:20%;-moz-border-radius:20%;border-radius:20%;
+
+border:1px solid #225672;
+
+margin:0 10px 0 0;
+
+width: 10px;
+
+height: 10px;
+}
+.art-slidenavigatorFEMIMG014_2562 > a:hover
+{
+background: #2F779D;
+-webkit-border-radius:20%;-moz-border-radius:20%;border-radius:20%;
+
+border:1px solid #3B94C4;
+
+margin:0 10px 0 0;
+
+width: 10px;
+
+height: 10px;
+}
+
+</style></head>
+<body>
+<div id="art-main">
+    <div id="art-hmenu-bg" class="art-bar art-nav">
+    </div>
+<header class="art-header">
+
+
+    <div class="art-shapes">
+<div class="art-object1115180292" data-left="53.27%"></div>
+
+            </div>
+
+
+
+
+                        
+                    
+</header>
+<div class="art-sheet clearfix">
+<nav class="art-nav">
+    <div class="art-nav-inner">
+    <ul class="art-hmenu"><li><a href="index.html" class="active">Home</a></li><li><a href="news.html">News</a></li><li><a href="artists.html">Artists</a></li><li><a href="releases.html">Releases</a></li><li><a href="about.html">About</a></li></ul> 
+        </div>
+    </nav>
+<div class="art-layout-wrapper">
+                <div class="art-content-layout">
+                    <div class="art-content-layout-row">
+                        <div class="art-layout-cell art-content"><article class="art-post art-article">
+                                
+                                                
+                <div class="art-postcontent art-postcontent-0 clearfix"><div class="art-content-layout-wrapper layout-item-0">
+<div class="art-content-layout">
+    <div class="art-content-layout-row">
+    <div class="art-layout-cell layout-item-1" style="width: 67%" >
+        <h1 class="title">Welcome to Stoned Mursu Digital</h1><h3></h3><p>This is the home of yet another spugedelic trance label, run by Susanna, Heidi &amp; Sarah from Blondiorkesteri.</p><p><br></p>
+    </div><div class="art-layout-cell layout-item-1" style="width: 33%" >
+        <p></p><div class="image-caption-wrapper" style="width: 253px"><div class="image-caption-wrapper" style="width: 252px"><p></p><div id="FEMIMG014_2562" style="position: relative; display: inline-block; z-index: 0; margin: 5px;  border-width: 0px;  " class="art-collage">
+<div class="art-slider art-slidecontainerFEMIMG014_2562" data-width="256" data-height="256">
+    <div class="art-slider-inner">
+<div class="art-slide-item art-slideFEMIMG014_25620">
+
+</div>
+<div class="art-slide-item art-slideFEMIMG014_25621">
+
+</div>
+<div class="art-slide-item art-slideFEMIMG014_25622">
+
+</div>
+
+    </div>
+</div>
+<div class="art-slidenavigator art-slidenavigatorFEMIMG014_2562" data-left="75">
+<a href="#" class="art-slidenavigatoritem"></a><a href="#" class="art-slidenavigatoritem"></a><a href="#" class="art-slidenavigatoritem"></a>
+</div>
+
+
+
+    </div>
+
+        <p>The Blondiorkesteri Girls</p></div></div><p>
+        </p>
+    </div>
+    </div>
+</div>
+</div>
+<div class="art-content-layout-wrapper layout-item-0">
+<div class="art-content-layout layout-item-2">
+    <div class="art-content-layout-row">
+    <div class="art-layout-cell layout-item-3" style="width: 50%" >
+        <h4><span style="color: rgb(22, 26, 29);">Last 5 Releases:</span></h4><p><span style="color: rgb(22, 26, 29);">%LATESTRELEASES%</span></p><p>
+        </p>
+    </div><div class="art-layout-cell layout-item-4" style="width: 50%" >
+        <h4>Latest news:<br></h4><p>%LATESTNEWS%</p>
+    </div>
+    </div>
+</div>
+</div>
+<div class="art-content-layout-wrapper layout-item-0">
+<div class="art-content-layout">
+    <div class="art-content-layout-row">
+    <div class="art-layout-cell layout-item-1" style="width: 100%" >
+        <p><br></p>
+    </div>
+    </div>
+</div>
+</div>
+</div>
+
+
+</article></div>
+                    </div>
+                </div>
+            </div>
+    </div>
+<footer class="art-footer">
+  <div class="art-footer-inner">
+<p>Copyright © 2005-{GetGameYear} Stoned Mursu Digital. All Rights Reserved.<br></p>
+    <p class="art-page-footer">
+        <span id="art-footnote-links"><a href="http://www.artisteer.com/" target="_blank">Web Template</a> created with Artisteer.</span>
+        <span id="art-licence-links">Images by Flickr/tibchris</span>
+    </p>
+  </div>
+</footer>
+
+</div>
+
+
+</body></html>

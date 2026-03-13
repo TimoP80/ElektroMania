@@ -1,0 +1,48 @@
+<?xml version="1.0"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xdb="http://www.borland.com/schemas/delphi/6.0/XMLDataBinding">
+  <xs:element name="BlogPosts" type="BlogPostsType"/>
+  <xs:complexType name="BlogPostsType"><xs:annotation>
+      <xs:appinfo xdb:docElement="BlogPosts"/>
+    </xs:annotation>
+    
+    <xs:sequence>
+      <xs:element name="Post" type="PostType" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="PostType"><xs:annotation>
+      <xs:appinfo xdb:repeated="True"/>
+    </xs:annotation>
+    
+    <xs:sequence>
+      <xs:element name="PostedBy" type="xs:string"/>
+      <xs:element name="PostDate" type="xs:string"/>
+      <xs:element name="Title" type="xs:string"/>
+      <xs:element name="BodyText" type="BodyTextType"/>
+      <xs:element name="Comments" type="CommentsType"/>
+      <xs:element name="Tags" type="TagsType"/>
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="BodyTextType">
+    <xs:sequence>
+      <xs:element name="Paragraph" type="xs:string" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="CommentsType">
+    <xs:sequence>
+      <xs:element name="Comment" type="CommentType" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="CommentType">
+    <xs:simpleContent>
+      <xs:restriction base="xs:string">
+        <xs:attribute name="commentdate" type="xs:string"/>
+        <xs:attribute name="postedby" type="xs:string"/>
+      </xs:restriction>
+    </xs:simpleContent>
+  </xs:complexType>
+  <xs:complexType name="TagsType">
+    <xs:sequence>
+      <xs:element name="Tag" type="xs:string" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+</xs:schema>

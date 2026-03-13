@@ -1,0 +1,65 @@
+/*
+** About CSS file
+*/
+
+@import url( "main.css" );
+
+body {
+  background-color: #F3E9D2;
+}
+
+a:visited, a:link, a:active, a:hover
+{
+  text-decoration: none;
+  padding: 0;
+  background-color: none;
+}
+
+div.photo {
+  padding: 10px;
+  background-color: White;
+  border: 2px Dotted Black;
+  width: 360px;
+}
+
+fieldset {
+  padding: 15px;
+  border: 1px Solid #AE2F18;
+  margin-bottom: 20px;
+  background-color: #F9D092;
+  -moz-border-radius: 6px;
+}
+
+fieldset table td {
+  padding: 4px;
+  vertical-align: middle;
+}
+
+fieldset legend {
+  padding: 3px 10px 3px 10px;
+  background-color: #AE2F18;
+  -moz-border-radius: 5px;
+  font-size: 13px;
+  font-weight: bold;
+  color: #FFE1B3;
+}
+
+fieldset#main {
+  width: 760px;
+  padding: 20px;
+  border: 2px Solid #AE2F18;
+  background-color: #E3BA7C;
+  -moz-border-radius: 10px;
+}
+
+fieldset#main legend#main {
+  font-size: 18px;
+}
+
+div.bar {
+  padding: 0 0 15px; 0;
+  width: 350px;
+  font-size: 11px;
+  text-align: left;
+  font-weight: bold;
+}

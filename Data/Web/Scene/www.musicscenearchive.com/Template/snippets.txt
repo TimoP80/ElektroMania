@@ -1,0 +1,9 @@
+{Dummy}{nothing here.}
+{GenrePageLink}{<li><a href="ReleaseListing_%GENRE%.html" title="%GENRE% Releases">%GENRE%</a></li>}
+
+{Navigation}{<li class="active"><a href="nothing" title="Home">Home</a></li><li><a href="nothing" title="Archive">Archive</a></li><li><a href="nothing" title="Services">Services</a></li>
+<li><a href="nothing" title="Portofolio">Portofolio</a></li><li><a href="nothing" title="Contact">Contact</a></li>}
+
+{ArticleEntry}{<a href="RELEASE_%NUMBER%.html">%RELEASENAME%</a><br>}
+
+{ArticleTitle}{<div class="article_wrapper"><h2>%ARTICLETITLE%</h2><p>%ARTICLETEXT%</p></div>}

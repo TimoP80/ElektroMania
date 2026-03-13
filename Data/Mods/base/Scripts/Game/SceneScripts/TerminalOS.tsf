@@ -1,0 +1,51 @@
+/*
+
+Terminal operating system configuration file
+
+*/
+
+
+
+TerminalOS "Default system" {
+
+variables:
+{
+CommandPromptString = "Command>";
+}
+
+sequence:name=Init:
+{
+PrintNewLine "==================================================";
+PrintNewLine "ElectriK BiOS v1.01 - (c) 2000 Hardcore Industries";
+PrintNewLine "==================================================";
+Print "Detecting memory... ";
+Wait=300;
+PrintNewLine "1024MB DDR2 Found";
+PrintNewLine "Running System Diagnostics.... ";
+Print        "Phase 1           ";
+Wait=500;
+PrintNewLine "[ OK ]";
+Print        "Phase 2           ";
+Wait=500;
+PrintNewLine "[ OK ]";
+Print        "Phase 3           ";
+Wait=500;
+PrintNewLine "[ OK ]";
+PrintNewLine "";
+PrintNewLine "Starting HC-OS version 1.0 build 5923";
+PrintNewLine "Please wait...";
+Wait=500;
+PrintNewLine "";
+Wait=500;
+Print "Mounting storage devices     ";
+Wait=500;
+PrintNewLine "[ OK ]";
+Print "Initializing hardware        ";
+Wait=500;
+PrintNewLine "[ OK ]";
+Print "Starting terminal system...";
+Wait=500;
+ClearScreen;
+}
+
+}

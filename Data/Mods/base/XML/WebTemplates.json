@@ -1,0 +1,34 @@
+{
+  "TemplatesDB": {
+    "Template": [
+      {
+        "@name": "kaleidos",
+        "#text": "Data\\HTMLPages\\templates\\kaleidos"
+      },
+      {
+        "@name": "boxybox",
+        "#text": "Data\\HTMLPages\\templates\\boxybox"
+      },
+      {
+        "@name": "burned",
+        "#text": "Data\\HTMLPages\\templates\\boxybox"
+      },
+      {
+        "@name": "foundation",
+        "#text": "Data\\HTMLPages\\templates\\foundation"
+      },
+      {
+        "@name": "subwoofer",
+        "#text": "Data\\HTMLPages\\templates\\subwoofer"
+      },
+      {
+        "@name": "rational",
+        "#text": "Data\\HTMLPages\\templates\\rational"
+      },
+      {
+        "@name": "illusion",
+        "#text": "Data\\HTMLPages\\templates\\illusion"
+      }
+    ]
+  }
+}
